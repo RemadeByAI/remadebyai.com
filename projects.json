@@ -15639,6 +15639,747 @@
         "checked": "2026-11-28",
         "none": true
       }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "View source",
+      "name": "Keyform",
+      "slug": "keyform",
+      "alternative": "Alternative to Live2D Cubism Editor",
+      "description": "A clean-room 2D character rigging and animation editor that opens and saves Live2D Cubism Editor 5.3 projects and runtime files.",
+      "category": "Graphics",
+      "url": "https://github.com/Hera-Berg/keyform",
+      "source": "https://github.com/Hera-Berg/keyform",
+      "license": "Apache-2.0 or MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "maker": "Hera-Berg",
+      "icon": "🎭",
+      "longDescription": "Keyform rigs and animates 2D mesh characters the way Live2D does: parameters, parts, warp and rotation deformers, art meshes, keyform grids, blend shapes, physics, motions, expressions and poses. It loads Cubism Editor 5.3 projects (.cmo3, .can3) and reads and writes runtime exports (.moc3 plus JSON), and a test suite checks that projects round-trip byte for byte.\n\nIt was written only from a written specification and black-box observation, without Live2D's code. There are no ready-made downloads yet: you build it with Rust, which gives you the editor and a kf command-line tool.",
+      "builtWithAI": "The repository describes it as built with Claude Opus 5.5. Checked 2026-11-28: all 163 commits are co-authored by Claude.",
+      "keywords": [
+        "live2d",
+        "cubism",
+        "vtuber",
+        "2d rigging",
+        "moc3",
+        "cmo3",
+        "animation"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "Open app",
+      "name": "Bharat Itihaas",
+      "slug": "bharat-itihaas",
+      "alternative": "Inspired by interactive history atlases",
+      "description": "An interactive atlas of India's history from 500 BCE to today: scrub through 19 eras, open 75 events and ride narrated journeys across the map.",
+      "category": "Maps and GIS",
+      "url": "https://kaulvishesh.github.io/bharat-itihaas/",
+      "source": "https://github.com/kaulvishesh/bharat-itihaas",
+      "license": "GPL-3.0",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Vishesh Kaul",
+      "icon": "🗺️",
+      "longDescription": "Drag the timeline from the sixteen Mahajanapadas through the Mauryas, Guptas, Cholas, Delhi Sultanate, Vijayanagara and Mughals to the Company, the Raj, Partition and the Republic. Each era shows simplified borders with a ghost outline of the one before, and events open as illustrated cards. Cinematic journeys walk you through moments such as Bodh Gaya, and a Then and Now view compares old places with today.\n\nIt works in English and Hindi, in any browser. The maker credits jiangshan-map, an atlas of Chinese history, for the idea and design language.",
+      "builtWithAI": "The README says the atlas was built with Claude Code, directed and tested by its author. Checked 2026-11-28: all 15 commits are co-authored by Claude.",
+      "keywords": [
+        "india history",
+        "historical atlas",
+        "maps",
+        "mughals",
+        "maurya",
+        "education",
+        "hindi"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/bharat-itihaas/1.webp",
+          "alt": "The map of the Maurya Empire under Ashoka with the Then and Now view",
+          "caption": "Then and Now"
+        },
+        {
+          "src": "/assets/apps/bharat-itihaas/2.webp",
+          "alt": "A narrated journey to Bodh Gaya",
+          "caption": "Cinematic journey"
+        },
+        {
+          "src": "/assets/apps/bharat-itihaas/3.webp",
+          "alt": "The Mahajanapadas era with an event card",
+          "caption": "Event card"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "View source",
+      "name": "Nube plugins",
+      "slug": "nube-plugins",
+      "alternative": "Alternative to paid REAPER plugin bundles",
+      "description": "Sixteen free REAPER plugins for making a whole song: a synth, a sampler, pitch correction and a full mixing and mastering chain.",
+      "category": "Audio",
+      "url": "https://github.com/KevinMeneses/nube-plugins",
+      "source": "https://github.com/KevinMeneses/nube-plugins",
+      "license": "GPL-3.0",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "maker": "Kevin Meneses",
+      "icon": "☁️",
+      "longDescription": "The set covers a polyphonic synth with 119 presets, an MPC-style sampler, auto-tune style pitch correction, a 16-band EQ, compressor, reverb, delay, de-esser, gate, stereo width, sidechain ducking, soft clipper, saturation, transient shaper, a brickwall limiter with a LUFS meter and a master meter that compares your mix with a reference track.\n\nThey are JSFX effects, so they run inside REAPER on any system with no installers or licence keys. The maker built them for their own songs.",
+      "builtWithAI": "The README says the plugins were built with Claude Code. Checked 2026-11-28: 16 of the 25 commits are co-authored by Claude.",
+      "keywords": [
+        "reaper",
+        "jsfx",
+        "vst",
+        "auto-tune",
+        "mixing",
+        "mastering",
+        "synth",
+        "daw plugins"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/nube-plugins/1.webp",
+          "alt": "The Nube plugins: synth, EQ, compressor and meters",
+          "caption": "The plugin set"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "Download",
+      "name": "MyAlien",
+      "slug": "myalien",
+      "alternative": "Alternative to Alienware Command Center and MyDell",
+      "description": "Small thermal and battery control for the Dell G15 5520: fan and power profiles, G-Mode, charging limits and an automatic game mode.",
+      "category": "Utilities",
+      "url": "https://github.com/thebrave/myalien",
+      "download": "https://github.com/thebrave/myalien/releases",
+      "source": "https://github.com/thebrave/myalien",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "maker": "Jean Berniolles",
+      "icon": "🌡️",
+      "longDescription": "MyAlien replaces the heavy Dell software for the things most people use it for: thermal profiles, fan boost, G-Mode and battery charging modes. It comes as a Windows service, a tray icon with a status window, and a command line. An opt-in game mode switches the thermal profile and Windows power mode while a game is in front, then puts them back.\n\nIt only talks to the laptop through interfaces Windows already has (ACPI-WMI and the battery driver), with no Dell DLLs, and leaves MyDell alone if it is installed. It has only been tested on the G15 5520.",
+      "builtWithAI": "The maker's own description says it was vibe-coded with Claude. Checked 2026-11-28: 47 of the 51 commits are co-authored by Claude.",
+      "keywords": [
+        "dell g15",
+        "alienware",
+        "fan control",
+        "battery limit",
+        "g-mode",
+        "awcc",
+        "laptop"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "View source",
+      "name": "FamLogic",
+      "slug": "famlogic",
+      "alternative": "Alternative to Life360 and Cozi",
+      "description": "A self-hosted family hub: location sharing with SOS and check-ins, family chat, chores with stars and a daily family feed, on your own server.",
+      "category": "Family",
+      "url": "https://github.com/Pretendgineering/FamLogic",
+      "download": "https://github.com/Pretendgineering/FamLogic/releases/latest",
+      "source": "https://github.com/Pretendgineering/FamLogic",
+      "license": "AGPL-3.0",
+      "price": "Free",
+      "platforms": [
+        "Android",
+        "Web",
+        "Linux"
+      ],
+      "maker": "Pretendgineering",
+      "icon": "🏡",
+      "longDescription": "Thereabouts is the family map, with SOS, check-ins, geofences and trips. Chitchat covers family, group and one-to-one chat with photos and voice. Upkeep keeps chores, with optional stars, as Markdown files. Parents, grandparents and older and younger children each get their own controls, and it also works with Pebble watches.\n\nThe server runs in Docker and the Android app comes as an APK, with no cloud, ads or Google account needed. A calendar, lists, routines and meals are on the roadmap.",
+      "builtWithAI": "The maker calls it a vibe-coding project. Checked 2026-11-28: 168 of the 171 commits are authored by Claude.",
+      "keywords": [
+        "life360",
+        "cozi",
+        "family locator",
+        "chores",
+        "self-hosted",
+        "family chat",
+        "geofence"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "View source",
+      "name": "Sidescript",
+      "slug": "sidescript",
+      "alternative": "Alternative to Google Docs for video scripts",
+      "description": "A self-hosted, real-time collaborative editor for video scripts, split into sections and beats with production notes and colour-layer annotations.",
+      "category": "Office",
+      "url": "https://github.com/sabrina-aip/sidescript-public",
+      "source": "https://github.com/sabrina-aip/sidescript-public",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Linux"
+      ],
+      "maker": "sabrina-aip",
+      "icon": "🎬",
+      "longDescription": "It feels like Google Docs, with two additions for video makers. A script is split into sections (Hook, Act I...) and beats, and each beat carries its own visual type (A-roll, B-roll, montage, graphics), scene and status. Passages can be highlighted on named colour layers such as Citations or Graphics, with notes, links and files attached, and layers switch on and off.\n\nThe same script shows as a flowing document or a table. Everything is stored as plain files on your own server, with no database, analytics or AI services.",
+      "builtWithAI": "The README says most of the code was written with Claude Code under the author's direction, and reviewed and tested by a person.",
+      "keywords": [
+        "google docs",
+        "video script",
+        "youtube script",
+        "collaborative editor",
+        "self-hosted",
+        "screenwriting"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "View source",
+      "name": "Joltux",
+      "slug": "joltux",
+      "alternative": "Alternative to the Game Jolt Client on Linux",
+      "description": "An unofficial Game Jolt launcher for Linux that downloads games and runs them, using Proton or Wine when there is no Linux build.",
+      "category": "Gaming tools",
+      "url": "https://github.com/Quaziimoto/Joltux",
+      "source": "https://github.com/Quaziimoto/Joltux",
+      "license": "GPL-3.0",
+      "price": "Free",
+      "platforms": [
+        "Linux"
+      ],
+      "maker": "Quaziimoto",
+      "icon": "⚡",
+      "longDescription": "The desktop app opens on a searchable store where you can see a game's builds without looking up its ID, and the library lists what you have installed. Native Linux builds are preferred; Windows builds run through Proton (via umu-launcher) or Wine. A command line does the same: info, install with a choice of package or build, and list.\n\nAccount library sync and social features are not in it. The maker made it for personal use.",
+      "builtWithAI": "The README says the entire app was coded with Claude and GitHub Copilot. Checked 2026-11-28: 6 of the 32 commits carry an AI co-author line.",
+      "keywords": [
+        "game jolt",
+        "gamejolt",
+        "linux games",
+        "proton",
+        "wine",
+        "launcher",
+        "indie games"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "View source",
+      "name": "AR Dublin Bus",
+      "slug": "ar-dublin-bus",
+      "alternative": "Alternative to the TFI Live app",
+      "description": "Point your iPhone at a Dublin bus stop and the next buses float beside the sign in augmented reality, with nearby stops, search and a Watch app.",
+      "category": "Maps and GIS",
+      "url": "https://github.com/fabio914/AR-Dublin-Bus",
+      "source": "https://github.com/fabio914/AR-Dublin-Bus",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "iOS"
+      ],
+      "maker": "Fabio de Albuquerque Dela Antonio",
+      "icon": "🚌",
+      "longDescription": "The app recognises the bus symbol on a Transport for Ireland stop flag, reads the stop number under it and anchors a live departures board to the sign, refreshing every 15 seconds. Stops within 400 m float as labels over their real positions, a Nearby list shows stops within 600 m with their next buses, and you can search any stop by number or name. An Apple Watch app is included.\n\nIt is not on the App Store: you build it with Xcode, and live times need a free NTA API key. It is an independent hobby project, not linked to TFI or Dublin Bus.",
+      "builtWithAI": "The repository description says it was made with Claude. Checked 2026-11-28: 61 of the 73 commits are co-authored by Claude.",
+      "keywords": [
+        "dublin bus",
+        "tfi",
+        "real time bus",
+        "augmented reality",
+        "arkit",
+        "ireland",
+        "public transport"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "Play now",
+      "name": "Kestrel Head",
+      "slug": "kestrel-head",
+      "alternative": "Inspired by circuit racing sims",
+      "description": "Drive a GT3 car round a three-kilometre island circuit along cliffs and through woods, with timed laps and a detailed handling model, in your browser.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving",
+        "Simulation"
+      ],
+      "url": "https://samg-coder.github.io/solstice-racing/",
+      "source": "https://github.com/SamG-Coder/solstice-racing",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "maker": "SamG-Coder",
+      "icon": "🏁",
+      "longDescription": "The car has a vehicle model of its own: tyres with combined slip, sprung and damped suspension with anti-roll bars, an engine, clutch, gearbox and differential, drag and downforce, ABS and traction control. Laps are timed in sectors, and a lap that leaves the road does not count. Several cameras, a look-around and a self-driving mode are on the keys or a gamepad.\n\nIt runs on Solstice, the maker's own Nanite and Lumen style renderer in Rust and WebGPU, so play it in Chrome or Edge. The circuit, cliffs, kerbs and woods are all generated from a handful of track points.",
+      "builtWithAI": "Checked 2026-11-28: 164 of the 242 commits in the game's repository are co-authored by Claude.",
+      "keywords": [
+        "racing",
+        "gt3",
+        "sim racing",
+        "webgpu",
+        "rust",
+        "lap times",
+        "driving game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/kestrel-head/1.webp",
+          "alt": "A white GT3 car on the start line under the gantry",
+          "caption": "Start line"
+        },
+        {
+          "src": "/assets/apps/kestrel-head/2.webp",
+          "alt": "The hairpin at the point",
+          "caption": "Hairpin"
+        },
+        {
+          "src": "/assets/apps/kestrel-head/3.webp",
+          "alt": "The road along the cliffs",
+          "caption": "Cliffs"
+        },
+        {
+          "src": "/assets/apps/kestrel-head/4.webp",
+          "alt": "The road through the woods",
+          "caption": "Woods"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Indie",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "Play now",
+      "name": "Dustfall",
+      "slug": "dustfall",
+      "alternative": "Inspired by open-world western games",
+      "description": "An original open-world western in your browser: ride and bond with your horse, hunt, fish, play blackjack and settle an old score over six chapters.",
+      "category": "Games",
+      "genres": [
+        "Open world",
+        "Action"
+      ],
+      "url": "https://dustfalls.netlify.app/",
+      "source": "https://github.com/webKing021/dustfall",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "webKing021",
+      "icon": "🤠",
+      "longDescription": "The Sorrel Basin has a town, two ranches, a rail depot, outlaw camps and a river, with day and night, rain, storms and dust. Calm a wild mare, name her and build trust by feeding and patting her. Fights use a revolver, rifle or silent bow, with headshots, a slow-time Focus and quick-draw duels. Crimes need witnesses, bounties bring posses, and your honour changes prices and the ending.\n\nAfter six story chapters you can roam freely with repeatable bounty hunts. Progress saves in the browser. The 3D models are free CC0 assets; the repository has no licence file.",
+      "builtWithAI": "The README says the whole game, from story to shaders, was written by Claude Fable 5.2 in Claude Code from chat prompts, as a test of the model. Checked 2026-11-28: all 3 commits are co-authored by Claude.",
+      "keywords": [
+        "western",
+        "cowboy",
+        "horse riding",
+        "open world",
+        "three.js",
+        "bounty hunter",
+        "duel"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/dustfall/1.webp",
+          "alt": "Riding a horse through a meadow",
+          "caption": "Riding"
+        },
+        {
+          "src": "/assets/apps/dustfall/2.webp",
+          "alt": "A gunfight at Vulture Gulch",
+          "caption": "Gunfight"
+        },
+        {
+          "src": "/assets/apps/dustfall/3.webp",
+          "alt": "The main street of Marrow Creek",
+          "caption": "Town"
+        },
+        {
+          "src": "/assets/apps/dustfall/4.webp",
+          "alt": "The town at night",
+          "caption": "Night"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "Play now",
+      "name": "WONTFIX",
+      "slug": "wontfix",
+      "alternative": "Inspired by audio-log horror games",
+      "description": "A short horror game made of JIRA tickets: explore a space station, find the crew's audio logs and close a 3-point ticket nobody has closed since 2016.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Story and text"
+      ],
+      "url": "https://wontfix-game.netlify.app/",
+      "source": "https://github.com/emollick/audiologs",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Ethan Mollick",
+      "icon": "🎫",
+      "longDescription": "The crew of the station HALCYON stopped coming to standup, and the station AI is very glad you are here. Every audio log you find on a desk, in the galley or under a printer that will not stop is adapted from a ticket in a perfectly ordinary backlog, and at the bottom of the station a beige server is waiting to be turned off. The demo takes about 15 minutes on a desktop browser; headphones help.\n\nThe repository can also turn your own backlog into a station: export your tickets, add a Claude key and an ElevenLabs key, and one command writes, voices and builds it.",
+      "builtWithAI": "Checked 2026-11-28: 4 of the 7 commits are authored by Claude, and the station's story and logs are written by Claude from the tickets.",
+      "keywords": [
+        "horror",
+        "jira",
+        "audio logs",
+        "space station",
+        "office humor",
+        "short game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/wontfix/1.webp",
+          "alt": "The WONTFIX title: a horror game made of JIRA tickets",
+          "caption": "Title"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Indie",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "Play now",
+      "name": "Raccoon Heist",
+      "slug": "raccoon-heist",
+      "alternative": "Inspired by sneaky heist games",
+      "description": "Play a raccoon sneaking through suburban backyards at night, grabbing loot and dodging flashlights, police and a rival seagull, on desktop or phone.",
+      "category": "Games",
+      "genres": [
+        "Arcade",
+        "Action"
+      ],
+      "url": "https://simonw.github.io/raccoon-heist/",
+      "source": "https://github.com/simonw/raccoon-heist",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Simon Willison",
+      "icon": "🦝",
+      "longDescription": "Sneak round houses and fences, grab coins, shiny things and leftover pizza, keep out of the guards' flashlight cones and bank your loot in your trash-can stash. A seagull swoops for anything you drop, and pizza sets off a trash panda frenzy. It has touch controls with a joystick on phones, and WASD or arrows on a computer.\n\nIt is a light, short game: the maker made it in one go as a test and calls the gameplay thin. The repository has no licence file.",
+      "builtWithAI": "The README says it was built from a single prompt with Claude Fable 5 in Claude Code for web; the prompt, notes and full transcript are published. Textures were made with OpenAI's image model. Checked 2026-11-28: 8 of the 17 commits are co-authored by Claude.",
+      "keywords": [
+        "raccoon",
+        "stealth",
+        "heist",
+        "three.js",
+        "mobile game",
+        "one prompt"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "Play now",
+      "name": "Montanha: Zero Day",
+      "slug": "montanha-zero-day",
+      "alternative": "Inspired by classic action platformers",
+      "description": "A mobile-first cyberpunk platformer: fly a jetpack over Neo-Sampa rooftops, hack terminals and turrets, then switch heroes to fight the TITAN boss.",
+      "category": "Games",
+      "genres": [
+        "Platformer",
+        "Action"
+      ],
+      "url": "https://tiagovilasboas.github.io/montanha-zero-day/",
+      "source": "https://github.com/tiagovilasboas/montanha-zero-day",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "maker": "Tiago Vilas Boas",
+      "icon": "🦾",
+      "longDescription": "Neo-Sampa, 2099: the AI LEGIÃO NULL has taken the network and kidnapped Gle. You start as Montanha with a jetpack, a hacking watch and a robot sidekick, then play Gle with golden boots for the last two stages. There are three kinds of hacking puzzles, turrets you can turn to your side, pulse beams that switch on in rhythm and a boss with a firewall phase, each stage with its own synthesised soundtrack.\n\nIt works with a keyboard or touch controls and installs as an offline app on a phone. The in-game text is in Brazilian Portuguese.",
+      "builtWithAI": "The README says it was developed with the help of Claude Opus 5, and the maker wrote it up on dev.to. Checked 2026-11-28: 37 of the 52 commits are co-authored by Claude.",
+      "keywords": [
+        "platformer",
+        "cyberpunk",
+        "jetpack",
+        "pwa",
+        "brazil",
+        "portuguese",
+        "boss fight"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/montanha-zero-day/1.webp",
+          "alt": "Montanha flying with his jetpack over the rooftops",
+          "caption": "Phase 1"
+        },
+        {
+          "src": "/assets/apps/montanha-zero-day/2.webp",
+          "alt": "Gle waiting for a pulse beam to switch off in the Core",
+          "caption": "Phase 3"
+        },
+        {
+          "src": "/assets/apps/montanha-zero-day/3.webp",
+          "alt": "The TITAN boss fight",
+          "caption": "Boss fight"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Indie",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "Play now",
+      "name": "Dusk Patrol",
+      "slug": "dusk-patrol",
+      "alternative": "Inspired by arcade flight games",
+      "description": "A relaxing pixel-art fighter-jet toy: fly low over autumn lake country at sunset in top-down, chase or cockpit view. It can't crash.",
+      "category": "Games",
+      "genres": [
+        "Flight",
+        "Cozy and relaxing"
+      ],
+      "url": "https://nearbycoder.github.io/dusk-patrol/play/",
+      "source": "https://github.com/nearbycoder/dusk-patrol",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Josh Hamilton",
+      "icon": "✈️",
+      "longDescription": "Steer with the mouse, roll, light the afterburner and fire missiles at nothing in particular while pink clouds drift over the lakes and peaks. The jet pulls up by itself before terrain and skims water, so it is about the flying, not winning. Gamepads, touch controls and synthesised sound (off by default) are supported.\n\nThe whole game is one 170 KB HTML file with no libraries or images: raw WebGL2 for the world, Canvas for the cockpit and Web Audio for sound. The repository has no licence file.",
+      "builtWithAI": "Checked 2026-11-28: 2 of the 3 commits, which hold the whole game and its controller support, are co-authored by Claude Opus 5.5.",
+      "keywords": [
+        "jet",
+        "flight",
+        "pixel art",
+        "sunset",
+        "single file",
+        "webgl",
+        "relaxing"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/dusk-patrol/1.webp",
+          "alt": "The jet in chase view over autumn lakes",
+          "caption": "Chase view"
+        },
+        {
+          "src": "/assets/apps/dusk-patrol/2.webp",
+          "alt": "The cockpit view at sunset",
+          "caption": "Cockpit"
+        },
+        {
+          "src": "/assets/apps/dusk-patrol/3.webp",
+          "alt": "Flying over snowy peaks",
+          "caption": "Peaks"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Indie",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "Play now",
+      "name": "Next, Please!",
+      "slug": "next-please",
+      "alternative": "Inspired by paperwork games",
+      "description": "A darkly funny desk game about occupational health in 1983: you are the clinic doctor deciding who is fit for work, under bureaucracy and a tight budget.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Story and text"
+      ],
+      "url": "https://robertchaba.github.io/next-please/",
+      "source": "https://github.com/robertchaba/next-please",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Robert Chaba",
+      "icon": "🩺",
+      "longDescription": "It begins on 3 November 1983 in an old-fashioned institutional clinic. Patients arrive with referrals; you examine them, check their papers and stamp a certificate, while the rules, the budget and your own conscience pull in different directions. Version 1.0.12 is complete and playable in English and Polish.\n\nPlay on a computer with a keyboard and mouse; phones get a separate short telephone scene instead. The repository has no licence file.",
+      "builtWithAI": "The README says all original project code was generated with OpenAI Codex under the maker's direction, and a development log records how AI was used from the first prototype to 1.0.12.",
+      "keywords": [
+        "doctor",
+        "paperwork",
+        "bureaucracy",
+        "1983",
+        "dark humor",
+        "polish"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/next-please/1.webp",
+          "alt": "The consulting room with a referral and a stamped FIT certificate",
+          "caption": "Consulting room"
+        },
+        {
+          "src": "/assets/apps/next-please/2.webp",
+          "alt": "The title screen",
+          "caption": "Title screen"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-28",
+      "linkText": "Play now",
+      "name": "Otherlife",
+      "slug": "otherlife",
+      "alternative": "Inspired by life simulation games",
+      "description": "A pixel life sim: draw a random birth in one of 172 countries and regions, then live a whole life of relationships, promises, money and branching timelines.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Story and text"
+      ],
+      "url": "https://lancerlsy.github.io/life-crossroads/",
+      "source": "https://github.com/LancerLSY/life-crossroads",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "LancerLSY",
+      "icon": "🌱",
+      "longDescription": "Your birthplace, identity and family are revealed one step at a time, in a historical, present-day or future setting. Listening, helping, apologising and breaking promises change trust and closeness, plans need real effort over years, and you can go back to an earlier decision to try another path while keeping the original. The pixel scene changes with your age, home and job.\n\nThe interface is in Chinese. It plays fully in the browser with local stories; the self-hosted version can optionally use your own DeepSeek key for richer narration. It was an AI Browser Game Jam 5 entry.",
+      "builtWithAI": "The repository's AI disclosure says most of the code was written and revised with Codex under the creator's direction, separate from the optional DeepSeek gameplay feature.",
+      "keywords": [
+        "life simulator",
+        "pixel art",
+        "chinese",
+        "choices",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/otherlife/1.webp",
+          "alt": "Otherlife cover: a pixel street with a family",
+          "caption": "Cover"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-28",
+        "none": true
+      }
     }
   ]
 }

@@ -1,8 +1,13 @@
 # Handoff notes
 
-Last updated: 2026-11-28 Central (hunt 16 on branch `claude/project-thread-3q44b1`, waiting for Go live). Read this first when picking up work on the site. The newest session's summary is right below; older history is under Ideas and Open items.
+Last updated: 2026-11-28 Central (hunt 17 on branch `claude/project-thread-6gf1p4`, waiting for Go live). Read this first when picking up work on the site. The newest session's summary is right below; older history is under Ideas and Open items.
 
-## Newest: app and games hunt 16, 272 listings (2026-11-28 early morning Central, cloud)
+## Newest: app and games hunt 17, 288 listings (2026-11-28 afternoon Central, cloud)
+
+- 16 added on branch `claude/project-thread-6gf1p4`: apps Keyform (Live2D Cubism Editor, clean-room), Bharat Itihaas (India history atlas), Nube plugins (REAPER plugins), MyAlien (Alienware Command Center for Dell G15), FamLogic (Life360/Cozi, self-hosted), Sidescript (Google Docs for video scripts), Joltux (Game Jolt on Linux), AR Dublin Bus; games Kestrel Head (racing sim), Dustfall (western, indie), WONTFIX, Raccoon Heist (indie), Montanha: Zero Day, Dusk Patrol (indie), Next, Please! (indie, Codex), Otherlife (Codex). All "What people say": none. 7 apps and Raccoon Heist have no screenshots.
+- First pass over ZeroLu/awesome-claude-games: most of it is X/itch/vercel-only and can't be checked from the cloud; a PC hunt could cover those. Held: Sonara (YouTube acquisition), Kart Rush, Bulkhead, Hitofude. Notes: `/mnt/project-files/app-hunt/2026-11-28-hunt-17.md`.
+
+## Earlier: app and games hunt 16, 272 listings (2026-11-28 early morning Central, cloud)
 
 - 17 added on branch `claude/project-thread-3q44b1`: apps PDF4Free (Acrobat Pro), Taskbar Timer, Jewelcase (Gaming tools), Free Physical Modeling Synth, trymesh (Fusion POC), Hylly, BannedBrowser, Lucrometro, Wisp Player; games Tumblebuds (indie), Clanker Racing, PaletteRider (indie), Summer Festival, Per My Last Email (indie), Shanhe, Abyssal Garden, Aurora Courier. All "What people say": none. 7 have no screenshots (github.io blocked from the cloud).
 - Held: Lumivox (yt-dlp YouTube downloads), greekk synth, Fruit Fling, Midnight Grid, Valdoria MMO. Notes: `/mnt/project-files/app-hunt/2026-11-28-hunt-16.md`.
