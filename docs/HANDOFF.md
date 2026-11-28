@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-11-28 Central (hunt 17 on branch `claude/project-thread-6gf1p4`, waiting for Go live). Read this first when picking up work on the site. The newest session's summary is right below; older history is under Ideas and Open items.
+Last updated: 2026-11-28 Central (hunt 17 LIVE on main as 0b1bc80, 2026-11-28 3:44 PM Central). Read this first when picking up work on the site. The newest session's summary is right below; older history is under Ideas and Open items.
 
 ## Newest: app and games hunt 17, 288 listings (2026-11-28 afternoon Central, cloud)
 
