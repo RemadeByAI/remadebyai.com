@@ -497,7 +497,7 @@ html[data-theme="light"] .hero .hero-tokens { border-left-color: #3f7a2c; color:
 @media (max-width: 559px) { .feature-grid.pair .feature-head { display: block; } .feature-grid.pair .feature-head h2 { margin-top: 11px; } }
 /* Featured picture links to the details page, with a "Details" label on top. */
 .feature-art { position: relative; color: inherit; text-decoration: none; }
-.feature-art .art-label { display: block; margin-bottom: 6px; color: var(--green); font: 700 .85rem var(--mono); text-align: center; }
+.feature-art .art-label { display: block; margin-bottom: 6px; color: var(--green); font-size: .88rem; font-weight: 700; text-align: center; }
 .feature-art:hover .art-label { text-decoration: underline; }
 .feature-art:hover .inbox-art { border-color: var(--green); }
 html[data-theme="light"] .feature-art .art-label { color: #2d6a22; }
