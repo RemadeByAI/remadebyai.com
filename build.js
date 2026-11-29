@@ -813,11 +813,11 @@ function featured(apps) {
     }
     return `<article class="feature" data-feature aria-labelledby="featured-${app.slug}">
         <div class="feature-copy">
-          ${art}
+          ${art ? `<a class="feature-art" href="/apps/${app.slug}/" aria-label="${esc(app.name)} details"><span class="art-label">Details →</span>${art}</a>` : ''}
           <div class="feature-head">${tile(app)}<h2 id="featured-${app.slug}">${esc(app.name)}</h2></div>
           <p class="lede">${esc(app.tagline || app.alternative)}</p>
           <p class="feature-text">${esc(app.featureText || app.description)}</p>
-          <div class="feature-actions"><a class="button primary" href="${esc(app.url)}" data-track="featured" data-app="${app.slug}">${esc(app.featureLinkText || 'Visit ' + app.name)}</a><a class="button" href="/apps/${app.slug}/">Details</a></div>
+          <div class="feature-actions"><a class="button primary" href="${esc(app.url)}" data-track="featured" data-app="${app.slug}">Visit Site</a>${art ? '' : `<a class="button" href="/apps/${app.slug}/">Details</a>`}</div>
         </div>
       </article>`;
   }).join('\n      ');
