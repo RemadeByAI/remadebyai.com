@@ -1,7 +1,7 @@
 ---
 title: "New this week: 192 AI-built apps and games, from a free Acrobat Pro rival to a 4X with press"
 description: The week of November 23 to 29 added 117 apps and 75 games to RemadeByAI. Here are the ones worth trying first, from PDF4Free and Zigzag to Legatum and Dustfall.
-published: 2026-11-29T18:30:00-06:00
+published: 2026-11-29T17:08:00-06:00
 section: Weekly roundup
 image: /assets/news/new-this-week-2026-11-29/lead.jpg
 imageAlt: Four screenshots from this week's new listings: the Legatum 4X map, the Dustfall western, a SplatCraft 3D splat and An Unremarkable Tabloid on an e-ink tablet

@@ -1,7 +1,7 @@
 ---
 title: I catalogued 302 apps built with AI. Here's what people are actually making.
 description: A third are games, cozy beats shooters, and almost all of it is free. What 302 hand-checked, AI-built apps and games say about what people really build with AI coding tools.
-published: 2026-11-29T18:00:00-06:00
+published: 2026-11-29T17:05:00-06:00
 section: Analysis
 image: /assets/news/302-apps-built-with-ai/1-categories.png
 imageAlt: Bar chart of what 302 AI-built apps are for, with games far ahead of utilities, productivity, audio and graphics

@@ -2,7 +2,14 @@
 
 Last updated: 2026-11-29 Central (hunt 18 on branch claude/project-thread-f61i5l, 302 listings). Read this first when picking up work on the site. The newest session's summary is right below; older history is under Ideas and Open items.
 
-## Newest: app and games hunt 18, 302 listings (2026-11-29 early morning Central, cloud)
+## Newest: News section for Google News (2026-11-29 evening Central, cloud)
+
+- `/news/` with dated articles, bylines (editor Dennis Baker, author page `/news/authors/dennis-baker/`), NewsArticle + NewsMediaOrganization structured data, `/editorial/` policy page (ownership, listing rules, AI use, corrections, contact info@remadebyai.com), `news-sitemap.xml` (articles from the last 2 days only, refreshed on each build), articles mixed into `feed.xml`, "Latest news" block on the home page (`<!-- build:news -->`).
+- **Writing an article:** add `articles/<slug>.md` (front matter: title, description, published with offset e.g. `2026-11-29T17:05:00-06:00`, section, image, imageAlt, tags, optional updated/heroImage/disclosure/canonical), pictures in `assets/news/<slug>/`, then `node build.js`. Set `published` to the real go-live time, never in the future. Each `##` heading becomes a panel (panels sit side by side on wide screens). Authors are in `AUTHORS` in build.js.
+- First two articles: "I catalogued 302 apps built with AI" (our copy is the original; a dev.to copy should set canonical_url to https://remadebyai.com/news/302-apps-built-with-ai/) and "New this week" roundup for Nov 23-29. Weekly roundups are the easiest way to keep the section fresh for Google News.
+- Next: Google Publisher Center (emukeyllc@gmail.com) pointing at /news/ and the RSS feed.
+
+## Earlier: app and games hunt 18, 302 listings (2026-11-29 early morning Central, cloud)
 
 - 14 added on branch `claude/project-thread-f61i5l`: apps SplatCraft (Gaussian splat studio), WiredDisplay (iPad as Mac display), LIFX Lights, Crest (Dynamic Island for Windows), An Unremarkable Tabloid (reMarkable wall newspaper), Folio Library (3D reading-goal shelf; slug folio-library since "folio" is taken), Thermal Map (MacBook Air M3), Pauserick (break reminder); games Legatum (Sam Corcos' 4X, the only one with press: "What people say" from Gizmodo, GamesRadar+, PC Gamer, 404 Media), Survive Coders, Pixel Linux Quest, Save Christmas!, Nguyệt Dạ Sát Thủ, The Cinder King. All others "What people say": none.
 - The awesome game lists are mined out for GitHub-backed entries; check for an existing listing by source URL before adding (Fable Flight was already listed). Held: DEAD PRECINCT, BatteryHub Rust, Typecraft, ArcDockWin. Notes: `/mnt/project-files/app-hunt/2026-11-29-hunt-18.md`.
