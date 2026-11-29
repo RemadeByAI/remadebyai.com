@@ -9,10 +9,26 @@
   <lastBuildDate>Sun, 29 Nov 2026 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps</title><link>https://remadebyai.com/new/</link></image>
   <item>
+    <title>VoiceFleet: Alternative to answering services and virtual receptionists</title>
+    <link>https://remadebyai.com/apps/voicefleet/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/voicefleet/</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+    <category>Business</category>
+    <description>An AI phone receptionist for small businesses that answers calls around the clock, handles approved FAQs, takes messages and books appointments. (Web · Paid · Proprietary)</description>
+  </item>
+  <item>
+    <title>Unrust: Alternative to LeetCode and HackerRank</title>
+    <link>https://remadebyai.com/apps/unrust/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/unrust/</guid>
+    <pubDate>Sun, 29 Nov 2026 11:59:00 GMT</pubDate>
+    <category>Developer tools</category>
+    <description>A coding skills check and daily practice for JavaScript, TypeScript and Python, done without AI help or autocomplete, so you can see what you can still do on your own. (Web · Freemium · Proprietary)</description>
+  </item>
+  <item>
     <title>The Cinder King: Inspired by Game Boy-era RPGs</title>
     <link>https://remadebyai.com/apps/the-cinder-king/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/the-cinder-king/</guid>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:58:00 GMT</pubDate>
     <category>Games</category>
     <category>RPG</category>
     <category>Adventure</category>
@@ -22,7 +38,7 @@
     <title>Nguyệt Dạ Sát Thủ: Inspired by action roguelites</title>
     <link>https://remadebyai.com/apps/nguyet-da-sat-thu/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/nguyet-da-sat-thu/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:59:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:57:00 GMT</pubDate>
     <category>Games</category>
     <category>Roguelike</category>
     <category>Action</category>
@@ -32,7 +48,7 @@
     <title>Save Christmas!: Inspired by classic arcade games</title>
     <link>https://remadebyai.com/apps/save-christmas/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/save-christmas/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:58:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:56:00 GMT</pubDate>
     <category>Games</category>
     <category>Arcade</category>
     <category>Platformer</category>
@@ -42,7 +58,7 @@
     <title>Pixel Linux Quest: Inspired by retro pixel-art adventure games</title>
     <link>https://remadebyai.com/apps/pixel-linux-quest/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/pixel-linux-quest/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:57:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:55:00 GMT</pubDate>
     <category>Games</category>
     <category>Puzzle</category>
     <category>Adventure</category>
@@ -52,7 +68,7 @@
     <title>Survive Coders: Inspired by 16-bit action platformers</title>
     <link>https://remadebyai.com/apps/survive-coders/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/survive-coders/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:56:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:54:00 GMT</pubDate>
     <category>Games</category>
     <category>Platformer</category>
     <category>Action</category>
@@ -62,7 +78,7 @@
     <title>Legatum: Inspired by turn-based 4X strategy games</title>
     <link>https://remadebyai.com/apps/legatum/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/legatum/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:55:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:53:00 GMT</pubDate>
     <category>Games</category>
     <category>Strategy</category>
     <description>A historical 4X on a hex map where every empire plans its turn at the same time, against up to seven AI rivals or with a friend, free in your browser. (Web · Free · MIT)</description>
@@ -71,7 +87,7 @@
     <title>Pauserick: Alternative to Stretchly and Workrave</title>
     <link>https://remadebyai.com/apps/pauserick/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/pauserick/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:54:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:52:00 GMT</pubDate>
     <category>Health and fitness</category>
     <description>A tiny, strict break reminder for Windows that blacks out every screen for mini breaks and long breaks you can't skip. (Windows · Free · MIT)</description>
   </item>
@@ -79,7 +95,7 @@
     <title>Thermal Map: Alternative to a thermal camera for your MacBook</title>
     <link>https://remadebyai.com/apps/thermal-map/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/thermal-map/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:53:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:51:00 GMT</pubDate>
     <category>Utilities</category>
     <description>Shows the heat inside a MacBook Air like a thermal camera would, reading all 205 temperature sensors and modelling how heat flows between the parts. (macOS · Free · MIT)</description>
   </item>
@@ -87,7 +103,7 @@
     <title>Folio Library: Alternative to Goodreads reading challenges</title>
     <link>https://remadebyai.com/apps/folio-library/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/folio-library/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:52:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:50:00 GMT</pubDate>
     <category>Reading</category>
     <description>A 3D library you walk into in your browser: set a yearly reading goal, and every book you read becomes a spine on your shelf with its real cover. (Web · Free · MIT)</description>
   </item>
@@ -95,7 +111,7 @@
     <title>An Unremarkable Tabloid: Alternative to e-ink dashboards like TRMNL</title>
     <link>https://remadebyai.com/apps/an-unremarkable-tabloid/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/an-unremarkable-tabloid/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:51:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:49:00 GMT</pubDate>
     <category>Home</category>
     <description>Turns an old reMarkable tablet into a calm e-ink wall newspaper with your weather, air quality, calendar, to-do lists and your team's next match. (Windows, macOS, Linux · Free · MIT)</description>
   </item>
@@ -103,7 +119,7 @@
     <title>Crest: Alternative to the Dynamic Island and Mac notch apps, for Windows</title>
     <link>https://remadebyai.com/apps/crest/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/crest/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:50:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:48:00 GMT</pubDate>
     <category>Utilities</category>
     <description>Puts a small black notch at the top of your Windows screen that shows live activities like music, timers and volume, and opens into an island of widgets. (Windows · Free · MIT)</description>
   </item>
@@ -111,7 +127,7 @@
     <title>LIFX Lights: Alternative to the LIFX app on the Mac</title>
     <link>https://remadebyai.com/apps/lifx-lights/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/lifx-lights/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:49:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:47:00 GMT</pubDate>
     <category>Home</category>
     <description>A macOS menu bar panel for your LIFX bulbs in the style of Control Center: switch lights and rooms, set brightness, warmth and colour, and launch scenes. (macOS · Free · MIT)</description>
   </item>
@@ -119,7 +135,7 @@
     <title>WiredDisplay: Alternative to Sidecar and Duet Display</title>
     <link>https://remadebyai.com/apps/wireddisplay/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/wireddisplay/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:48:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:46:00 GMT</pubDate>
     <category>Utilities</category>
     <description>Turns an iPad into a USB-C display for your Mac, with sound, touch, keyboard, trackpad and webcam, and it can even be the only screen of a headless Mac. (macOS, iOS · Free · GPL-3.0)</description>
   </item>
@@ -127,7 +143,7 @@
     <title>SplatCraft: Alternative to Postshot and Polycam</title>
     <link>https://remadebyai.com/apps/splatcraft/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/splatcraft/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:47:00 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 11:45:00 GMT</pubDate>
     <category>3D and CAD</category>
     <description>A free desktop studio that turns your photos or videos into a 3D Gaussian splat on your own computer, with a live preview while it trains. (macOS, Windows, Linux · Free · MIT)</description>
   </item>
@@ -434,26 +450,6 @@
     <category>Games</category>
     <category>Arcade</category>
     <description>An endless 3D runner: a helmeted pelican on a vintage bike chases fish along the coast, hits ramps and pulls air tricks. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>BLAMELESS: Inspired by arena shooters</title>
-    <link>https://remadebyai.com/apps/blameless/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/blameless/</guid>
-    <pubDate>Fri, 27 Nov 2026 11:59:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Shooter</category>
-    <category>Action</category>
-    <description>An on-call shooter: at 03:07 the pager goes off, prod is down, and you go into production in person to kill what is crashing it. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Atlantis: Inspired by flying and exploration games</title>
-    <link>https://remadebyai.com/apps/atlantis/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/atlantis/</guid>
-    <pubDate>Fri, 27 Nov 2026 11:58:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Flight</category>
-    <category>Cozy and relaxing</category>
-    <description>Fly through a garden city of white marble, crystal and turquoise canals at golden hour, all made in code in one HTML file. (Web · Free · MIT)</description>
   </item>
 </channel>
 </rss>
