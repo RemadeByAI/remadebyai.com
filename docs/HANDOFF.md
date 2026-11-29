@@ -1,8 +1,13 @@
 # Handoff notes
 
-Last updated: 2026-11-28 Central (hunt 17 LIVE on main as 0b1bc80, 2026-11-28 3:44 PM Central). Read this first when picking up work on the site. The newest session's summary is right below; older history is under Ideas and Open items.
+Last updated: 2026-11-29 Central (hunt 18 on branch claude/project-thread-f61i5l, 302 listings). Read this first when picking up work on the site. The newest session's summary is right below; older history is under Ideas and Open items.
 
-## Newest: app and games hunt 17, 288 listings (2026-11-28 afternoon Central, cloud)
+## Newest: app and games hunt 18, 302 listings (2026-11-29 early morning Central, cloud)
+
+- 14 added on branch `claude/project-thread-f61i5l`: apps SplatCraft (Gaussian splat studio), WiredDisplay (iPad as Mac display), LIFX Lights, Crest (Dynamic Island for Windows), An Unremarkable Tabloid (reMarkable wall newspaper), Folio Library (3D reading-goal shelf; slug folio-library since "folio" is taken), Thermal Map (MacBook Air M3), Pauserick (break reminder); games Legatum (Sam Corcos' 4X, the only one with press: "What people say" from Gizmodo, GamesRadar+, PC Gamer, 404 Media), Survive Coders, Pixel Linux Quest, Save Christmas!, Nguyệt Dạ Sát Thủ, The Cinder King. All others "What people say": none.
+- The awesome game lists are mined out for GitHub-backed entries; check for an existing listing by source URL before adding (Fable Flight was already listed). Held: DEAD PRECINCT, BatteryHub Rust, Typecraft, ArcDockWin. Notes: `/mnt/project-files/app-hunt/2026-11-29-hunt-18.md`.
+
+## Earlier: app and games hunt 17, 288 listings (2026-11-28 afternoon Central, cloud)
 
 - 16 added on branch `claude/project-thread-6gf1p4`: apps Keyform (Live2D Cubism Editor, clean-room), Bharat Itihaas (India history atlas), Nube plugins (REAPER plugins), MyAlien (Alienware Command Center for Dell G15), FamLogic (Life360/Cozi, self-hosted), Sidescript (Google Docs for video scripts), Joltux (Game Jolt on Linux), AR Dublin Bus; games Kestrel Head (racing sim), Dustfall (western, indie), WONTFIX, Raccoon Heist (indie), Montanha: Zero Day, Dusk Patrol (indie), Next, Please! (indie, Codex), Otherlife (Codex). All "What people say": none. 7 apps and Raccoon Heist have no screenshots.
 - First pass over ZeroLu/awesome-claude-games: most of it is X/itch/vercel-only and can't be checked from the cloud; a PC hunt could cover those. Held: Sonara (YouTube acquisition), Kart Rush, Bulkhead, Hitofude. Notes: `/mnt/project-files/app-hunt/2026-11-28-hunt-17.md`.

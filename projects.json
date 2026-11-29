@@ -16380,6 +16380,809 @@
         "checked": "2026-11-28",
         "none": true
       }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Download",
+      "name": "SplatCraft",
+      "slug": "splatcraft",
+      "alternative": "Alternative to Postshot and Polycam",
+      "description": "A free desktop studio that turns your photos or videos into a 3D Gaussian splat on your own computer, with a live preview while it trains.",
+      "category": "3D and CAD",
+      "url": "https://github.com/fabianfreund/SplatCraft",
+      "download": "https://github.com/fabianfreund/SplatCraft/releases/latest",
+      "source": "https://github.com/fabianfreund/SplatCraft",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "maker": "Fabian Freund",
+      "icon": "🫧",
+      "longDescription": "Drop in photos or a video and SplatCraft walks you through five steps: Media, Prepare, Align, Train and Edit. It pulls and filters frames, aligns the cameras with COLMAP, trains the splat with Brush while the points, cameras and splat update on screen, and exports the result. Frames that would not align are marked, and you can click matching spots by hand to help.\n\nThere is a simple mode with presets and an advanced mode with every setting, a hardware monitor and run history. Every step is a plugin, so the trainer can be swapped. It is an early prototype (v0.1): tested on Apple Silicon Macs, with Windows and Linux builds that are not tested yet.",
+      "builtWithAI": "The README says most of SplatCraft's code, design and docs were written with Claude Code, steered and reviewed by a person. Checked 2026-11-29: 17 of the 18 commits carry Claude co-author lines.",
+      "keywords": [
+        "gaussian splatting",
+        "3dgs",
+        "photogrammetry",
+        "3d scan",
+        "colmap",
+        "brush",
+        "nerf"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/splatcraft/1.webp",
+          "alt": "A trained splat in the Edit step with a ground plane",
+          "caption": "Edit step"
+        },
+        {
+          "src": "/assets/apps/splatcraft/2.webp",
+          "alt": "The project gallery in simple mode",
+          "caption": "Gallery"
+        },
+        {
+          "src": "/assets/apps/splatcraft/3.webp",
+          "alt": "Training with live preview and charts",
+          "caption": "Training"
+        },
+        {
+          "src": "/assets/apps/splatcraft/4.webp",
+          "alt": "The welcome screen",
+          "caption": "Welcome"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Download",
+      "name": "WiredDisplay",
+      "slug": "wireddisplay",
+      "alternative": "Alternative to Sidecar and Duet Display",
+      "description": "Turns an iPad into a USB-C display for your Mac, with sound, touch, keyboard, trackpad and webcam, and it can even be the only screen of a headless Mac.",
+      "category": "Utilities",
+      "url": "https://github.com/sibawono/WiredDisplay",
+      "download": "https://github.com/sibawono/WiredDisplay/releases/latest",
+      "source": "https://github.com/sibawono/WiredDisplay",
+      "license": "GPL-3.0",
+      "price": "Free",
+      "platforms": [
+        "macOS",
+        "iOS"
+      ],
+      "maker": "sibawono",
+      "icon": "🖥️",
+      "longDescription": "A menu bar app on the Mac makes a real virtual display at the iPad's own resolution, with Retina \"looks like\" sizes, and streams it over the cable in HEVC, up to 4:4:4 10-bit. Encrypted local Wi-Fi is there if you switch it on. Mac sound can play on the iPad, the iPad microphone and camera can be used on the Mac, and the display follows the Mac's sleep and lock screen.\n\nNeeds macOS 14 or later and an iPad on iPadOS 17 or later. The iPad app is sideloaded with AltStore or SideStore, since it is not in the App Store.",
+      "builtWithAI": "The README ends \"Built with Claude Code\". Checked 2026-11-29: 12 of the 39 commits carry Claude co-author lines.",
+      "keywords": [
+        "sidecar",
+        "duet",
+        "ipad display",
+        "second screen",
+        "extended display",
+        "usb-c",
+        "luna display"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/wireddisplay/1.webp",
+          "alt": "The menu bar panel, Display tab",
+          "caption": "Display settings"
+        },
+        {
+          "src": "/assets/apps/wireddisplay/2.webp",
+          "alt": "The Audio tab",
+          "caption": "Audio"
+        },
+        {
+          "src": "/assets/apps/wireddisplay/3.webp",
+          "alt": "The General tab with USB-C, Auto or Wi-Fi",
+          "caption": "Connection"
+        },
+        {
+          "src": "/assets/apps/wireddisplay/4.webp",
+          "alt": "The iPad app waiting for the Mac",
+          "caption": "iPad app"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Download",
+      "name": "LIFX Lights",
+      "slug": "lifx-lights",
+      "alternative": "Alternative to the LIFX app on the Mac",
+      "description": "A macOS menu bar panel for your LIFX bulbs in the style of Control Center: switch lights and rooms, set brightness, warmth and colour, and launch scenes.",
+      "category": "Home",
+      "url": "https://github.com/Bourmi/lifx-lights",
+      "download": "https://github.com/Bourmi/lifx-lights/releases/latest",
+      "source": "https://github.com/Bourmi/lifx-lights",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "maker": "Adrien Bourmault",
+      "icon": "💡",
+      "longDescription": "Each light gets a tile in its real colour with a brightness slider, grouped by room with all on and all off buttons. White bulbs get a warm-to-cool slider using each model's own kelvin range; colour bulbs get hue and saturation.\n\nLights are controlled straight over your local network with the LIFX LAN protocol, so there is no account and no cloud lag. Scenes live in your LIFX account, so they use the LIFX cloud API with a personal token kept in the Keychain. Works with VoiceOver and keyboard, on macOS 14 or later.",
+      "builtWithAI": "The README has a \"Built with Claude\" section saying the app was designed and built with Claude Code. Checked 2026-11-29: all 4 commits carry Claude co-author lines.",
+      "keywords": [
+        "lifx",
+        "smart lights",
+        "smart home",
+        "menu bar",
+        "bulbs",
+        "control center"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/lifx-lights/1.webp",
+          "alt": "The panel in dark mode with rooms, lights and scenes",
+          "caption": "Dark mode"
+        },
+        {
+          "src": "/assets/apps/lifx-lights/2.webp",
+          "alt": "The panel in light mode",
+          "caption": "Light mode"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Download",
+      "name": "Crest",
+      "slug": "crest",
+      "alternative": "Alternative to the Dynamic Island and Mac notch apps, for Windows",
+      "description": "Puts a small black notch at the top of your Windows screen that shows live activities like music, timers and volume, and opens into an island of widgets.",
+      "category": "Utilities",
+      "url": "https://github.com/rishii-hub/crest",
+      "download": "https://github.com/rishii-hub/crest/releases/latest",
+      "source": "https://github.com/rishii-hub/crest",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "maker": "Vivek Sheel Rishi",
+      "icon": "🏝️",
+      "longDescription": "At rest the notch shows what is going on, iPhone style: music, timers, volume, charging, Bluetooth pop-ups, camera and microphone use, two at a time if needed. Hover or click and it opens into pages of widgets you lay out yourself on a 4 by 2 grid: music, synced lyrics, clock, weather, battery, calendar, notes, quick toggles and more. A full app window holds the clipboard, shelf, timers and settings.\n\nIt is a native WPF app on .NET 8, one self-contained exe for Windows 10 and 11, with eight themes, your own background picture or video, and optional eyes that follow your cursor. It hides for full-screen games and videos, and can hide from screen capture.",
+      "builtWithAI": "Checked 2026-11-29: 34 of the 61 commits carry Claude co-author lines (most of the rest are automated release commits). The README makes no statement about AI.",
+      "keywords": [
+        "dynamic island",
+        "notch",
+        "windows 11",
+        "widgets",
+        "now playing",
+        "lyrics",
+        "macbook notch"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/crest/1.webp",
+          "alt": "The Crest dashboard window",
+          "caption": "Dashboard"
+        },
+        {
+          "src": "/assets/apps/crest/2.webp",
+          "alt": "Island page and widget settings",
+          "caption": "Island settings"
+        },
+        {
+          "src": "/assets/apps/crest/3.webp",
+          "alt": "The notch with Honey eyes",
+          "caption": "Notch eyes"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Source code",
+      "name": "An Unremarkable Tabloid",
+      "slug": "an-unremarkable-tabloid",
+      "alternative": "Alternative to e-ink dashboards like TRMNL",
+      "description": "Turns an old reMarkable tablet into a calm e-ink wall newspaper with your weather, air quality, calendar, to-do lists and your team's next match.",
+      "category": "Home",
+      "url": "https://github.com/R-C101/an-unremarkable-tabloid",
+      "source": "https://github.com/R-C101/an-unremarkable-tabloid",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "maker": "Rishit Chugh",
+      "icon": "📰",
+      "longDescription": "Your computer draws the page and sends it to the tablet every 30 minutes; when the computer is off, the last page simply stays on the e-ink screen. The front page changes through the day, with a morning and a night edition. Weather, air quality, calendars, TickTick or other to-do lists, sports fixtures, headlines and XKCD are all free sources, and any section that fails is just skipped.\n\nIt uses the tablet's own SSH and one small program, with no jailbreak, and one command restores the normal reMarkable app. Only the reMarkable 1 is tested so far. The whole design is one HTML and CSS file, so it is easy to restyle.",
+      "builtWithAI": "Checked 2026-11-29: all 13 commits carry Claude co-author lines. The repository also ships a CLAUDE.md setup guide so a coding agent can install it for you.",
+      "keywords": [
+        "remarkable",
+        "e-ink",
+        "eink",
+        "dashboard",
+        "wall display",
+        "newspaper",
+        "trmnl",
+        "kindle dashboard"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/an-unremarkable-tabloid/1.webp",
+          "alt": "The morning edition with weather, a basketball fixture, calendar and two to-do lists",
+          "caption": "Front page"
+        },
+        {
+          "src": "/assets/apps/an-unremarkable-tabloid/2.webp",
+          "alt": "The morning screen",
+          "caption": "Morning"
+        },
+        {
+          "src": "/assets/apps/an-unremarkable-tabloid/3.webp",
+          "alt": "The night screen",
+          "caption": "Night"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Open app",
+      "name": "Folio Library",
+      "slug": "folio-library",
+      "alternative": "Alternative to Goodreads reading challenges",
+      "description": "A 3D library you walk into in your browser: set a yearly reading goal, and every book you read becomes a spine on your shelf with its real cover.",
+      "category": "Reading",
+      "url": "https://folio-digital-library-jade.vercel.app",
+      "source": "https://github.com/GuldenizBektas/folio-digital-library",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Güldeniz Bektaş",
+      "icon": "📚",
+      "longDescription": "Tell Folio how many books you want to read this year and the camera flies to your section of the hall, setting out that many blank volumes. Search Open Library in any language to add a book; it gets a spine in its cover's colours and a catalogue card with dates, pages, status, rating and a line you underlined.\n\nSwitch between evening lamplight and daylight, or step back for a wide view of the hall. There is no account and no server: your shelf is saved in your browser.",
+      "builtWithAI": "The README says Folio was designed in Claude Design and built with Claude Code. Checked 2026-11-29: 2 of the 5 commits carry Claude co-author lines.",
+      "keywords": [
+        "reading goal",
+        "reading challenge",
+        "goodreads",
+        "bookshelf",
+        "book tracker",
+        "3d library",
+        "open library"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/folio-library/1.webp",
+          "alt": "The library hall with the reading goal shelf",
+          "caption": "The hall"
+        },
+        {
+          "src": "/assets/apps/folio-library/2.webp",
+          "alt": "A shelf filling with read books",
+          "caption": "Your shelf"
+        },
+        {
+          "src": "/assets/apps/folio-library/3.webp",
+          "alt": "Searching Open Library for a book",
+          "caption": "Search"
+        },
+        {
+          "src": "/assets/apps/folio-library/4.webp",
+          "alt": "The wide view of the hall",
+          "caption": "Wide view"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Download",
+      "name": "Thermal Map",
+      "slug": "thermal-map",
+      "alternative": "Alternative to a thermal camera for your MacBook",
+      "description": "Shows the heat inside a MacBook Air like a thermal camera would, reading all 205 temperature sensors and modelling how heat flows between the parts.",
+      "category": "Utilities",
+      "url": "https://github.com/Louistuis/thermal-map",
+      "download": "https://github.com/Louistuis/thermal-map/releases/latest",
+      "source": "https://github.com/Louistuis/thermal-map",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "maker": "Louis Nordbø",
+      "icon": "🌡️",
+      "longDescription": "Every sensor reading is placed on the part it measures, from CPU and GPU cores to the battery, storage and palm rests, and a two-layer heat model on a 2 mm grid fills in between them. You can look at the board from the keyboard side or at the bottom case, with isotherm lines, four colour palettes, an inset of the M3 chip's 80 on-die sensors and a live list of every sensor.\n\nThe map is built for the 13-inch MacBook Air with M3. On other Apple silicon Macs it still reads and lists every sensor, but the drawing shows that model's board. It needs no admin rights and uses about 7% of one CPU core while open.",
+      "builtWithAI": "The README says Thermal Map was built with Claude Code using Claude Opus 5.5. Checked 2026-11-29: 15 of the 17 commits carry Claude co-author lines.",
+      "keywords": [
+        "temperature",
+        "sensors",
+        "thermal",
+        "heat map",
+        "macbook air",
+        "m3",
+        "istat"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/thermal-map/1.webp",
+          "alt": "The internal view with the heat map over the logic board",
+          "caption": "Internal view"
+        },
+        {
+          "src": "/assets/apps/thermal-map/2.webp",
+          "alt": "The bottom case view",
+          "caption": "Bottom case"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Download",
+      "name": "Pauserick",
+      "slug": "pauserick",
+      "alternative": "Alternative to Stretchly and Workrave",
+      "description": "A tiny, strict break reminder for Windows that blacks out every screen for mini breaks and long breaks you can't skip.",
+      "category": "Health and fitness",
+      "url": "https://github.com/Maverickxxz/pauserick",
+      "download": "https://github.com/Maverickxxz/pauserick/releases/latest",
+      "source": "https://github.com/Maverickxxz/pauserick",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "maker": "Maverick",
+      "icon": "⏸️",
+      "longDescription": "A notice counts down in the corner, then every monitor turns black with the time left. It pauses while you are away from the keyboard, has a gaming mode, and can optionally block Task Manager during breaks, so you really take them.\n\nIt is plain Win32 C, a single exe of about 220 KB with no installer, and all settings save as you change them. The only network use is an optional update check, and each release links its VirusTotal scan, since an unsigned app that blocks input can trip antivirus heuristics.",
+      "builtWithAI": "Checked 2026-11-29: all 7 commits carry Claude co-author lines. The README makes no statement about AI.",
+      "keywords": [
+        "break reminder",
+        "rsi",
+        "eye strain",
+        "pomodoro",
+        "stretchly",
+        "workrave",
+        "time out"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pauserick/1.webp",
+          "alt": "The settings window",
+          "caption": "Settings"
+        },
+        {
+          "src": "/assets/apps/pauserick/2.webp",
+          "alt": "A mini break: the screen turns black with a countdown",
+          "caption": "Mini break"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Play now",
+      "name": "Legatum",
+      "slug": "legatum",
+      "alternative": "Inspired by turn-based 4X strategy games",
+      "description": "A historical 4X on a hex map where every empire plans its turn at the same time, against up to seven AI rivals or with a friend, free in your browser.",
+      "category": "Games",
+      "genres": [
+        "Strategy"
+      ],
+      "url": "https://playlegatum.com",
+      "source": "https://github.com/samcorcos/legatum",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Sam Corcos",
+      "icon": "🏛️",
+      "longDescription": "Found cities, research, build and fight on hexes with real peoples from the Swiss to the Aztecs, each with its own rules and a drawback. Turns are simultaneous, so nobody waits. Victory points are public from the first turn, and a team wins by holding its target for ten turns, so the leader is always on a clock everyone can see.\n\nYields, costs and battle odds all open into a breakdown before you commit, and the AI gets no bonuses on any difficulty. Diplomacy covers peace, alliances, open borders and gold. It plays in the browser on a laptop or desktop, solo or online; it is pre-release and changes often. Games played on the site are uploaded so the maker can tune the AI.",
+      "builtWithAI": "The README says Legatum is built largely with AI coding agents and all its 2D art is AI-generated; the maker told reporters it is \"mostly Opus 5.5 orchestrating a bunch of iterative loops\". Checked 2026-11-29: 144 of the 308 commits carry Claude co-author lines (many with several), and 31 carry Codex.",
+      "keywords": [
+        "4x",
+        "turn-based strategy",
+        "hex",
+        "empire",
+        "historical",
+        "civ-like",
+        "grand strategy"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/legatum/3.webp",
+          "alt": "Armies fighting on a border",
+          "caption": "War"
+        },
+        {
+          "src": "/assets/apps/legatum/4.webp",
+          "alt": "The diplomacy panel",
+          "caption": "Diplomacy"
+        },
+        {
+          "src": "/assets/apps/legatum/5.webp",
+          "alt": "A late-game map with the victory race",
+          "caption": "Late game"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "summary": "Legatum got wide press in late November 2026, mostly because its maker is the US Treasury's CIO and was building it during a cyberattack. The articles describe it as a vibe-coded take on Civilization made with Claude; they say little about how it plays.",
+        "praise": [
+          "Gizmodo said the game is \"really coming together nicely\"."
+        ],
+        "complaints": [
+          "Coverage centres on the maker's day job, not the game itself."
+        ],
+        "sources": [
+          {
+            "title": "Treasury's CIO Is Vibe Coding a 'Civilization' Clone During a Cybersecurity Crisis",
+            "site": "Gizmodo",
+            "url": "https://gizmodo.com/treasurys-cio-is-vibe-coding-a-civilization-clone-during-a-cybersecurity-crisis-2000845495",
+            "date": "2026-11-25",
+            "quote": "at least Legatum is really coming together nicely",
+            "who": "AJ Dellinger"
+          },
+          {
+            "title": "US Treasury official using Claude to create a Civilization clone tries to shut down worries he's \"too busy vibecoding\"",
+            "site": "GamesRadar+",
+            "url": "https://www.gamesradar.com/games/strategy/us-treasury-official-using-claude-to-create-a-civilization-clone-tries-to-shut-down-worries-hes-too-busy-vibecoding-during-cybersecurity-breach-the-computers-are-doing-it-on-their-own/",
+            "date": "2026-11-25",
+            "quote": "Mostly Opus 5.5 orchestrating a bunch of iterative loops.",
+            "who": "Dustin Bailey, quoting Sam Corcos"
+          },
+          {
+            "title": "As the US Treasury suffers a cybersecurity breach, its chief tech guy is vibecoding a Civilization clone",
+            "site": "PC Gamer",
+            "url": "https://www.pcgamer.com/software/ai/as-the-us-treasury-suffers-a-cybersecurity-breach-its-chief-tech-guy-is-vibecoding-a-civilization-clone/",
+            "date": "2026-11-25",
+            "who": "Lincoln Carpenter"
+          },
+          {
+            "title": "Treasury CIO Is Vibe Coding a 'Civilization' Clone During Treasury Department Hack",
+            "site": "404 Media",
+            "url": "https://www.404media.co/sam-corcos-legatum-treasury-cio-is-vibe-coding-a-civilization-clone-during-treasury-department-hack/",
+            "date": "2026-11-25",
+            "quote": "turn-based strategy game in the tradition of Civilization VI",
+            "who": "Jason Koebler"
+          }
+        ]
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Play now",
+      "name": "Survive Coders",
+      "slug": "survive-coders",
+      "alternative": "Inspired by 16-bit action platformers",
+      "description": "A 16-bit platformer where a vibe coder fights vibe-coding failures across San Francisco, firing powers by shouting \"ship it\" or \"rollback\" at the screen.",
+      "category": "Games",
+      "genres": [
+        "Platformer",
+        "Action"
+      ],
+      "url": "https://survive-coders.vercel.app",
+      "source": "https://github.com/travisstephenfraser/survive-coders",
+      "license": "Apache-2.0",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Travis Fraser",
+      "icon": "💻",
+      "longDescription": "A robotaxi drops you in Daly City with one request from #demo-day: make one small change before the demo. Fight Bad Prompt Blobs, Keyboard Goblins and overheating GPUs through the city, Salesforce Park and the Salesforce Tower, ending against the Context Rot Hydra, whose chat-bubble heads grow every turn and lie to you.\n\nSay a power out loud and it fires; in Chrome the speech is recognised on your own computer. Voice is never required: every power has a key, and phones get touch buttons. It is a hackathon demo with one boss and an online leaderboard.",
+      "builtWithAI": "The README says it was built with Claude Code (Claude Opus 5.5) as a pair programmer. Checked 2026-11-29: 144 of the 149 commits carry Claude co-author lines.",
+      "keywords": [
+        "platformer",
+        "16-bit",
+        "pixel art",
+        "voice control",
+        "vibe coding",
+        "san francisco",
+        "hackathon"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/survive-coders/1.webp",
+          "alt": "The title screen",
+          "caption": "Title"
+        },
+        {
+          "src": "/assets/apps/survive-coders/2.webp",
+          "alt": "First fight in Daly City",
+          "caption": "Daly City"
+        },
+        {
+          "src": "/assets/apps/survive-coders/3.webp",
+          "alt": "Keyboard Goblins",
+          "caption": "Keyboard Goblins"
+        },
+        {
+          "src": "/assets/apps/survive-coders/4.webp",
+          "alt": "The Context Rot Hydra boss",
+          "caption": "Boss fight"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Play now",
+      "name": "Pixel Linux Quest",
+      "slug": "pixel-linux-quest",
+      "alternative": "Inspired by retro pixel-art adventure games",
+      "description": "Learn Linux in your browser with Pip the penguin: short lessons, then real commands in a pretend terminal to finish missions and timed boss levels.",
+      "category": "Games",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "url": "https://pixel-linux-quest.vercel.app",
+      "source": "https://github.com/Maame-codes/pixel-linux-quest",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Maame Afua Fordjour",
+      "icon": "🐧",
+      "longDescription": "Three worlds so far take you from what Linux is to moving around, copying, finding files and setting permissions. From the third world every level is a real job, like backing up a config or finding the error in a web server log, and each world ends in a timed boss with no hints.\n\nThe pretend terminal has a virtual filesystem with owners and rwx permissions and real-looking error messages, which Pip explains without giving the answer away. There are XP and badges, a practice round for the commands that trip you up, a Break It sandbox where sudo rm -rf / is allowed, and a pixel break room with three mini games. No install and no account; progress saves in your browser.",
+      "builtWithAI": "The README says it was built with Claude Code. Checked 2026-11-29: 32 of the 35 commits carry Claude co-author lines.",
+      "keywords": [
+        "learn linux",
+        "terminal",
+        "command line",
+        "bash",
+        "educational game",
+        "pixel art",
+        "penguin"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pixel-linux-quest/1.webp",
+          "alt": "Title screen with Pip the penguin",
+          "caption": "Title"
+        },
+        {
+          "src": "/assets/apps/pixel-linux-quest/2.webp",
+          "alt": "A Command Caves level with the terminal and folder map",
+          "caption": "Command Caves"
+        },
+        {
+          "src": "/assets/apps/pixel-linux-quest/3.webp",
+          "alt": "The Break Room with arcade cabinets",
+          "caption": "Break Room"
+        },
+        {
+          "src": "/assets/apps/pixel-linux-quest/4.webp",
+          "alt": "The Break It sandbox after sudo rm -rf",
+          "caption": "System destroyed"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Download",
+      "name": "Save Christmas!",
+      "slug": "save-christmas",
+      "alternative": "Inspired by classic arcade games",
+      "description": "An arcade advent calendar: 24 doors from December 1 to 24, each opening a mini arcade game, until you face Frostbite the Ice Goblin on Christmas Eve.",
+      "category": "Games",
+      "genres": [
+        "Arcade",
+        "Platformer"
+      ],
+      "url": "https://github.com/UlrikHjort/advent-arcade",
+      "download": "https://github.com/UlrikHjort/advent-arcade/releases/latest",
+      "source": "https://github.com/UlrikHjort/advent-arcade",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Linux"
+      ],
+      "maker": "Ulrik Hørlyk Hjort",
+      "icon": "🎄",
+      "longDescription": "Frostbite has frozen Santa's advent calendar. Each door unlocks on its date and stays playable, so you can go back for a better score. The 24 days rotate through nine games that get harder each time: a rooftop platformer, a sleigh racer, a chimney bomber, a tree climb past rolling snowballs, a road and river crossing, a cookie maze, two shooters and a brick breaker.\n\nIt is written in Ada with GtkAda and runs on 64-bit Linux with GTK 3; download the release or build it with make. Gamepads work.",
+      "builtWithAI": "The README says it was developed with the help of Claude Opus 5.5 working in Claude Code, from the game design on. Checked 2026-11-29: all 17 commits carry Claude co-author lines.",
+      "keywords": [
+        "christmas",
+        "advent calendar",
+        "arcade",
+        "santa",
+        "holiday game",
+        "ada",
+        "linux game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/save-christmas/1.webp",
+          "alt": "Santa, elves and Frostbite the Ice Goblin",
+          "caption": "Save Christmas!"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Source code",
+      "name": "Nguyệt Dạ Sát Thủ",
+      "slug": "nguyet-da-sat-thu",
+      "alternative": "Inspired by action roguelites",
+      "description": "A top-down action roguelite in the browser: an assassin with a forbidden blood-moon sigil cuts through room after room of the Abyss, alone or with up to 4 friends on your LAN.",
+      "category": "Games",
+      "genres": [
+        "Roguelike",
+        "Action"
+      ],
+      "url": "https://github.com/congluuit/NNGameDaNguyetSatThu",
+      "source": "https://github.com/congluuit/NNGameDaNguyetSatThu",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Web"
+      ],
+      "maker": "congluuit",
+      "icon": "🌙",
+      "longDescription": "Each stage is ten rooms: clear the monsters, pick one of three boons, move on, and face a two-phase boss at the end. Fight with a four-hit combo, an invulnerable dash, three skills and an ultimate, then go back to the campfire to upgrade six gear slots, open the 17-node sigil tree and chests. There are 3 chapters, 9 stages and 20 enemy types.\n\nCo-op for up to four runs over WebRTC on your LAN with no server, joined with a QR code. It installs as an offline PWA; to play, download the repository and double-click play.bat (Windows) or play.command (macOS), which builds it and opens your browser. Phones on the same Wi-Fi can join. The game text is in Vietnamese and English.",
+      "builtWithAI": "Checked 2026-11-29: both commits in the repository carry Claude co-author lines. The README makes no statement about AI; some art uses Meshy community models.",
+      "keywords": [
+        "roguelite",
+        "hack and slash",
+        "babylon.js",
+        "co-op",
+        "lan",
+        "vietnamese",
+        "assassin"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/nguyet-da-sat-thu/1.webp",
+          "alt": "Six scenes: room combat, skills, ultimate, boss intro, boss fight and gear chest",
+          "caption": "Gameplay"
+        },
+        {
+          "src": "/assets/apps/nguyet-da-sat-thu/2.webp",
+          "alt": "Title art",
+          "caption": "Title"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "tile": "",
+      "added": "2026-11-29",
+      "linkText": "Source code",
+      "name": "The Cinder King",
+      "slug": "the-cinder-king",
+      "alternative": "Inspired by Game Boy-era RPGs",
+      "description": "A Game Boy-style fantasy RPG in eight chapters, about a bell that tolls under a village grave and a villain who has waited three hundred years.",
+      "category": "Games",
+      "genres": [
+        "RPG",
+        "Adventure"
+      ],
+      "url": "https://github.com/moralec/CinderKing",
+      "source": "https://github.com/moralec/CinderKing",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Carlos Morales",
+      "icon": "🔔",
+      "longDescription": "An original story in three acts: a haunted crypt, a cult that sings to wake a dragon, and a broken blade to reforge, with SRD 5.1 monsters and items and pixel art from Kenney Tiny Dungeon and DawnLike. It is built in Phaser 3 and runs in the browser: serve the game folder with any static web server and open it.\n\nThe interesting part is how it is made: every line of code is written by a small open model running on the maker's own home server, while a cloud model plans each round and reviews the build. Code is MIT; story and art are CC BY 4.0.",
+      "builtWithAI": "The README says all the code is written by a local model (Qwen3.6-35B-A3B in the Pi coding agent) on the maker's home server, with Claude writing each round's plan and tests and reviewing the builds. Checked 2026-11-29: all 28 commits carry Claude co-author lines.",
+      "keywords": [
+        "rpg",
+        "game boy",
+        "pixel art",
+        "dungeon",
+        "phaser",
+        "local llm",
+        "fantasy"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-cinder-king/1.webp",
+          "alt": "The Cinder King cover art",
+          "caption": "Cover art"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-29",
+        "none": true
+      }
     }
   ]
 }
