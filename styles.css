@@ -475,3 +475,22 @@ html[data-theme="light"] .hero .hero-tokens { border-left-color: #3f7a2c; color:
   .hero .hero-tokens span { display: inline; margin: 0 0 0 .6em; }
   .hero .hero-actions .hero-stats { flex-basis: auto; margin: 0 0 0 10px; }
 }
+/* Compact featured cards (2026-11-28): name beside its icon, picture in its own column on the right,
+   Visit/Details to the left of the picture (beside the name on very wide screens). Small phones keep the float layout. */
+.feature-grid.pair .feature-head { display: flex; align-items: center; gap: 12px; }
+.feature-grid.pair .feature-head .tile { flex-shrink: 0; }
+.feature-grid.pair .feature-head h2 { margin-top: 0; }
+@media (min-width: 560px) {
+  .feature-grid.pair .feature-copy { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "head art" "lede art" "actions art" "text text"; column-gap: 22px; align-content: start; padding: 20px 22px; }
+  .feature-grid.pair .inbox-art { grid-area: art; float: none; align-self: start; width: 230px; margin: 0; }
+  .feature-grid.pair .feature-head { grid-area: head; }
+  .feature-grid.pair .feature .lede { grid-area: lede; margin-top: 6px; }
+  .feature-grid.pair .feature-text { grid-area: text; margin-top: 10px; }
+  .feature-grid.pair .feature-actions { grid-area: actions; margin-top: 12px; align-self: start; }
+}
+@media (min-width: 1500px) {
+  .feature-grid.pair .feature-copy { grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "head actions art" "lede lede art" "text text art"; }
+  .feature-grid.pair .feature-actions { margin-top: 0; align-self: center; flex-wrap: nowrap; }
+  .feature-grid.pair .feature-text { margin-top: 4px; }
+}
+@media (max-width: 559px) { .feature-grid.pair .feature-head { display: block; } .feature-grid.pair .feature-head h2 { margin-top: 11px; } }

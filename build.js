@@ -814,10 +814,9 @@ function featured(apps) {
     return `<article class="feature" data-feature aria-labelledby="featured-${app.slug}">
         <div class="feature-copy">
           ${art}
-          ${tile(app)}
-          <h2 id="featured-${app.slug}">${esc(app.name)}</h2>
+          <div class="feature-head">${tile(app)}<h2 id="featured-${app.slug}">${esc(app.name)}</h2></div>
           <p class="lede">${esc(app.tagline || app.alternative)}</p>
-          <p>${esc(app.featureText || app.description)}</p>
+          <p class="feature-text">${esc(app.featureText || app.description)}</p>
           <div class="feature-actions"><a class="button primary" href="${esc(app.url)}" data-track="featured" data-app="${app.slug}">${esc(app.featureLinkText || 'Visit ' + app.name)}</a><a class="button" href="/apps/${app.slug}/">Details</a></div>
         </div>
       </article>`;
