@@ -18,7 +18,7 @@ const SITE = 'https://remadebyai.com';
 const NEW_ON_HOME = 6;
 const GROUPS = { emukey: 'EmuKey app', open: 'Open source', indie: 'Independent' }; // indie = closed source, not by EmuKey
 const PLATFORMS = ['Windows', 'macOS', 'Linux', 'Web', 'iOS', 'Android'];
-const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games'];
+const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial'];
 
 // Games are their own section (/games/), apart from the app categories. Every entry with category "Games"
 // lists one or more of these genres in "genres"; the first one is its main genre (card label, "More in").
@@ -245,7 +245,7 @@ function siteAssets() {
     `  <script>(function(){var t='dark';try{if(localStorage.getItem('theme')==='light')t='light'}catch(e){}var d=document.documentElement;d.setAttribute('data-theme',t);if(t==='light'){var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content='light';m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#f5f8f3'}})();</script>`,
     `  <link rel="stylesheet" href="/styles.css?v=${ASSET_VERSION.css}">`,
     `  <script src="/site.js?v=${ASSET_VERSION.site}" defer></script>`,
-    `  <link rel="alternate" type="application/rss+xml" title="RemadeByAI: new apps" href="${SITE}/feed.xml">`,
+    `  <link rel="alternate" type="application/rss+xml" title="RemadeByAI: new apps and news" href="${SITE}/feed.xml">`,
   ];
   if (ANALYTICS.cloudflareToken) {
     lines.push(`  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='${JSON.stringify({ token: ANALYTICS.cloudflareToken })}'></script>`);
@@ -256,7 +256,7 @@ function header() {
   return `<header>
   <div class="wrap nav">
     <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="35" height="35"><span>RemadeBy<em>AI</em><small>.com</small></span></a>
-    <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/apps/">All apps</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
+    <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/apps/">All apps</a><a href="/news/">News</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
     <form class="site-search" action="/apps/" method="get" role="search"${ANALYTICS.clicksEndpoint ? ` data-clicks="${esc(ANALYTICS.clicksEndpoint)}"` : ''}>
       <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
       <ul class="site-search-results" id="site-search-results" role="listbox" aria-label="Matching apps" hidden></ul>
@@ -268,7 +268,7 @@ function header() {
 const footer = () => `<footer>
   <div class="wrap foot">
     <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/">EmuKey LLC</a>.)</em></p></div>
-    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/about/">About</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
+    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
   </div>
 </footer>`;
 const foot = `</main>
@@ -764,34 +764,267 @@ ${foot}`;
 // ---------- RSS feed of the newest listings ----------
 const FEED_ITEMS = 50;
 const xmlEsc = value => String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-function rssFeed(newest) {
+function rssFeed(newest, articles = []) {
   // Only the day is known; entries listed the same day get minutes apart in file order so readers keep the order.
   const perDay = {};
-  const items = newest.slice(0, FEED_ITEMS).map(a => {
+  const apps = newest.slice(0, FEED_ITEMS).map(a => {
     perDay[a.added] = (perDay[a.added] || 0) + 1;
-    return { a, when: new Date(Date.parse(a.added + 'T12:00:00Z') - (perDay[a.added] - 1) * 60000) };
-  });
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-<channel>
-  <title>RemadeByAI: new apps</title>
-  <link>${SITE}/new/</link>
-  <atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>The newest AI-built apps listed on RemadeByAI: familiar software, rebuilt with AI.</description>
-  <language>en-us</language>
-  <lastBuildDate>${items.length ? items[0].when.toUTCString() : new Date().toUTCString()}</lastBuildDate>
-  <image><url>${SITE}/assets/icon-512.png</url><title>RemadeByAI: new apps</title><link>${SITE}/new/</link></image>
-${items.map(({ a, when }) => `  <item>
+    const when = new Date(Date.parse(a.added + 'T12:00:00Z') - (perDay[a.added] - 1) * 60000);
+    const facts = [a.platforms && a.platforms.join(', '), a.price, a.license].filter(Boolean);
+    return { when, xml: `  <item>
     <title>${xmlEsc(`${a.name}: ${a.alternative}`)}</title>
     <link>${SITE}/apps/${a.slug}/</link>
     <guid isPermaLink="true">${SITE}/apps/${a.slug}/</guid>
     <pubDate>${when.toUTCString()}</pubDate>
     <category>${xmlEsc(a.category)}</category>${a.genreList.map(g => `\n    <category>${xmlEsc(g.name)}</category>`).join('')}
-    <description>${xmlEsc(a.description + ([a.platforms && a.platforms.join(', '), a.price, a.license].some(Boolean) ? ` (${[a.platforms && a.platforms.join(', '), a.price, a.license].filter(Boolean).join(' · ')})` : ''))}</description>
-  </item>`).join('\n')}
+    <description>${xmlEsc(a.description + (facts.length ? ` (${facts.join(' · ')})` : ''))}</description>
+  </item>` };
+  });
+  // News articles go in the same feed, so one subscription gets both.
+  const news = articles.map(a => ({ when: new Date(a.published), xml: `  <item>
+    <title>${xmlEsc(a.title)}</title>
+    <link>${SITE}/news/${a.slug}/</link>
+    <guid isPermaLink="true">${SITE}/news/${a.slug}/</guid>
+    <pubDate>${new Date(a.published).toUTCString()}</pubDate>
+    <dc:creator>${xmlEsc(a.author.name)}</dc:creator>
+    <category>News</category>${a.section ? `\n    <category>${xmlEsc(a.section)}</category>` : ''}
+    <description>${xmlEsc(a.description)}</description>
+  </item>` }));
+  const items = [...news, ...apps].sort((x, y) => y.when - x.when);
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>RemadeByAI: new apps and news</title>
+  <link>${SITE}/new/</link>
+  <atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
+  <language>en-us</language>
+  <lastBuildDate>${items.length ? items[0].when.toUTCString() : new Date().toUTCString()}</lastBuildDate>
+  <image><url>${SITE}/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>${SITE}/new/</link></image>
+${items.map(i => i.xml).join('\n')}
 </channel>
 </rss>
 `;
+}
+
+// ---------- News (/news/): dated articles with bylines, for readers and for Google News ----------
+// Each article is a Markdown file in articles/ (the file name is its address: articles/x.md -> /news/x/).
+// It starts with a block of "key: value" lines between --- lines:
+//   title, description (the dek and search text), published (ISO time with offset, e.g. 2026-11-29T18:00:00-06:00),
+//   updated (optional, same format), author (a key of AUTHORS, default "editor"), section (e.g. Analysis),
+//   image + imageAlt (lead picture, ideally 1200 px wide or more), heroImage: true (show it at the top),
+//   tags (comma separated), disclosure (optional line shown above the article),
+//   canonical (optional: another address that is the original; leave it out when remadebyai.com is the original).
+// The body supports ## and ### headings, paragraphs, "- " lists, "> " quotes, images on their own line
+// ![alt](/assets/news/x/pic.png), [links](/apps/x/), **bold**, *italic* and `code`.
+// Pictures live in assets/news/<article>/. Each ## heading starts a panel; panels sit side by side on wide screens.
+const NEWS_DIR = 'articles';
+const NEWS_TZ = 'America/Chicago';
+const AUTHORS = {
+  editor: { name: 'Dennis Baker', role: 'Editor', slug: 'dennis-baker', type: 'Person',
+    bio: 'Dennis Baker edits RemadeByAI. He finds, installs and checks every app and game in the directory, and writes the news and weekly roundups. He also runs EmuKey LLC, which owns the site.' },
+};
+const PUBLISHER = {
+  '@type': 'NewsMediaOrganization', '@id': `${SITE}/#publisher`, name: 'RemadeByAI', url: `${SITE}/`,
+  logo: { '@type': 'ImageObject', url: `${SITE}/assets/icon-512.png`, width: 512, height: 512 },
+  email: 'info@remadebyai.com', parentOrganization: { '@type': 'Organization', name: 'EmuKey LLC', url: 'https://emukey.com/' },
+  publishingPrinciples: `${SITE}/editorial/`, correctionsPolicy: `${SITE}/editorial/#corrections`,
+  ethicsPolicy: `${SITE}/editorial/#independence`, ownershipFundingInfo: `${SITE}/editorial/#ownership`,
+};
+const authorUrl = a => `/news/authors/${a.slug}/`;
+
+function inlineMd(text) {
+  return esc(text)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => `<a href="${u}">${t}</a>`)
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*\w])\*([^*\s][^*]*)\*(?!\w)/g, '$1<em>$2</em>');
+}
+const stripMd = text => String(text).replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*`#>]/g, '');
+// Turns the body into { intro, parts: [{ title, id, html }], words }.
+function renderMd(md) {
+  const blocks = md.replace(/\r\n/g, '\n').split(/\n\s*\n/).map(b => b.trim()).filter(Boolean);
+  const intro = [];
+  const parts = [];
+  let current = intro;
+  for (const b of blocks) {
+    let m;
+    if ((m = /^##\s+(.+)$/.exec(b)) && !b.includes('\n')) {
+      const part = { title: m[1], id: slugify(m[1]), html: [] };
+      parts.push(part); current = part.html; continue;
+    }
+    if ((m = /^###\s+(.+)$/.exec(b)) && !b.includes('\n')) { current.push(`<h3>${inlineMd(m[1])}</h3>`); continue; }
+    if ((m = /^!\[([^\]]*)\]\(([^)\s]+)\)$/.exec(b))) {
+      const size = imageSize(m[2]);
+      current.push(`<figure class="article-figure"><a href="${esc(m[2])}"><img src="${esc(m[2])}" alt="${esc(m[1])}"${size ? ` width="${size.w}" height="${size.h}"` : ''} loading="lazy" decoding="async"></a></figure>`);
+      continue;
+    }
+    if (/^---+$/.test(b)) { current.push('<hr>'); continue; }
+    if (b.split('\n').every(l => /^[-*]\s+/.test(l))) {
+      current.push(`<ul>${b.split('\n').map(l => `<li>${inlineMd(l.replace(/^[-*]\s+/, ''))}</li>`).join('')}</ul>`); continue;
+    }
+    if (b.split('\n').every(l => /^>\s?/.test(l))) {
+      current.push(`<blockquote><p>${inlineMd(b.split('\n').map(l => l.replace(/^>\s?/, '')).join(' '))}</p></blockquote>`); continue;
+    }
+    current.push(`<p>${inlineMd(b.split('\n').join(' '))}</p>`);
+  }
+  const words = stripMd(md).split(/\s+/).filter(Boolean).length;
+  return { intro: intro.join('\n'), parts: parts.map(p => ({ ...p, html: p.html.join('\n') })), words };
+}
+function loadArticles() {
+  const dir = path.join(ROOT, NEWS_DIR);
+  if (!fs.existsSync(dir)) return [];
+  const problems = [];
+  const list = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(file => {
+    const raw = fs.readFileSync(path.join(dir, file), 'utf8').replace(/\r\n/g, '\n');
+    const m = /^---\n([\s\S]*?)\n---\n([\s\S]*)$/.exec(raw);
+    const where = `${NEWS_DIR}/${file}`;
+    if (!m) { problems.push(`${where}: needs a --- block at the top.`); return null; }
+    const meta = {};
+    for (const line of m[1].split('\n')) {
+      const kv = /^(\w+):\s*(.*)$/.exec(line);
+      if (kv) meta[kv[1]] = kv[2].trim().replace(/^"(.*)"$/, '$1');
+    }
+    for (const field of ['title', 'description', 'published', 'image', 'imageAlt']) if (!meta[field]) problems.push(`${where}: "${field}" is missing.`);
+    for (const field of ['published', 'updated']) {
+      if (meta[field] && !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?[+-]\d{2}:\d{2}$/.test(meta[field])) problems.push(`${where}: "${field}" must look like 2026-11-29T18:00:00-06:00.`);
+    }
+    const author = AUTHORS[meta.author || 'editor'];
+    if (!author) problems.push(`${where}: author "${meta.author}" is not in AUTHORS in build.js.`);
+    if (meta.image && !/^https?:/.test(meta.image) && !fs.existsSync(path.join(ROOT, meta.image.replace(/^\//, '')))) problems.push(`${where}: image ${meta.image} does not exist.`);
+    const body = renderMd(m[2]);
+    return { ...meta, slug: file.replace(/\.md$/, ''), author, tags: (meta.tags || '').split(',').map(t => t.trim()).filter(Boolean),
+      heroImage: meta.heroImage === 'true', body, minutes: Math.max(1, Math.round(body.words / 230)) };
+  }).filter(Boolean);
+  if (problems.length) { console.error('articles have problems, nothing was built:\n  - ' + problems.join('\n  - ')); process.exit(1); }
+  return list.sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
+}
+// "November 29, 2026, 6:00 PM CST" in the editor's time zone (Central).
+const newsDate = iso => new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: NEWS_TZ });
+const newsTime = iso => new Date(iso).toLocaleString('en-US', { year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: NEWS_TZ, timeZoneName: 'short' });
+const articleUrl = a => `/news/${a.slug}/`;
+const absUrl = u => /^https?:/.test(u) ? u : SITE + u;
+function byline(a, { link = true } = {}) {
+  const name = link ? `<a href="${authorUrl(a.author)}" rel="author">${esc(a.author.name)}</a>` : esc(a.author.name);
+  const updated = a.updated && a.updated !== a.published ? ` · Updated <time datetime="${a.updated}">${esc(newsTime(a.updated))}</time>` : '';
+  return `<p class="byline"><span>By ${name}${a.author.role ? `, ${esc(a.author.role)}` : ''}</span><span><time datetime="${a.published}">${esc(newsTime(a.published))}</time>${updated}</span><span>${a.minutes} min read</span></p>`;
+}
+function newsCard(a, lead = false) {
+  const size = imageSize(a.image);
+  return `<article class="news-card${lead ? ' lead' : ''}">
+    <a class="news-card-img" href="${articleUrl(a)}" tabindex="-1" aria-hidden="true"><img src="${esc(a.image)}" alt=""${size ? ` width="${size.w}" height="${size.h}"` : ''} loading="lazy" decoding="async"></a>
+    <div class="news-card-body">
+      <p class="news-kicker">${esc(a.section || 'News')} · <time datetime="${a.published}">${esc(newsDate(a.published))}</time></p>
+      <h2><a href="${articleUrl(a)}">${esc(a.title)}</a></h2>
+      <p class="news-dek">${esc(a.description)}</p>
+      <p class="news-by">By ${esc(a.author.name)} · ${a.minutes} min read</p>
+    </div>
+  </article>`;
+}
+function articleJsonLd(a) {
+  const page = SITE + articleUrl(a);
+  const author = { '@type': a.author.type || 'Person', name: a.author.name, url: SITE + authorUrl(a.author), ...(a.author.role ? { jobTitle: a.author.role } : {}) };
+  return { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'NewsArticle', '@id': `${page}#article`, headline: a.title.length > 110 ? clip(a.title, 110) : a.title, description: a.description,
+      image: [absUrl(a.image)], datePublished: a.published, dateModified: a.updated || a.published, author: [author],
+      publisher: { '@id': PUBLISHER['@id'] }, mainEntityOfPage: { '@type': 'WebPage', '@id': page }, url: page,
+      ...(a.section ? { articleSection: a.section } : {}), ...(a.tags.length ? { keywords: a.tags.join(', ') } : {}),
+      wordCount: a.body.words, inLanguage: 'en-US', isAccessibleForFree: true },
+    PUBLISHER,
+  ] };
+}
+function articlePage(a, all) {
+  const size = imageSize(a.image);
+  const more = all.filter(x => x !== a).slice(0, 3);
+  const toc = a.body.parts.length > 2 ? `<nav class="article-toc" aria-label="In this article"><p class="news-kicker">In this article</p><ul>${a.body.parts.map(p => `<li><a href="#${p.id}">${inlineMd(p.title)}</a></li>`).join('')}</ul></nav>` : '';
+  const img = { src: a.image, ...(size || {}), alt: a.imageAlt };
+  return `${head({ title: siteTitle(a.title), description: a.description, canonical: a.canonical ? '' : articleUrl(a), ogType: 'article', image: img,
+    scripts: (a.canonical ? `\n  <link rel="canonical" href="${esc(a.canonical)}">` : '') +
+      `\n  <meta property="article:published_time" content="${a.published}">\n  <meta property="article:modified_time" content="${a.updated || a.published}">` +
+      `\n  <meta property="article:author" content="${SITE}${authorUrl(a.author)}">${a.section ? `\n  <meta property="article:section" content="${esc(a.section)}">` : ''}` +
+      a.tags.map(t => `\n  <meta property="article:tag" content="${esc(t)}">`).join('') + `\n  <meta name="author" content="${esc(a.author.name)}">`,
+    jsonLd: [articleJsonLd(a), breadcrumbs([['Home', '/'], ['News', '/news/'], [a.title, articleUrl(a)]])] })}
+<article class="wrap article-page" aria-labelledby="article-title">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/news/">News</a> / <span>${esc(a.section || 'Article')}</span></nav>
+  <header class="article-head${a.heroImage ? ' with-image' : ''}">
+    <div class="article-head-text">
+      <p class="section-label">✦ ${esc(a.section || 'News')}</p>
+      <h1 class="article-title" id="article-title">${esc(a.title)}</h1>
+      <p class="article-dek">${esc(a.description)}</p>
+      ${byline(a)}
+      ${a.disclosure ? `<p class="article-disclosure"><strong>Disclosure:</strong> ${inlineMd(a.disclosure)}</p>` : ''}
+    </div>
+    ${a.heroImage ? `<figure class="article-hero-img"><img src="${esc(a.image)}" alt="${esc(a.imageAlt)}"${size ? ` width="${size.w}" height="${size.h}"` : ''} decoding="async"></figure>` : ''}
+  </header>
+  <div class="article-intro-row">
+    <div class="article-intro prose">${a.body.intro}</div>
+    ${toc}
+  </div>
+  <div class="article-body">
+${a.body.parts.map(p => `    <section class="article-part" id="${p.id}" aria-labelledby="${p.id}-title"><h2 id="${p.id}-title">${inlineMd(p.title)}</h2><div class="prose">${p.html}</div></section>`).join('\n')}
+  </div>
+  <footer class="article-foot">
+    <div class="author-box"><p class="news-kicker">About the author</p><h2><a href="${authorUrl(a.author)}">${esc(a.author.name)}</a></h2><p>${esc(a.author.bio)}</p></div>
+    <div class="author-box"><p class="news-kicker">Corrections</p><h2>Spotted a mistake?</h2><p>Write to <a href="mailto:info@remadebyai.com">info@remadebyai.com</a> and we'll fix it and say so on the page. Read our <a href="/editorial/">editorial policy</a>.</p></div>
+    <div class="author-box"><p class="news-kicker">Follow</p><h2>Get new stories</h2><p>New articles and new listings arrive in the <a href="/feed.xml">RSS feed</a>. All stories are on the <a href="/news/">News page</a>.</p></div>
+  </footer>
+  ${more.length ? `<section class="app-section" aria-labelledby="more-news-title"><h2 id="more-news-title">More from RemadeByAI News</h2><div class="news-grid">${more.map(x => newsCard(x, more.length === 1)).join('\n')}</div></section>` : ''}
+</article>
+${foot}`;
+}
+function newsIndexPage(articles) {
+  return `${head({ title: 'News | RemadeByAI', canonical: '/news/',
+    description: 'News, analysis and weekly roundups about apps and games built with AI, from the editors of the RemadeByAI directory.',
+    jsonLd: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'RemadeByAI News', url: `${SITE}/news/`, publisher: PUBLISHER,
+      mainEntity: { '@type': 'ItemList', itemListElement: articles.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + articleUrl(a), name: a.title })) } },
+      breadcrumbs([['Home', '/'], ['News', '/news/']])] })}
+<div class="wrap list-page news-page">
+  <p class="section-label">✦ News</p>
+  <div class="news-top"><h1 class="page-title">RemadeByAI News</h1><p class="page-intro">Analysis, data and weekly roundups about the software people are building with AI, from the team that checks every listing in the directory. Read how we work in our <a href="/editorial/">editorial policy</a>, or follow along with the <a href="/feed.xml">RSS feed</a>.</p></div>
+  <div class="news-grid">
+${articles.map((a, i) => newsCard(a, i === 0)).join('\n')}
+  </div>
+</div>
+${foot}`;
+}
+function authorPage(author, articles) {
+  const mine = articles.filter(a => a.author === author);
+  const url = authorUrl(author);
+  return `${head({ title: siteTitle(`${author.name}, ${author.role}`), canonical: url, description: author.bio, ogType: 'profile',
+    jsonLd: [{ '@context': 'https://schema.org', '@type': 'ProfilePage', url: SITE + url,
+      mainEntity: { '@type': author.type || 'Person', name: author.name, ...(author.role ? { jobTitle: author.role } : {}), description: author.bio, url: SITE + url,
+        worksFor: { '@id': PUBLISHER['@id'] }, email: 'info@remadebyai.com' } }, PUBLISHER,
+      breadcrumbs([['Home', '/'], ['News', '/news/'], [author.name, url]])] })}
+<div class="wrap list-page news-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/news/">News</a> / <span>${esc(author.name)}</span></nav>
+  <p class="section-label">✦ Author</p>
+  <div class="news-top"><h1 class="page-title">${esc(author.name)}</h1><p class="page-intro"><strong>${esc(author.role)}, RemadeByAI.</strong> ${esc(author.bio)} Contact: <a href="mailto:info@remadebyai.com">info@remadebyai.com</a>.</p></div>
+  <h2 class="sub-title">Articles</h2>
+  <div class="news-grid">
+${mine.map(a => newsCard(a)).join('\n')}
+  </div>
+</div>
+${foot}`;
+}
+// Google News sitemap: only articles from the last two days (Google's rule), newest first.
+function newsSitemap(articles, now = Date.now()) {
+  const recent = articles.filter(a => !a.canonical && now - Date.parse(a.published) <= 2 * 86400000 && Date.parse(a.published) <= now + 86400000);
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+${recent.map(a => `  <url>
+    <loc>${SITE}${articleUrl(a)}</loc>
+    <news:news>
+      <news:publication><news:name>RemadeByAI</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>${a.published}</news:publication_date>
+      <news:title>${xmlEsc(a.title)}</news:title>
+    </news:news>
+  </url>`).join('\n')}
+</urlset>
+`;
+}
+// Home page block: the newest stories.
+function homeNews(articles) {
+  return articles.length ? `<div class="news-grid home-news-grid">\n${articles.slice(0, 3).map(a => newsCard(a)).join('\n')}\n</div>` : '';
 }
 
 // ---------- home page (only the marked regions change) ----------
@@ -957,6 +1190,7 @@ function searchIndex(apps) {
 // ---------- run ----------
 function main() {
   const apps = load();
+  const articles = loadArticles();
   ASSET_VERSION = { css: hash('styles.css'), js: hash('directory.js'), contact: hash('contact.js'), site: hash('site.js') };
   // Games are their own section; categories, All apps and the alternatives pages are for apps only.
   const software = apps.filter(a => !isGame(a));
@@ -1019,7 +1253,13 @@ ${foot}`);
     chips: platformChips(platforms),
   }));
   for (const g of platforms) write(`platforms/${g.slug}/index.html`, platformPage(g));
-  write('feed.xml', rssFeed(newest));
+  write('feed.xml', rssFeed(newest, articles));
+  write('news/index.html', newsIndexPage(articles));
+  for (const a of articles) write(`news/${a.slug}/index.html`, articlePage(a, articles));
+  for (const author of Object.values(AUTHORS)) write(`news/authors/${author.slug}/index.html`, authorPage(author, articles));
+  write('news-sitemap.xml', newsSitemap(articles));
+  write('editorial/index.html', partialPage({ canonical: '/editorial/', title: 'Editorial policy | RemadeByAI', partial: 'editorial.html',
+    description: 'Who owns RemadeByAI, how we choose and check listings, how we write news, how we handle corrections and how to reach the editors.' }));
 
   write('new/index.html', listPage({
     canonical: '/new/', title: 'New arrivals | RemadeByAI', description: 'The latest AI-built apps added to RemadeByAI.',
@@ -1042,6 +1282,7 @@ ${foot}`);
   home = replaceRegion(home, 'stats', `${software.length} apps in ${categories.length} categories · ${games.length} games in ${genres.length} genres`);
   home = replaceRegion(home, 'featured', featured(apps.filter(a => a.featured)));
   home = replaceRegion(home, 'new', cardGrid(newest.slice(0, NEW_ON_HOME)));
+  home = replaceRegion(home, 'news', homeNews(articles));
   home = replaceRegion(home, 'categories', categoryTiles(categories));
   home = replaceRegion(home, 'games', genreChips(genres));
   home = replaceRegion(home, 'alternatives', topicChips(topics));
@@ -1055,7 +1296,9 @@ ${foot}`);
   const newestOf = list => list.map(appDate).sort().pop();
   const all = newestOf(apps);
   const urls = [['/', all], ['/apps/', newestOf(software)], ['/games/', newestOf(games)], ['/categories/', all], ['/new/', newestOf(apps.map(a => ({ added: a.added })))],
-    ['/about/'], ['/list/'], ['/badge/'], ['/alternatives/', newestOf(topics.flatMap(t => t.apps))], ['/platforms/', all],
+    ['/about/'], ['/editorial/'], ['/list/'], ['/badge/'], ['/news/', articles.length ? (articles[0].updated || articles[0].published).slice(0, 10) : undefined],
+    ...articles.filter(a => !a.canonical).map(a => [`/news/${a.slug}/`, (a.updated || a.published).slice(0, 10)]),
+    ...Object.values(AUTHORS).map(au => [`/news/authors/${au.slug}/`]), ['/alternatives/', newestOf(topics.flatMap(t => t.apps))], ['/platforms/', all],
     ...topics.map(t => [`/alternatives/${t.slug}/`, newestOf(t.apps)]), ...platforms.map(g => [`/platforms/${g.slug}/`, newestOf(g.apps)]),
     ...genres.map(g => [`/games/${g.slug}/`, newestOf(g.apps)]), ...categories.map(c => [`/categories/${c.slug}/`, newestOf(c.apps)]), ...apps.map(a => [`/apps/${a.slug}/`, appDate(a)])];
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
@@ -1064,10 +1307,10 @@ ${urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastm
 </urlset>
 `);
   // The repo's notes and Worker code are served by GitHub Pages too; keep them out of search results.
-  write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /docs/\nDisallow: /clicks-worker/\nDisallow: /forms-worker/\nDisallow: /partials/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /docs/\nDisallow: /clicks-worker/\nDisallow: /forms-worker/\nDisallow: /partials/\nDisallow: /articles/\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/news-sitemap.xml\n`);
   write('404.html', notFoundPage(newest));
 
-  console.log(`Built ${apps.length} app pages (${games.length} games), ${categories.length} category pages, ${genres.length} game genre pages, ${topics.length} alternatives pages, ${platforms.length} platform pages, new arrivals, RSS feed, home page and sitemap.`);
+  console.log(`Built ${apps.length} app pages (${games.length} games), ${categories.length} category pages, ${genres.length} game genre pages, ${topics.length} alternatives pages, ${platforms.length} platform pages, ${articles.length} news articles, new arrivals, RSS feed, home page, sitemap and news sitemap.`);
 }
 
 main();

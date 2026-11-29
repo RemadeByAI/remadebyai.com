@@ -4,5 +4,7 @@ Disallow: /docs/
 Disallow: /clicks-worker/
 Disallow: /forms-worker/
 Disallow: /partials/
+Disallow: /articles/
 
 Sitemap: https://remadebyai.com/sitemap.xml
+Sitemap: https://remadebyai.com/news-sitemap.xml

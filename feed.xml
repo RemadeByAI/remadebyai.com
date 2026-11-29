@@ -1,13 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
-  <title>RemadeByAI: new apps</title>
+  <title>RemadeByAI: new apps and news</title>
   <link>https://remadebyai.com/new/</link>
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>The newest AI-built apps listed on RemadeByAI: familiar software, rebuilt with AI.</description>
+  <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 29 Nov 2026 12:00:00 GMT</lastBuildDate>
-  <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps</title><link>https://remadebyai.com/new/</link></image>
+  <lastBuildDate>Mon, 30 Nov 2026 00:30:00 GMT</lastBuildDate>
+  <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>New this week: 192 AI-built apps and games, from a free Acrobat Pro rival to a 4X with press</title>
+    <link>https://remadebyai.com/news/new-this-week-2026-11-29/</link>
+    <guid isPermaLink="true">https://remadebyai.com/news/new-this-week-2026-11-29/</guid>
+    <pubDate>Mon, 30 Nov 2026 00:30:00 GMT</pubDate>
+    <dc:creator>Dennis Baker</dc:creator>
+    <category>News</category>
+    <category>Weekly roundup</category>
+    <description>The week of November 23 to 29 added 117 apps and 75 games to RemadeByAI. Here are the ones worth trying first, from PDF4Free and Zigzag to Legatum and Dustfall.</description>
+  </item>
+  <item>
+    <title>I catalogued 302 apps built with AI. Here's what people are actually making.</title>
+    <link>https://remadebyai.com/news/302-apps-built-with-ai/</link>
+    <guid isPermaLink="true">https://remadebyai.com/news/302-apps-built-with-ai/</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Dennis Baker</dc:creator>
+    <category>News</category>
+    <category>Analysis</category>
+    <description>A third are games, cozy beats shooters, and almost all of it is free. What 302 hand-checked, AI-built apps and games say about what people really build with AI coding tools.</description>
+  </item>
   <item>
     <title>VoiceFleet: Alternative to answering services and virtual receptionists</title>
     <link>https://remadebyai.com/apps/voicefleet/</link>
