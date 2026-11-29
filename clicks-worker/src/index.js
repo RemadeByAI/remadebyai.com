@@ -121,30 +121,41 @@ async function stats(url, env) {
   const extLink = (u, label) => u ? `<a href="${esc(u)}" rel="noreferrer noopener" target="_blank">${esc(label || u.replace(/^https?:\/\/(www\.)?/, ''))}</a>` : '<span class="g">direct or hidden</span>';
   const siteLink = p => p ? `<a href="https://remadebyai.com${esc(p)}">${esc(p)}</a>` : '';
   const central = t => new Date(t).toLocaleString('en-US', { timeZone: 'America/Chicago', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
-  const groupTable = (title, note, rows, label) => `<h2>${title}</h2><p class="g">${note}</p>` + (rows.length
+  // Each section is a <details> block (2026-11-29): click its heading to fold it away.
+  const section = (title, body, open = true, extra = '') => `<details class="sec"${open ? ' open' : ''}><summary><h2>${title}</h2>${extra ? `<span class="g">${extra}</span>` : ''}</summary>${body}</details>`;
+  const groupTable = (title, note, rows, label) => section(title, `<p class="g">${note}</p>` + (rows.length
     ? `<table class="d"><tr><th>${label}</th><th>Clicks</th><th>Apps clicked</th><th>Referring pages</th></tr>${rows.slice(0, 40).map(g => `<tr><td>${esc(g.name)}</td><td><b>${g.clicks}</b></td><td class="l">${top(g.apps, 5, appLink)}</td><td class="l">${top(g.pages, 3, u => extLink(u))}</td></tr>`).join('')}</table>`
-    : '<p class="g">None yet.</p>');
+    : '<p class="g">None yet.</p>'), true, rows.length ? `${rows.length} ${rows.length === 1 ? 'row' : 'rows'}` : '');
   const details = () => `<p class="g">Referrer details are kept from Nov 28, 2026 on, for 90 days; the tables below cover the last 30 days. "Direct or hidden" means the browser sent no referrer (typed address, bookmark, an app, or a site that hides it).</p>`
     + groupTable('Top referrers', 'The outside site the visit started from, before the click.', referrers, 'From')
     + (campaigns.length ? groupTable('Campaigns (utm tags)', 'Visits that arrived on a link with utm_source / utm_medium / utm_campaign.', campaigns, 'Source / medium / campaign') : '')
     + groupTable('Landing pages', 'The first remadebyai.com page of the visit.', landings.map(g => ({ ...g, name: g.name })), 'Landed on')
-    + `<h2>Recent clicks</h2><p class="g">Newest first, times in Central.</p>` + (log.length
+    + section('Recent clicks', `<p class="g">Newest first, times in Central.</p>` + (log.length
       ? `<table class="d"><tr><th>When</th><th>App</th><th>Button</th><th>Clicked on</th><th>From</th><th>Landed on</th><th>utm</th></tr>${log.slice(0, 100).map(e => `<tr><td>${central(e.time)}</td><td>${appLink(e.app || '')}</td><td>${esc(e.kind || '')}</td><td class="l">${siteLink(e.page)}</td><td class="l">${extLink(e.ref)}</td><td class="l">${siteLink(e.landing)}</td><td class="l">${esc([e.utm_source, e.utm_medium, e.utm_campaign].filter(Boolean).join(' / '))}</td></tr>`).join('')}</table>`
-      : '<p class="g">None yet.</p>');
+      : '<p class="g">None yet.</p>'), true, log.length ? `${Math.min(log.length, 100)} shown` : '');
   const cells = o => KINDS.map(k => `<td>${o[k] || ''}</td>`).join('') + `<td><b>${sum(o)}</b></td>`;
   const head = KINDS.map(k => `<th>${k}</th>`).join('') + '<th>all</th>';
+  // Outbound clicks (2026-11-29): the long list is split into two tables that sit side by side on
+  // wide screens (left half, then right half, still in rank order) and stack on narrow ones.
+  const appTable = part => `<table><tr><th rowspan="2">App</th><th colspan="${KINDS.length + 1}">Last 30 days</th><th colspan="${KINDS.length + 1}">All time</th></tr><tr>${head}${head}</tr>
+${part.map(r => `<tr><td><a href="https://remadebyai.com/apps/${esc(r.app)}/">${esc(r.app)}</a></td>${cells(r.last30)}${cells(r.total)}</tr>`).join('\n')}
+</table>`;
+  const half = Math.ceil(list.length / 2);
+  const outbound = list.length
+    ? `<div class="cols">${appTable(list.slice(0, half))}${list.length > 1 ? appTable(list.slice(half)) : ''}</div>`
+    : '<p class="g">No clicks yet.</p>';
+  const clicks30 = list.reduce((a, r) => a + sum(r.last30), 0), clicksAll = list.reduce((a, r) => a + sum(r.total), 0);
   // Light/dark mode (2026-11-22): dark by default, the button top right switches, the choice is kept in
   // this page's localStorage "theme" (the same key and look as remadebyai.com's header button).
   const html = `<!doctype html><html lang="en" data-theme="dark"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="color-scheme" content="dark"><meta name="darkreader-lock"><title>RemadeByAI clicks</title>
 <script>(function(){var t='dark';try{if(localStorage.getItem('theme')==='light')t='light'}catch(e){}document.documentElement.setAttribute('data-theme',t);if(t==='light')document.querySelector('meta[name="color-scheme"]').content='light'})()</script>
 <style>:root{--bg:#090d0b;--ink:#eff8ef;--muted:#acbcb0;--line:#28392d;--green:#c2ff94;--btn:#3b5141}[data-theme=light]{--bg:#f5f8f3;--ink:#142019;--muted:#4d5f52;--line:#d3dfd4;--green:#2f7a1c;--btn:#b9cbbd}
-html{background:var(--bg)}body{font:15px system-ui;margin:24px;background:var(--bg);color:var(--ink)}table{border-collapse:collapse}th,td{padding:5px 10px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}th{color:var(--green);font-weight:600}.g{color:var(--muted)}a{color:var(--green)}h2{margin-top:32px;font-size:18px}table.d th,table.d td{text-align:left}td.l{text-align:left;max-width:420px;overflow-wrap:anywhere}table{display:block;overflow-x:auto;max-width:100%}
+html{background:var(--bg)}body{font:15px system-ui;margin:24px;background:var(--bg);color:var(--ink)}table{border-collapse:collapse}th,td{padding:5px 10px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}th{color:var(--green);font-weight:600}.g{color:var(--muted)}a{color:var(--green)}h2{font-size:18px}table.d th,table.d td{text-align:left}td.l{text-align:left;max-width:420px;overflow-wrap:anywhere}table{display:block;overflow-x:auto;max-width:100%}
+details.sec{margin-top:24px;border-top:1px solid var(--line);padding-top:4px}summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:6px 0}summary::-webkit-details-marker{display:none}summary h2{display:inline;margin:0}summary h2::before{content:'\\25B6\\FE0E';display:inline-block;width:1.2em;font-size:.75em;vertical-align:.12em;color:var(--green)}details[open]>summary h2::before{content:'\\25BC\\FE0E'}summary:hover h2{color:var(--green)}summary:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.cols{display:flex;flex-wrap:wrap;gap:16px 48px;align-items:flex-start}.cols>table{flex:0 1 auto}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.theme-toggle{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--btn);border-radius:6px;background:transparent;color:var(--muted);cursor:pointer;font:inherit;font-size:14px}.theme-toggle:hover{border-color:var(--green);color:var(--green)}[data-theme=dark] .to-dark,[data-theme=light] .to-light{display:none}</style>
-<div class="top"><h1>Outbound clicks</h1><button class="theme-toggle" type="button" aria-label="Switch to light or dark mode"><span class="to-light">\u2600\uFE0E Light mode</span><span class="to-dark">\u263E Dark mode</span></button></div>
-<p class="g">Button clicks that leave remadebyai.com. Last 30 days from ${since} (UTC), and all time.</p>
-<table><tr><th rowspan="2">App</th><th colspan="${KINDS.length + 1}">Last 30 days</th><th colspan="${KINDS.length + 1}">All time</th></tr><tr>${head}${head}</tr>
-${list.map(r => `<tr><td><a href="https://remadebyai.com/apps/${esc(r.app)}/">${esc(r.app)}</a></td>${cells(r.last30)}${cells(r.total)}</tr>`).join('\n') || '<tr><td colspan="11" class="g">No clicks yet.</td></tr>'}
-</table>
+<div class="top"><h1>RemadeByAI clicks</h1><button class="theme-toggle" type="button" aria-label="Switch to light or dark mode"><span class="to-light">\u2600\uFE0E Light mode</span><span class="to-dark">\u263E Dark mode</span></button></div>
+${section('Outbound clicks', `<p class="g">Button clicks that leave remadebyai.com. Last 30 days from ${since} (UTC), and all time.</p>${outbound}`, false, `${list.length} apps, ${clicks30} clicks in 30 days, ${clicksAll} all time`)}
 ${details()}
 <script>document.querySelector('.theme-toggle').addEventListener('click',function(){var d=document.documentElement,t=d.getAttribute('data-theme')==='light'?'dark':'light';d.setAttribute('data-theme',t);document.querySelector('meta[name="color-scheme"]').content=t;try{localStorage.setItem('theme',t)}catch(e){}})</script>`;
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
