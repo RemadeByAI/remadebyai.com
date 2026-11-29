@@ -17183,6 +17183,65 @@
         "checked": "2026-11-29",
         "none": true
       }
+    },
+    {
+      "name": "Unrust",
+      "group": "indie",
+      "owner": "Mariano Rodriguez",
+      "alternative": "Alternative to LeetCode and HackerRank",
+      "description": "A coding skills check and daily practice for JavaScript, TypeScript and Python, done without AI help or autocomplete, so you can see what you can still do on your own.",
+      "category": "Developer tools",
+      "url": "https://unrust.dev/",
+      "linkText": "Visit site",
+      "icon": "⌘",
+      "tile": "code",
+      "added": "2026-11-29",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Freemium",
+      "license": "Proprietary",
+      "maker": "Mariano Rodriguez",
+      "longDescription": "The free 14-minute timed diagnostic needs no account. It scores six skills, including recall, debugging, tracing, idioms, spotting flaws and reviewing AI-generated code. A free account adds one practice set a day.\n\nPaid plans are paid in crypto (USDT, USDC or DAI on Ethereum) and don't renew on their own: $10.99 per 30 days, or $84 a year.",
+      "builtWithAI": "The maker, Mariano Rodriguez, says in their listing request to RemadeByAI that AI was used in building the web platform. The site itself doesn't say how it was built.",
+      "keywords": [
+        "coding test",
+        "interview practice",
+        "javascript",
+        "typescript",
+        "python",
+        "leetcode",
+        "no ai"
+      ]
+    },
+    {
+      "name": "VoiceFleet",
+      "group": "indie",
+      "owner": "Mariano Rodriguez",
+      "alternative": "Alternative to answering services and virtual receptionists",
+      "description": "An AI phone receptionist for small businesses that answers calls around the clock, handles approved FAQs, takes messages and books appointments.",
+      "category": "Business",
+      "url": "https://voicefleet.ai/",
+      "linkText": "Visit site",
+      "icon": "☎",
+      "tile": "voice",
+      "added": "2026-11-29",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Paid",
+      "license": "Proprietary",
+      "maker": "Mariano Rodriguez",
+      "longDescription": "It works with your existing number through call forwarding, escalates to a person when you set it up to, and sends a summary of each call. There's a free browser demo and a 7-day trial on your own number for €19, credited to the first month.\n\nPlans are €99 a month for 500 minutes, €299 for 1,000 minutes and €599 for 2,000 minutes. It is run from Dublin, Ireland.",
+      "builtWithAI": "The maker, Mariano Rodriguez, says in their listing request to RemadeByAI that VoiceFleet was built with AI-assisted development (and it runs on conversational voice AI). The site itself doesn't say how it was built.",
+      "keywords": [
+        "ai receptionist",
+        "answering service",
+        "phone",
+        "ivr",
+        "small business",
+        "appointments"
+      ]
     }
   ]
 }
