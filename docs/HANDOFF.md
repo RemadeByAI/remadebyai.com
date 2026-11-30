@@ -58,6 +58,9 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 
 ### Open items and dates (all Central)
 
+Note: none of the dated items below is scheduled any more (tasks deleted 2026-11-30, see "Moving to another Claude account"). They run only once the owner reschedules them.
+
+
 - **Mastodon suspended** 2026-11-29 10:41 PM, reason "AI spam", about 2 hours after signup, before any post. The owner chose to appeal (sign in as mastodon@, Settings, appeal box; draft below). Until Mastodon answers, **app-of-the-day posts go to Bluesky only**. The answer arrives at mastodon@remadebyai.com. Appeal draft: "Hi, I run RemadeByAI (remadebyai.com), a free directory of apps and games built with AI tools. I'm a real person and set this account up tonight. It hadn't posted yet. The plan was one post per weekday about a listed app, linking to its page, written with AI help and reviewed by me. No follows, replies or DMs to strangers. If that's not OK here, I'm happy to tick "This is an automated account" or change the plan. I'd appreciate a second look."
 - **App of the day, weekdays 9 AM** (drafts + images: `project-files/launch/social-app-of-the-day/drafts.md`): Mon Nov 30 SplatCraft, Tue Dec 1 Dustfall, Wed Dec 2 PDF4Free, Thu Dec 3 Summer Festival, Fri Dec 4 Monido, Mon Dec 7 Kestrel Head, Tue Dec 8 Survive Coders (then ask whether to draft week 2 from the newest listings). Bluesky method: in the Dennis Chrome bsky.app tab, upload `raw.githubusercontent.com/remadebyai/remadebyai.com/main/assets/apps/<slug>/1.webp` with uploadBlob, then createRecord `app.bsky.feed.post` with link + hashtag facets and alt text. Needs PC Dennis and Chrome on.
 - **dev.to article, Tue Dec 1 9 AM:** publish `project-files/launch/article-300-apps/article.md` on dev.to/remadebyai (drop the italic draft-note lines at top, keep the disclosure line, upload the 3 chart PNGs, tags ai, opensource, showdev, productivity, **canonical_url https://remadebyai.com/news/302-apps-built-with-ai/**). Then share the link once on Bluesky.
@@ -78,11 +81,11 @@ Nothing below moves by itself: threads, scheduled tasks, project memory and the 
 2. Paste the project instructions (rules 2, 3, 7 and 8 above are the owner's project instructions) and point the first thread at this file.
 3. Upload the folder `C:\dev\remadebyaI\project-files\` (copy of the old shared folder, plus `handoff-private.md` and the old project memory in `memory\`) into the new project's files, or let the new project read it from the PC.
 4. Link PC Dennis (folder `C:\dev\remadebyaI`), and Claude in Chrome on the Dennis Chrome.
-5. **Recreate the scheduled tasks** that are still ahead (old ones keep running on the old account unless the owner pauses them, so pause or delete those first to avoid double posts):
+5. **Scheduled tasks: do NOT recreate any automatically.** All 12 scheduled tasks on the old account were deleted on 2026-11-30 at the owner's request. The owner wants to go over this list with the new account first and choose which ones to schedule (and when). Present it on a card and wait for their picks. Dates below were the old plan and may have passed:
 
 | Task | When (Central) | What it does |
 |---|---|---|
-| Daily RBA listing request review | daily 5:47 PM | Steps under "Daily listing-request review" above; full prompt in the Private note |
+| Daily RBA listing request review | was daily 5:47 PM | Steps under "Daily listing-request review" above; full prompt in the Private note |
 | App of the day Day 1-7 | 9 AM on Nov 30, Dec 1, 2, 3, 4, 7, 8 | Post that day's draft to Bluesky (Mastodon only if the appeal succeeds); Dec 8 run also asks about week 2 |
 | dev.to article | Tue Dec 1, 9 AM | Publish the article with canonical URL, share once on Bluesky |
 | Reddit reminder r/IMadeThis / r/vibecoding / r/ClaudeAI | Mon Nov 30 / Tue Dec 1 / Wed Dec 2, 3 PM | Show title, body, images + card Posted / Remind me in 2 hours / Skip today |
