@@ -287,3 +287,13 @@ document.addEventListener('click', function (e) {
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(code.textContent).then(done, function () {});
   else { var r = document.createRange(); r.selectNodeContents(code); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); try { document.execCommand('copy'); done(); } catch (err) {} }
 });
+
+// Usage ring on the home page: it fills once on load (CSS); clicking it plays the fill again from empty.
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest && e.target.closest('.tok-replay');
+  if (!btn) return;
+  var fill = btn.querySelector('.tok-fill');
+  var anims = fill && fill.getAnimations ? fill.getAnimations() : [];
+  if (anims.length) { anims[0].currentTime = 400; anims[0].play(); return; } // 400 ms skips the load delay
+  if (fill) { fill.style.animation = 'none'; void fill.getBoundingClientRect(); fill.style.animation = ''; }
+});
