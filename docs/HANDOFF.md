@@ -1,144 +1,107 @@
 # Handoff notes
 
-Last updated: 2026-11-29 Central (hunt 18 on branch claude/project-thread-f61i5l, 302 listings). Read this first when picking up work on the site. The newest session's summary is right below; older history is under Ideas and Open items.
+Last updated: 2026-11-30 12:30 AM Central. Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
-## Newest: News section for Google News (2026-11-29 evening Central, cloud)
+This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
-- `/news/` with dated articles, bylines (editor Dennis Baker, author page `/news/authors/dennis-baker/`), NewsArticle + NewsMediaOrganization structured data, `/editorial/` policy page (ownership, listing rules, AI use, corrections, contact info@remadebyai.com), `news-sitemap.xml` (articles from the last 2 days only, refreshed on each build), articles mixed into `feed.xml`, "Latest news" block on the home page (`<!-- build:news -->`).
+## Start here
+
+### What RemadeByAI is
+
+- remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
+- Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
+- EmuKey's own apps InCloseMail (ICM) and DesktopWiki (DW) are listed and featured, but the owner does **not** want EmuKey pushed hard: no new EmuKey filters, sections or promo copy.
+
+### Current state (2026-11-30)
+
+- `main` = f3334747, live on GitHub Pages. **304 listings: 200 apps in 29 categories, 104 games in 22 genres.**
+- Live features, newest first:
+  - **Usage ring** (f3334747): small SVG ring in front of the hero line "Not everybody has the tokens to remake an app." Fills blue > yellow > orange > red to 97%, holds, replays every 30 s; static for reduced motion. CSS `.tok-ring`.
+  - **Easier List your app form** (55f7c47b): GitHub link auto-fill, separate "How AI was used" box, optional "replaces" for games, screenshot link, "What we list" row, no reply promise. Form posts to the forms Worker (see Accounts). **Deploy the Worker before the site** whenever form fields change.
+  - **Bluesky handle @remadebyai.com** (762717fa): `/.well-known/atproto-did`. Never delete it.
+  - **News section** (4854cc96): `/news/`, `/editorial/`, `news-sitemap.xml`, articles in `feed.xml`. Two articles: "I catalogued 302 apps built with AI" (our copy is the original; copies elsewhere set canonical to it) and the Nov 23-29 roundup. Weekly roundups keep Google News fresh. How to write one: see "News section" below.
+  - **Search engines:** Google Search Console verified by `google728c1b025a1759ed.html` (never delete), sitemap submitted (381 pages). Bing Webmaster imported from GSC. IndexNow key file at the repo root (`60398fbd54ed7389a5f7202afe2b972a.txt`, public by design); all sitemap URLs were pinged 2026-11-29.
+  - **Google Publisher Center:** publication "RemadeByAI" added 2026-11-29 (US, English). Optional left: logo under Settings > Visual styles.
+  - Earlier: games section with genres (`/games/`), alternatives/platform landing pages, RSS, compact hero and featured cards for wide screens, "What people say" compiled reviews, README badge, light/dark toggle, click stats, contact form.
+
+### The owner's working rules (follow all of them)
+
+1. **Times in US Central** (America/Chicago), never UTC. The owner normally gets up around **2-3 PM Central**: no reminders or check-ins that need them before ~3 PM.
+2. **Choices are always clickable button cards** (decision cards), never "reply X" or "type Y", not even for "recheck" or "push it".
+3. **Nothing is published without the owner's OK.** Finished work asks with its own buttons, e.g. "Commit and push" / "Go live" / "Not yet". Going live is never implied.
+4. **"Go live" = commit + push to `main` + deploy in ONE step.** No extra cards for PRs or pushes afterwards. (Deploy = GitHub Pages picks up `main`; Workers are pasted into the Cloudflare dashboard.) Work on a `claude/...` branch, fast-forward `main` on Go live.
+5. **Wide screens:** the owner and most visitors use big PC monitors, often 4K. Use the full window width: no narrow max-width text columns that wrap with room to spare, multi-column where it fits. Phones must still work. Check 1366, 1920, 2560 and a phone.
+6. **Every hunt looks for BOTH apps and games**, never only one.
+7. **Link the thread doing the work in every reply** about work, as a clickable link in the message text (the header chip isn't enough).
+8. **"c" (continue)** = start a fresh session/thread from this file, post a link to it by name, and check for scheduled tasks due later that day and offer (buttons) to run them now.
+9. **One email address per outside party:** sign-ups and outreach use `<party>@remadebyai.com` (e.g. saashub@, ghacks@, bluesky@). These are Microsoft 365 distribution lists the owner creates; never create them. Each new DL also needs Send As granted for the owner's mailbox. Public contact = info@remadebyai.com; listings@ is only for listing requests.
+10. **Browser:** for web tasks use the owner's own Chrome on the PC named **"Dennis"** (Claude in Chrome), without asking which browser. Match it by device id (see Private note), and confirm which account a site is signed in to before changing anything. Claude in Chrome only sees tabs in its own tab group: if the owner points at a tab they opened, ask them (buttons) to drag it into the Claude group, paste the URL, or send a screenshot. Don't redo the navigation.
+11. **Reddit:** Claude can't open reddit.com in any browser. Claude drafts, the owner posts. For every Reddit/launch post, proactively suggest an image post and a good weekday time before they post. Keep posts short and casual (see "Reddit posting notes").
+12. **Reviews:** every new listing gets a "What people say" pass (short linked quotes, `none: true` when there is no real coverage). Skip ICM/DW until released. Re-check "none" apps about monthly.
+13. **Skip risky clones** of commercial games, crypto/token prize games, adult content, piracy-adjacent tools (yt-dlp front ends etc.). Long-lived pre-AI projects with a little recent AI help don't qualify.
+14. Only state facts that were checked. Never contact listing submitters.
+
+### Accounts and where things live
+
+- **Repo:** github.com/remadebyai/remadebyai.com (public, `main`), org `remadebyai`. The Claude GitHub App is installed on the org with write access, so cloud sessions can push. On the PC, `gh` may default to DennisBaker (not in the org); dpb1999 is the org account.
+- **Hosting:** GitHub Pages from `main`, custom domain remadebyai.com (DNS on **Namecheap**, A records to GitHub Pages, HTTPS enforced). The live site can't be fetched from the cloud; check `raw.githubusercontent.com/remadebyai/remadebyai.com/main/...` instead.
+- **Build:** `node build.js` (Node 18+, no packages) from `projects.json`. After adding screenshots: `python3 tools/make-thumbs.py` (Pillow) first.
+- **PC "Dennis"** (Windows): local folder `C:\dev\remadebyaI`. Its site clone `C:\dev\remadebyaI\remadebyai-website` is usually stale: `git checkout -- . && git pull` before local work. Prefer cloud sessions on the repo for site work. Other PCs: EX2 = InCloseMail work, EX4 = DesktopWiki work.
+- **Cloudflare: one account per app.** RemadeByAI things go in the **RemadeByAI** Cloudflare account (login Cloudflare@remadebyai.com): Web Analytics for remadebyai.com (Analytics & Logs > Web Analytics) and Worker `remadebyai-clicks` (KV `remadebyai-clicks`, source `clicks-worker/`). Exception: the forms Worker `remadebyai-forms` (forms.enclosemail.com, source `forms-worker/`) lives in the **InCloseMail** Cloudflare account; the owner has to sign the Dennis Chrome into that account first. Turnstile widget is there too; its secret `TURNSTILE_SECRET` is set only in Cloudflare.
+- **Worker deploys:** paste into the Cloudflare dashboard quick editor (the API PUT returned 403). The editor is a cross-origin iframe: put the source in a temp textarea on the dash page (fetch it from raw.githubusercontent at the commit), real-click select + ctrl+c, then ctrl+a/ctrl+v in the editor.
+- **Click stats:** private page on the clicks Worker, `/stats?key=...`. The full link is in the Private note; give it only to the owner. Only outbound buttons count (Download, Visit, GitHub, Source). The owner's Chrome blocks the Cloudflare beacon, so their own visits don't show.
+- **Email:** one Microsoft 365 tenant with emukey.com (default, the only user mailbox), desktopwiki.com, inclosemail.com and remadebyai.com (shared mailboxes and ~100 remadebyai.com DLs). All healthy: never suggest removing domains or null MX. DNS for emukey/desktopwiki/inclosemail is on NameSilo. Listing-form mail arrives in the owner's mailbox, folder "Inbox > RBA - ListMyApp".
+- **Reading that mail:** through InCloseMail's agent bridge (`inclosemail` MCP server on PC Dennis, ICM must be open with AI agents allowed). Only a Remote Control session on Dennis can reach it. It can read, set categories (green = added, red = denied) and save drafts; it can't send.
+- **Search engines:** Google Search Console, Publisher Center and Bing Webmaster are all owned by the Google account named in the Private note. IndexNow re-ping: from the Dennis Chrome, open `https://api.indexnow.org/indexnow?url=https://remadebyai.com/&key=60398fbd54ed7389a5f7202afe2b972a`, then POST the URL list to `/IndexNow` from that same origin (the cloud can't reach api.indexnow.org). Re-ping after each hunt.
+- **Social and directories:** Bluesky **@remadebyai.com** (signed up as bluesky@), dev.to **remadebyai** (devto@), Mastodon @remadebyai@mastodon.social (mastodon@, **suspended**, see open items). SaaSHub listing **approved** 2026-11-29 (logo/screenshots still to add). Uneed skipped (paid only). Show HN and Product Hunt kits are ready but **on hold** (owner said not yet; no accounts).
+- **Project files:** working notes (hunt notes, drafts, images, listing-inbox state) were in the Claude project's shared folder. A copy is on the PC in `C:\dev\remadebyaI\project-files\` (see "Moving to another Claude account").
+
+### Open items and dates (all Central)
+
+- **Mastodon suspended** 2026-11-29 10:41 PM, reason "AI spam", about 2 hours after signup, before any post. The owner chose to appeal (sign in as mastodon@, Settings, appeal box; draft below). Until Mastodon answers, **app-of-the-day posts go to Bluesky only**. The answer arrives at mastodon@remadebyai.com. Appeal draft: "Hi, I run RemadeByAI (remadebyai.com), a free directory of apps and games built with AI tools. I'm a real person and set this account up tonight. It hadn't posted yet. The plan was one post per weekday about a listed app, linking to its page, written with AI help and reviewed by me. No follows, replies or DMs to strangers. If that's not OK here, I'm happy to tick "This is an automated account" or change the plan. I'd appreciate a second look."
+- **App of the day, weekdays 9 AM** (drafts + images: `project-files/launch/social-app-of-the-day/drafts.md`): Mon Nov 30 SplatCraft, Tue Dec 1 Dustfall, Wed Dec 2 PDF4Free, Thu Dec 3 Summer Festival, Fri Dec 4 Monido, Mon Dec 7 Kestrel Head, Tue Dec 8 Survive Coders (then ask whether to draft week 2 from the newest listings). Bluesky method: in the Dennis Chrome bsky.app tab, upload `raw.githubusercontent.com/remadebyai/remadebyai.com/main/assets/apps/<slug>/1.webp` with uploadBlob, then createRecord `app.bsky.feed.post` with link + hashtag facets and alt text. Needs PC Dennis and Chrome on.
+- **dev.to article, Tue Dec 1 9 AM:** publish `project-files/launch/article-300-apps/article.md` on dev.to/remadebyai (drop the italic draft-note lines at top, keep the disclosure line, upload the 3 chart PNGs, tags ai, opensource, showdev, productivity, **canonical_url https://remadebyai.com/news/302-apps-built-with-ai/**). Then share the link once on Bluesky.
+- **Reddit image posts, 3 PM:** Mon Nov 30 r/IMadeThis, Tue Dec 1 r/vibecoding, Wed Dec 2 r/ClaudeAI. Drafts + images: `project-files/launch/reddit-2026-11-30/`. Re-check the live listing count first. The owner posts; card: Posted / Remind me in 2 hours / Skip today.
+- **Badge outreach check, Mon Nov 30 3 PM:** 3 test posts as dpb1999 (jOtter issue #28, BigText discussion #18, Calino discussion #298). Check replies, reactions and whether READMEs added the badge; then ask (card) whether to send the other 9 drafted in `project-files/launch/badge-outreach.md`. Rule: solo makers, ~20-400 stars, active, no more than ~10 a day.
+- **Daily listing-request review, 5:47 PM:** read new form mail (RC on Dennis, inclosemail MCP, read-only), judge each request, add good ones on branch `claude/listing-requests-YYYY-MM-DD`, ask Go live / Not yet, then tag the emails green/red in ICM. State: `project-files/listing-inbox/state.json`; method: `HOW-TO-READ.md` there. Never reply to submitters. Last run Nov 29: Unrust + VoiceFleet live; Reeling and Therefor denied.
+- **Awesome-list PRs (all open, as dpb1999):** taskade/awesome-vibe-coding #175, filipecalegario/awesome-vibe-coding #520 (looks unmaintained), lappemic/awesome-ai-built-games #192, acvnace/awesome-vibe-coding-resources #377. awesome-vibecoded-apps accepts us from Dec 21. Re-check weekly.
+- **Press:** Ghacks and The Rundown pitches sent 2026-11-28 from ghacks@ / rundown@. Pitches 3-8 held until replies (`project-files/launch/press-pitches.md`). The owner declined a reply-check reminder; they will ask.
+- **Traffic plan next steps** (`project-files/launch/traffic-plan-2026-11-29.md`): Discord showcase posts (owner posts), more free directories (Fazier, Peerlist Launchpad, Microlaunch, BetaList, SideProjectors, Launching Next, AlternativeTo, Indie Hackers), tell every listed maker in batches.
+- **Ideas still open:** ask the owner's SnapFiles friend (Marco) for advice; app-page preview images as 1200x630 PNG for LinkedIn; PC hunt for X/itch-only games the cloud can't verify; HeyPuter/everything held.
+- **Hunts:** run on request only (no weekly schedule). Notes per hunt in `project-files/app-hunt/`. The awesome game lists are mined out for GitHub entries. Dedupe by source URL before adding. Most non-GitHub hosts (incl. github.io, reddit, X) are blocked from the cloud; use `git clone --filter=blob:none --no-checkout` to count `Co-authored-by: Claude` commits and raw.githubusercontent for READMEs. Cloud web reading is capped at about 100 pages an hour.
+
+### Moving to another Claude account
+
+Nothing below moves by itself: threads, scheduled tasks, project memory and the project's shared folder all belong to the old account.
+
+1. On the new account, create a project, attach the repo, install/confirm the Claude GitHub App on the `remadebyai` org and connect GitHub as dpb1999 (claude.ai/connect-github).
+2. Paste the project instructions (rules 2, 3, 7 and 8 above are the owner's project instructions) and point the first thread at this file.
+3. Upload the folder `C:\dev\remadebyaI\project-files\` (copy of the old shared folder, plus `handoff-private.md` and the old project memory in `memory\`) into the new project's files, or let the new project read it from the PC.
+4. Link PC Dennis (folder `C:\dev\remadebyaI`), and Claude in Chrome on the Dennis Chrome.
+5. **Recreate the scheduled tasks** that are still ahead (old ones keep running on the old account unless the owner pauses them, so pause or delete those first to avoid double posts):
+
+| Task | When (Central) | What it does |
+|---|---|---|
+| Daily RBA listing request review | daily 5:47 PM | Steps under "Daily listing-request review" above; full prompt in the Private note |
+| App of the day Day 1-7 | 9 AM on Nov 30, Dec 1, 2, 3, 4, 7, 8 | Post that day's draft to Bluesky (Mastodon only if the appeal succeeds); Dec 8 run also asks about week 2 |
+| dev.to article | Tue Dec 1, 9 AM | Publish the article with canonical URL, share once on Bluesky |
+| Reddit reminder r/IMadeThis / r/vibecoding / r/ClaudeAI | Mon Nov 30 / Tue Dec 1 / Wed Dec 2, 3 PM | Show title, body, images + card Posted / Remind me in 2 hours / Skip today |
+| Check badge outreach replies | Mon Nov 30, 3 PM | Check the 3 posts, log, card to send the other 9 |
+
+## Private note
+
+`handoff-private.md` (kept in the project's files and in `C:\dev\remadebyaI\project-files\`, never in this repo) holds: the click-stats link with its key, the Dennis Chrome device id, the Google account that owns Search Console/Publisher Center/Bing, mailbox names, and the full scheduled-task prompts.
+
+## Listing history (short)
+
+- Nov 21: launch, first 12 listings. Nov 22: ArtCraft sweep, popular apps, hunts 3-6, games hunts 1-5, reached 100 then 112. Nov 23: hunt 7 (120), hunts 8-10 on the PC (161). Nov 24: hunts 11-12 (197). Nov 25: hunt 13 (207). Nov 26: hunt 14 (219), games hunt 6 (232). Nov 27: RTS round (236), hunt 15 (255). Nov 28: hunts 16-17 (288). Nov 29: hunt 18 (302), listing requests Unrust + VoiceFleet (304).
+- Each hunt's picks, held and rejected candidates are in `project-files/app-hunt/<date>-hunt-N.md`. Rejected examples worth remembering: Super Productivity (human-built since 2016), Lumivox/Couchwave (yt-dlp), Ombres (PolyForm NC), Mecha Royale (crypto prizes), Turbo Kart Rally (Mario Kart clone).
+
+
+## News section (2026-11-29)
+
+- `/news/` with dated articles, bylines (editor Dennis Baker, author page `/news/authors/dennis-baker/`), NewsArticle + NewsMediaOrganization structured data, `/editorial/` policy page (from `partials/editorial.html`), `news-sitemap.xml` (articles from the last 2 days only, refreshed on each build), articles mixed into `feed.xml`, "Latest news" block on the home page (`<!-- build:news -->`).
 - **Writing an article:** add `articles/<slug>.md` (front matter: title, description, published with offset e.g. `2026-11-29T17:05:00-06:00`, section, image, imageAlt, tags, optional updated/heroImage/disclosure/canonical), pictures in `assets/news/<slug>/`, then `node build.js`. Set `published` to the real go-live time, never in the future. Each `##` heading becomes a panel (panels sit side by side on wide screens). Authors are in `AUTHORS` in build.js.
-- First two articles: "I catalogued 302 apps built with AI" (our copy is the original; a dev.to copy should set canonical_url to https://remadebyai.com/news/302-apps-built-with-ai/) and "New this week" roundup for Nov 23-29. Weekly roundups are the easiest way to keep the section fresh for Google News.
-- Next: Google Publisher Center (emukeyllc@gmail.com) pointing at /news/ and the RSS feed.
-
-## Earlier: app and games hunt 18, 302 listings (2026-11-29 early morning Central, cloud)
-
-- 14 added on branch `claude/project-thread-f61i5l`: apps SplatCraft (Gaussian splat studio), WiredDisplay (iPad as Mac display), LIFX Lights, Crest (Dynamic Island for Windows), An Unremarkable Tabloid (reMarkable wall newspaper), Folio Library (3D reading-goal shelf; slug folio-library since "folio" is taken), Thermal Map (MacBook Air M3), Pauserick (break reminder); games Legatum (Sam Corcos' 4X, the only one with press: "What people say" from Gizmodo, GamesRadar+, PC Gamer, 404 Media), Survive Coders, Pixel Linux Quest, Save Christmas!, Nguyệt Dạ Sát Thủ, The Cinder King. All others "What people say": none.
-- The awesome game lists are mined out for GitHub-backed entries; check for an existing listing by source URL before adding (Fable Flight was already listed). Held: DEAD PRECINCT, BatteryHub Rust, Typecraft, ArcDockWin. Notes: `/mnt/project-files/app-hunt/2026-11-29-hunt-18.md`.
-
-## Earlier: app and games hunt 17, 288 listings (2026-11-28 afternoon Central, cloud)
-
-- 16 added on branch `claude/project-thread-6gf1p4`: apps Keyform (Live2D Cubism Editor, clean-room), Bharat Itihaas (India history atlas), Nube plugins (REAPER plugins), MyAlien (Alienware Command Center for Dell G15), FamLogic (Life360/Cozi, self-hosted), Sidescript (Google Docs for video scripts), Joltux (Game Jolt on Linux), AR Dublin Bus; games Kestrel Head (racing sim), Dustfall (western, indie), WONTFIX, Raccoon Heist (indie), Montanha: Zero Day, Dusk Patrol (indie), Next, Please! (indie, Codex), Otherlife (Codex). All "What people say": none. 7 apps and Raccoon Heist have no screenshots.
-- First pass over ZeroLu/awesome-claude-games: most of it is X/itch/vercel-only and can't be checked from the cloud; a PC hunt could cover those. Held: Sonara (YouTube acquisition), Kart Rush, Bulkhead, Hitofude. Notes: `/mnt/project-files/app-hunt/2026-11-28-hunt-17.md`.
-
-## Earlier: app and games hunt 16, 272 listings (2026-11-28 early morning Central, cloud)
-
-- 17 added on branch `claude/project-thread-3q44b1`: apps PDF4Free (Acrobat Pro), Taskbar Timer, Jewelcase (Gaming tools), Free Physical Modeling Synth, trymesh (Fusion POC), Hylly, BannedBrowser, Lucrometro, Wisp Player; games Tumblebuds (indie), Clanker Racing, PaletteRider (indie), Summer Festival, Per My Last Email (indie), Shanhe, Abyssal Garden, Aurora Courier. All "What people say": none. 7 have no screenshots (github.io blocked from the cloud).
-- Held: Lumivox (yt-dlp YouTube downloads), greekk synth, Fruit Fling, Midnight Grid, Valdoria MMO. Notes: `/mnt/project-files/app-hunt/2026-11-28-hunt-16.md`.
-
-## Earlier: app and games hunt 15, 255 listings (2026-11-27 afternoon Central, cloud)
-
-- 19 added on branch `claude/project-thread-nbdmlu`: apps Monido, HFix Windows 11 Tools, HukukFix Download Manager, No Sleep, Kiln, Focus (slug focus-time-tracker, indie, no licence), FewChat, Haze, Game Launcher for macOS, YAME; games Ironvale (RTS, indie), Valley Ride, Tiny Planet, Cayley, Graveyard Shift, WHITEOUT, Atlantis, BLAMELESS, Pelican Ride. All "What people say": none.
-- Held: closed X-only games from ummydev/awesome-claude-fable-games (What the Water Keeps, Danfo Run, HEAT, Evensong...) since the makers' posts can't be read from the cloud. Notes: `/mnt/project-files/app-hunt/2026-11-27-hunt-15.md`.
-
-## Earlier: Games section with genres (2026-11-26 late night Central, cloud)
-
-- Games are now their own section, apart from apps (owner's ask). `/games/` lists all games A to Z with genre chips, search and filters (genre, platform, price, licence); `/games/<genre>/` has one page per genre. Header, footer, home page (hero button and a "Games by genre" chip block) and Categories page link it. `/categories/games/` is now a noindex redirect stub to `/games/`. "Exploration and open world" was renamed "Open world" (owner, 2026-11-26); `/games/exploration-and-open-world/` redirects to `/games/open-world/`. Home and Categories page headings read "Applications by category" (parallel to "Games by genre").
-- **Data:** every `"category": "Games"` entry needs `"genres"` (one or more names from `GENRES` in build.js; the first is its main genre, used for the card label, breadcrumb and "More X games"). The build refuses a game without genres or with an unknown one. 22 genres, alphabetical: Action, Adventure, Arcade, Card games, Cozy and relaxing, Fighting, Flight, Idle, MMO, Open world, Platformer, Puzzle, Racing and driving, Roguelike, RPG, RTS (added 2026-11-27 at the owner's ask; RTS games also stay in Strategy), Shooter, Simulation, Sports, Story and text, Strategy, Tower defense. A new genre needs an entry in `GENRES` (name, noun for the title, our own one-line intro); genres with no games get no page.
-- Game Glance, Hadron and U2C Firmware Toolkit (tools, not games) moved to a new app category **Gaming tools**, linked from /games/. Now 163 apps in 29 categories and 69 games in 21 genres.
-- All apps (`/apps/`), Categories and the alternatives pages are apps only; /new/, the RSS feed (genres added as extra `<category>` tags), badge page and platform pages cover both (platform pages show an Apps block, then a Games block). Game pages use schema.org `VideoGame` with `genre`. Header search suggestions offer "See all N matching apps" and/or "games"; Enter goes to whichever list has more matches; both lists show a "search the other list" link while a search is typed. Previews: `/mnt/project-files/previews/games-section/`.
-
-## Earlier: games hunt 6, 232 apps (2026-11-26 late evening Central, cloud)
-
-- 13 games added on branch `claude/project-thread-3qvz0m` from VibeFin/awesome-opus-5.5-games and theolundqvist/frontier-games: Felt World, The Hourglass City, OUT OF THE BOX, NOVA LANCER, KAIJU DOKAN!, LUMENRIFT, Tempora, Tater's Flight Sim (no hosted build), Forja Abisal, DRIFTWING (no licence, indie), Casa de Gemas, Last Beacon (GPT-6 Astra) and Bee Garden (Astra + Claude). All 13 "What people say": none.
-- Held: Ombres (PolyForm NC), Large Language Mayhem (AI-company mascots), Gogh Strike (no screenshots). Full notes: `/mnt/project-files/app-hunt/2026-11-27-games-6.md`.
-
-## Earlier: app hunt 14, 219 apps (2026-11-26 Central, cloud)
-
-- 12 added on branch `claude/project-thread-nicqqp`: Convert (CloudConvert, local on Mac/Windows/Linux), MX Options (Logi Options+ for Linux), U2C Firmware Toolkit (8BitDo Ultimate 2C on Mac), HomeRoll (Apple Photos-style iPhone app for Immich), zest (Fig autocomplete), Family Location (Life360 in Home Assistant; no screenshot) and the games Little City, Lanternfall (no licence, listed as indie), Papertrails, Unsung Vale, Red Clay Chase and Ink Flight (most found via the awesome-fable-5.2 list). All 12 "What people say": none.
-- Held: PULP (FL Studio-style DAW, no download yet). Full notes: `/mnt/project-files/app-hunt/2026-11-26-hunt-14.md`.
-
-## Earlier: app hunt 13, 207 apps (2026-11-25 afternoon Central, cloud)
-
-- 10 added on branch `claude/project-thread-lmcat2`: Folio (Acrobat Reader), Hadron (CrossOver for Steam games on Apple Silicon; no screenshot), NeonPlan 3D (Home Assistant 3D floor plan, Freemium; chosen over its fork NextFloor), Lipflow (silent Wispr Flow; no screenshot), SimRun (iOS Simulator), waarm64 (ARM VM in a browser), CUPS Admin (CUPS web UI for macOS 27), Aerial (Android TV home screen, 13k stars) and the games Cinderwatch and Brushwild. NeonPlan 3D got "What people say"; the rest "none".
-- Held: couch-tv (7th TV launcher), NeonClipping and ink music (YouTube downloading/streaming), Hand-thesia (no licence), Uno com Escada. Full notes: `/mnt/project-files/app-hunt/2026-11-25-hunt-13.md`.
-
-## Earlier: app hunt 12, 197 apps (2026-11-24 evening Central, cloud)
-
-- 13 added on branch `claude/project-thread-hnlcph`: desigma (Figma), Tungsten Edge (uBar/Dock; free until 1.0, then US$24), Chipload (VCarve, CNC CAM), rec-rs (OBS, clean-room via REA), jOtter (Jupyter TUI), Natel (Google Contacts for CardDAV), Dalibre (Calibre), LibrePaper (Overleaf), Lyrimuse (LyricsX, no screenshots: album art), Excaliself (Excalidraw+), mirador (terminal dashboard), yami (niri desktop shell) and the game Stard (card battle from your GitHub stars). All have Claude commit counts; all 13 got "What people say": none (only single-place coverage).
-- Held: HeyPuter/everything (51 MIT apps rebuilding Office, Photoshop, AutoCAD etc.; weak AI evidence so far), ScreenPlink (firearms dry-fire game), Couchwave (yt-dlp). Vibe Jam 2026 award games need PC screenshots. Full notes: `/mnt/project-files/app-hunt/2026-11-24-hunt-12.md`.
-
-## Earlier: status checks and next steps (2026-11-24 Central)
-
-- **State:** `main` = `origin/main` = 6eaccef (hunt 11), live. Work now happens in the PC copy `C:\dev\remadebyaI\remadebyai-website`, which is level with GitHub. The merged local branches `hunt/2026-11-23-hunt-8`, `-9`, `-10`, `hunt/2026-11-24-hunt-11` and `reviews/finish-what-people-say` were deleted; `main` is the only local branch.
-- **Reviews:** done for all 182 apps in scope (74 sections, 106 "none"). Left: Claude of Tanks and Mailflare (sources on Reddit, X and a forum that returns 403). See `docs/REVIEWS-STATUS.md`.
-- **Listing requests (checked 2026-11-24):** none new. The RBA - ListMyApp folder holds only Pic2Sheet (green, listed).
-- **Awesome-list PRs (checked 2026-11-24):** both still open, no comments or reviews. taskade/awesome-vibe-coding #175 is the better bet: that list merged PRs as recently as 2026-11-19 and has about 20 open. filipecalegario/awesome-vibe-coding #520 looks unmaintained: no merges since 2026-04-11 and 200+ open PRs.
-- **Link previews (checked 2026-11-24 with opengraph.xyz):** home page is fine (og-image.png, 1200x630 PNG). Home page has no twitter:title/description/image tags, but X falls back to the og: tags. App pages use their first screenshot, which is WebP and not 1.91:1 (e.g. Zigzag 1600x1026), so cards can be cropped, and LinkedIn may not show WebP preview images at all. Possible fix: have build.js write a 1200x630 PNG or JPEG preview per app, or fall back to og-image.png. Not done yet.
-- **Next, in order:**
-  1. Daily listing-request check (see `C:\dev\remadebyaI\listing-inbox\HOW-TO-READ.md`).
-  2. Decide on the app-page preview image fix above.
-  3. Next Reddit post (r/vibecoding or r/ClaudeAI), no earlier than about 2026-11-27, following the Reddit posting notes below. Claude drafts, the owner posts.
-  4. App hunt 12 when wanted: held apps (FeedZero, Silo, LibrePaper, Dinatos, Excaliself, Paper, Couchwave, Rolodex, KiwiDesk, desigma, and others listed under hunts 9-11); re-check whether OpenWorld RPG merged the Jujutsu Kaisen PR.
-  5. Re-check the awesome-list PRs about weekly; re-check apps with "none" about monthly.
-  6. Open ideas: tell small makers about the README badge, ask the SnapFiles friend.
-
-## Earlier: app hunt 11, 184 apps (2026-11-24 Central)
-
-- Sources: 5 apps held from hunt 9, GitHub repos with a CLAUDE.md or claude-code/vibe-coded topics, Show HN posts from 2026-04 to 2026-08 (older than earlier hunts searched), and itch.io AI game jams (AI Browser Game Jam 1-5, Slapjam, Just Vibe It). 23 added on branch `hunt/2026-11-24-hunt-11`.
-  - Apps (15): Zigzag (Arc, native WebKit; maker statement, only 76 of 4,972 commits have Claude trailers), Mila (MacWhisper), Bambu Bar (Bambu printer monitor, Freemium), MacMix (SoundSource, Freemium), Mirli (local sound/music generation), Tolaria (Obsidian, 20k stars), BrightBean Studio (Buffer for agencies), TikZ Editor (built with Codex), Minute (offline meeting notes, built with Codex), Calino (Google Calendar), Dorso (posture, also $4.99 on the App Store), Readfine (RSS), Pesto Clipboard (Maccy), Roxel (MagicaVoxel), Podium (iPod-style Android player; streams via an unofficial YouTube Music client, said in the listing).
-  - Games (8): Torched! (cooking sim), Kara and the Primal Torch (platformer, on hold), Coalheart and Lightkeeper (tied 1st in AI Browser Game Jam 5), Xs of Y (roguelike, unfinished), The Human Box (god game), Bokken (sword fighting jam prototype), OpenWorld RPG (optional language-model rules).
-- "What people say": 9 sections (Zigzag, Tolaria, BrightBean, TikZ Editor, Dorso and the 4 jam games), 14 "none". Rule applied strictly: one place only (one HN thread, or comments on the game's own itch page) means "none" (Xs of Y, Bokken). BrightBean's SchedPilot source dropped because SchedPilot sells a competing product. All quotes checked by script (scratchpad `scripts/vq.js`, fetches each source and HN comments via Algolia); Product Hunt and AlternativeTo block scripts and show a bot check in the browser, so those were confirmed with WebFetch.
-- Passed on: LibreCorsa (browser racing sim, 88% Claude, but uses real branded cars), Rescript (PolyForm Noncommercial), Koda (unofficial YouTube Music client), Humla (third meeting-notes app), Tuvix and FeedZero (more RSS readers; FeedZero is a good backup), Menew (a month old, AI-agent features), Veil, DroidExtend (DeepSeek-built, Chinese README), WhimFiles (no recent activity found), Muesli and WhatCable (under 15%). OpenWorld RPG: an unmerged PR adds items referencing Jujutsu Kaisen; re-check if merged.
-
-## Earlier: app hunt 10, 161 apps (2026-11-23 evening Central)
-
-- Sources: 6 apps held from hunt 9, the selfh.st weekly "New Software" sections (2026-09 to 2026-11; 68 repos counted) and the awesome-ai-built-games list (most evidence there is itch.io maker statements). 15 added on branch `hunt/2026-11-23-hunt-10`. Apps: HolyArrs (Sonarr/Radarr/Overseerr; maker's HN statement, 0 Claude trailers), BackupZit (Veeam), Arctis Sound Manager (SteelSeries GG on Linux), PrintStash (Manyfold, 3D printing), Strata Files (Finder), GymCoach (Hevy/Strong; AI coach, web), IMAGO (Lightroom for Immich, Android), Postfalcon (Buffer, Freemium hosted plans), Codetta (Mp3tag), Ferry (AirDrop/Pushbullet), Merran (Paprika/Mealie, alpha). Games: Pyramid Wars (clicker RTS, itch.io demo, Steam release planned 2027), AI WORMS (one-button arcade), Arena Game (3D arena RTS), Hack://TheSystem (short hacking horror puzzle).
-- "What people say": sections for HolyArrs, Pyramid Wars and AI WORMS (all 15 quotes re-checked by script against the pages); the other 12 got "none".
-- Fixes made before listing: Mecha Royale dropped (its code has crypto-token prize tournaments; skip list says no crypto). HolyArrs has no screenshots (every README image shows real movie posters and streaming brands). PrintStash's "Mandalorian miniature" screenshot removed. Arena Game's keywords no longer name the specific game it was inspired by. Codetta's screenshots show artist names as plain text but no album art.
-- No screenshots: HolyArrs, Arena Game (3D view didn't render headless; none in README or site).
-- Already listed, so the games agent's top picks were skipped: OpenAero DFW, Bash Fighter, backroad rally. Brief agents to check existing-apps.txt by name.
-- Held for later: Silo (Plex, 60% Claude, pre-release, no screenshots), LibrePaper (Overleaf), Dinatos (third workout app), Excaliself (built on Excalidraw), Cleep (inactive since 2026-10-02), Paper (FreshRSS front end), Couchwave (a week old), Rolodex (Monica, Cursor-built), VybeCiv, DRAG UP YOUR BAR, Ink Side Down. Still held from hunt 9: Zigzag, KiwiDesk, desigma, Mirli, Free GST Billing, MixMusic, Bambu Bar, Mila, MacMix, Swarm, OnKey, Narro, Rose & Blade.
-
-## Earlier: app hunt 9, 146 apps (2026-11-23 evening Central)
-
-- Four search agents (GitHub by thin category, Show HN, games, popular repos and lists) found 37 candidates; 16 added on branch `hunt/2026-11-23-hunt-9`. Games: Inkline Town (city builder), Terminactory (terminal factory game, GitLab), Harness Hollow (co-op farming), Second Tail (itch.io platformer, closed source). Apps: layerling (Tinkercad), PlayTranslate (screen translation), OnAir (SDR# / SDR++), Tiny Little Office (Office in the browser), Parrot (Otter.ai / Granola), Nightwatch (stargazing forecast), Seal (sealed letters for family), Faro (FileZilla / WinSCP), Cra (Arc), StykAnimate (Pivot Animator), Tellyscope (Android TV manager), ZenLink (Phone Link).
-- "What people say": 6 got sections (layerling, OnAir, Tiny Little Office, Parrot, Cra, Tellyscope; all 29 quotes re-checked against their pages), 10 got the "none" line. Terminactory's only second source was an auto-generated PromptZone post, so it got "none".
-- No screenshots on purpose: PlayTranslate (its pictures show a third-party game) and ZenLink (README has only a logo; the site's demo is a simulation). StykAnimate and Tiny Little Office screenshots were captured from the official web apps with headless Edge (script: scratchpad `scripts/cdpshot.mjs`, not kept in the repo).
-- Held for a later hunt: HolyArrs (2.8k stars, maker says Claude Code wrote most of it, overlaps Arrmada/Cinephage), Zigzag (Arc, only 76 of 4,956 commits), KiwiDesk (BSL), desigma (Figma, alpha), BackupZit, GymCoach, Mirli, Arctis Sound Manager, Free GST Billing, MixMusic, Bambu Bar, Mila, MacMix, Swarm, OnKey, Narro, Arena Game, Mecha Royale, Rose & Blade, PrintStash, Strata Files. Games list for later hunts: github.com/lappemic/awesome-ai-built-games (~120 AI-built games).
-
-## Earlier: app hunt 8, 130 apps (2026-11-23 afternoon Central)
-
-- Three search agents (GitHub README search, Show HN, popular repos and curated lists) found 30 candidates; 10 added on branch `hunt/2026-11-23-hunt-8`: Sill (Sidecar), Dimble (Bartender), WallpaperMachine (Wallpaper Engine), Prism Download Manager (IDM), Screendrop (CleanShot X/Loom), Capso (CleanShot X), Reelbird (Loom/Screen Studio), Compositor (Photoshop, ~18.8k stars), Rembrandt (Lightroom) and Flowplan (Notion). Each has a Claude co-authored commit count (checked 2026-11-23) and a "What people say" pass: Sill and Compositor got sections (quotes re-checked), the other 8 got the "No outside reviews yet" line.
-- WallpaperMachine has no screenshot on purpose: its only app screenshot is full of other companies' game and anime art (same rule as Game Master Claude). Flowplan's maker shows as "Yannic S." (only name on GitHub). Capso switched from BSL 1.1 to MIT on 2026-11-16.
-- Held for a later hunt (good but weaker fit): Aldine (Overleaf, 19% Claude), Petal (CoScreen, 22%, 228 HN points), Dalibre (Calibre, very new), Tungsten Edge (uBar, no screenshots), Lyrimuse (LyricsX), Phosphene (overlaps WallpaperMachine), Chipload (CNC CAM), Natel (Google Contacts), filex (Nextcloud), VodMax (IPTV, piracy-adjacent), Maglev (downloads/torrents), Doop (close to an AI wrapper). Rejected: Peach (adult content).
-- The search and listing briefs used this round are worth reusing: a search brief with the skip list and AI-evidence rules, and a listing brief with the entry format and screenshot rules (WebP, max 1600 px, then `python tools/make-thumbs.py`).
-
-## Earlier: capped reviews finished on the PC (2026-11-23 3:40 AM Central)
-
-- Done in a PC session on branch `reviews/finish-what-people-say` (local, not pushed yet): the 24 "partly checked" and 9 "not researched" apps were researched (batches `docs/reviews/in-13.txt` to `in-16.txt`). 13 got a "What people say" section (LightCraft, DeckCraft, DesignCraft, EffectCraft, SaneBar, MindZJ, RustGIS, GiroCrab, openGym, Cinephage, Haven, Capybaras, Rackula); 18 have no real coverage; Claude of Tanks and Mailflare stay "partly checked" (their main sources are Reddit/X and a NodeSeek thread that returns 403). All 35 new quotes were re-fetched and match their pages word for word. Per-app list: `docs/REVIEWS-STATUS.md`.
-- `build.js`: the cache-busting hash now ignores line endings, so a Windows checkout (CRLF) builds the same `?v=` links as the cloud instead of changing every page.
-- Went live as 4bbb713. Then, at the owner's request, the 62 apps with no coverage got a `"none": true` entry, so their pages say "No outside reviews of X yet" instead of leaving the section out. When a re-check finds coverage, replace that entry with a full one.
-
-## Earlier: reviews on 33 apps and speed/SEO pass live; cleanup done (2026-11-23 2:45 AM Central)
-
-- **Goal:** keep growing the directory (120 apps), add compiled outside reviews ("What people say") to every app that has coverage, make the site faster and easier for search engines, and tidy the project before handing off.
-- **Done (all live on `main` at 14013df):**
-  - "What people say" sections on 33 apps (commits 39f718d, 7131d76, 8bdb50a). Field format: see *projects.json fields* (`whatPeopleSay`).
-  - Speed and search-engine pass, live at 2:21 AM Central. Details: [Search engines and speed](#search-engines-and-speed-2026-11-23). Checklist: `/mnt/project-files/seo/SEO-CHECKLIST.md`.
-  - Hunt 7 (8 apps, 120 total) went live earlier as b3ff0a0; notes in `/mnt/project-files/app-hunt/2026-11-23-hunt-7.md`.
-  - Cleanup: the shared project folder went from 54 MB to 5.5 MB (old previews removed).
-- **State:**
-  - `main` = 14013df. Nothing uncommitted in the cloud repo. This handoff is its own docs-only commit on top.
-  - The reviews thread ("Compile app reviews from other sites") is still running on its own `claude/project-thread-*` branch, in hourly rounds (next at about 2:58 AM, then about 4 AM Central), because cloud web reading is capped at about 100 pages an hour. Its new work collects on that branch; don't touch it from other sessions.
-  - 24 `claude/project-thread-*` branches are on GitHub. All but the active ones (reviews, this handoff) are stale and already merged or replaced; cloud sessions can't delete remote branches. The owner can delete them on GitHub's branches page (optional): https://github.com/remadebyai/remadebyai.com/branches
-  - The PC copy `C:\dev\remadebyaI\remadebyai-website` is still stale (see *Where things are*).
-- **Decisions (owner's rules, 2026-11-23):**
-  - Times always in Central, never UTC ("I don't know UTC").
-  - Every reply about work links the thread doing it, in the message text.
-  - Choices always on button cards, never "type X". Going live is never implied.
-  - Reviews: skip InCloseMail and DesktopWiki (unreleased); apps with no outside coverage get no section; **no batches, one Go live card at the end** of the reviews work.
-  - **Reviews are ongoing (owner, 2026-11-23: "i also want to keep adding reviews"):** every newly listed app gets a "What people say" research pass when it is added (same rules as above: short linked quotes, no section when there is no coverage, never for InCloseMail/DesktopWiki until released). Apps that had no coverage get re-checked now and then (for example monthly), since new posts and reviews appear. Cloud web reading is capped at about 100 pages an hour, so plan large passes as hourly rounds. Nothing goes live without the owner's Go live card; for a big pass, one card at the end, not batches.
-- **Open issues:**
-  - Remaining apps (120 minus 33, minus ICM/DW) still to be researched for "What people say".
-  - Awesome-list PRs: taskade/awesome-vibe-coding #175 is open with no review; filipecalegario/awesome-vibe-coding #520 state not re-checked.
-  - Link previews after the SEO pass not yet checked in a sharing debugger (see Open items).
-- **Next, in order (superseded 2026-11-24; see the newest section at the top):**
-  1. **TOP PRIORITY (owner, 2026-11-23: "when I start my new session, that will be my top prority -- finishing up all the reviews that you couldn't do because of the cap"):** finish "What people say" for every app the hourly cap blocked. Where it stands: 113 apps in scope (InCloseMail, DesktopWiki and a few others skipped by the reviews thread); 33 have a section live; batches 1-8 were researched (most had no real coverage, so they get no section, and about 20 were only partly checked before being redone in round 2); batches 9-12 (about 36 apps) were scheduled for about 2:58 and 4 AM Central. **Per-app status is in `docs/REVIEWS-STATUS.md`** (live / on the branch waiting for Go live / no coverage / partly checked / not researched), and it is updated after each round. The research prompt and app lists are in `docs/reviews/` (`PROMPT.md`, `in-N.txt`). Pick up the "Partly checked" and "Not researched yet" sections. Work in hourly rounds (about 100 page reads an hour), then ask for one Go live for everything.
-  2. **Done 2026-11-23 about 1:20 PM Central:** r/IMadeThis launch post, posted by the owner (text post with the home page screenshot inline, a one-line note that InCloseMail and DesktopWiki are ours, no Brand affiliate tag). reddit.com is blocked for Claude in both the app browser and Claude in Chrome, so the owner posts and sends screenshots. Next: r/vibecoding and r/ClaudeAI on later weekday mornings; Reddit suggested r/ShowYourApp (6.4K weekly visitors), a good fit for one more post on another day. Don't repost to many communities at once.
-  3. **Done 2026-11-23 1:12 PM Central:** daily listing-request check, no new requests (log in `C:\dev\remadebyaI\listing-inbox\emails.md`).
-  4. When the reviews thread finishes all rounds: one Go live card for the remaining "What people say" sections (merge `origin/main` into that branch and rerun `node build.js` first).
-  5. Check awesome-list PRs #175 and #520.
-  6. Keep reviews going: a "What people say" pass for each new listing, and re-check apps with no coverage now and then (see Decisions).
-  7. Open ideas: tell small makers about the README badge, ask the SnapFiles friend.
 
 ## Reddit posting notes (learned 2026-11-23)
 
@@ -161,15 +124,6 @@ Last updated: 2026-11-29 Central (hunt 18 on branch claude/project-thread-f61i5l
   - A one-line note that InCloseMail and DesktopWiki are ours is enough when the post shows them. The Brand affiliate tag stays off.
   - Reddit is blocked for Claude in both browsers. Claude drafts, the owner posts and sends screenshots when stuck.
 
-## Where things are
-
-- **How to work (since 2026-11-21):** do site work in a cloud session on the attached repo. Cloud sessions can commit and push to GitHub directly, so a "Commit and push" button tap is enough. PC-based Remote Control sessions can't push on a button tap.
-- **PC copy:** `C:\dev\remadebyaI\remadebyai-website` is current (level with `origin/main` on 2026-11-24) and is where hunts 8-11 were done. Run `git pull` before local work.
-- **Local source:** `C:\dev\remadebyaI\remadebyai-website` on the PC "Dennis".
-- **Repo:** https://github.com/RemadeByAI/remadebyai.com (public, branch `main`).
-- **Hosting:** GitHub Pages from `main` at the repo root, custom domain `remadebyai.com` (see `CNAME`). DNS A records point to GitHub Pages (185.199.108-111.153).
-- **HTTPS:** Enforce HTTPS is on for remadebyai.com and desktopwiki.com. On 2026-11-21, http:// and www. both redirected to the https:// apex address.
-- **Brand icon:** `C:\dev\remadebyaI\remadebyai-icon.png` (1254x1254). The original has transparent patches inside the dark panel; the site's icons were made from a cleaned copy (`assets/icon-512.png`).
 
 ## Site layout (directory structure, built 2026-11-21)
 
@@ -191,13 +145,13 @@ What `build.js` writes (never edit these by hand; they are rebuilt from scratch 
 Other files:
 - `site.js` (every page, added 2026-11-22): the **header search box** (gets the text cursor on page load on computers with a mouse; not on phones/tablets, not when the URL has a #hash, no scrolling) and **click counting**. The box suggests up to 7 apps as you type, from `search.json` (written by the build: name, what it replaces, category, maker, platforms, price, licence, description), ranked name > replaces > maker/category > the rest. Enter or "See all" opens the All apps list filtered (`/apps/?q=...`); without JavaScript the box is a plain GET form to `/apps/` that does the same. Links with `data-track` (Download, Visit site, Source code, featured button) send an anonymous beacon to the clicks Worker when `ANALYTICS.clicksEndpoint` is set.
 - `directory.js`: search and filters on the All apps page (`/apps/`): group buttons (All / Open source; the EmuKey apps button was removed 2026-11-27 at the owner's request, and old `?group=emukey` links fall back to All) and dropdowns for category, platform, price (Free, Freemium, Paid) and licence (MIT, Apache-2.0, GPL-3.0, AGPL-3.0, Unlicense, Closed source). Each `select[data-filter=NAME]` matches the card's `data-NAME` list, so a new filter only needs build.js changes. Price and licence values are derived from the free-text `price`/`license` fields by `priceTags()`/`licenceTags()` in build.js (SuperCmd counts as Free and Paid; dual licences count under both; no licence and no source = Closed source). The current filters are kept in the address bar, so links like `/apps/?q=email`, `/apps/?category=productivity`, `/apps/?platform=Linux&price=Free` or `/apps/?group=open&licence=MIT` open pre-filtered (old `/?...` links redirect there).
-- **Analytics** (`ANALYTICS` in build.js): `cloudflareToken` adds the Cloudflare Web Analytics beacon to every page (visitors, page views, referrers, countries, devices; no cookies, no banner needed; works on GitHub Pages because it's a JS beacon). `clicksEndpoint` turns on outbound click counting via the Worker in `clicks-worker/` (Workers KV; stats page at `/stats?key=STATS_KEY`). Either left empty = left out of the pages. **Set up 2026-11-22 in the RemadeByAI Cloudflare account** (Cloudflare@remadebyai.com, signed in on the Chrome of the PC "Dennis"; in Claude in Chrome that was "Browser 2", not Browser 1, which is signed in to the InCloseMail account): Web Analytics site remadebyai.com (Analytics & Logs > Web Analytics) and the Worker at https://remadebyai-clicks.remadebyai.workers.dev (stats key: see clicks-worker/README.md). Cloud sessions can't reach workers.dev; test from the owner's Chrome. The owner keeps **one Cloudflare account per app**, so both belong in a RemadeByAI Cloudflare account, not the InCloseMail or DesktopWiki ones. (The contact form Worker `remadebyai-forms` currently runs in the InCloseMail account.)
+- **Analytics** (`ANALYTICS` in build.js): `cloudflareToken` adds the Cloudflare Web Analytics beacon to every page (visitors, page views, referrers, countries, devices; no cookies, no banner needed; works on GitHub Pages because it's a JS beacon). `clicksEndpoint` turns on outbound click counting via the Worker in `clicks-worker/` (Workers KV; stats page at `/stats?key=STATS_KEY`). Either left empty = left out of the pages. **Set up 2026-11-22 in the RemadeByAI Cloudflare account** (Cloudflare@remadebyai.com, signed in on the Chrome of the PC "Dennis"; browser names shuffle in Claude in Chrome, so match by device id): Web Analytics site remadebyai.com (Analytics & Logs > Web Analytics) and the Worker at https://remadebyai-clicks.remadebyai.workers.dev (stats key: in the private note, never in this repo). Cloud sessions can't reach workers.dev; test from the owner's Chrome. The owner keeps **one Cloudflare account per app**, so both belong in a RemadeByAI Cloudflare account, not the InCloseMail or DesktopWiki ones. (The contact form Worker `remadebyai-forms` currently runs in the InCloseMail account.)
 - `partials/art-<name>.html`: artwork for the featured block, chosen by the featured entry's `featureArt` (`inbox` is the InCloseMail mock, `wiki` the DesktopWiki mock).
 - `styles.css`: all styles. Layout scales to wide screens (added 2026-11-21): `.wrap` grows to 150rem, the root font size steps up at 1800/2300/3000px wide, and `.cards` is an auto-fill grid (17rem minimum), so 1080p shows 6 columns, 1440p 7 and 4K 8. Dark theme, green accent `#c2ff94`. Tile colours: `wiki`, `capture`, `code`, `glance`, `voice`, `bar`, or empty for green.
 - **Screenshot viewer (`site.js`, 2026-11-22):** clicking a screenshot on an app page opens it large in a dialog with a round X button (top right). Esc, the X, or a click anywhere outside the picture closes it; left/right arrow keys, the on-screen arrows or a phone swipe move between screenshots; focus returns to the thumbnail. Ctrl/middle-click still opens the image file in a new tab.
 - **Light/dark mode (2026-11-22):** a button in the header ("☀ Light mode" / "☾ Dark mode", icon only on phones) matching the toggle on InCloseMail and DesktopWiki. Dark is the default; the choice is saved in localStorage `theme` (same key as those sites). A tiny inline script at the top of every page's head (`siteAssets()` in build.js) sets `html[data-theme]` and the color-scheme/theme-color metas before paint, so there is no flash; site.js handles the button. The light palette is the `html[data-theme="light"]` block at the end of styles.css (plus `assets/circuit-light.svg` for the hero). Without JavaScript the page stays dark and the button is hidden. `meta darkreader-lock` stays on, so Dark Reader leaves the site alone in both modes. The clicks Worker's /stats page has the same button (clicks-worker/src/index.js); deploying that file in the Cloudflare dashboard is what puts it live. **Referrer details (2026-11-28):** site.js remembers the visit's outside referrer, landing page and utm tags (sessionStorage `rba-visit`) and sends them with each click; the Worker keeps a 90-day `log|` entry per click (details in KV metadata) and /stats shows Top referrers, Campaigns, Landing pages and Recent clicks.
 - **Outside links open in a new tab (2026-11-22, owner's rule: never replace our site):** `write()` in build.js adds `target="_blank" rel="noopener"` to every `http(s)` link not on remadebyai.com in every page it writes, including the hand-written parts of index.html and the partials. Links that already set `target` are left alone. Click counting still works (checked).
-- **List your app** (`/list/`, from `partials/list.html`): mailto to `listings@remadebyai.com` with a prefilled form-style body.
+- **List your app** (`/list/`, from `partials/list.html`): form only, posting to the forms Worker (see the contact form notes under Ideas). Field names must match FIELDS in `forms-worker/src/lib.js`.
 - Icons: `favicon.ico`, `assets/favicon-32.png`, `assets/apple-touch-icon.png`; link preview `assets/og-image.png` (1200x630). `assets/mark.svg` header mark, `assets/circuit.svg` hero art.
 - Pages use root links (`/styles.css`, `/apps/...`), so preview with a local server at the folder root (`python -m http.server 8000`), not by opening the file.
 
