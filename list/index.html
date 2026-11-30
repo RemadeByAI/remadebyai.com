@@ -28,11 +28,11 @@
   <meta name="twitter:image" content="https://remadebyai.com/assets/og-image.png">
   <meta name="twitter:image:alt" content="RemadeByAI logo with the tagline Familiar software. Rebuilt with AI.">
   <script>(function(){var t='dark';try{if(localStorage.getItem('theme')==='light')t='light'}catch(e){}var d=document.documentElement;d.setAttribute('data-theme',t);if(t==='light'){var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content='light';m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#f5f8f3'}})();</script>
-  <link rel="stylesheet" href="/styles.css?v=6246c76d26">
+  <link rel="stylesheet" href="/styles.css?v=1202448af1">
   <script src="/site.js?v=44c8a7ff7e" defer></script>
   <link rel="alternate" type="application/rss+xml" title="RemadeByAI: new apps and news" href="https://remadebyai.com/feed.xml">
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"0f5ef649282441df8c6138452124737d"}'></script>
-  <script src="/contact.js?v=6838b95d79" defer></script>
+  <script src="/contact.js?v=436955259c" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -54,19 +54,30 @@
       <div>
         <p class="section-label">✦ List your app</p>
         <h1 class="page-title" id="list-title">Made something that belongs here?</h1>
-        <p>If you build a working alternative to familiar software, with AI as part of how it gets made, send it our way. Tell us what it is, what it replaces and where to find it. We read every request and reply when we add a listing. Once you're listed, you can add a <a href="/badge/">Listed on RemadeByAI badge</a> to your README.</p>
+        <p>If you build a working alternative to familiar software, or a game, with AI as part of how it gets made, send it our way. You can also suggest an app someone else made. Once you're listed, you can add a <a href="/badge/">Listed on RemadeByAI badge</a> to your README.</p>
+        <ul class="list-rules" aria-label="What we list">
+          <li><strong>It works today.</strong> Released and usable, not a waitlist, a mockup or a demo video.</li>
+          <li><strong>AI helped build it.</strong> Tell us how, for example “built with Claude Code, mostly AI-written”.</li>
+          <li><strong>Apps and games.</strong> Free or paid, open source or closed, any platform.</li>
+          <li><strong>What happens next.</strong> We check new requests every day. If it fits, it shows up on <a href="/new/">New arrivals</a>, usually within a day or two.</li>
+        </ul>
       </div>
-      <!-- List your app form. The only way to send a request. Hidden until both data-endpoint (the forms Worker) and data-sitekey (Turnstile) are set; see forms-worker/README.md. -->
+      <!-- List your app form. The only way to send a request. Hidden until both data-endpoint (the forms Worker) and data-sitekey (Turnstile) are set; see forms-worker/README.md.
+           Field names must match FIELDS in forms-worker/src/lib.js. -->
       <form class="list-form" id="list-form" data-endpoint="https://forms.enclosemail.com/submit" data-sitekey="0x4AAAAAAGMW_dR9wSC3lXnE" hidden novalidate>
+        <p class="form-tip">On GitHub? Paste the repository link in either link box and we'll fill in what we can.</p>
         <div class="form-grid">
-          <label><span>Your name</span><input name="name" autocomplete="name" required maxlength="100"></label>
-          <label><span>Your email</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
-          <label><span>App name</span><input name="app_name" required maxlength="100"></label>
           <label><span>Website or download link</span><input name="app_url" type="url" required maxlength="500" placeholder="https://"></label>
-          <label><span>What familiar software it replaces</span><input name="replaces" required maxlength="200" placeholder="e.g. Microsoft Word"></label>
+          <label><span>Source code, if open source <span class="optional">(optional)</span></span><input name="source" type="url" maxlength="500" placeholder="https://github.com/..."></label>
+          <p class="form-filled wide" role="status" aria-live="polite" hidden></p>
+          <label><span>App name</span><input name="app_name" required maxlength="100"></label>
+          <label><span>What it replaces, or what kind of game it is <span class="optional">(optional)</span></span><input name="replaces" maxlength="200" placeholder="e.g. Microsoft Word, or a city builder"></label>
           <label><span>Who makes it <span class="optional">(optional)</span></span><input name="maker" maxlength="200"></label>
-          <label class="wide"><span>Source code, if open source <span class="optional">(optional)</span></span><input name="source" type="url" maxlength="500" placeholder="https://github.com/..."></label>
-          <label class="wide"><span>About the app, and how AI was part of building it</span><textarea name="about" rows="5" required maxlength="4000"></textarea></label>
+          <label><span>Screenshot link <span class="optional">(optional)</span></span><input name="screenshot" type="url" maxlength="500" placeholder="https://... (an image of the app in use)"></label>
+          <label><span>What it does</span><textarea name="about" rows="5" required maxlength="4000" placeholder="A sentence or two is plenty."></textarea></label>
+          <label><span>How AI was used</span><textarea name="ai_how" rows="5" required maxlength="4000" placeholder="e.g. Built with Claude Code; most of the code is AI-written and I review it. A link that shows it (README, blog post) helps."></textarea></label>
+          <label><span>Your name</span><input name="name" autocomplete="name" required maxlength="100"></label>
+          <label><span>Your email <span class="optional">(only used if we have a question)</span></span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
           <label class="trap" aria-hidden="true">Leave this empty<input name="company_website" tabindex="-1" autocomplete="off"></label>
         </div>
         <div class="form-foot">

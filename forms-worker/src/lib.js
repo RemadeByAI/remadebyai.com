@@ -6,11 +6,19 @@ export const FIELDS = [
   ['email', 'Your email', true, 200],
   ['app_name', 'App name', true, 100],
   ['app_url', 'Website or download link', true, 500],
-  ['replaces', 'What familiar software it replaces', true, 200],
+  ['replaces', 'What it replaces, or what kind of game it is', false, 200],
   ['source', 'Source code (if open source)', false, 500],
   ['maker', 'Who makes it', false, 200],
-  ['about', 'About the app, and how AI was part of building it', true, 4000],
+  ['screenshot', 'Screenshot link', false, 500],
+  ['about', 'What it does', true, 4000],
+  ['ai_how', 'How AI was used', true, 4000],
 ];
+
+// Long text fields, written as their own paragraphs at the end of the email.
+const LONG = ['about', 'ai_how'];
+// Fields added after launch: an older copy of the page doesn't send them, so they're only
+// required when the form actually has them (keeps old cached pages working).
+const NEW_FIELDS = ['ai_how'];
 
 const EMAIL_RE = /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[^\s@<>()",;:]+$/;
 const URL_RE = /^https?:\/\/[^\s]+$/i;
@@ -20,15 +28,16 @@ export function buildSubmission(form) {
   const errors = [];
   for (const [key, label, required, max] of FIELDS) {
     const value = (form.get(key) || '').toString().replace(/\r\n?/g, '\n').trim();
-    if (required && !value) errors.push(`${label} is required.`);
+    if (required && !value && (form.has(key) || !NEW_FIELDS.includes(key))) errors.push(`${label} is required.`);
     else if (value.length > max) errors.push(`${label} is too long (${max} characters at most).`);
     data[key] = value;
   }
   // Single-line fields must not carry newlines (they go into headers or one-line slots).
-  for (const key of ['name', 'email', 'app_name', 'app_url', 'replaces', 'source', 'maker']) data[key] = data[key].replace(/\s+/g, ' ');
+  for (const key of ['name', 'email', 'app_name', 'app_url', 'replaces', 'source', 'maker', 'screenshot']) data[key] = data[key].replace(/\s+/g, ' ');
   if (data.email && !EMAIL_RE.test(data.email)) errors.push('Please enter a valid email address.');
   if (data.app_url && !URL_RE.test(data.app_url)) errors.push('The website link should start with http:// or https://.');
   if (data.source && !URL_RE.test(data.source)) errors.push('The source code link should start with http:// or https://.');
+  if (data.screenshot && !URL_RE.test(data.screenshot)) errors.push('The screenshot link should start with http:// or https://.');
   return { data, errors };
 }
 
@@ -51,10 +60,13 @@ function wrap76(s) { return s.replace(/.{1,76}/g, '$&\r\n').trimEnd(); }
 export function buildBody(data) {
   const lines = ['New "List your app" request from remadebyai.com', ''];
   for (const [key, label] of FIELDS) {
-    if (key === 'about') continue;
+    if (LONG.includes(key)) continue;
     lines.push(`${label}: ${data[key] || '(not given)'}`);
   }
-  lines.push('', 'About the app, and how AI was part of building it:', data.about, '', '--', 'Reply to this email to answer the sender directly.');
+  for (const [key, label] of FIELDS) {
+    if (LONG.includes(key)) lines.push('', `${label}:`, data[key] || '(not given)');
+  }
+  lines.push('', '--', 'Reply to this email to answer the sender directly.');
   return lines.join('\n');
 }
 
