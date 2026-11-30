@@ -14,7 +14,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 
 ### Current state (2026-11-30)
 
-- `main` = f3334747, live on GitHub Pages. **304 listings: 200 apps in 29 categories, 104 games in 22 genres.**
+- `main` = f3334747, live on GitHub Pages. **304 listings: 200 apps in 29 categories, 104 games in 22 genres.** Hunt 19 (branch `claude/hunt-19-2026-11-30`, not live yet) adds 19: **323 listings, 208 apps, 115 games.** Notes: `project-files/app-hunt/2026-11-30-hunt-19.md`.
 - Live features, newest first:
   - **Usage ring** (f3334747): small SVG ring in front of the hero line "Not everybody has the tokens to remake an app." Fills blue > yellow > orange > red to 97%, holds, replays every 30 s; static for reduced motion. CSS `.tok-ring`.
   - **Easier List your app form** (55f7c47b): GitHub link auto-fill, separate "How AI was used" box, optional "replaces" for games, screenshot link, "What we list" row, no reply promise. Form posts to the forms Worker (see Accounts). **Deploy the Worker before the site** whenever form fields change.

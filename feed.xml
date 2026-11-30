@@ -6,8 +6,182 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 29 Nov 2026 23:08:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>Two Castles: Inspired by one-lane castle battlers</title>
+    <link>https://remadebyai.com/apps/two-castles/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/two-castles/</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Strategy</category>
+    <category>RTS</category>
+    <description>A pocket-sized real-time castle battler for phones: mine gold, build up an army and tear down a goblin warlord's castle before he tears down yours. (Web · Free)</description>
+  </item>
+  <item>
+    <title>MEOWCHA: Inspired by pixel-art puzzle platformers</title>
+    <link>https://remadebyai.com/apps/meowcha/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/meowcha/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:59:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Puzzle</category>
+    <category>Platformer</category>
+    <description>A pixel-art puzzle platformer where a small cat pilots a heavy rescue robot, hopping out of its hatch to reach places the robot cannot. (Web · Free)</description>
+  </item>
+  <item>
+    <title>FALAJ: Inspired by educational management sims</title>
+    <link>https://remadebyai.com/apps/falaj/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/falaj/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:58:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Simulation</category>
+    <category>Story and text</category>
+    <description>A short 3D game about money where you keep a desert oasis: your salary is water, and you send it down a traditional channel to pay bills or fill a savings cistern. (Web · Free)</description>
+  </item>
+  <item>
+    <title>Crosstographer: Inspired by first-person dungeon crawlers and crossword puzzles</title>
+    <link>https://remadebyai.com/apps/crosstographer/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/crosstographer/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:57:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Puzzle</category>
+    <category>Adventure</category>
+    <description>A crossword dungeon crawler made in a weekend for a game jam: map a locked-down starship on foot, then chain the crossword clues hidden in its corridors to escape. (Web, Windows · Free)</description>
+  </item>
+  <item>
+    <title>Clanbound: Inspired by fantasy roguelike deckbuilders</title>
+    <link>https://remadebyai.com/apps/clanbound/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/clanbound/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:56:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Card games</category>
+    <category>Roguelike</category>
+    <category>Strategy</category>
+    <description>A free fantasy roguelike deckbuilder in the browser: pick one of 10 heroes, summon creatures onto your battle line and fight through 3 acts to the final boss. (Web · Free)</description>
+  </item>
+  <item>
+    <title>Firefly Jar: Inspired by cozy first-person exploration games</title>
+    <link>https://remadebyai.com/apps/firefly-jar/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/firefly-jar/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:55:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Cozy and relaxing</category>
+    <description>A five-minute cozy browser game: as an eight-year-old in a summer meadow at dusk, catch twenty fireflies in a glass jar before dark, then let them go. (Web · Free · No licence (source visible))</description>
+  </item>
+  <item>
+    <title>Scrapyard Siege: Inspired by arena wave shooters</title>
+    <link>https://remadebyai.com/apps/scrapyard-siege/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/scrapyard-siege/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:54:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Shooter</category>
+    <category>Action</category>
+    <description>A first-person shooter in the browser: hold an abandoned scrapyard against endless waves of hover drones with a pulse rifle and grenades, while crates and explosive barrels react to every blast. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Overdrive Riot: Inspired by 16-bit combat racing games</title>
+    <link>https://remadebyai.com/apps/overdrive-riot/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/overdrive-riot/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:53:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Racing and driving</category>
+    <category>Action</category>
+    <description>A combat racing game in one browser tab: four tracks on four planets, rockets, mines and nitro, three AI rivals that shoot back, and a championship with a garage for upgrades. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Thane's Quest: Inspired by 1980s graphic adventure RPGs</title>
+    <link>https://remadebyai.com/apps/thanes-quest/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/thanes-quest/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:52:00 GMT</pubDate>
+    <category>Games</category>
+    <category>RPG</category>
+    <category>Adventure</category>
+    <category>Open world</category>
+    <description>An open-world action RPG in a retro typing-adventure shell: walk a frozen valley in chunky pixel art, fight in real time, and talk, trade and explore by clicking, tapping or typing. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Synth Patch Hero: Inspired by modular synth puzzle games</title>
+    <link>https://remadebyai.com/apps/synth-patch-hero/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/synth-patch-hero/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:51:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Puzzle</category>
+    <description>A browser puzzle game that teaches synthesizer sound design: patch oscillators, filters, envelopes and effects on a modular rack until your sound matches the client's. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Do Not Feed the Kea: Inspired by comedy first-person shooters</title>
+    <link>https://remadebyai.com/apps/do-not-feed-the-kea/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/do-not-feed-the-kea/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:50:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Shooter</category>
+    <category>Action</category>
+    <description>A deadpan New Zealand comedy shooter in a browser tab: armed with a leaf blower, a park ranger keeps kea and possums off three stranded campervans until the highway reopens. Or play as the kea and steal the road cone. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Stella Scope: Alternative to SimplyPrint and other print-farm dashboards</title>
+    <link>https://remadebyai.com/apps/stella-scope/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/stella-scope/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:49:00 GMT</pubDate>
+    <category>3D printing</category>
+    <description>A cockpit and flight recorder for Klipper, Prusa and FlashForge 3D printers: one wall for the whole farm, every printer in 3D, and every moment recorded and replayable. (Linux · Free · AGPL-3.0)</description>
+  </item>
+  <item>
+    <title>taskbar-battery: Alternative to G HUB and other vendor battery apps</title>
+    <link>https://remadebyai.com/apps/taskbar-battery/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/taskbar-battery/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:48:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Shows the battery level of your wireless mouse, headset, earbuds, keyboard and controller right on the Windows 11 taskbar, without opening the maker's app. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>iCalPad: Alternative to Mathcad</title>
+    <link>https://remadebyai.com/apps/icalpad/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/icalpad/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:47:00 GMT</pubDate>
+    <category>Science and space</category>
+    <description>A free symbolic calculator that runs in your browser. Type equations anywhere on the page, use real units, get exact answers, and plot and animate functions. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Woodada: Alternative to RunCat</title>
+    <link>https://remadebyai.com/apps/woodada/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/woodada/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:46:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A cat that runs along your taskbar or Dock, faster the busier your computer gets. Collect fish as it runs and spend them on colors and gacha cats. (Windows, macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Ledger: Alternative to YNAB and Monarch Money</title>
+    <link>https://remadebyai.com/apps/ledger/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/ledger/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:45:00 GMT</pubDate>
+    <category>Finance</category>
+    <description>A household budget you host yourself, in Docker or as a Home Assistant app. Budgets, bills, debt payoff and a US tax estimate, all kept in one SQLite file on your own machine. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Budget: Alternative to YNAB and Quicken</title>
+    <link>https://remadebyai.com/apps/budget/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/budget/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:44:00 GMT</pubDate>
+    <category>Finance</category>
+    <description>A calm, private budget app for Mac and Windows. No account, no subscription and no cloud: your data stays on your computer. (Windows, macOS · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>CablePeek: Alternative to digging through System Information for USB-C speeds</title>
+    <link>https://remadebyai.com/apps/cablepeek/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/cablepeek/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:43:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A small Mac app that shows the USB-C link speed, or the charger's wattage, at the edge of the screen next to the port when you plug something in. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Exo: Alternative to Superhuman</title>
+    <link>https://remadebyai.com/apps/exo/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/exo/</guid>
+    <pubDate>Mon, 30 Nov 2026 11:42:00 GMT</pubDate>
+    <category>Email</category>
+    <description>A fast, native Gmail and Outlook client for the Mac, heavily inspired by Superhuman. It talks to Google and Microsoft directly, with no servers in between. (macOS · Free · MIT)</description>
+  </item>
   <item>
     <title>New this week: 192 AI-built apps and games, from a free Acrobat Pro rival to a 4X with press</title>
     <link>https://remadebyai.com/news/new-this-week-2026-11-29/</link>
@@ -302,174 +476,6 @@
     <pubDate>Sat, 28 Nov 2026 11:46:00 GMT</pubDate>
     <category>Maps and GIS</category>
     <description>An interactive atlas of India's history from 500 BCE to today: scrub through 19 eras, open 75 events and ride narrated journeys across the map. (Web · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>Keyform: Alternative to Live2D Cubism Editor</title>
-    <link>https://remadebyai.com/apps/keyform/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/keyform/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:45:00 GMT</pubDate>
-    <category>Graphics</category>
-    <description>A clean-room 2D character rigging and animation editor that opens and saves Live2D Cubism Editor 5.3 projects and runtime files. (Windows, macOS, Linux · Free · Apache-2.0 or MIT)</description>
-  </item>
-  <item>
-    <title>Aurora Courier: Inspired by endless flying games</title>
-    <link>https://remadebyai.com/apps/aurora-courier/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/aurora-courier/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:44:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Arcade</category>
-    <category>Flight</category>
-    <description>Carry glowing lanterns across the northern sky; every gold ring you fly through turns the whole world into one of 473 art styles. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Abyssal Garden: Inspired by underwater exploration games</title>
-    <link>https://remadebyai.com/apps/abyssal-garden/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/abyssal-garden/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:43:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Open world</category>
-    <category>Cozy and relaxing</category>
-    <description>Swim through a dreamy underwater world of kelp forests, sunbeams, a sunken ship and manta rays, all in one 96 KB HTML file. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Shanhe: Inspired by turn-based 4X strategy games</title>
-    <link>https://remadebyai.com/apps/shanhe/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/shanhe/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:42:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Strategy</category>
-    <description>A turn-based 4X strategy game on the real terrain of East Asia, with fifty fictional nations and xiangqi-style pieces on a sand-table map. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Per My Last Email: Inspired by choice-driven story card games</title>
-    <link>https://remadebyai.com/apps/per-my-last-email/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/per-my-last-email/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:41:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Story and text</category>
-    <category>Simulation</category>
-    <description>A satirical office survival game: get through 12 weeks under a workplace bully, keep receipts and decide whether to speak up. (Web · Free · No licence stated)</description>
-  </item>
-  <item>
-    <title>Summer Festival: Inspired by cozy slice-of-life games</title>
-    <link>https://remadebyai.com/apps/summer-festival/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/summer-festival/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:40:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Cozy and relaxing</category>
-    <category>Adventure</category>
-    <description>Walk an anime-style seaside town on the night of its summer festival: scoop a goldfish, win the ring toss and stay for the fireworks. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>PaletteRider: Inspired by calm exploration games</title>
-    <link>https://remadebyai.com/apps/paletterider/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/paletterider/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:39:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Cozy and relaxing</category>
-    <category>Adventure</category>
-    <description>Ride a bicycle through famous paintings turned into small 3D towns, from Klee's Castle and Sun to Van Gogh's Café Terrace at Night. (Web · Free · No licence stated)</description>
-  </item>
-  <item>
-    <title>Clanker Racing: Inspired by 1990s off-road arcade racers</title>
-    <link>https://remadebyai.com/apps/clanker-racing/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/clanker-racing/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:38:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Racing and driving</category>
-    <category>Arcade</category>
-    <description>A chunky retro off-road racer in the browser: beat five rivals on about two dozen silly tracks, from a dirt canyon to Mars. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Tumblebuds: Inspired by guide-the-crowd puzzle games</title>
-    <link>https://remadebyai.com/apps/tumblebuds/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/tumblebuds/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:37:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <category>Cozy and relaxing</category>
-    <description>A small 3D puzzle game for phones and computers: give a sleepy marching crew the skills to find its way home through Honeydew Hollow. (Web, iOS, Android · Free · All rights reserved)</description>
-  </item>
-  <item>
-    <title>Wisp Player: Alternative to foobar2000 and MusicBee</title>
-    <link>https://remadebyai.com/apps/wisp-player/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/wisp-player/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:36:00 GMT</pubDate>
-    <category>Audio</category>
-    <description>A featherweight gapless music player for local files on Windows, using about 10 MB of RAM, with synced lyrics and 35 themes. (Windows · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>Lucrometro: Alternative to justETF and broker watchlist apps</title>
-    <link>https://remadebyai.com/apps/lucrometro/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/lucrometro/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:35:00 GMT</pubDate>
-    <category>Finance</category>
-    <description>A small Android app to check a short list of ETFs and Borsa Italiana stocks a few times a day, with no account and no server. (Android · Free · AGPL-3.0)</description>
-  </item>
-  <item>
-    <title>BannedBrowser: Alternative to Chrome-engine browsers (an engine written from scratch)</title>
-    <link>https://remadebyai.com/apps/bannedbrowser/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/bannedbrowser/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:34:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>A web browser built from scratch in Rust with its own layout and JavaScript engine, good today for simple and old-web sites. (Windows, macOS, Linux · Free · MIT or Apache-2.0)</description>
-  </item>
-  <item>
-    <title>Hylly: Alternative to Calibre-Web and Kavita for books you bought</title>
-    <link>https://remadebyai.com/apps/hylly/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/hylly/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:33:00 GMT</pubDate>
-    <category>Reading</category>
-    <description>A home library for the DRM-free e-books, comics and RPG books you own: it downloads them from the shops, keeps them safe and serves them to your reading apps. (Windows, macOS, Linux · Free · AGPL-3.0)</description>
-  </item>
-  <item>
-    <title>trymesh: Alternative to Autodesk Fusion (proof of concept)</title>
-    <link>https://remadebyai.com/apps/trymesh/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/trymesh/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:32:00 GMT</pubDate>
-    <category>3D and CAD</category>
-    <description>A proof-of-concept parametric 3D CAD editor in the browser, with constraint-solved sketches, an editable feature timeline and an MCP server so an AI can model too. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Free Physical Modeling Synth: Alternative to Pianoteq and other physical-modeling instruments</title>
-    <link>https://remadebyai.com/apps/free-physical-modeling-synth/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/free-physical-modeling-synth/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:31:00 GMT</pubDate>
-    <category>Audio</category>
-    <description>Physically modelled piano, strings, winds, mallets and drums that run in the browser with no samples, and play MIDI files too. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Jewelcase: Alternative to iTunes-style syncing for Android gaming handhelds</title>
-    <link>https://remadebyai.com/apps/jewelcase/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/jewelcase/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:30:00 GMT</pubDate>
-    <category>Gaming tools</category>
-    <description>A Linux desktop app that manages an Android retro handheld the way iTunes managed an iPod: tick the games that belong on it and press Sync. (Linux · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>Taskbar Timer: Alternative to the Windows Clock app timers</title>
-    <link>https://remadebyai.com/apps/taskbar-timer/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/taskbar-timer/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:29:00 GMT</pubDate>
-    <category>Productivity</category>
-    <description>Countdown timers for Windows 11 that sit right on the taskbar as small live pills, with Pomodoro, count-to-a-time and repeating alarms. (Windows · Free · MIT)</description>
-  </item>
-  <item>
-    <title>PDF4Free: Alternative to Adobe Acrobat Pro</title>
-    <link>https://remadebyai.com/apps/pdf4free/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/pdf4free/</guid>
-    <pubDate>Sat, 28 Nov 2026 11:28:00 GMT</pubDate>
-    <category>Office</category>
-    <description>A free Windows PDF viewer and editor modelled on Acrobat Pro's tool set: edit, comment, organise, convert, OCR, fill and design forms, redact and sign. (Windows · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Pelican Ride: Inspired by endless runner games</title>
-    <link>https://remadebyai.com/apps/pelican-ride/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/pelican-ride/</guid>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Arcade</category>
-    <description>An endless 3D runner: a helmeted pelican on a vintage bike chases fish along the coast, hits ramps and pulls air tricks. (Web · Free · MIT)</description>
   </item>
 </channel>
 </rss>

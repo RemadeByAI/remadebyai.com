@@ -17242,6 +17242,1004 @@
         "small business",
         "appointments"
       ]
+    },
+    {
+      "name": "Exo",
+      "slug": "exo",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Superhuman",
+      "description": "A fast, native Gmail and Outlook client for the Mac, heavily inspired by Superhuman. It talks to Google and Microsoft directly, with no servers in between.",
+      "category": "Email",
+      "url": "https://github.com/m1guelpf/Exo",
+      "linkText": "Get it on GitHub",
+      "download": "https://github.com/m1guelpf/Exo/releases/latest",
+      "source": "https://github.com/m1guelpf/Exo",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "maker": "Miguel Piedrafita (m1guelpf)",
+      "icon": "✉",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "Exo is a keyboard-friendly email app for the Mac in the style of Superhuman, with a split inbox, mail and calendar side by side, and a contact panel next to each thread. It is written in Rust with native macOS technologies rather than Electron or a web view, and it connects straight to Gmail and Outlook, so your mail does not pass through anyone else's servers. The download is a .dmg for Apple Silicon Macs.\n\nOutlook works out of the box, but Gmail takes some setup: you create your own Google Cloud project, turn on the Gmail, Calendar and People APIs, make a desktop sign-in client and put its file in Exo's folder. The README walks through it step by step. The maker also says plainly that no human has reviewed the AI-generated code for correctness or security, so treat it as a young project.",
+      "builtWithAI": "The maker's README (section \"Use of AI\"): \"Exo was built almost entirely using automated code-generation tools, mainly Claude Opus 5.5. No human has reviewed the generated code for correctness or security.\" He adds that he has tested it extensively and uses it daily. Checked 2026-11-30: the public repo has 8 commits since it was open-sourced on 2026-11-21, none with a Claude co-author line.",
+      "keywords": [
+        "Superhuman",
+        "Gmail client",
+        "Outlook client",
+        "Mac email",
+        "native email app",
+        "Rust",
+        "keyboard email"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/exo/1.webp",
+          "alt": "Exo's Important inbox with a list of made-up emails and a contact panel for the selected sender on the right",
+          "caption": "Split inbox with contact panel"
+        },
+        {
+          "src": "/assets/apps/exo/2.webp",
+          "alt": "The same Exo inbox in dark mode",
+          "caption": "Dark mode"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "CablePeek",
+      "slug": "cablepeek",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to digging through System Information for USB-C speeds",
+      "description": "A small Mac app that shows the USB-C link speed, or the charger's wattage, at the edge of the screen next to the port when you plug something in.",
+      "category": "Utilities",
+      "url": "https://cablepeek.pages.dev",
+      "linkText": "Visit site",
+      "download": "https://github.com/diegobruegger-prog/cablepeek/releases/latest",
+      "source": "https://github.com/diegobruegger-prog/cablepeek",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "maker": "diegobruegger-prog",
+      "icon": "⚡",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "Plug in a drive, dock or charger and CablePeek shows a small card beside that port for four seconds: 480 Mb/s with a warning that the cable is USB 2 only, 10 Gb/s with a rough copy time, or 96 W from a charger. It also reads SD card bus speed and Thunderbolt link speed, lists every device behind a hub, tells you when the cable is what limits charging, and lets you eject a drive from the card. Hover at the screen edge to see it again.\n\nIt needs an Apple Silicon Mac with macOS 14 or later, and USB-A ports are not shown. The app is not signed or notarized, so macOS warns you on first launch (it is also on Homebrew). It checks GitHub once a day for signed updates, which you can turn off; otherwise it makes no network requests.",
+      "builtWithAI": "Checked 2026-11-30: 18 of 21 commits in the CablePeek repo are co-authored by Claude (Claude Opus 5.5). The README ends with \"Built with help from Claude.\"",
+      "keywords": [
+        "USB-C",
+        "cable speed",
+        "cable tester",
+        "Thunderbolt",
+        "charger watts",
+        "menu bar",
+        "Mac utility"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/cablepeek/1.webp",
+          "alt": "Illustration of a laptop with a card at the left screen edge reading 480 Mb/s, this cable is USB 2 only",
+          "caption": "A slow cable (illustration from the maker)"
+        },
+        {
+          "src": "/assets/apps/cablepeek/2.webp",
+          "alt": "Illustration of a card at the screen edge reading 10 Gb/s, 100 GB in about 2 minutes, with an eject button",
+          "caption": "A fast drive with eject button (illustration)"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Budget",
+      "slug": "budget",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to YNAB and Quicken",
+      "description": "A calm, private budget app for Mac and Windows. No account, no subscription and no cloud: your data stays on your computer.",
+      "category": "Finance",
+      "url": "https://hendrikdemir.github.io/budget/",
+      "linkText": "Visit site",
+      "download": "https://github.com/hendrikdemir/budget/releases/latest",
+      "source": "https://github.com/hendrikdemir/budget",
+      "license": "GPL-3.0",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "maker": "Hendrik Demir",
+      "icon": "€",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "Budget starts simple: enter what comes in each month, give each kind of spending an amount, and see what is left at a glance. You can add spending by hand or import a CSV from any bank, with suggested budgets for payees you have seen before and likely duplicates unchecked. When you want more, Extended mode adds categories, splits, carried-over leftovers, savings tracking and an Outlook that projects your savings 12 months ahead.\n\nIt works in English or Dutch with any currency, keeps 14 daily backups, and runs on Apple Silicon Macs and 64-bit Windows 10 and 11. It is not code-signed yet, so macOS and Windows warn you on first launch, and the README shows how to get past that. It only contacts GitHub once a day to check for a new version, which you can turn off.",
+      "builtWithAI": "Checked 2026-11-30: 129 of 132 commits in the Budget repo are co-authored by Claude (most name Claude Opus 5.5), and the repo includes a CLAUDE.md file for the coding agent.",
+      "keywords": [
+        "YNAB",
+        "Quicken",
+        "budget app",
+        "personal finance",
+        "envelope budgeting",
+        "bank CSV import",
+        "offline budget"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/budget/1.webp",
+          "alt": "Budget's overview with made-up data: spent this month, bank and savings balances, and what is left in each budget",
+          "caption": "The month at a glance"
+        },
+        {
+          "src": "/assets/apps/budget/2.webp",
+          "alt": "The Outlook page projecting savings for the next twelve months, with made-up data",
+          "caption": "The Outlook"
+        },
+        {
+          "src": "/assets/apps/budget/3.webp",
+          "alt": "Reviewing transactions imported from a bank CSV, with suggested budgets and a likely duplicate unchecked",
+          "caption": "Bank import"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Ledger",
+      "slug": "ledger",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to YNAB and Monarch Money",
+      "description": "A household budget you host yourself, in Docker or as a Home Assistant app. Budgets, bills, debt payoff and a US tax estimate, all kept in one SQLite file on your own machine.",
+      "category": "Finance",
+      "url": "https://ledger-demo-ad6a24.fly.dev",
+      "linkText": "Try the demo",
+      "source": "https://github.com/moeckjeremy/ledger-home-finance",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Jeremy Moeck",
+      "icon": "$",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "Ledger began as one family's replacement for a paid budgeting app. Its dashboard shows what is left before payday and what is in checking, with budgets (set amounts or zero-based), recurring bills with a balance forecast, a debt payoff plan, savings goals and a running estimate of US federal and state income tax for the year (an estimate, not tax advice). It works on a phone and can be added to the home screen. The live demo uses made-up data and resets within the hour.\n\nYou run it yourself with one Docker command on a PC, Mac, NAS or Raspberry Pi, or install it as a Home Assistant app. Bank sync goes through SimpleFIN Bridge, a separate paid service, and the optional AI features need your own Anthropic API key. It has no TLS of its own, so set a password and keep it behind a VPN or reverse proxy. The maker calls it a personal project shared as it is, with nobody on call.",
+      "builtWithAI": "The maker's README: \"Ledger was written with Claude, Anthropic's AI model, and uses the Claude API for its optional AI features.\" Checked 2026-11-30: the repo's 49 commits carry no Claude co-author lines.",
+      "keywords": [
+        "YNAB",
+        "Monarch Money",
+        "self-hosted budget",
+        "Home Assistant",
+        "Docker",
+        "debt payoff",
+        "household finance"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ledger/1.webp",
+          "alt": "Ledger's dark dashboard with sample data: left before payday, checking balance, a written recap, net worth and budgets",
+          "caption": "Dashboard (sample data)"
+        },
+        {
+          "src": "/assets/apps/ledger/2.webp",
+          "alt": "The Budgets page with suggestions for covering categories that have gone over",
+          "caption": "Budgets"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Woodada",
+      "slug": "woodada",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to RunCat",
+      "description": "A cat that runs along your taskbar or Dock, faster the busier your computer gets. Collect fish as it runs and spend them on colors and gacha cats.",
+      "category": "Utilities",
+      "url": "https://hyuntae-jeong.github.io/Woodada/",
+      "linkText": "Visit site",
+      "download": "https://github.com/Hyuntae-Jeong/Woodada/releases/latest",
+      "source": "https://github.com/Hyuntae-Jeong/Woodada",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "maker": "Hyuntae Jeong",
+      "icon": "🐈",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "Woodada puts two small cats on your taskbar (or along the Dock on a Mac): one runs with CPU use, the other with memory use. As they run you earn fish to unlock 20 colors per cat or try the Cat Gacha for special skins like a ghost cat or a glitch cat, and it tells you how far they ran today based on your monitor's real size. Clicks pass through the cats, they hide in full-screen apps, and you can keep them out of screenshots.\n\nIt runs on Windows 10 and 11 as a single .exe and on macOS 12 or later (Apple Silicon and Intel), and updates itself. It is not signed, so expect a first-launch warning. The cat sprites come from RunCat365 under Apache 2.0, and the special skin designs are not covered by the MIT licence.",
+      "builtWithAI": "Checked 2026-11-30: 123 of 124 commits in the Woodada repo are co-authored by Claude (Claude Opus 5.5).",
+      "keywords": [
+        "RunCat",
+        "taskbar cat",
+        "CPU meter",
+        "desktop pet",
+        "Dock cat",
+        "system monitor"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/woodada/1.webp",
+          "alt": "Woodada's settings window: CPU and memory cat previews, size sliders, unlockable colors and special skins",
+          "caption": "Cats, colors and skins"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "iCalPad",
+      "slug": "icalpad",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Mathcad",
+      "description": "A free symbolic calculator that runs in your browser. Type equations anywhere on the page, use real units, get exact answers, and plot and animate functions.",
+      "category": "Science and space",
+      "url": "https://hse95.github.io/icalpad/",
+      "linkText": "Open app",
+      "source": "https://github.com/hse95/icalpad",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Sam Smith (Kansas State University)",
+      "icon": "∫",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "iCalPad is a free-form calculation page in the spirit of Mathcad: click anywhere and type. Units like 90 km/hr or 200 GPa convert on their own and mismatches are caught, ending a line with -> gives exact answers for integrals, derivatives, limits and equation solving, and plots follow the worksheet and can be animated. You can paste a photo of a problem and mark it up, and copy any line or the whole page as LaTeX. An optional SymPy solver (about 20 MB, downloaded only if you turn it on) handles harder problems.\n\nThe whole app is one HTML file, works on a phone and keeps worksheets in your browser. An optional assistant can turn a typed problem or a photo of handwritten work into a worksheet, using your own Anthropic API key. It is new and does not open .mcdx files, and the maker asks you to check every answer before relying on it in design work.",
+      "builtWithAI": "Checked 2026-11-30: all 6 commits in the iCalPad repo are authored by Claude, each with a Claude Opus 5.5 co-author line. The README credits the app to Sam Smith and \"Claude (Claude Fable 5.2, by Anthropic)\".",
+      "keywords": [
+        "Mathcad",
+        "SMath Studio",
+        "symbolic calculator",
+        "engineering calculator",
+        "units",
+        "LaTeX",
+        "CAS"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/icalpad/1.webp",
+          "alt": "An iCalPad worksheet with a symbolic integral, a solved quadratic, an OK check, a damped sine plot and an annotated triangle",
+          "caption": "Symbolic answers, plots and sketches"
+        },
+        {
+          "src": "/assets/apps/icalpad/2.webp",
+          "alt": "A beam flexure check written by the optional assistant and computed by iCalPad",
+          "caption": "Optional assistant (your own API key)"
+        },
+        {
+          "src": "/assets/apps/icalpad/3.webp",
+          "alt": "The symbolic math tour example in dark mode",
+          "caption": "Dark mode"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "taskbar-battery",
+      "slug": "taskbar-battery",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to G HUB and other vendor battery apps",
+      "description": "Shows the battery level of your wireless mouse, headset, earbuds, keyboard and controller right on the Windows 11 taskbar, without opening the maker's app.",
+      "category": "Utilities",
+      "url": "https://github.com/renanleonel/windows-taskbar-battery",
+      "linkText": "Get it on GitHub",
+      "download": "https://github.com/renanleonel/windows-taskbar-battery/releases/latest",
+      "source": "https://github.com/renanleonel/windows-taskbar-battery",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "maker": "Renan Leonel",
+      "icon": "🔋",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "taskbar-battery puts a small percentage for each wireless device next to the system tray, with an icon per device type, red text at 15% or below, a charging bolt, and a notification when a device runs low. It finds devices on its own: Logitech receivers and headsets, Bluetooth LE and classic Bluetooth, Xbox and PlayStation controllers, and dongles from Razer, Corsair, SteelSeries and others. It can also use HeadsetControl, if you install it, for more headsets.\n\nIt is a single executable of about 600 KB written in Rust, with no installer and no network requests. Many of the listed devices are marked as implemented but not yet tested on real hardware, so check the README's table for yours. It targets Windows 11 (Windows 10 is untested), and the exe is not code-signed, so SmartScreen warns on first run.",
+      "builtWithAI": "The maker's README: \"This project was fully built with Claude Opus 5.5.\" Checked 2026-11-30: 2 of 42 commits carry a Claude co-author line.",
+      "keywords": [
+        "battery widget",
+        "mouse battery",
+        "headset battery",
+        "Logitech G HUB",
+        "Bluetooth battery",
+        "taskbar",
+        "Windows 11"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Stella Scope",
+      "slug": "stella-scope",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to SimplyPrint and other print-farm dashboards",
+      "description": "A cockpit and flight recorder for Klipper, Prusa and FlashForge 3D printers: one wall for the whole farm, every printer in 3D, and every moment recorded and replayable.",
+      "category": "3D printing",
+      "url": "https://github.com/3d3dcanada/stella-scope-community",
+      "linkText": "Get it on GitHub",
+      "download": "https://github.com/3d3dcanada/stella-scope-community/releases/latest",
+      "source": "https://github.com/3d3dcanada/stella-scope-community",
+      "license": "AGPL-3.0",
+      "price": "Free",
+      "platforms": [
+        "Linux"
+      ],
+      "maker": "3D3D Canada",
+      "icon": "◉",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "Stella Scope shows every printer in your farm on one wall, with state, time left, temperatures, camera and a 3D view of the machine. It records everything each printer reports, so you can rewind to the moment a print went wrong. It also walks through calibration step by step, keeps a report and layer-by-layer timelapse for every print, tracks machine health over time, runs a print queue that matches files to suitable printers, and can watch for failures with Obico's open model running locally. There is no printer limit, no account and no cloud.\n\nThe ready-made download is a .deb for Debian and Ubuntu; Windows and Android need building from source for now (older installers on the maker's site still have a five-printer limit), and macOS is not supported. A demo mode with nine simulated printers lets you try it without a printer. The web interface has no login, so keep it on your own network.",
+      "builtWithAI": "The maker's README (section \"Built with AI\"): Stella Scope is \"built by one person at 3D3D with AI coding tools, mainly Anthropic's Claude\", with much of the code written with Claude and then reviewed and tested on their own farm. The README says a privacy cleanup of the history in November 2026 removed older AI co-author lines; checked 2026-11-30, 1 of the 6 public commits has a Claude co-author line.",
+      "keywords": [
+        "print farm",
+        "Klipper",
+        "Moonraker",
+        "PrusaLink",
+        "3D printer dashboard",
+        "Voron",
+        "OctoPrint",
+        "Obico"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/stella-scope/1.webp",
+          "alt": "The farm wall in demo mode: nine printer tiles with 3D models, nozzle and bed temperature dials and progress",
+          "caption": "The farm wall (demo)"
+        },
+        {
+          "src": "/assets/apps/stella-scope/2.webp",
+          "alt": "A single printer's cockpit with a 3D printer model in the middle and dials for nozzle, bed, speed, flow and fan",
+          "caption": "A printer's cockpit"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Do Not Feed the Kea",
+      "slug": "do-not-feed-the-kea",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by comedy first-person shooters",
+      "description": "A deadpan New Zealand comedy shooter in a browser tab: armed with a leaf blower, a park ranger keeps kea and possums off three stranded campervans until the highway reopens. Or play as the kea and steal the road cone.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "url": "https://kea.chrisbarlow.nz/",
+      "linkText": "Play now",
+      "source": "https://github.com/cgbarlow/kea-game",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Chris Barlow",
+      "icon": "🦜",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "A slip has closed an alpine highway in aftershock season, and you are the ranger on duty with one leaf blower. Blow kea off the campervans before they strip the wipers and seals, herd possums into trap boxes, and drop, cover and hold when an aftershock alert goes off. Nobody gets hurt: the kea just come back offended, and the jokes are in the dry official signs and HUD messages. Version 2 adds Kea mode, where you hop, flap and glide around the car park stealing rubber parts and the Department's road cone while an AI ranger tries to blow you away.\n\nThe whole game is one HTML file of about 1.1 MB, with the terrain, forest, vans, animals and sound all generated in code. It is made for desktop Chrome or Edge with a hardware GPU and adjusts its quality to hold 60 fps. The live site uses Google Analytics for page views and shift results.",
+      "builtWithAI": "The README says the game was built with Claude Code running Claude Opus 5.5, using a multi-agent skill for single-file browser games (spec, parallel module builders, a blind screenshot critic and a playtest bot). Checked 2026-11-30: 54 of its 61 commits are co-authored by Claude.",
+      "keywords": [
+        "kea",
+        "new zealand",
+        "leaf blower",
+        "comedy shooter",
+        "first-person",
+        "three.js",
+        "browser game",
+        "single file"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/do-not-feed-the-kea/1.webp",
+          "alt": "First-person view holding a leaf blower in a car park, with three campervans, an orange DROP COVER HOLD aftershock alert and the campervan register in the corner",
+          "caption": "An aftershock alert mid-shift"
+        },
+        {
+          "src": "/assets/apps/do-not-feed-the-kea/2.webp",
+          "alt": "A kea perched on a campervan cab while a possum heads for the door",
+          "caption": "Kea and possums at work"
+        },
+        {
+          "src": "/assets/apps/do-not-feed-the-kea/3.webp",
+          "alt": "Playing as a kea carrying an orange road cone over the campervans, with the ranger below",
+          "caption": "Kea mode: stealing the cone"
+        },
+        {
+          "src": "/assets/apps/do-not-feed-the-kea/4.webp",
+          "alt": "The kea's stash on the scree above the car park, with the road cone, rubber parts and a NOTICE TO KEA sign",
+          "caption": "The kea stash"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Synth Patch Hero",
+      "slug": "synth-patch-hero",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by modular synth puzzle games",
+      "description": "A browser puzzle game that teaches synthesizer sound design: patch oscillators, filters, envelopes and effects on a modular rack until your sound matches the client's.",
+      "category": "Games",
+      "genres": [
+        "Puzzle"
+      ],
+      "url": "https://swarkentin.github.io/synth-patch-hero/",
+      "linkText": "Play now",
+      "source": "https://github.com/swarkentin/synth-patch-hero",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Sheldon Warkentin (swarkentin)",
+      "icon": "🎛️",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "You play a broke musician taking gigs from artists who want very specific sounds. Each gig gives you a reference sound and a rack: add modules, drag cables between jacks, turn knobs, and compare your sound with theirs on an oscilloscope, loudness and spectrum display. Send it at a 90% match or better. Every gig teaches one idea, from a seven-lesson Basics chapter through filters, bass, pads, FM, effects, sequencing and a repair shop, plus a free sandbox. A Help button can point out what is missing and explain the knob that matters most.\n\nIt runs in the browser on desktop and phones, with headphones recommended, and USB/MIDI keyboards work in Chrome, Edge, Opera and Firefox on desktop. Progress stays in your browser, with no accounts or analytics. The matching listens to the audio, so any patch that sounds right passes, though some players found it fussy about exact values.",
+      "builtWithAI": "Checked 2026-11-30: all 55 commits in the repo are co-authored by Claude (Claude Opus 5.5), and it includes a CLAUDE.md file for the coding agent. The maker's Show HN post says he made it \"with the help of our friend Claude\".",
+      "keywords": [
+        "synthesizer",
+        "modular synth",
+        "sound design",
+        "music education",
+        "eurorack",
+        "web audio",
+        "midi",
+        "patching"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/synth-patch-hero/1.webp",
+          "alt": "Desktop layout with the gig brief on the left, a rack of patched modules in the middle and a compare panel with an oscilloscope on the right",
+          "caption": "Patching a gig on desktop"
+        },
+        {
+          "src": "/assets/apps/synth-patch-hero/2.webp",
+          "alt": "Phone layout with a compare strip on top and a zoomable board of modules and cables below",
+          "caption": "On a phone"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Thane's Quest",
+      "slug": "thanes-quest",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by 1980s graphic adventure RPGs",
+      "description": "An open-world action RPG in a retro typing-adventure shell: walk a frozen valley in chunky pixel art, fight in real time, and talk, trade and explore by clicking, tapping or typing.",
+      "category": "Games",
+      "genres": [
+        "RPG",
+        "Adventure",
+        "Open world"
+      ],
+      "url": "https://thanes-quest.daventry.io/",
+      "linkText": "Play now",
+      "source": "https://github.com/rdhelms/thanes-quest",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Robby Helms (rdhelms)",
+      "icon": "❄️",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "You arrive in a small snowbound valley with no past and a village that needs help. Fights are real time with timed parries, six skills rise only by use, and runewords are learned from standing stones. Everything else can be done with numbered buttons, but typing reaches more: things to ask about, things to try, and most of the jokes. Past the hand-made valley, new country is generated a screen at a time, getting tougher the further you go, with vaults, hidden scenes, day and night, and two stories with two endings.\n\nIt runs in the browser on desktop, phones and tablets, with on-screen controls on touch devices. The 320x200 pixel art, music and sound are all drawn and synthesized in code, and saves stay in your browser. The maker notes some story inconsistencies and places where the text and pictures don't quite match.",
+      "builtWithAI": "The maker's Show HN post (2026-11-23) says he used Claude Fable to make it, and that the valley's places and the scenes in the wild were made and written by Fable. Checked 2026-11-30: 82 of its 91 commits are co-authored by Claude (mostly Claude Fable 5.2, some Claude Opus 5.5), and the repo includes a CLAUDE.md file.",
+      "keywords": [
+        "text adventure",
+        "pixel art",
+        "retro rpg",
+        "typing game",
+        "parser game",
+        "open world",
+        "procedural",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/thanes-quest/1.webp",
+          "alt": "Pixel-art snowy village with two log houses, a well, a woodpile and villagers, the player standing on the path",
+          "caption": "The village"
+        },
+        {
+          "src": "/assets/apps/thanes-quest/2.webp",
+          "alt": "A dialogue box over the village where a villager named Sigga asks the player where they are from",
+          "caption": "Talking to the villagers"
+        },
+        {
+          "src": "/assets/apps/thanes-quest/3.webp",
+          "alt": "The Thane's Quest title over the same village at night, with lit windows and a moon",
+          "caption": "The village at night"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Overdrive Riot",
+      "slug": "overdrive-riot",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by 16-bit combat racing games",
+      "description": "A combat racing game in one browser tab: four tracks on four planets, rockets, mines and nitro, three AI rivals that shoot back, and a championship with a garage for upgrades.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving",
+        "Action"
+      ],
+      "url": "https://0xinsiderhq.github.io/overdrive-riot/",
+      "linkText": "Play now",
+      "source": "https://github.com/0xInsiderhq/overdrive-riot",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "0xInsiderhq",
+      "icon": "🏎️",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "Pick a buggy, truck or wedge and race three AI rivals on a desert, a neon city, an ice moon and a lava world with a jump over the lava. Shoot forward, drop mines, grab pickups on the track and hit nitro, while the rivals do the same to you. Championship mode pays prize money to spend in the garage on engine, tires, armor, weapons, nitro and mines, and Quick race lets you pick any track.\n\nIt works on desktop with the keyboard and on phones with drag-to-steer and on-screen buttons. Everything on screen and every sound is made in code, including five original tunes and a race announcer that uses the browser's speech voice. It is a new, small project from the maker of Wild Fields 1648.",
+      "builtWithAI": "The README calls it \"a combat racing game written by Claude\". Checked 2026-11-30: the repo has a single commit, co-authored by Claude Fable 5.2.",
+      "keywords": [
+        "combat racing",
+        "car combat",
+        "racing game",
+        "three.js",
+        "browser game",
+        "retro",
+        "mobile game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/overdrive-riot/1.webp",
+          "alt": "Top-down view of cars racing on a curved lava-world track as a rocket explodes behind them, with WRECKED VIPER and +$1,000 on screen",
+          "caption": "Wrecking a rival on the lava track"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Scrapyard Siege",
+      "slug": "scrapyard-siege",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by arena wave shooters",
+      "description": "A first-person shooter in the browser: hold an abandoned scrapyard against endless waves of hover drones with a pulse rifle and grenades, while crates and explosive barrels react to every blast.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "url": "https://scrapyard.usebanter.ai",
+      "linkText": "Play now",
+      "source": "https://github.com/dvaldes1238/scrapyard-siege",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "dvaldes1238",
+      "icon": "💥",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "Golden hour in a scrapyard: drones pour over the walls in waves, from orbiting seekers to diving bombers and armored brutes. You have a full-auto pulse rifle, a recharging under-barrel grenade launcher, health that regenerates and a score to beat. About 80 crates, drums and explosive barrels are physics objects, so blasts push everything around and barrels chain into each other.\n\nIt was made to show how far browser graphics and physics can go, using Babylon.js and Havok physics, with every mesh, texture and sound generated in code. It needs a desktop browser with a mouse or trackpad (tested in Chrome and Safari on a Mac). There are no touch controls, so phones and tablets are not supported.",
+      "builtWithAI": "The README says it was built in one day (26 November 2026) with Claude Code: a lead agent wrote the design and shared contracts, four subagents built the world, player, enemies and UI in parallel, and the lead integrated and play-tested them. Checked 2026-11-30: the repo has a single commit, co-authored by Claude Opus 5.5.",
+      "keywords": [
+        "fps",
+        "first-person shooter",
+        "wave shooter",
+        "drones",
+        "babylon.js",
+        "havok physics",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/scrapyard-siege/1.webp",
+          "alt": "First-person view with a pulse rifle firing at a hovering drone in a scrapyard at dusk, with containers, crates and a red barrel",
+          "caption": "Wave 4 in the scrapyard"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Firefly Jar",
+      "slug": "firefly-jar",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Inspired by cozy first-person exploration games",
+      "description": "A five-minute cozy browser game: as an eight-year-old in a summer meadow at dusk, catch twenty fireflies in a glass jar before dark, then let them go.",
+      "category": "Games",
+      "genres": [
+        "Cozy and relaxing"
+      ],
+      "url": "https://starknightt.github.io/firefly-jar/",
+      "linkText": "Play now",
+      "source": "https://github.com/StarKnightt/firefly-jar",
+      "license": "No licence (source visible)",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Prasenjit (StarKnightt)",
+      "icon": "✨",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "You stand in tall grass at the edge of a small town with a jar in your hands as golden hour turns into night. Wander the meadow, past an oak with a tire swing and a farmhouse with a porch light, and catch fireflies one by one. Each catch makes the jar glow brighter and brings the night a little closer, and after dark the fireflies get shy. A music box melody grows as the jar fills, and when it holds twenty you open the lid.\n\nIt plays on desktop with mouse and keyboard and on phones with touch controls, and it adjusts its quality to the device. It uses three.js plus some third-party assets, all listed with their licences in the repo's CREDITS file: CC0 models and textures from Poly Haven, real cricket and breeze recordings from Freesound, and open hand models and fonts. The repo has no licence file, so the code is visible but not open source.",
+      "builtWithAI": "The README says the game was built by Claude Code (Fable 5.2) from a single prompt, which it quotes in full, with a critic subagent reviewing screenshots each round. Checked 2026-11-30: 15 of its 20 commits are co-authored by Claude Fable 5.2. The repo has no licence file.",
+      "keywords": [
+        "fireflies",
+        "cozy game",
+        "summer evening",
+        "nostalgia",
+        "relaxing",
+        "three.js",
+        "webgpu",
+        "short game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/firefly-jar/1.webp",
+          "alt": "First-person view of a child's hands holding a glass jar in a golden meadow at sunset, with fireflies, an oak tree and a white farmhouse, under the Firefly Jar title",
+          "caption": "Golden hour in the meadow"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Clanbound",
+      "slug": "clanbound",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Inspired by fantasy roguelike deckbuilders",
+      "description": "A free fantasy roguelike deckbuilder in the browser: pick one of 10 heroes, summon creatures onto your battle line and fight through 3 acts to the final boss.",
+      "category": "Games",
+      "genres": [
+        "Card games",
+        "Roguelike",
+        "Strategy"
+      ],
+      "url": "https://assetsmithy.itch.io/clanbound",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "AssetSmithy",
+      "icon": "🃏",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "Each hero has a starting deck, a relic and cards of their own. Creatures take a spot on your battle line and fight beside you, while spells and attacks work right away; some enemies strike past the line, and creatures with Taunt pull those attacks onto themselves. There are 224 cards in 7 clans, 99 enemies, relics, potions, voiced events and a branching map with merchants, campfires and treasure. An optional hard mode makes enemies hit harder, and the run saves after every room.\n\nIt plays with the mouse in desktop browsers (Chrome, Edge, Firefox) and is not made for phones. The first start downloads about 8 MB. The maker says the balancing is still done by feel and asks for feedback.",
+      "builtWithAI": "The itch.io page says \"the code was written with Claude Code\" and credits \"Code: Claude Code\". The art and music come from the maker's own asset packs, made with AI tools and reworked by hand, and the voices and sound effects were generated with ElevenLabs.",
+      "keywords": [
+        "deckbuilder",
+        "card battler",
+        "roguelite",
+        "fantasy",
+        "heroes",
+        "turn-based",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/clanbound/1.webp",
+          "alt": "A card battle in an autumn forest, with the druid's wolves and a mushroom creature facing two bandits",
+          "caption": "Battle line"
+        },
+        {
+          "src": "/assets/apps/clanbound/2.webp",
+          "alt": "The hero select screen in a tavern, showing the Death Knight and his starting deck",
+          "caption": "Choose your hero"
+        },
+        {
+          "src": "/assets/apps/clanbound/3.webp",
+          "alt": "The branching Act 1 map leading up to the Spore Sovereign boss",
+          "caption": "The map"
+        },
+        {
+          "src": "/assets/apps/clanbound/4.webp",
+          "alt": "A campfire by a waterfall offering Rest or Smith",
+          "caption": "Campfire"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Crosstographer",
+      "slug": "crosstographer",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Inspired by first-person dungeon crawlers and crossword puzzles",
+      "description": "A crossword dungeon crawler made in a weekend for a game jam: map a locked-down starship on foot, then chain the crossword clues hidden in its corridors to escape.",
+      "category": "Games",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "url": "https://nicklesimba.itch.io/crosstographer",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Windows"
+      ],
+      "maker": "Banana Moon Studios",
+      "icon": "🧩",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "You walk a starship's corridors in first person while drawing your own map on a grid beside the view. Words you find unlock parts of a crossword, and solving clues opens the way forward. A character named Ida guides you through the ship's systems.\n\nIt was made over one weekend for the 2026 Texas Game Jam, so it is a short prototype. It plays in the browser, and there is a Windows download (about 55 MB). A keybind bug that could block progress in the jam version has since been fixed.",
+      "builtWithAI": "The itch.io page says \"This game was programmed using Claude Code.\" The makers say no AI was used for the gameplay, level design, writing, artwork or music, which came from a four-person team.",
+      "keywords": [
+        "crossword",
+        "word puzzle",
+        "dungeon crawler",
+        "mapping",
+        "starship",
+        "game jam",
+        "sci-fi"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/crosstographer/1.webp",
+          "alt": "The title screen with the name spelled in crossword squares and two characters peeking around a wall",
+          "caption": "Title"
+        },
+        {
+          "src": "/assets/apps/crosstographer/2.webp",
+          "alt": "A first-person view of a corridor opening onto an indoor garden, with the hand-drawn map beside it",
+          "caption": "Exploring the ship"
+        },
+        {
+          "src": "/assets/apps/crosstographer/3.webp",
+          "alt": "Talking with Ida in a starship corridor",
+          "caption": "Meeting Ida"
+        },
+        {
+          "src": "/assets/apps/crosstographer/4.webp",
+          "alt": "A terminal handing out a keycard, with the crossword map growing on the right",
+          "caption": "Crossword map"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "FALAJ",
+      "slug": "falaj",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Inspired by educational management sims",
+      "description": "A short 3D game about money where you keep a desert oasis: your salary is water, and you send it down a traditional channel to pay bills or fill a savings cistern.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Story and text"
+      ],
+      "url": "https://jamesofoaye.itch.io/falaj",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Hisab Team",
+      "icon": "💧",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "Each month your pay arrives at the well and you set gates on the channel for home, food, transport and family; whatever reaches the stone cistern is your emergency savings. Debt repayments take their water first, leaks lose some, and when a drought cuts your pay you choose how to cover the gap with the full cost of each option shown, including an Islamic finance option. A counsellor under the ghaf tree helps you plan debt payoff, and later your daughter Noor inherits the oasis and your habits.\n\nA full run takes 10 to 15 minutes across three chapters and fifteen missions, and you cannot fail. It is in English and Arabic, works with the keyboard alone or taps alone, has no timers, and includes captions, larger text, a simple-language mode and reduced motion. It was made in Abu Dhabi for the Zoud GameLab 2026 jam and is still in development. The numbers are simplified and it is not financial advice.",
+      "builtWithAI": "The itch.io page says \"Claude Code wrote the code, including the procedural 3D models\", and drafted the English text and the Arabic translation, all directed and reviewed by the developer. Claude was used for design research; the music, sound effects and the counsellor's voice came from ElevenLabs. No AI-generated images are used.",
+      "keywords": [
+        "financial literacy",
+        "savings",
+        "budgeting",
+        "educational",
+        "oasis",
+        "arabic",
+        "3d",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/falaj/1.webp",
+          "alt": "An overhead view of the oasis with the water channel, numbered gates and plots for home, table, road and lamps",
+          "caption": "The oasis"
+        },
+        {
+          "src": "/assets/apps/falaj/2.webp",
+          "alt": "A shortfall dialog comparing a credit card, a personal loan, Islamic finance and leaving a bill unpaid",
+          "caption": "Covering a shortfall"
+        },
+        {
+          "src": "/assets/apps/falaj/3.webp",
+          "alt": "The keeper by the channel with the interface in Arabic",
+          "caption": "Arabic version"
+        },
+        {
+          "src": "/assets/apps/falaj/4.webp",
+          "alt": "The end screen where Noor inherits the oasis and the habits you built",
+          "caption": "Noor inherits"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "MEOWCHA",
+      "slug": "meowcha",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Inspired by pixel-art puzzle platformers",
+      "description": "A pixel-art puzzle platformer where a small cat pilots a heavy rescue robot, hopping out of its hatch to reach places the robot cannot.",
+      "category": "Games",
+      "genres": [
+        "Puzzle",
+        "Platformer"
+      ],
+      "url": "https://funkyape.itch.io/meowcha",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "funkyApe",
+      "icon": "🐱",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "The robot rams cracked walls, holds down plates, blocks lasers and charges through crates; the cat jumps high, climbs scratch walls, crawls through vents and drives a crane. While the cat is out the robot stands still, so each level is about where to park it. Nine levels cross a lab, a factory and a tower, ending in a three-round fight with a giant vacuum, and each level has hidden fish and three stars to earn.\n\nIt was made for AI game jams with a movement-only rule: there are no action buttons or menus, and even the volume is a speaker the cat touches. It plays in desktop browsers with a keyboard; gamepad support is experimental and it does not work on phones or tablets. It is still in development.",
+      "builtWithAI": "The itch.io page says it was \"Made by funkyape with Claude Code (Anthropic)\": Claude Code wrote the code and texts, built the levels and drew the pixel art in code, while the maker directed and playtested. A few props, concept pictures and two music tracks were also AI-generated.",
+      "keywords": [
+        "cat",
+        "robot",
+        "mech",
+        "puzzle platformer",
+        "pixel art",
+        "game jam",
+        "short game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/meowcha/1.webp",
+          "alt": "The first level, with the robot's computer greeting the cat",
+          "caption": "Boarding"
+        },
+        {
+          "src": "/assets/apps/meowcha/2.webp",
+          "alt": "The robot charging through a cracked wall next to crates",
+          "caption": "Charge"
+        },
+        {
+          "src": "/assets/apps/meowcha/3.webp",
+          "alt": "The robot blocking two laser beams with its body while a guard dog looks on",
+          "caption": "Blocking lasers"
+        },
+        {
+          "src": "/assets/apps/meowcha/4.webp",
+          "alt": "The cat in the crane lifting the robot under a full moon",
+          "caption": "The crane"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
+    },
+    {
+      "name": "Two Castles",
+      "slug": "two-castles",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Inspired by one-lane castle battlers",
+      "description": "A pocket-sized real-time castle battler for phones: mine gold, build up an army and tear down a goblin warlord's castle before he tears down yours.",
+      "category": "Games",
+      "genres": [
+        "Strategy",
+        "RTS"
+      ],
+      "url": "https://emberbit.itch.io/two-castles",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "emberBit",
+      "icon": "🏰",
+      "tile": "",
+      "added": "2026-11-30",
+      "longDescription": "You and a goblin warlord face each other across a single lane. Hire workers to mine gold, clear the forest for room, then build barracks, armories and war halls to train swordsmen, archers and champions, with towers and gates holding the line. When you are ready, hit Charge to send everyone at the enemy keep, or Retreat before your army is wiped out.\n\nA match takes a few minutes and is played with one thumb in portrait mode in the browser; it works on desktop too. It was made for a 48-hour game jam and is still in development. The pixel art, sounds, music and font come from other creators' asset packs.",
+      "builtWithAI": "The itch.io page says \"All of the code was built from scratch with Claude Code on the Phaser 4 engine\", including the battle simulation, the goblin AI, the UI, the effects and the audio.",
+      "keywords": [
+        "castle",
+        "real-time strategy",
+        "medieval",
+        "goblins",
+        "mobile game",
+        "one-thumb",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/two-castles/1.webp",
+          "alt": "Your castle and buildings by a lake, with the barracks menu open",
+          "caption": "Your kingdom"
+        },
+        {
+          "src": "/assets/apps/two-castles/2.webp",
+          "alt": "Your troops meeting goblins in the middle of the lane",
+          "caption": "The battle lane"
+        },
+        {
+          "src": "/assets/apps/two-castles/3.webp",
+          "alt": "Your army attacking the goblin keep, whose health bar is nearly empty",
+          "caption": "Storming the keep"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-11-30",
+        "none": true
+      }
     }
   ]
 }

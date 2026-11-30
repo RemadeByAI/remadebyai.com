@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d0b">
+  <meta name="color-scheme" content="dark">
+  <meta name="darkreader-lock">
+  <title>Stella Scope: Alternative to SimplyPrint and other print-farm dashboards</title>
+  <meta name="description" content="Stella Scope, alternative to SimplyPrint and other print-farm dashboards. A cockpit and flight recorder for Klipper, Prusa and FlashForge 3D printers…">
+  <link rel="canonical" href="https://remadebyai.com/apps/stella-scope/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RemadeByAI">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Stella Scope: Alternative to SimplyPrint and other print-farm dashboards">
+  <meta property="og:description" content="Stella Scope, alternative to SimplyPrint and other print-farm dashboards. A cockpit and flight recorder for Klipper, Prusa and FlashForge 3D printers…">
+  <meta property="og:url" content="https://remadebyai.com/apps/stella-scope/">
+  <meta property="og:image" content="https://remadebyai.com/assets/apps/stella-scope/1.webp">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="The farm wall in demo mode: nine printer tiles with 3D models, nozzle and bed temperature dials and progress">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stella Scope: Alternative to SimplyPrint and other print-farm dashboards">
+  <meta name="twitter:description" content="Stella Scope, alternative to SimplyPrint and other print-farm dashboards. A cockpit and flight recorder for Klipper, Prusa and FlashForge 3D printers…">
+  <meta name="twitter:image" content="https://remadebyai.com/assets/apps/stella-scope/1.webp">
+  <meta name="twitter:image:alt" content="The farm wall in demo mode: nine printer tiles with 3D models, nozzle and bed temperature dials and progress">
+  <script>(function(){var t='dark';try{if(localStorage.getItem('theme')==='light')t='light'}catch(e){}var d=document.documentElement;d.setAttribute('data-theme',t);if(t==='light'){var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content='light';m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#f5f8f3'}})();</script>
+  <link rel="stylesheet" href="/styles.css?v=894197e3d0">
+  <script src="/site.js?v=44c8a7ff7e" defer></script>
+  <link rel="alternate" type="application/rss+xml" title="RemadeByAI: new apps and news" href="https://remadebyai.com/feed.xml">
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"0f5ef649282441df8c6138452124737d"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://remadebyai.com/apps/stella-scope/#app","name":"Stella Scope","description":"A cockpit and flight recorder for Klipper, Prusa and FlashForge 3D printers: one wall for the whole farm, every printer in 3D, and every moment recorded and replayable.","applicationCategory":"DesignApplication","applicationSubCategory":"3D printing","url":"https://github.com/3d3dcanada/stella-scope-community","mainEntityOfPage":"https://remadebyai.com/apps/stella-scope/","operatingSystem":"Linux","license":"AGPL-3.0","downloadUrl":"https://github.com/3d3dcanada/stella-scope-community/releases/latest","screenshot":["https://remadebyai.com/assets/apps/stella-scope/1.webp","https://remadebyai.com/assets/apps/stella-scope/2.webp"],"image":"https://remadebyai.com/assets/apps/stella-scope/1.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"3D3D Canada"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://remadebyai.com/"},{"@type":"ListItem","position":2,"name":"3D printing","item":"https://remadebyai.com/categories/3d-printing/"},{"@type":"ListItem","position":3,"name":"Stella Scope","item":"https://remadebyai.com/apps/stella-scope/"}]}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="35" height="35"><span>RemadeBy<em>AI</em><small>.com</small></span></a>
+    <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/apps/">All apps</a><a href="/news/">News</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
+    <form class="site-search" action="/apps/" method="get" role="search" data-clicks="https://remadebyai-clicks.remadebyai.workers.dev/click">
+      <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
+      <ul class="site-search-results" id="site-search-results" role="listbox" aria-label="Matching apps" hidden></ul>
+    </form>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode"><span class="to-light"><span class="icon" aria-hidden="true">☀︎</span><span class="label">Light mode</span></span><span class="to-dark"><span class="icon" aria-hidden="true">☾</span><span class="label">Dark mode</span></span></button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap app-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/categories/3d-printing/">3D printing</a> / <span>Stella Scope</span></nav>
+  <section class="app-hero" aria-labelledby="app-title">
+    <div>
+      <div class="app-title-row"><span class="tile" aria-hidden="true">◉</span><small class="owner">Open source</small></div>
+      <h1 id="app-title">Stella Scope</h1>
+      <p class="lede">Alternative to SimplyPrint and other print-farm dashboards</p>
+      <p class="app-summary">A cockpit and flight recorder for Klipper, Prusa and FlashForge 3D printers: one wall for the whole farm, every printer in 3D, and every moment recorded and replayable.</p>
+      <div class="app-actions"><a class="button primary" href="https://github.com/3d3dcanada/stella-scope-community/releases/latest" data-track="download" data-app="stella-scope" target="_blank" rel="noopener">Download</a><a class="button" href="https://github.com/3d3dcanada/stella-scope-community" data-track="site" data-app="stella-scope" target="_blank" rel="noopener">Get it on GitHub</a></div>
+    </div>
+    <dl class="facts">
+      <div><dt>Category</dt><dd><a href="/categories/3d-printing/">3D printing</a></dd></div>
+      <div><dt>Replaces</dt><dd>SimplyPrint and other print-farm dashboards</dd></div>
+      <div><dt>Platforms</dt><dd>Linux</dd></div>
+      <div><dt>Licence</dt><dd>AGPL-3.0</dd></div>
+      <div><dt>Price</dt><dd>Free</dd></div>
+      <div><dt>Made by</dt><dd>3D3D Canada</dd></div>
+      <div><dt>Source code</dt><dd><a href="https://github.com/3d3dcanada/stella-scope-community" data-track="source" data-app="stella-scope" target="_blank" rel="noopener">github.com/3d3dcanada/stella-scope-community</a></dd></div>
+      <div><dt>Listed</dt><dd>November 30, 2026</dd></div>
+    </dl>
+  </section>
+  <section class="app-section" aria-labelledby="about-app-title"><h2 id="about-app-title">About Stella Scope</h2><div class="prose"><p>Stella Scope shows every printer in your farm on one wall, with state, time left, temperatures, camera and a 3D view of the machine. It records everything each printer reports, so you can rewind to the moment a print went wrong. It also walks through calibration step by step, keeps a report and layer-by-layer timelapse for every print, tracks machine health over time, runs a print queue that matches files to suitable printers, and can watch for failures with Obico's open model running locally. There is no printer limit, no account and no cloud.</p>
+<p>The ready-made download is a .deb for Debian and Ubuntu; Windows and Android need building from source for now (older installers on the maker's site still have a five-printer limit), and macOS is not supported. A demo mode with nine simulated printers lets you try it without a printer. The web interface has no login, so keep it on your own network.</p></div></section>
+  
+  <section class="app-section" aria-labelledby="shots-title">
+    <h2 id="shots-title">Screenshots</h2>
+    <div class="shots"><figure><a href="/assets/apps/stella-scope/1.webp"><img src="/assets/apps/stella-scope/thumb/1.webp" alt="The farm wall in demo mode: nine printer tiles with 3D models, nozzle and bed temperature dials and progress" width="960" height="540" loading="lazy" decoding="async"></a><figcaption>The farm wall (demo)</figcaption></figure><figure><a href="/assets/apps/stella-scope/2.webp"><img src="/assets/apps/stella-scope/thumb/2.webp" alt="A single printer's cockpit with a 3D printer model in the middle and dials for nozzle, bed, speed, flow and fan" width="960" height="540" loading="lazy" decoding="async"></a><figcaption>A printer's cockpit</figcaption></figure></div>
+  </section>
+  <section class="app-section" aria-labelledby="built-title">
+    <h2 id="built-title">How it was built with AI</h2>
+    <div class="prose"><p>The maker's README (section &quot;Built with AI&quot;): Stella Scope is &quot;built by one person at 3D3D with AI coding tools, mainly Anthropic's Claude&quot;, with much of the code written with Claude and then reviewed and tested on their own farm. The README says a privacy cleanup of the history in November 2026 removed older AI co-author lines; checked 2026-11-30, 1 of the 6 public commits has a Claude co-author line.</p></div>
+  </section>
+  
+  <section class="app-section" aria-labelledby="buzz-title">
+    <h2 id="buzz-title">What people say</h2>
+    <p class="muted">No outside reviews of Stella Scope yet. We last checked November 30, 2026.</p>
+  </section>
+  <section class="app-section" aria-labelledby="review-title">
+    <h2 id="review-title">Our review</h2>
+    <p class="muted">We haven't reviewed Stella Scope yet.</p>
+  </section>
+  
+  <section class="app-section" aria-labelledby="related-title">
+    <h2 id="related-title">More in 3D printing</h2>
+    <div class="cards">
+<article class="card" data-group="open" data-category="3d-printing" data-platform="macOS|Windows" data-price="Freemium" data-licence="MIT" data-search="bambu bar alternative to bambu handy keeps your bambu lab 3d printer's progress and time left in the mac menu bar or windows tray, with temperatures, filament, the camera and print controls a click away. 3d printing open source nina labs macos windows mit freemium bambu lab bambu handy bambu studio orcaslicer 3d printer monitor menu bar ams p1s">
+  <div class="card-top"><span class="tile bar" aria-hidden="true">▤</span><small>Open source</small></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/bambu-bar/">Bambu Bar</a></h3>
+  <p class="alternative">Alternative to Bambu Handy</p>
+  <p>Keeps your Bambu Lab 3D printer's progress and time left in the Mac menu bar or Windows tray, with temperatures, filament, the camera and print controls a click away.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/3d-printing/">3D printing</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card" data-group="open" data-category="3d-printing" data-platform="Web" data-price="Free" data-licence="AGPL-3.0" data-search="printstash alternative to manyfold a self-hosted library for your 3d models that keeps each model's files, g-code revisions, slicer settings and print results together, and can send jobs to your printers. 3d printing open source xiao villamor web agpl-3.0 free manyfold 3d model library stl organizer g-code manager klipper moonraker octoprint spoolman">
+  <div class="card-top"><span class="tile" aria-hidden="true">▦</span><small>Open source</small></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/printstash/">PrintStash</a></h3>
+  <p class="alternative">Alternative to Manyfold</p>
+  <p>A self-hosted library for your 3D models that keeps each model's files, G-code revisions, slicer settings and print results together, and can send jobs to your printers.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/3d-printing/">3D printing</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card" data-group="open" data-category="3d-printing" data-platform="Web" data-price="Free" data-licence="AGPL-3.0" data-search="layerling alternative to tinkercad easy 3d design for people with a 3d printer: drop shapes on a plate, turn shapes into holes, round edges and export for your slicer. runs in the browser with no account. 3d printing open source stefan (henmedia) web agpl-3.0 free tinkercad fusion 360 3d cad stl 3mf 3d printing design bambu gridfinity">
+  <div class="card-top"><span class="tile" aria-hidden="true">◩</span><small>Open source</small></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/layerling/">layerling</a></h3>
+  <p class="alternative">Alternative to Tinkercad</p>
+  <p>Easy 3D design for people with a 3D printer: drop shapes on a plate, turn shapes into holes, round edges and export for your slicer. Runs in the browser with no account.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/3d-printing/">3D printing</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+</div>
+  </section>
+  
+  <details class="badge-box">
+    <summary>Made Stella Scope? Add a “Listed on RemadeByAI” badge to your README</summary>
+    <div class="badge-body">
+      <p class="badge-previews"><img src="/assets/badge/listed-dark.svg" alt="Listed on RemadeByAI (dark)" width="172" height="28"> <img src="/assets/badge/listed-light.svg" alt="Listed on RemadeByAI (light)" width="172" height="28"></p>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, dark badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-dark.svg)](https://remadebyai.com/apps/stella-scope/)</code></pre></div>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, light badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-light.svg)](https://remadebyai.com/apps/stella-scope/)</code></pre></div>
+      <p class="muted">Want it to follow the reader's light or dark mode on GitHub? See <a href="/badge/?app=stella-scope">the badge page</a>.</p>
+    </div>
+  </details>
+</div>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/" target="_blank" rel="noopener">EmuKey LLC</a>.)</em></p></div>
+    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
+  </div>
+</footer>
+</body>
+</html>

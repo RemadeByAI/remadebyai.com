@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d0b">
+  <meta name="color-scheme" content="dark">
+  <meta name="darkreader-lock">
+  <title>Ledger: Alternative to YNAB and Monarch Money | RemadeByAI</title>
+  <meta name="description" content="Ledger, alternative to YNAB and Monarch Money. A household budget you host yourself, in Docker or as a Home Assistant app. Budgets, bills, debt payoff…">
+  <link rel="canonical" href="https://remadebyai.com/apps/ledger/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RemadeByAI">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Ledger: Alternative to YNAB and Monarch Money | RemadeByAI">
+  <meta property="og:description" content="Ledger, alternative to YNAB and Monarch Money. A household budget you host yourself, in Docker or as a Home Assistant app. Budgets, bills, debt payoff…">
+  <meta property="og:url" content="https://remadebyai.com/apps/ledger/">
+  <meta property="og:image" content="https://remadebyai.com/assets/apps/ledger/1.webp">
+  <meta property="og:image:width" content="1400">
+  <meta property="og:image:height" content="875">
+  <meta property="og:image:alt" content="Ledger's dark dashboard with sample data: left before payday, checking balance, a written recap, net worth and budgets">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ledger: Alternative to YNAB and Monarch Money | RemadeByAI">
+  <meta name="twitter:description" content="Ledger, alternative to YNAB and Monarch Money. A household budget you host yourself, in Docker or as a Home Assistant app. Budgets, bills, debt payoff…">
+  <meta name="twitter:image" content="https://remadebyai.com/assets/apps/ledger/1.webp">
+  <meta name="twitter:image:alt" content="Ledger's dark dashboard with sample data: left before payday, checking balance, a written recap, net worth and budgets">
+  <script>(function(){var t='dark';try{if(localStorage.getItem('theme')==='light')t='light'}catch(e){}var d=document.documentElement;d.setAttribute('data-theme',t);if(t==='light'){var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content='light';m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#f5f8f3'}})();</script>
+  <link rel="stylesheet" href="/styles.css?v=894197e3d0">
+  <script src="/site.js?v=44c8a7ff7e" defer></script>
+  <link rel="alternate" type="application/rss+xml" title="RemadeByAI: new apps and news" href="https://remadebyai.com/feed.xml">
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"0f5ef649282441df8c6138452124737d"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://remadebyai.com/apps/ledger/#app","name":"Ledger","description":"A household budget you host yourself, in Docker or as a Home Assistant app. Budgets, bills, debt payoff and a US tax estimate, all kept in one SQLite file on your own machine.","applicationCategory":"FinanceApplication","applicationSubCategory":"Finance","url":"https://ledger-demo-ad6a24.fly.dev","mainEntityOfPage":"https://remadebyai.com/apps/ledger/","operatingSystem":"Web","license":"MIT","screenshot":["https://remadebyai.com/assets/apps/ledger/1.webp","https://remadebyai.com/assets/apps/ledger/2.webp"],"image":"https://remadebyai.com/assets/apps/ledger/1.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Jeremy Moeck"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://remadebyai.com/"},{"@type":"ListItem","position":2,"name":"Finance","item":"https://remadebyai.com/categories/finance/"},{"@type":"ListItem","position":3,"name":"Ledger","item":"https://remadebyai.com/apps/ledger/"}]}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="35" height="35"><span>RemadeBy<em>AI</em><small>.com</small></span></a>
+    <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/apps/">All apps</a><a href="/news/">News</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
+    <form class="site-search" action="/apps/" method="get" role="search" data-clicks="https://remadebyai-clicks.remadebyai.workers.dev/click">
+      <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
+      <ul class="site-search-results" id="site-search-results" role="listbox" aria-label="Matching apps" hidden></ul>
+    </form>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode"><span class="to-light"><span class="icon" aria-hidden="true">☀︎</span><span class="label">Light mode</span></span><span class="to-dark"><span class="icon" aria-hidden="true">☾</span><span class="label">Dark mode</span></span></button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap app-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/categories/finance/">Finance</a> / <span>Ledger</span></nav>
+  <section class="app-hero" aria-labelledby="app-title">
+    <div>
+      <div class="app-title-row"><span class="tile" aria-hidden="true">$</span><small class="owner">Open source</small></div>
+      <h1 id="app-title">Ledger</h1>
+      <p class="lede">Alternative to YNAB and Monarch Money</p>
+      <p class="app-summary">A household budget you host yourself, in Docker or as a Home Assistant app. Budgets, bills, debt payoff and a US tax estimate, all kept in one SQLite file on your own machine.</p>
+      <div class="app-actions"><a class="button primary" href="https://ledger-demo-ad6a24.fly.dev" data-track="site" data-app="ledger" target="_blank" rel="noopener">Try the demo</a></div>
+    </div>
+    <dl class="facts">
+      <div><dt>Category</dt><dd><a href="/categories/finance/">Finance</a></dd></div>
+      <div><dt>Replaces</dt><dd>YNAB and Monarch Money</dd></div>
+      <div><dt>Platforms</dt><dd>Web</dd></div>
+      <div><dt>Licence</dt><dd>MIT</dd></div>
+      <div><dt>Price</dt><dd>Free</dd></div>
+      <div><dt>Made by</dt><dd>Jeremy Moeck</dd></div>
+      <div><dt>Source code</dt><dd><a href="https://github.com/moeckjeremy/ledger-home-finance" data-track="source" data-app="ledger" target="_blank" rel="noopener">github.com/moeckjeremy/ledger-home-finance</a></dd></div>
+      <div><dt>Listed</dt><dd>November 30, 2026</dd></div>
+    </dl>
+  </section>
+  <section class="app-section" aria-labelledby="about-app-title"><h2 id="about-app-title">About Ledger</h2><div class="prose"><p>Ledger began as one family's replacement for a paid budgeting app. Its dashboard shows what is left before payday and what is in checking, with budgets (set amounts or zero-based), recurring bills with a balance forecast, a debt payoff plan, savings goals and a running estimate of US federal and state income tax for the year (an estimate, not tax advice). It works on a phone and can be added to the home screen. The live demo uses made-up data and resets within the hour.</p>
+<p>You run it yourself with one Docker command on a PC, Mac, NAS or Raspberry Pi, or install it as a Home Assistant app. Bank sync goes through SimpleFIN Bridge, a separate paid service, and the optional AI features need your own Anthropic API key. It has no TLS of its own, so set a password and keep it behind a VPN or reverse proxy. The maker calls it a personal project shared as it is, with nobody on call.</p></div></section>
+  
+  <section class="app-section" aria-labelledby="shots-title">
+    <h2 id="shots-title">Screenshots</h2>
+    <div class="shots"><figure><a href="/assets/apps/ledger/1.webp"><img src="/assets/apps/ledger/thumb/1.webp" alt="Ledger's dark dashboard with sample data: left before payday, checking balance, a written recap, net worth and budgets" width="960" height="600" loading="lazy" decoding="async"></a><figcaption>Dashboard (sample data)</figcaption></figure><figure><a href="/assets/apps/ledger/2.webp"><img src="/assets/apps/ledger/thumb/2.webp" alt="The Budgets page with suggestions for covering categories that have gone over" width="960" height="600" loading="lazy" decoding="async"></a><figcaption>Budgets</figcaption></figure></div>
+  </section>
+  <section class="app-section" aria-labelledby="built-title">
+    <h2 id="built-title">How it was built with AI</h2>
+    <div class="prose"><p>The maker's README: &quot;Ledger was written with Claude, Anthropic's AI model, and uses the Claude API for its optional AI features.&quot; Checked 2026-11-30: the repo's 49 commits carry no Claude co-author lines.</p></div>
+  </section>
+  
+  <section class="app-section" aria-labelledby="buzz-title">
+    <h2 id="buzz-title">What people say</h2>
+    <p class="muted">No outside reviews of Ledger yet. We last checked November 30, 2026.</p>
+  </section>
+  <section class="app-section" aria-labelledby="review-title">
+    <h2 id="review-title">Our review</h2>
+    <p class="muted">We haven't reviewed Ledger yet.</p>
+  </section>
+  
+  <section class="app-section" aria-labelledby="related-title">
+    <h2 id="related-title">More in Finance</h2>
+    <div class="cards">
+<article class="card" data-group="open" data-category="finance" data-platform="Windows|macOS" data-price="Free" data-licence="GPL-3.0" data-search="budget alternative to ynab and quicken a calm, private budget app for mac and windows. no account, no subscription and no cloud: your data stays on your computer. finance open source hendrik demir windows macos gpl-3.0 free ynab quicken budget app personal finance envelope budgeting bank csv import offline budget">
+  <div class="card-top"><span class="tile" aria-hidden="true">€</span><small>Open source</small></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/budget/">Budget</a></h3>
+  <p class="alternative">Alternative to YNAB and Quicken</p>
+  <p>A calm, private budget app for Mac and Windows. No account, no subscription and no cloud: your data stays on your computer.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/finance/">Finance</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card" data-group="open" data-category="finance" data-platform="Android" data-price="Free" data-licence="AGPL-3.0" data-search="lucrometro alternative to justetf and broker watchlist apps a small android app to check a short list of etfs and borsa italiana stocks a few times a day, with no account and no server. finance open source giovanni rodighiero android agpl-3.0 free etf stocks borsa italiana watchlist android investing">
+  <div class="card-top"><span class="tile" aria-hidden="true">📈</span><small>Open source</small></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/lucrometro/">Lucrometro</a></h3>
+  <p class="alternative">Alternative to justETF and broker watchlist apps</p>
+  <p>A small Android app to check a short list of ETFs and Borsa Italiana stocks a few times a day, with no account and no server.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/finance/">Finance</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card" data-group="open" data-category="finance" data-platform="Linux|macOS|Web" data-price="Free" data-licence="MIT" data-search="monido alternative to kubera and net-worth spreadsheets a self-hosted net-worth and cash-flow tracker for one person or a whole family, entered by hand with no bank connections. finance open source stanislav petryashov linux macos web mit free net worth budget personal finance family finance self-hosted docker kubera">
+  <div class="card-top"><span class="tile" aria-hidden="true">💰</span><small>Open source</small></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/monido/">Monido</a></h3>
+  <p class="alternative">Alternative to Kubera and net-worth spreadsheets</p>
+  <p>A self-hosted net-worth and cash-flow tracker for one person or a whole family, entered by hand with no bank connections.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/finance/">Finance</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+</div>
+  </section>
+  
+  <details class="badge-box">
+    <summary>Made Ledger? Add a “Listed on RemadeByAI” badge to your README</summary>
+    <div class="badge-body">
+      <p class="badge-previews"><img src="/assets/badge/listed-dark.svg" alt="Listed on RemadeByAI (dark)" width="172" height="28"> <img src="/assets/badge/listed-light.svg" alt="Listed on RemadeByAI (light)" width="172" height="28"></p>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, dark badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-dark.svg)](https://remadebyai.com/apps/ledger/)</code></pre></div>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, light badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-light.svg)](https://remadebyai.com/apps/ledger/)</code></pre></div>
+      <p class="muted">Want it to follow the reader's light or dark mode on GitHub? See <a href="/badge/?app=ledger">the badge page</a>.</p>
+    </div>
+  </details>
+</div>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/" target="_blank" rel="noopener">EmuKey LLC</a>.)</em></p></div>
+    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
+  </div>
+</footer>
+</body>
+</html>
