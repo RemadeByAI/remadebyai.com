@@ -585,3 +585,12 @@ html[data-theme="light"] .article-head { border-color: #cfe0d1; background: line
 html[data-theme="light"] .article-dek { color: #2c5a26; }
 html[data-theme="light"] .news-card-img { background: #e6f1e2; }
 html[data-theme="light"] .news-card:hover { border-color: #9cc08e; }
+/* Usage ring in front of the tokens line (2026-11-30): a nearly full red usage meter, the AI user's nightmare. Fills once on load. */
+.hero .hero-tokens .tok-ring { display: inline-block; width: 1.1em; height: 1.1em; margin-right: .55em; vertical-align: -.2em; transform: rotate(-90deg); overflow: visible; cursor: help; }
+.tok-ring circle { fill: none; stroke-width: 3; }
+.tok-ring .tok-track { stroke: rgba(255, 90, 90, .22); }
+.tok-ring .tok-fill { stroke: #ff4d4d; stroke-linecap: round; stroke-dasharray: 97 100; animation: tok-fill 2.2s cubic-bezier(.3, .6, .4, 1) .4s both; filter: drop-shadow(0 0 3px rgba(255, 77, 77, .55)); }
+html[data-theme="light"] .tok-ring .tok-track { stroke: rgba(214, 40, 40, .18); }
+html[data-theme="light"] .tok-ring .tok-fill { stroke: #d62828; filter: none; }
+@keyframes tok-fill { from { stroke-dasharray: 0 100; } }
+@media (prefers-reduced-motion: reduce) { .tok-ring .tok-fill { animation: none; } }
