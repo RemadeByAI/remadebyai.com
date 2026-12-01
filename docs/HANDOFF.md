@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-11-30 5:30 AM Central (EX2 set up, tasks scheduled). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-11-30 9:35 PM Central (Hunt 19 confirmed live; hunts now go live automatically). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -14,7 +14,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 
 ### Current state (2026-11-30)
 
-- `main` = f3334747, live on GitHub Pages. **304 listings: 200 apps in 29 categories, 104 games in 22 genres.** Hunt 19 (branch `claude/hunt-19-2026-11-30`, not live yet) adds 19: **323 listings, 208 apps, 115 games.** Notes: `project-files/app-hunt/2026-11-30-hunt-19.md`.
+- `main` is live on GitHub Pages: **323 listings, 208 apps and 115 games** (Hunt 19, e24e38bb, went live 2026-11-30; IndexNow pinged for its 19 pages at 9:35 PM). Notes: `project-files/app-hunt/2026-11-30-hunt-19.md`.
 - Live features, newest first:
   - **Usage ring** (f3334747): small SVG ring in front of the hero line "Not everybody has the tokens to remake an app." Fills blue > yellow > orange > red to 97%, holds, plays once on load and stays full; click (or Enter) replays it; static for reduced motion. CSS `.tok-ring`.
   - **Easier List your app form** (55f7c47b): GitHub link auto-fill, separate "How AI was used" box, optional "replaces" for games, screenshot link, "What we list" row, no reply promise. Form posts to the forms Worker (see Accounts). **Deploy the Worker before the site** whenever form fields change.
@@ -28,7 +28,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 
 1. **Times in US Central** (America/Chicago), never UTC. The owner normally gets up around **2-3 PM Central**: no reminders or check-ins that need them before ~3 PM.
 2. **Choices are always clickable button cards** (decision cards), never "reply X" or "type Y", not even for "recheck" or "push it".
-3. **Nothing is published without the owner's OK.** Finished work asks with its own buttons, e.g. "Commit and push" / "Go live" / "Not yet". Going live is never implied.
+3. **Nothing is published without the owner's OK.** Finished work asks with its own buttons, e.g. "Commit and push" / "Go live" / "Not yet". Going live is never implied. **Exception: hunts** (owner, 2026-11-30): when a hunt finishes, go live right away (fast-forward `main`, push, check the new pages load, IndexNow re-ping) without asking, then report what went live.
 4. **"Go live" = commit + push to `main` + deploy in ONE step.** No extra cards for PRs or pushes afterwards. (Deploy = GitHub Pages picks up `main`; Workers are pasted into the Cloudflare dashboard.) Work on a `claude/...` branch, fast-forward `main` on Go live.
 5. **Wide screens:** the owner and most visitors use big PC monitors, often 4K. Use the full window width: no narrow max-width text columns that wrap with room to spare, multi-column where it fits. Phones must still work. Check 1366, 1920, 2560 and a phone.
 6. **Every hunt looks for BOTH apps and games**, never only one.
@@ -54,7 +54,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - **Click stats:** private page on the clicks Worker, `/stats?key=...`. The full link is in the Private note; give it only to the owner. Only outbound buttons count (Download, Visit, GitHub, Source). The owner's Chrome blocks the Cloudflare beacon, so their own visits don't show.
 - **Email:** one Microsoft 365 tenant with emukey.com (default, the only user mailbox), desktopwiki.com, inclosemail.com and remadebyai.com (shared mailboxes and ~100 remadebyai.com DLs). All healthy: never suggest removing domains or null MX. DNS for emukey/desktopwiki/inclosemail is on NameSilo. Listing-form mail arrives in the owner's mailbox, folder "Inbox > RBA - ListMyApp".
 - **Reading that mail:** through InCloseMail's agent bridge (`inclosemail` MCP server, ICM must be open with AI agents allowed). Sessions on EX2 reach it directly (scheduled tasks use that); otherwise a Remote Control session on Dennis. It can read, set categories (green = added, red = denied) and save drafts; it can't send.
-- **Search engines:** Google Search Console, Publisher Center and Bing Webmaster are all owned by the Google account named in the Private note. IndexNow re-ping: from the Dennis Chrome, open `https://api.indexnow.org/indexnow?url=https://remadebyai.com/&key=60398fbd54ed7389a5f7202afe2b972a`, then POST the URL list to `/IndexNow` from that same origin (the cloud can't reach api.indexnow.org). Re-ping after each hunt.
+- **Search engines:** Google Search Console, Publisher Center and Bing Webmaster are all owned by the Google account named in the Private note. IndexNow re-ping: from the Dennis Chrome, open `https://api.indexnow.org/indexnow?url=https://remadebyai.com/&key=60398fbd54ed7389a5f7202afe2b972a`, then POST the URL list to `/IndexNow` from that same origin (the cloud can't reach api.indexnow.org). On EX2 a plain PowerShell `Invoke-WebRequest -Method Post` to `https://api.indexnow.org/IndexNow` (JSON: host, key, keyLocation, urlList) works too (200, 2026-11-30). Re-ping after each hunt.
 - **Social and directories:** Bluesky **@remadebyai.com** (signed up as bluesky@), dev.to **remadebyai** (devto@), Mastodon @remadebyai@mastodon.social (mastodon@, **suspended**, see open items). SaaSHub listing **approved** 2026-11-29 (logo/screenshots still to add). Uneed skipped (paid only). Show HN and Product Hunt kits are ready but **on hold** (owner said not yet; no accounts).
 - **Project files:** working notes (hunt notes, drafts, images, listing-inbox state) were in the Claude project's shared folder. A copy is on the PC in `C:\dev\remadebyaI\project-files\` (see "Moving to another Claude account").
 
@@ -73,7 +73,7 @@ Note: the owner's picks were scheduled on EX2 on 2026-11-30 (see "Scheduled on E
 - **Press:** Ghacks and The Rundown pitches sent 2026-11-28 from ghacks@ / rundown@. Pitches 3-8 held until replies (`project-files/launch/press-pitches.md`). The owner declined a reply-check reminder; they will ask.
 - **Traffic plan next steps** (`project-files/launch/traffic-plan-2026-11-29.md`): Discord showcase posts (owner posts), more free directories (Fazier, Peerlist Launchpad, Microlaunch, BetaList, SideProjectors, Launching Next, AlternativeTo, Indie Hackers), tell every listed maker in batches.
 - **Ideas still open:** ask the owner's SnapFiles friend (Marco) for advice; app-page preview images as 1200x630 PNG for LinkedIn; PC hunt for X/itch-only games the cloud can't verify; HeyPuter/everything held.
-- **Hunts:** run on request only (no weekly schedule). Notes per hunt in `project-files/app-hunt/`. The awesome game lists are mined out for GitHub entries. Dedupe by source URL before adding. Most non-GitHub hosts (incl. github.io, reddit, X) are blocked from the cloud; use `git clone --filter=blob:none --no-checkout` to count `Co-authored-by: Claude` commits and raw.githubusercontent for READMEs. Cloud web reading is capped at about 100 pages an hour. **Mute the built-in browser pane before a hunt opens any page** (owner's rule, 2026-11-30: no sound from game/app pages).
+- **Hunts:** run on request only (no weekly schedule). **Go live automatically when a hunt finishes** (rule 3 exception). Notes per hunt in `project-files/app-hunt/`. The awesome game lists are mined out for GitHub entries. Dedupe by source URL before adding. Most non-GitHub hosts (incl. github.io, reddit, X) are blocked from the cloud; use `git clone --filter=blob:none --no-checkout` to count `Co-authored-by: Claude` commits and raw.githubusercontent for READMEs. Cloud web reading is capped at about 100 pages an hour. **Mute the built-in browser pane before a hunt opens any page** (owner's rule, 2026-11-30: no sound from game/app pages).
 
 ### Moving to another Claude account
 
