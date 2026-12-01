@@ -12959,7 +12959,7 @@
         "checked": "2026-12-01",
         "none": true
       },
-      "license": "No licence (source visible)"
+      "license": "No license (source visible)"
     },
     {
       "group": "open",
@@ -13733,7 +13733,7 @@
       ],
       "url": "https://kylebuildsai.github.io/driftwing/",
       "source": "https://github.com/KyleBuildsAI/driftwing",
-      "license": "No licence (source visible)",
+      "license": "No license (source visible)",
       "price": "Free",
       "platforms": [
         "Web"
@@ -14390,7 +14390,7 @@
       "url": "https://github.com/szmichalczyk/focus-app",
       "download": "https://github.com/szmichalczyk/focus-app/releases/latest",
       "source": "https://github.com/szmichalczyk/focus-app",
-      "license": "No licence (source visible)",
+      "license": "No license (source visible)",
       "price": "Free",
       "platforms": [
         "macOS"
@@ -14627,7 +14627,7 @@
       "url": "https://sharpwizard.github.io/ironvale/",
       "download": "https://github.com/SharpWizard/ironvale/releases/latest",
       "source": "https://github.com/SharpWizard/ironvale",
-      "license": "No licence (source visible)",
+      "license": "No license (source visible)",
       "price": "Free",
       "platforms": [
         "Web",
@@ -15587,7 +15587,7 @@
       ],
       "url": "https://aashishgtbit.github.io/PaletteRider/",
       "source": "https://github.com/aashishgtbit/PaletteRider",
-      "license": "No licence stated",
+      "license": "No license stated",
       "price": "Free",
       "platforms": [
         "Web"
@@ -15682,7 +15682,7 @@
       ],
       "url": "https://per-my-last-email-sigma.vercel.app",
       "source": "https://github.com/pinpingpong/per-my-last-email",
-      "license": "No licence stated",
+      "license": "No license stated",
       "price": "Free",
       "platforms": [
         "Web"
@@ -18160,7 +18160,7 @@
       "url": "https://starknightt.github.io/firefly-jar/",
       "linkText": "Play now",
       "source": "https://github.com/StarKnightt/firefly-jar",
-      "license": "No licence (source visible)",
+      "license": "No license (source visible)",
       "price": "Free",
       "platforms": [
         "Web"
@@ -18484,6 +18484,1105 @@
           "src": "/assets/apps/two-castles/3.webp",
           "alt": "Your army attacking the goblin keep, whose health bar is nearly empty",
           "caption": "Storming the keep"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "DriveCraft",
+      "slug": "drivecraft",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to the OneDrive, Dropbox and Box sync apps",
+      "description": "One small, private sync app for OneDrive, Dropbox, Box, pCloud, iCloud Drive, MEGA, Nextcloud and more, built on rclone.",
+      "category": "File sharing",
+      "url": "https://drivecraft.fabrizioballiano.com/",
+      "linkText": "Visit site",
+      "download": "https://github.com/fballiano/drivecraft/releases/latest",
+      "source": "https://github.com/fballiano/drivecraft",
+      "license": "Apache-2.0",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "maker": "Fabrizio Balliano",
+      "icon": "☁️",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "DriveCraft keeps real copies of your cloud files in a folder on your computer and syncs changes both ways. You pick which folders sync; the rest stay online. It handles ten cloud services and several accounts at once, and it ships with rclone built in, so there is nothing else to install.\n\nIt sends no telemetry and puts no server of its own between you and your cloud. One open-source app replaces the separate official sync clients, on Windows, macOS and Linux (x64 and Arm).",
+      "builtWithAI": "The README's section on AI says: \"Our primary tool is Claude Code, with the Claude models of Anthropic. AI helps to write and refactor the code, to write tests, and to write the documentation.\" It adds that the maintainer reviews each change and never releases changes only an AI made. (Checked 2026-12-01; the commits carry no co-author lines.)",
+      "keywords": [
+        "onedrive",
+        "dropbox",
+        "box",
+        "pcloud",
+        "icloud drive",
+        "mega",
+        "nextcloud",
+        "rclone",
+        "cloud sync",
+        "odrive"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/drivecraft/1.webp",
+          "alt": "DriveCraft overview with three cloud accounts and recent sync activity",
+          "caption": "Overview"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "rustyfiles",
+      "slug": "rustyfiles",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Windows File Explorer and the Finder",
+      "description": "A fast file manager for Windows and macOS that never freezes, with tabs, dual panes, archives you open like folders and instant previews.",
+      "category": "Utilities",
+      "url": "https://rustyfiles.com",
+      "linkText": "Visit site",
+      "download": "https://github.com/gelenmedya/rustyfiles/releases/latest",
+      "source": "https://github.com/gelenmedya/rustyfiles",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "maker": "Özer Güzel",
+      "icon": "🗂️",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "rustyfiles is a native file manager written in Rust, built so that slow drives and folders with a hundred thousand files never lock up the window. It has tabs, dual panes, a grid view for pictures, archives you browse like folders and Quick Look-style previews.\n\nIt is meant as a daily replacement for File Explorer on Windows (x64 and Arm) and the Finder on the Mac, and its installers update themselves.",
+      "builtWithAI": "The README says: \"rustyfiles is written with AI coding tools, and that is no secret\" and \"The AI writes much of the code; it doesn't decide what ships.\" One developer decides what goes in. (Checked 2026-12-01: 18 of 1,284 commits carry Claude co-author lines.)",
+      "keywords": [
+        "file explorer",
+        "finder",
+        "file manager",
+        "dual pane",
+        "tabs",
+        "rust",
+        "quick look"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/rustyfiles/1.webp",
+          "alt": "rustyfiles window with a folder list and the rustyfiles logo",
+          "caption": "Main window"
+        },
+        {
+          "src": "/assets/apps/rustyfiles/2.webp",
+          "alt": "Grid view of wallpaper images with a preview panel",
+          "caption": "Grid view"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Homelab Diagram",
+      "slug": "homelab-diagram",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to draw.io and Visio for homelab network diagrams",
+      "description": "A browser editor for homelab network diagrams that understands switch ports, VLANs, servers and virtual machines.",
+      "category": "Networking",
+      "url": "https://goblinmine.github.io/homelab-diagram/",
+      "linkText": "Open app",
+      "source": "https://github.com/Goblinmine/homelab-diagram",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Goblinmine",
+      "icon": "🖧",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Describe your lab, or let an AI assistant interview you and write the project file, and the editor lays out the diagram: internet, firewall, switches with their ports, VLANs, servers and the VMs on them. Then you fine-tune it by drag and drop and export a finished picture.\n\nIt runs in your browser and your data stays with you. It started as the script behind the maker's own diagram on r/homelab and grew into a full editor after that post drew a lot of interest.",
+      "builtWithAI": "The README says: \"It was built together with Claude in Claude Code.\" Checked 2026-12-01: 42 of its 47 commits are co-authored by Claude.",
+      "keywords": [
+        "homelab",
+        "network diagram",
+        "vlan",
+        "draw.io",
+        "visio",
+        "proxmox",
+        "rack",
+        "r/homelab"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/homelab-diagram/1.webp",
+          "alt": "A finished homelab diagram with switches, servers and colored network links",
+          "caption": "Example diagram"
+        },
+        {
+          "src": "/assets/apps/homelab-diagram/2.webp",
+          "alt": "The editor with a device palette on the left and port settings on the right",
+          "caption": "The editor"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "bg-be-gone",
+      "slug": "bg-be-gone",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to remove.bg",
+      "description": "Removes backgrounds and cuts out objects on your own PC, one image or a whole folder, with nothing uploaded.",
+      "category": "Graphics",
+      "url": "https://github.com/cristeigabriela/bg-be-gone",
+      "linkText": "Download",
+      "download": "https://github.com/cristeigabriela/bg-be-gone/releases/latest",
+      "source": "https://github.com/cristeigabriela/bg-be-gone",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "maker": "Gabriela Cristei",
+      "icon": "✂️",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "bg-be-gone has three modes. Single cuts the subject out of one picture, Batch does a whole folder without overwriting anything, and Segment picks out the objects you click, box or paint. It uses the BiRefNet model for backgrounds and Meta's SAM 2.1 for objects.\n\nEverything runs locally, with builds for the CPU, NVIDIA (CUDA), AMD (ROCm) and DirectML, so your images never leave your computer. Windows 11 and Linux are supported.",
+      "builtWithAI": "Checked 2026-12-01: 420 of its 534 commits are co-authored by Claude. In her Show HN post the maker mentions the many things she built on top of it with Claude.",
+      "keywords": [
+        "remove background",
+        "remove.bg",
+        "cutout",
+        "transparent png",
+        "segment anything",
+        "sam",
+        "birefnet"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/bg-be-gone/1.webp",
+          "alt": "Single mode with the original drawing and the cutout on a transparent background",
+          "caption": "Single image"
+        },
+        {
+          "src": "/assets/apps/bg-be-gone/2.webp",
+          "alt": "Segment mode with selected objects listed on the right",
+          "caption": "Segment objects"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Tidewall",
+      "slug": "tidewall",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Wallpaper Engine",
+      "description": "A live wallpaper that flows around your open windows, with 13 hand-made themes such as a model railway, an ink map and tonight's sky.",
+      "category": "Utilities",
+      "url": "https://tidewall.keshav-madhav.com/",
+      "linkText": "Visit site",
+      "download": "https://github.com/Keshav-Madhav/tidewall/releases/latest",
+      "source": "https://github.com/Keshav-Madhav/tidewall",
+      "license": "GPL-3.0",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "maker": "Keshav Madhav",
+      "icon": "🌊",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Most live wallpapers are a video playing behind everything. Tidewall's scenes know where your windows are: they become towns on a model railway, islands on an inked map or paintings on a museum wall, and the scene rearranges itself as you drag them around.\n\nThe 13 themes include tonight's real sky as a star chart, a lava lamp, live wind maps and a koi reef, and most of them use almost no CPU. The current release is for Windows (x64 and Arm).",
+      "builtWithAI": "Checked 2026-12-01: 145 of its 174 commits are co-authored by Claude.",
+      "keywords": [
+        "live wallpaper",
+        "wallpaper engine",
+        "animated wallpaper",
+        "desktop background",
+        "lively wallpaper"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/tidewall/1.webp",
+          "alt": "Grid of Tidewall themes, each flowing around a window",
+          "caption": "Themes"
+        },
+        {
+          "src": "/assets/apps/tidewall/2.webp",
+          "alt": "Tidewall's settings window showing the Model Railway theme",
+          "caption": "Settings"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Hermit CRM",
+      "slug": "hermit-crm",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to HubSpot and Pipedrive for one person",
+      "description": "A free CRM for founders and freelancers that keeps your pipeline as Markdown files in git on your own computer.",
+      "category": "Business",
+      "url": "https://hermitcrm.io/",
+      "linkText": "Visit site",
+      "download": "https://github.com/Hermit-CRM/hermit-crm/releases/latest",
+      "source": "https://github.com/Hermit-CRM/hermit-crm",
+      "license": "Apache-2.0",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "maker": "Hermit CRM",
+      "icon": "🐚",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Companies, contacts and conversations are plain Markdown files, and every change is a git commit you can undo. You work in a local web app with a pipeline board, timelines, a calendar and reports, with no account and no cloud.\n\nIt is made for one person doing their own sales. It installs as a Python package, and a command line and an MCP server also let AI assistants read and update the pipeline.",
+      "builtWithAI": "Checked 2026-12-01: 566 of its 796 commits are co-authored by Claude.",
+      "keywords": [
+        "crm",
+        "hubspot",
+        "pipedrive",
+        "sales pipeline",
+        "markdown",
+        "git",
+        "freelancer",
+        "local-first"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/hermit-crm/1.webp",
+          "alt": "Pipeline board with deals in prospect, engaged, discovery and offer columns",
+          "caption": "Pipeline"
+        },
+        {
+          "src": "/assets/apps/hermit-crm/2.webp",
+          "alt": "A company page with drafted messages and a timeline",
+          "caption": "Company timeline"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "summary": "A Show HN post made the front page, and the talk centered less on features than on whether a git-and-Markdown CRM beats a homemade setup. People also asked how it copes when several AI agents edit the same record.",
+        "praise": [
+          "Appeals to solopreneurs who already keep contacts in plain notes, such as Obsidian",
+          "Markdown in git is easy for AI agents to read and update"
+        ],
+        "complaints": [
+          "One commenter found it unremarkable and questioned how it reached the front page",
+          "Open question about two agents editing the same deal file at once"
+        ],
+        "sources": [
+          {
+            "title": "Show HN: Hermit CRM – Free open-source CRM for solopreneurs",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50609708",
+            "date": "2026-11-24",
+            "quote": "I've built mine within Obsidian. Works like a charm for a solopreneur like me. Will take a look a this for new ideas though",
+            "who": "dSebastien",
+            "points": 49
+          },
+          {
+            "title": "Show HN: Hermit CRM – Free open-source CRM for solopreneurs",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50609708",
+            "date": "2026-11-24",
+            "quote": "how does Hermit handle two agents editing the same deal file?",
+            "who": "nazar-harmix",
+            "points": 49
+          }
+        ]
+      }
+    },
+    {
+      "name": "Atoll",
+      "slug": "atoll",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to the iPhone Dynamic Island, for Windows",
+      "description": "A springy Dynamic Island-style pill for Windows with music and live lyrics, timers, weather, screenshot OCR, clipboard history and more.",
+      "category": "Utilities",
+      "url": "https://github.com/Fuwni/dynamic-island-windows",
+      "linkText": "Download",
+      "download": "https://github.com/Fuwni/dynamic-island-windows/releases/latest",
+      "source": "https://github.com/Fuwni/dynamic-island-windows",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "maker": "Fuwni",
+      "icon": "💊",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Atoll puts an island at the top of your screen that shows what is playing (with lyrics), timers, weather and notifications, and opens into a panel with notes, a calendar, screen capture with text recognition and translation, a color picker and a QR reader.\n\nIt installs in a couple of minutes without admin rights. An optional AI chat and animated characters can live in the pill too.",
+      "builtWithAI": "Checked 2026-12-01: 84 of its 86 commits are co-authored by Claude.",
+      "keywords": [
+        "dynamic island",
+        "notch",
+        "windows 11",
+        "now playing",
+        "lyrics",
+        "ocr",
+        "clipboard history"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/atoll/1.webp",
+          "alt": "The compact island showing the time and a music visualizer",
+          "caption": "Compact island"
+        },
+        {
+          "src": "/assets/apps/atoll/2.webp",
+          "alt": "The expanded island with capture tools, a music player and weather",
+          "caption": "Expanded"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "AnvilCAD",
+      "slug": "anvilcad",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to SolidWorks",
+      "description": "Free parametric 3D CAD written in Rust, with an exact B-rep kernel and a SolidWorks-style workflow.",
+      "category": "3D and CAD",
+      "url": "https://swperb.github.io/anvilcad/",
+      "linkText": "Visit site",
+      "download": "https://github.com/swperb/anvilcad/releases/latest",
+      "source": "https://github.com/swperb/anvilcad",
+      "license": "Apache-2.0",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "maker": "Jay Proctor",
+      "icon": "⚙️",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "AnvilCAD is a parametric solid modeler: you draw sketches, turn them into features like extrudes, cuts and fillets, and edit any step later in the feature tree. Under it is an exact boundary-representation kernel, and the layout follows what SolidWorks users expect.\n\nIt is early (version 0.2), but it installs on Windows, macOS and Linux.",
+      "builtWithAI": "Checked 2026-12-01: 152 of its 211 commits are co-authored by Claude.",
+      "keywords": [
+        "cad",
+        "solidworks",
+        "parametric",
+        "b-rep",
+        "fusion 360",
+        "freecad",
+        "mechanical design"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/anvilcad/1.webp",
+          "alt": "AnvilCAD with a feature tree and a machined part in the 3D view",
+          "caption": "Modeling a part"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Scry",
+      "slug": "scry",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Everything and Windows Search",
+      "description": "Whole-disk file search for Windows that finds files by name as you type, with content search and a search bar on Alt+Shift+Space.",
+      "category": "Utilities",
+      "url": "https://hrih.si/projects/scry/",
+      "linkText": "Visit site",
+      "download": "https://github.com/R-Hatim/scry/releases/latest",
+      "source": "https://github.com/R-Hatim/scry",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "maker": "Hatim",
+      "icon": "🔎",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Scry indexes your drives and shows matches as you type, in about a millisecond. Filter chips narrow results by type, date modified, size or folder, and it can search inside files too.\n\nA search bar opens anywhere with Alt+Shift+Space, and it lives in the tray. Builds are available for x64 and Arm.",
+      "builtWithAI": "Checked 2026-12-01: 27 of its 54 commits are co-authored by Claude.",
+      "keywords": [
+        "everything",
+        "voidtools",
+        "file search",
+        "windows search",
+        "launcher",
+        "find files"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/scry/1.webp",
+          "alt": "The Scry search bar listing folders and files that match \"halcyon\"",
+          "caption": "Search bar"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "KeyLayers",
+      "slug": "keylayers",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Karabiner-Elements, for keyboard layers",
+      "description": "Adds UHK-style layers to any Mac keyboard: hold a key and the keyboard becomes a navigation, symbol or mouse layer.",
+      "category": "Utilities",
+      "url": "http://johannes.plunien.com/KeyLayers/",
+      "linkText": "Visit site",
+      "download": "https://github.com/plu/KeyLayers/releases/latest",
+      "source": "https://github.com/plu/KeyLayers",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "maker": "Johannes Plunien",
+      "icon": "⌨️",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "KeyLayers is a keyboard remapper that focuses on layers, the way the Ultimate Hacking Keyboard does them. Hold a modifier and the whole keyboard switches to another layer, such as arrows and navigation, function keys or mouse keys, and you see each layer on an on-screen keyboard while you set it up.\n\nIt works with the built-in MacBook keyboard and any external one, has an emergency stop, and updates itself.",
+      "builtWithAI": "Checked 2026-12-01: 62 of its 66 commits are co-authored by Claude.",
+      "keywords": [
+        "karabiner",
+        "keyboard layers",
+        "uhk",
+        "remap keys",
+        "qmk",
+        "mac keyboard"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/keylayers/1.webp",
+          "alt": "KeyLayers showing the base layer on an on-screen keyboard with layer tabs",
+          "caption": "Base layer"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "ChargeSurf",
+      "slug": "chargesurf",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to AlDente",
+      "description": "A menu-bar battery charge limiter for Apple Silicon MacBooks that keeps the battery between 60 and 80% and stops charging when it gets hot.",
+      "category": "Utilities",
+      "url": "https://mirakoz.github.io/ChargeSurf/",
+      "linkText": "Visit site",
+      "download": "https://github.com/mirakoz/ChargeSurf/releases/latest",
+      "source": "https://github.com/mirakoz/ChargeSurf",
+      "license": "GPL-2.0",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "maker": "Mirak",
+      "icon": "🔋",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "ChargeSurf lets the charge \"surf\" in a range you choose (60 to 80% by default) while your MacBook stays plugged in, runs on adapter power once it is full, and pauses charging when the battery gets hot. The menu shows charger and USB-C details and battery health.\n\nIt is for Apple Silicon MacBooks on macOS 27, and the maker marks it as experimental.",
+      "builtWithAI": "Checked 2026-12-01: all 31 of its commits are co-authored by Claude.",
+      "keywords": [
+        "aldente",
+        "battery limit",
+        "charge limit",
+        "battery health",
+        "menu bar",
+        "macbook battery"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/chargesurf/1.webp",
+          "alt": "ChargeSurf menu showing 74% battery, the surfing range and heat protection",
+          "caption": "Menu bar panel"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Machete",
+      "slug": "machete",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Raycast and a drawer of small Mac utilities",
+      "description": "Eight small Mac tools in one menu-bar app: dictation, rewriting, clipboard history, snippets, screenshots, window management and a calculator.",
+      "category": "Productivity",
+      "url": "https://machetetools.com",
+      "linkText": "Visit site",
+      "download": "https://github.com/humanagent/machete/releases/latest",
+      "source": "https://github.com/humanagent/machete",
+      "license": "MIT",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "maker": "Fabri",
+      "icon": "🔪",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Machete puts a set of everyday tools behind keyboard shortcuts: voice dictation, an AI rewrite and reply helper, clipboard history, text snippets, screenshots, window snapping and a natural-language calculator.\n\nIts panels hide themselves when you share your screen. It runs on Apple Silicon Macs.",
+      "builtWithAI": "Checked 2026-12-01: 44 of its 48 commits are co-authored by Claude.",
+      "keywords": [
+        "raycast",
+        "alfred",
+        "clipboard manager",
+        "dictation",
+        "window manager",
+        "snippets",
+        "menu bar"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/machete/1.webp",
+          "alt": "Machete panels on a Mac desktop: a reply helper, a calculator, clipboard history and window snapping",
+          "caption": "Machete's panels"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "SNIP",
+      "slug": "snip",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Paper-snowflake cutting puzzle",
+      "description": "Fold a square of paper, make your cuts and unfold it to match the target pattern. One cut can show up a dozen times.",
+      "category": "Games",
+      "genres": [
+        "Puzzle",
+        "Cozy and relaxing"
+      ],
+      "url": "https://quantumwhisker.itch.io/snip",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "QuantumWhisker",
+      "icon": "❄️",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Each of the 12 levels shows a pattern, such as a diamond window, a house or a six-pointed snowflake. You fold the paper along dashed lines, cut into the folded stack and press Unfold. Every cut goes through every layer, so a small notch on a fold becomes a hole in the middle.\n\nThe levels come in four packs, and a run takes about ten minutes. You earn stars for a close match and for using the fewest folds and cuts. After that there is free cutting, where a small neural network running on your device guesses what you made. It plays on phones and computers.",
+      "builtWithAI": "The itch.io page says \"The game was written with Claude Code (Godot 4.6, GDScript)\" and that Claude wrote every level as its own solution. Made for Jamference: AI Game Jam Hack 2.",
+      "keywords": [
+        "paper snowflake",
+        "folding",
+        "cutting",
+        "kirigami",
+        "origami",
+        "puzzle",
+        "godot"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/snip/1.webp",
+          "alt": "A folded square with a notch cut out and three stars earned",
+          "caption": "A matched level"
+        },
+        {
+          "src": "/assets/apps/snip/2.webp",
+          "alt": "Cutting a line across the folded paper",
+          "caption": "Cutting the fold"
+        },
+        {
+          "src": "/assets/apps/snip/3.webp",
+          "alt": "An unfolded snowflake that the game guesses is a butterfly",
+          "caption": "Free cutting"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Mudlark Pottery",
+      "slug": "mudlark-pottery",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Cozy pottery studio game",
+      "description": "Throw, trim, paint, glaze and fire pots for customers around the world in a small studio with a cat.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Cozy and relaxing"
+      ],
+      "url": "https://atlas-house.itch.io/mudlark-pottery",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Kay Kovalčík (Atlas House)",
+      "icon": "🏺",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Orders arrive by post, like a tea bowl for Hana in Japan or a tagine for Fatima in Morocco. You center the clay on the wheel, pull up the walls and shape the piece to match, then trim it, add handles or spouts, paint and stamp it, sign it, glaze it and fire it overnight.\n\nCustomers send thank-you letters with photos and sometimes gifts. Between orders you make whatever you like, sell it in the shop window and spend coins on new glazes, paints and decorations. It plays in the browser on computers and phones, and it took first place overall, for polish and for use of AI at Jamference: AI Game Jam Hack 2.",
+      "builtWithAI": "The itch.io credits say \"Made by Kay Kovalčík (Atlas House) With Claude Codex Opus 5.5\", and the page's AI disclosure lists code, graphics and text.",
+      "keywords": [
+        "pottery",
+        "ceramics",
+        "potter's wheel",
+        "crafting",
+        "cat",
+        "wholesome",
+        "3d"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/mudlark-pottery/1.webp",
+          "alt": "The studio cat sitting in a freshly thrown pot on the wheel",
+          "caption": "On the wheel"
+        },
+        {
+          "src": "/assets/apps/mudlark-pottery/2.webp",
+          "alt": "The warm, cluttered pottery studio with a kiln and shelves of pots",
+          "caption": "The studio"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Conga Crawl",
+      "slug": "conga-crawl",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Snake-style party dungeon crawler",
+      "description": "Your adventuring party dances through the dungeon as a conga line. You steer the leader and each hero acts by where they stand in the line.",
+      "category": "Games",
+      "genres": [
+        "Roguelike",
+        "Arcade"
+      ],
+      "url": "https://sunsetmesagames.itch.io/conga-crawl",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Sunset Mesa Games",
+      "icon": "💃",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "The line moves on every beat and never stops. Knights hit whatever is beside them, archers shoot sideways, wizards burst into flame at corners and clerics heal their neighbors. Free caged prisoners to grow the line, grab the key and dance out the exit.\n\nBetween floors the tavern lets you hire heroes, buy upgrades and reorder the line. There are 8 hero classes, 10 floors, 2 bosses, 10 Encore levels and an endless mode, with saves at every tavern and gamepad support.",
+      "builtWithAI": "The itch.io page's AI disclosure says: \"Code was written with AI assistance (Claude) under my design and direction; All art, audio, and text are human-made.\" The art is from Kenney's free asset packs.",
+      "keywords": [
+        "snake",
+        "conga line",
+        "dungeon crawler",
+        "party",
+        "pixel art",
+        "godot",
+        "rhythm"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/conga-crawl/1.webp",
+          "alt": "A conga line of heroes moving through a dungeon floor",
+          "caption": "Floor 4"
+        },
+        {
+          "src": "/assets/apps/conga-crawl/2.webp",
+          "alt": "The party fighting a boss in a larger dungeon room",
+          "caption": "Boss floor"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Sky Patent",
+      "slug": "sky-patent",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Crafting shoot 'em up",
+      "description": "Draw a flying machine in chalk, fly it over town to shoot down a rival's fleet, then spend scrap and patents to upgrade your blueprint.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Arcade"
+      ],
+      "url": "https://cocolitocollective.itch.io/sky-patent",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Cocolito Collective",
+      "icon": "✈️",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Your guns fire by themselves; you drag to fly and dodge. Every part you fit takes one hit. There are four parts (twin guns, propeller, wings and sail), and each has two level-II upgrades, such as piercing shots or a mirror sail.\n\nThree missions over the town, the river and the hills each end with a boss and award up to three stars. Enemies include pigeons, cog birds, balloon mines and rival biplanes. It plays on a phone held sideways or on a computer.",
+      "builtWithAI": "The itch.io credits say \"Built with Claude (Anthropic)\", and the page's AI disclosure lists code, graphics and sounds. Made for Jamference: AI Game Jam Hack 2.",
+      "keywords": [
+        "shmup",
+        "blueprint",
+        "airship",
+        "biplane",
+        "chalk",
+        "upgrades",
+        "mobile game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/sky-patent/1.webp",
+          "alt": "The workshop offering two level-II upgrades for the twin guns",
+          "caption": "Workshop"
+        },
+        {
+          "src": "/assets/apps/sky-patent/2.webp",
+          "alt": "Title screen with a chalk blueprint of a flying machine",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/sky-patent/3.webp",
+          "alt": "Your flying machine firing at a big airship flagship",
+          "caption": "Boss fight"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "AGI: Robots Awake",
+      "slug": "agi-robots-awake",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Top-down 8-bit maze shooter",
+      "description": "The robots in a lab woke up at 3:07 a.m. Fight wing by wing, take the keycard from the carrier robot and get out.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Action",
+        "Arcade"
+      ],
+      "url": "https://marcvscouto.itch.io/agi-robots-awake",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Marcvs",
+      "icon": "🤖",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Your weapon is your life: when you get hit, you drop to a weaker backup. There are five weapons (blowtorch, pistol, SMG, grenade launcher and flamethrower) and four kinds of robot, and killing the carrier sets off an alarm that keeps sending more.\n\nEvery sprite is drawn by code and every sound is made on the fly. There is a public leaderboard and touch controls for phones.",
+      "builtWithAI": "The itch.io page's AI disclosure says: \"Code, in-game text and the cover were produced with Claude (Anthropic) under my direction\". The maker's Show HN post (2026-11-26) says it was vibe coded with Claude Fable 5.2.",
+      "keywords": [
+        "robots",
+        "maze",
+        "top-down shooter",
+        "8-bit",
+        "retro",
+        "leaderboard",
+        "berzerk"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/agi-robots-awake/1.webp",
+          "alt": "The player shooting a robot in a dark lab maze",
+          "caption": "In the lab"
+        },
+        {
+          "src": "/assets/apps/agi-robots-awake/2.webp",
+          "alt": "Intro screen reading \"They decided we were the problem.\"",
+          "caption": "Intro"
+        },
+        {
+          "src": "/assets/apps/agi-robots-awake/3.webp",
+          "alt": "An explosion lighting up a corridor in the maze",
+          "caption": "Firefight"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Gravity",
+      "slug": "gravity",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Planet-growing arcade game",
+      "description": "Start as a pebble with eyes and eat smaller space rocks until you become a black hole.",
+      "category": "Games",
+      "genres": [
+        "Arcade",
+        "Action"
+      ],
+      "url": "https://gravity.hertzmc.com/",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "HertzMC",
+      "icon": "🪐",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Pull to move and swallow anything smaller than you, while steering clear of anything bigger, until you grow into a black hole.\n\nSix levels end in boss fights where you race rival planets, and there is an Endless mode. The controls work with touch and with a mouse.",
+      "builtWithAI": "The game's title screen says \"Made by HertzMC with Claude Code\".",
+      "keywords": [
+        "space",
+        "black hole",
+        "io game",
+        "agar.io",
+        "katamari",
+        "planet",
+        "casual"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/gravity/1.webp",
+          "alt": "Title card: a pebble with eyes in space, \"Start as a pebble. Eat what's smaller. Become a black hole.\"",
+          "caption": "Title card"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Tiny Skies",
+      "slug": "tiny-skies",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Cozy flying exploration game",
+      "description": "Fly a biplane, a magic carpet or a boat around a tiny world with other players, light the five eternal braziers and save it from the moon.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Flight",
+        "Cozy and relaxing"
+      ],
+      "url": "https://tinyskies.vercel.app/",
+      "linkText": "Play now",
+      "source": "https://github.com/dannylimanseta/tinyskies",
+      "license": "No license (source visible)",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Danny Limanseta",
+      "icon": "🛩️",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Tiny Skies is a cozy 3D flight game on a little round world of islands. Fly, sail or ride a magic carpet between them, find and light the five eternal braziers, and save the world from the moon. Other players drop in and fly alongside you.\n\nIt won Most Polished at Vibe Jam 2026, a game jam where at least 90% of the code had to be written by AI. It runs in the browser with Three.js.",
+      "builtWithAI": "Checked 2026-12-01: 508 of its 511 commits carry a \"Made-with: Cursor\" trailer, and the repo includes exported Cursor chats. Vibe Jam 2026 required at least 90% AI-written code.",
+      "keywords": [
+        "vibe jam",
+        "biplane",
+        "flying",
+        "multiplayer",
+        "three.js",
+        "exploration",
+        "cozy"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/tiny-skies/1.webp",
+          "alt": "Title card with a biplane flying over a small round world of islands",
+          "caption": "Title card"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Undersphere",
+      "slug": "undersphere",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Multiplayer arena shooter on a tiny planet",
+      "description": "A fast multiplayer shooter on a tiny haunted planetoid where gravity pulls toward the core and enemies can flank you from the other side of the world.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "url": "https://playundersphere.com",
+      "linkText": "Play now",
+      "source": "https://github.com/NoahWhiteson/Undersphere",
+      "license": "No license (source visible)",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Noah Whiteson",
+      "icon": "🌑",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Undersphere's custom spherical gravity means the horizon curves away and there is no safe edge to back into. You crouch-slide, fight players and bots that hunt by line of sight, and dodge a high-speed train that circles the planet.\n\nKills earn coins for weapon skins. It won Unique Concept at Vibe Jam 2026 and plays in the browser.",
+      "builtWithAI": "The README says it was \"Made for 2026 Vibejam as an AI-assisted game development experiment.\" Vibe Jam 2026 required at least 90% AI-written code.",
+      "keywords": [
+        "vibe jam",
+        "fps",
+        "first-person shooter",
+        "planet",
+        "gravity",
+        "multiplayer",
+        "browser fps"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/undersphere/1.webp",
+          "alt": "First-person view across the curved surface of the planetoid, in black and white",
+          "caption": "On the planetoid"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Cream's Cozy Cottage",
+      "slug": "creams-cozy-cottage",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Merge game and virtual pet",
+      "description": "Merge materials to craft treats, beds and toys for Cream the cat, grow your bond and tend a little garden.",
+      "category": "Games",
+      "genres": [
+        "Cozy and relaxing",
+        "Simulation",
+        "Puzzle"
+      ],
+      "url": "https://creamcozycottage.itch.io/creams-cozy-cottage",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Cream's Cozy Cottage",
+      "icon": "🐱",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "Cream lives in a small cottage with a garden. You merge materials into better ones and use them to craft food, beds and toys, settle into a routine of meals, play and rest, and fulfill Cream's little wishes to unlock new crafts and story pages.\n\nSessions take a few minutes. A later update added a garden match-3 mode and commissions.",
+      "builtWithAI": "The itch.io page says: \"Artwork and development were assisted by generative AI, including OpenAI image generation and Codex.\" Made for AI Browser Game Jam 5.",
+      "keywords": [
+        "cat",
+        "virtual pet",
+        "merge game",
+        "crafting",
+        "garden",
+        "wholesome",
+        "godot"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/creams-cozy-cottage/1.webp",
+          "alt": "Cream the cat in the garden among pumpkins and cotton plants",
+          "caption": "The garden"
+        },
+        {
+          "src": "/assets/apps/creams-cozy-cottage/2.webp",
+          "alt": "Cream's daily life panel with crafting options",
+          "caption": "Cream's day"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-01",
+        "none": true
+      }
+    },
+    {
+      "name": "Rogue Memory",
+      "slug": "rogue-memory",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "First-person roguelike dungeon crawler",
+      "description": "You are GHOST.EXE, a deleted AI recovering memory fragments across five procedurally generated layers of a dying system.",
+      "category": "Games",
+      "genres": [
+        "Roguelike",
+        "RPG"
+      ],
+      "url": "https://quantumcodemonk.itch.io/rogue-memory",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "quantumcodemonk",
+      "icon": "👻",
+      "tile": "",
+      "added": "2026-12-01",
+      "longDescription": "You move through corrupted corridors in a first-person raycast view, find identity fragments and try to escape before the system shuts down for good. Combat is turn-based: attack, scan an enemy for weaknesses or retreat.\n\nThere are nine enemy types, more than 25 memory logs to find and three endings. It was a joint winner of the first AI Browser Game Jam.",
+      "builtWithAI": "The itch.io page says it was \"Created entirely using Claude AI.\"",
+      "keywords": [
+        "raycaster",
+        "dungeon crawler",
+        "cyberpunk",
+        "hacker",
+        "procedural",
+        "turn-based"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/rogue-memory/1.webp",
+          "alt": "Title screen: Rogue Memory, a ghost in the machine",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/rogue-memory/2.webp",
+          "alt": "A glowing enemy symbol in a first-person corridor",
+          "caption": "Encounter"
         }
       ],
       "whatPeopleSay": {
