@@ -367,7 +367,7 @@ function appPage(app, all) {
     // Games say "Inspired by X" instead of "Alternative to X"; the facts row follows suit.
     [/^Inspired by\s/i.test(app.alternative) ? 'Inspired by' : 'Replaces', esc(app.alternative.replace(/^(Alternative to|Inspired by)\s*/i, ''))],
     ['Platforms', esc((app.platforms || []).join(', '))],
-    ['Licence', esc(app.license)],
+    ['License', esc(app.license)],
     ['Price', esc(app.price)],
     ['Made by', esc(app.maker || (app.group === 'emukey' ? app.owner : ''))],
     ['Source code', app.source ? `<a href="${esc(app.source)}" data-track="source" data-app="${app.slug}">${esc(app.source.replace(/^https?:\/\/(www\.)?/, ''))}</a>` : ''],
@@ -1075,7 +1075,7 @@ function filterOptions(sections, apps, { key = 'category', label = 'Category', a
     ? `<label class="select"><span class="visually-hidden">${label}</span><select data-filter="${name}"><option value="">${any}</option>${values.map(v => `<option>${esc(v)}</option>`).join('')}</select></label>`
     : '';
   const price = select('price', 'Price', 'Any price', used(priceTags, PRICES));
-  const licence = select('licence', 'Licence', 'Any licence', used(licenceTags, [...LICENCES, CLOSED]));
+  const licence = select('licence', 'License', 'Any license', used(licenceTags, [...LICENCES, CLOSED]));
   return cat + plat + price + licence;
 }
 
