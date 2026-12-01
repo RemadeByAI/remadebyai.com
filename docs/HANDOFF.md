@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-11-30 9:35 PM Central (Hunt 19 confirmed live; hunts now go live automatically). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-01 12:30 PM Central (Hunt 20 live). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -14,7 +14,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 
 ### Current state (2026-11-30)
 
-- `main` is live on GitHub Pages: **323 listings, 208 apps and 115 games** (Hunt 19, e24e38bb, went live 2026-11-30; IndexNow pinged for its 19 pages at 9:35 PM). Notes: `project-files/app-hunt/2026-11-30-hunt-19.md`.
+- `main` is live on GitHub Pages: **345 listings, 220 apps and 125 games** (Hunt 20, 7c9a749b, went live 2026-12-01 ~12:23 PM; IndexNow pinged 26 URLs at 12:26 PM). Notes: `project-files/app-hunt/2026-12-01-hunt-20.md`. The Dec 1 "none" reviews re-check (branch `claude/reviews-recheck-2026-12`, 2092ee02, now merged with main locally on EX2 as beae6225, not pushed) still waits for the owner's Go live.
 - Live features, newest first:
   - **Usage ring** (f3334747): small SVG ring in front of the hero line "Not everybody has the tokens to remake an app." Fills blue > yellow > orange > red to 97%, holds, plays once on load and stays full; click (or Enter) replays it; static for reduced motion. CSS `.tok-ring`.
   - **Easier List your app form** (55f7c47b): GitHub link auto-fill, separate "How AI was used" box, optional "replaces" for games, screenshot link, "What we list" row, no reply promise. Form posts to the forms Worker (see Accounts). **Deploy the Worker before the site** whenever form fields change.
@@ -107,7 +107,7 @@ Nothing below moves by itself: threads, scheduled tasks, project memory and the 
 
 ## Listing history (short)
 
-- Nov 21: launch, first 12 listings. Nov 22: ArtCraft sweep, popular apps, hunts 3-6, games hunts 1-5, reached 100 then 112. Nov 23: hunt 7 (120), hunts 8-10 on the PC (161). Nov 24: hunts 11-12 (197). Nov 25: hunt 13 (207). Nov 26: hunt 14 (219), games hunt 6 (232). Nov 27: RTS round (236), hunt 15 (255). Nov 28: hunts 16-17 (288). Nov 29: hunt 18 (302), listing requests Unrust + VoiceFleet (304).
+- Nov 21: launch, first 12 listings. Nov 22: ArtCraft sweep, popular apps, hunts 3-6, games hunts 1-5, reached 100 then 112. Nov 23: hunt 7 (120), hunts 8-10 on the PC (161). Nov 24: hunts 11-12 (197). Nov 25: hunt 13 (207). Nov 26: hunt 14 (219), games hunt 6 (232). Nov 27: RTS round (236), hunt 15 (255). Nov 28: hunts 16-17 (288). Nov 29: hunt 18 (302), listing requests Unrust + VoiceFleet (304). Nov 30: hunt 19 (323). Dec 1: hunt 20 (345).
 - Each hunt's picks, held and rejected candidates are in `project-files/app-hunt/<date>-hunt-N.md`. Rejected examples worth remembering: Super Productivity (human-built since 2016), Lumivox/Couchwave (yt-dlp), Ombres (PolyForm NC), Mecha Royale (crypto prizes), Turbo Kart Rally (Mario Kart clone).
 
 
