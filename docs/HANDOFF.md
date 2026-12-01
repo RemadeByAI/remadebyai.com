@@ -14,7 +14,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 
 ### Current state (2026-11-30)
 
-- `main` is live on GitHub Pages: **345 listings, 220 apps and 125 games** (Hunt 20, 7c9a749b, went live 2026-12-01 ~12:23 PM; IndexNow pinged 26 URLs at 12:26 PM). Notes: `project-files/app-hunt/2026-12-01-hunt-20.md`. The Dec 1 "none" reviews re-check (branch `claude/reviews-recheck-2026-12`, 2092ee02, now merged with main locally on EX2 as beae6225, not pushed) still waits for the owner's Go live.
+- `main` is live on GitHub Pages: **345 listings, 220 apps and 125 games** (Hunt 20, 7c9a749b, went live 2026-12-01 ~12:23 PM; IndexNow pinged 26 URLs at 12:26 PM). Notes: `project-files/app-hunt/2026-12-01-hunt-20.md`. The Dec 1 "none" reviews re-check (2092ee02: 11 apps gained "What people say", 61 kept their old date when the search limit ran out) went live with it as 68f38355 at 12:28 PM; IndexNow pinged its 180 pages.
 - Live features, newest first:
   - **Usage ring** (f3334747): small SVG ring in front of the hero line "Not everybody has the tokens to remake an app." Fills blue > yellow > orange > red to 97%, holds, plays once on load and stays full; click (or Enter) replays it; static for reduced motion. CSS `.tok-ring`.
   - **Easier List your app form** (55f7c47b): GitHub link auto-fill, separate "How AI was used" box, optional "replaces" for games, screenshot link, "What we list" row, no reply promise. Form posts to the forms Worker (see Accounts). **Deploy the Worker before the site** whenever form fields change.
