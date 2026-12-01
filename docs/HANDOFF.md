@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-01 12:30 PM Central (Hunt 20 live). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-01 1:55 PM Central (Hunt 20 live; ready for a Claude account switch). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -14,7 +14,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 
 ### Current state (2026-11-30)
 
-- `main` is live on GitHub Pages: **345 listings, 220 apps and 125 games** (Hunt 20, 7c9a749b, went live 2026-12-01 ~12:23 PM; IndexNow pinged 26 URLs at 12:26 PM). Notes: `project-files/app-hunt/2026-12-01-hunt-20.md`. The Dec 1 "none" reviews re-check (2092ee02: 11 apps gained "What people say", 61 kept their old date when the search limit ran out) went live with it as 68f38355 at 12:28 PM; IndexNow pinged its 180 pages.
+- `main` is live on GitHub Pages: **345 listings, 220 apps and 125 games** (Hunt 20, 7c9a749b, went live 2026-12-01 ~12:23 PM; IndexNow pinged 26 URLs at 12:26 PM). Notes: `project-files/app-hunt/2026-12-01-hunt-20.md`. The Dec 1 "none" reviews re-check (2092ee02: 11 apps gained "What people say", 61 kept their old date when the search limit ran out) went live with it as 68f38355 at 12:28 PM; IndexNow pinged its 180 pages. Then 38d584ac (12:47 PM, live): visible "Licence" text became US "License" (filter label, About page); the `?licence=` URL parameter, `data-licence` and the `licenceTags()` code names stay as they are so old links keep working.
 - Live features, newest first:
   - **Usage ring** (f3334747): small SVG ring in front of the hero line "Not everybody has the tokens to remake an app." Fills blue > yellow > orange > red to 97%, holds, plays once on load and stays full; click (or Enter) replays it; static for reduced motion. CSS `.tok-ring`.
   - **Easier List your app form** (55f7c47b): GitHub link auto-fill, separate "How AI was used" box, optional "replaces" for games, screenshot link, "What we list" row, no reply promise. Form posts to the forms Worker (see Accounts). **Deploy the Worker before the site** whenever form fields change.
