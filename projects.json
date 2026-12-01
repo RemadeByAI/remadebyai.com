@@ -219,7 +219,7 @@
       "maker": "Syed Shadman Akbar",
       "longDescription": "Describe an app in plain English and Locode generates a complete React, Tailwind and Vite project, tests it with Playwright, fixes errors and lets you keep refining it with follow-up prompts. Everything runs on your own machine through Ollama, so there are no API keys or subscriptions.\n\nThe ready-made download is a DMG for Apple Silicon Macs. It can also be run from source with Python and Node.",
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -245,7 +245,7 @@
       "longDescription": "Glance lets a coding agent publish a page, dashboard or app to a live URL with one command (glance deploy). You leave comments on the page in the browser, much like in a Google Doc, and the agent reads them and fixes the page.\n\nYou host it yourself on Cloudflare's free tier. It works with Claude Code, Cursor, Codex, Cline, Aider or any agent that can run a shell command, every link needs a login, and optional Slack notifications tell you about new comments.",
       "builtWithAI": "Glance's commit history shows it was built mostly with Claude: 206 of its 251 commits (checked 2026-11-21) are co-authored by Claude models.",
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -1064,8 +1064,28 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
-        "none": true
+        "checked": "2026-12-01",
+        "summary": "WindowsForum tested VectorCraft against Inkscape and found it worth a try for people who know Illustrator and want a free alternative, or who are curious about agent-driven design. It called it alpha software: Adobe file exchange is unreliable, the Windows packaging is unfinished, and Inkscape is still the safer pick for production work. We found no other reviews.",
+        "praise": [
+          "Familiar to Illustrator users",
+          "Free and open source",
+          "Interesting for agent-driven design"
+        ],
+        "complaints": [
+          "Alpha software",
+          "Unreliable Adobe file exchange",
+          "Unfinished Windows packaging",
+          "Inkscape is still safer for production work"
+        ],
+        "sources": [
+          {
+            "title": "VectorCraft for Windows: Free Illustrator Alternative Tested Against Inkscape",
+            "site": "WindowsForum",
+            "url": "https://windowsforum.com/news/vectorcraft-for-windows-free-illustrator-alternative-tested-against-inkscape.451445/",
+            "date": "2026-11-08",
+            "quote": "VectorCraft is worth a test drive if you know Illustrator and want a free alternative, or if you're curious about agent-driven design. It is alpha software."
+          }
+        ]
       }
     },
     {
@@ -1328,8 +1348,37 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
-        "none": true
+        "checked": "2026-12-01",
+        "summary": "OpenTodo reached the Hacker News front page, where the reception was mixed. One user said its Home Assistant integration works better than Todoist's, and another welcomed a cheaper self-hosted option. Many commenters, though, called it vibe-coded, pointed at its very large Claude commit history for a to-do app, doubted its GitHub star count and asked what sets it apart from tools like Taskwarrior. Beyond that thread, coverage is thin.",
+        "praise": [
+          "Home Assistant integration that one user found better than Todoist's",
+          "Self-hosted alternative to pricier task apps"
+        ],
+        "complaints": [
+          "Seen by many commenters as vibe-coded, with a huge AI commit history for a to-do app",
+          "Some doubted that its GitHub stars are genuine",
+          "Little that sets it apart from existing to-do tools"
+        ],
+        "sources": [
+          {
+            "title": "Show HN: OpenTodo – a self-hosted, local-first task manager in one Go binary",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50517352",
+            "date": "2026-11-16",
+            "quote": "I've been using it since last week and its integration with home assistant works really well, much better than the todoist integration.",
+            "who": "kiwikern",
+            "points": "21 points"
+          },
+          {
+            "title": "Show HN: OpenTodo – a self-hosted, local-first task manager in one Go binary",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50517352",
+            "date": "2026-11-16",
+            "quote": "How on earth do you have Claude make 1,943 commits and 1.5 million line changes within a span of one month?",
+            "who": "Hamuko",
+            "points": "21 points"
+          }
+        ]
       }
     },
     {
@@ -1583,7 +1632,7 @@
       ],
       "builtWithAI": "Checked 2026-11-22 in the repo's commit history: 923 of 2,251 commits are co-authored by Claude, and the repo has CLAUDE.md and AGENTS.md files.",
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -1698,7 +1747,7 @@
       ],
       "builtWithAI": "Checked 2026-11-22 in the repo's commit history: 206 of 653 commits are co-authored by Claude, and the repo has CLAUDE.md and AGENTS.md files.",
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -1741,7 +1790,7 @@
       ],
       "builtWithAI": "Checked 2026-11-22 in the repo's commit history: 141 of 1,114 commits are co-authored by Claude, and the repo has CLAUDE.md and AGENTS.md files.",
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -1784,7 +1833,7 @@
       ],
       "builtWithAI": "Checked 2026-11-22 in the repo's commit history: 68 of 502 commits are co-authored by Claude, and the repo has CLAUDE.md and AGENTS.md files.",
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -2677,8 +2726,26 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
-        "none": true
+        "checked": "2026-12-01",
+        "summary": "MajorGeeks reviewed Mister Download Manager and called it a promising open-source alternative to Internet Download Manager, while noting that it is still early, may have rough edges, and gets several VirusTotal hits that can trigger antivirus warnings. We found no other reviews.",
+        "praise": [
+          "Promising performance in MajorGeeks' testing",
+          "Free, open-source alternative to IDM"
+        ],
+        "complaints": [
+          "Still early, with possible rough edges and stability quirks",
+          "Several VirusTotal hits, so antivirus may warn about it",
+          "Needs yt-dlp and ffmpeg for some actions"
+        ],
+        "sources": [
+          {
+            "title": "Mister Download Manager",
+            "site": "MajorGeeks",
+            "url": "https://www.majorgeeks.com/files/details/mister_download_manager.html",
+            "date": "2026-11-11",
+            "quote": "For those seeking a reliable, Open Source alternative to IDM, it presents a solid option worth exploring."
+          }
+        ]
       }
     },
     {
@@ -2930,7 +2997,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -2968,7 +3035,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -3267,7 +3334,7 @@
         "kung fu"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -3313,7 +3380,7 @@
         "flying car"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -3440,7 +3507,7 @@
         "racing"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -3482,7 +3549,7 @@
         "fighting game"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -3531,7 +3598,7 @@
         "collector"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -3688,7 +3755,7 @@
         "tabletop rpg"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -3729,7 +3796,7 @@
         "relaxing"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -3774,7 +3841,7 @@
         "fishing"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -3892,7 +3959,7 @@
         "microsoft flight simulator"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -4063,7 +4130,7 @@
         "roguelike"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -4174,7 +4241,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -4209,7 +4276,7 @@
         "gacha"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -4257,7 +4324,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -4290,7 +4357,7 @@
         "roguelike"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -4400,7 +4467,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -4438,7 +4505,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -4466,7 +4533,7 @@
       "longDescription": "Opensidian is a clean-room remake of Obsidian's behaviour built with Rust and Tauri: it works with the same vault folders, and has a graph view, canvas, themes and community plugins. It is not affiliated with Obsidian and contains none of its code.\n\nLinux builds come as AppImage, Flatpak, RPM and DEB, and there are Mac builds for Apple silicon and Intel. The project describes itself as under heavy development.",
       "builtWithAI": "The README says Opensidian \"was built predominantly with AI models. Nearly all of the code, the design docs, and this README were written by Claude\" under one human maintainer.",
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -4503,7 +4570,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -6863,7 +6930,7 @@
         "f-16"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -7026,7 +7093,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -7061,7 +7128,7 @@
         "Wallpaper Engine for Mac"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -7117,7 +7184,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -7161,8 +7228,25 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
-        "none": true
+        "checked": "2026-12-01",
+        "summary": "Russian Apple site iPhones.ru wrote Screendrop up as an excellent free Mac utility. The writer liked its built-in image editor, which can change a screenshot's perspective, the video editor, and above all the automatic zoom on clicks, which they said makes videos more lively. They also pointed out the teleprompter and noted that it needs macOS Tahoe 26.4 or later. A Show HN post got no discussion, and we found no criticism.",
+        "praise": [
+          "Automatic zoom on clicks makes screen recordings livelier",
+          "Built-in image and video editors",
+          "Teleprompter for recording",
+          "Free, open source and small"
+        ],
+        "complaints": [
+          "Needs macOS Tahoe 26.4 or later",
+          "Few reviews so far"
+        ],
+        "sources": [
+          {
+            "title": "Нашёл идеальную утилиту для Mac: Screendrop бесплатно превращает обычные скриншоты и видео в конфетку",
+            "site": "iPhones.ru",
+            "url": "https://www.iphones.ru/iNotes/nashyol-idealnuyu-utilitu-dlya-mac-screendrop-besplatno-prevrashchaet-obychnye-skrinshoty-i-video-v-konfetku"
+          }
+        ]
       }
     },
     {
@@ -7216,7 +7300,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -7264,7 +7348,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -7402,8 +7486,38 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
-        "none": true
+        "checked": "2026-12-01",
+        "summary": "Rembrandt's Show HN launch drew a long discussion. A photographer welcomed it and asked for Lightroom preset import, and others named a more familiar interface and better macOS performance as advantages over Darktable. Skeptics said they would not trust a new AI-built tool with their photo workflow, one said the interface looks generic, and several noted how many similar AI-built photo editors have appeared lately. Beyond that thread, coverage is thin.",
+        "praise": [
+          "Looks genuinely useful to photographers who commented",
+          "More familiar interface than Darktable and good performance on macOS",
+          "Free, open source and fully local"
+        ],
+        "complaints": [
+          "Some would not trust a new AI-built tool with their photo library and workflow",
+          "Interface struck one commenter as generic",
+          "Unclear long-term maintenance, as one of many new AI-built photo editors"
+        ],
+        "sources": [
+          {
+            "title": "Show HN: Free open source Adobe Lightroom alternative, completely local with AI",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50012199",
+            "date": "2026-10-08",
+            "quote": "More familiar UX and better performance on macOS are two major pluses.",
+            "who": "_aavaa_",
+            "points": "47 points"
+          },
+          {
+            "title": "Show HN: Free open source Adobe Lightroom alternative, completely local with AI",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50012199",
+            "date": "2026-10-08",
+            "quote": "This is unfortunately exactly the kind of project I wouldn't want to trust my photo management workflow to",
+            "who": "sligbad",
+            "points": "47 points"
+          }
+        ]
       }
     },
     {
@@ -7462,7 +7576,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -7518,7 +7632,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -7576,8 +7690,37 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
-        "none": true
+        "checked": "2026-12-01",
+        "summary": "Terminactory made the Hacker News front page. Commenters liked its hacker-style look, compared it to Dwarf Fortress's old ASCII interface and liked the idea of playing next to AI coding agents. Others found the screen too busy for a terminal, thought it would hold their interest only briefly next to games like Factorio, and disliked its AI-written README. Beyond that thread, coverage is thin.",
+        "praise": [
+          "Hacker-style terminal look that reminded people of Dwarf Fortress",
+          "Fun idea of playing beside AI agents that can message you in the game"
+        ],
+        "complaints": [
+          "Interface too busy to work well in a terminal, for some",
+          "May hold interest only briefly compared with bigger factory games",
+          "AI-written README put some commenters off"
+        ],
+        "sources": [
+          {
+            "title": "Show HN: A terminal-native idle factory game, written in Rust with ratatui",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50497132",
+            "date": "2026-11-14",
+            "quote": "It's an interesting game, I love the hacker-like look to it.",
+            "who": "george_max",
+            "points": "175 points"
+          },
+          {
+            "title": "Show HN: A terminal-native idle factory game, written in Rust with ratatui",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50497132",
+            "date": "2026-11-14",
+            "quote": "I'm a big idle / automation games aficionado but this just doesn't work in the terminal, sorry.",
+            "who": "gigel82",
+            "points": "175 points"
+          }
+        ]
       }
     },
     {
@@ -7632,7 +7775,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -7686,7 +7829,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -7823,7 +7966,7 @@
         "yomitan"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -8203,8 +8346,28 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
-        "none": true
+        "checked": "2026-12-01",
+        "summary": "Nightwatch got a friendly Show HN reception. Stargazers and photographers liked it, singled out the custom horizon setting, and suggested related tools and features such as golden-hour alerts. The main complaints were that it is Mac-only, with requests for a PC or web version, and that the menu bar is already crowded. Beyond that thread, coverage is thin.",
+        "praise": [
+          "Polished, impressive-looking app",
+          "Custom horizon setting for blocked views",
+          "Useful for stargazers and photographers"
+        ],
+        "complaints": [
+          "Mac only; commenters asked for a PC or web version",
+          "Some would rather not add more to the menu bar"
+        ],
+        "sources": [
+          {
+            "title": "Show HN: Nightwatch – a Mac menu-bar app that tells you when tonight is clear",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=49952148",
+            "date": "2026-10-04",
+            "quote": "Wow, nicely done. Especially the ability define a custom horizon.",
+            "who": "lw125",
+            "points": "89 points"
+          }
+        ]
       }
     },
     {
@@ -8258,8 +8421,27 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
-        "none": true
+        "checked": "2026-12-01",
+        "summary": "Seal's Show HN post drew a small, mostly skeptical discussion. Commenters asked what happens when someone loses or replaces their phone, pointed out that it depends on Apple's ecosystem despite the no-middleman pitch, and questioned having to open the app regularly so you are not treated as dead. Beyond that thread, we found no reviews.",
+        "praise": [
+          "No server of its own; keys stay on the phones"
+        ],
+        "complaints": [
+          "Unclear what happens when someone loses or replaces their phone",
+          "Depends on Apple's ecosystem",
+          "You must open the app regularly or the countdown starts"
+        ],
+        "sources": [
+          {
+            "title": "Show HN: Seal – Letters and passwords that open for your family after you die",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=49763311",
+            "date": "2026-09-19",
+            "quote": "Yet this seems dependent on Apple's ecosystem. That's a company in the middle.",
+            "who": "skeledrew",
+            "points": "13 points"
+          }
+        ]
       }
     },
     {
@@ -8315,7 +8497,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -8461,7 +8643,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -8600,7 +8782,7 @@
       ],
       "screenshots": [],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -8748,7 +8930,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -8801,7 +8983,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -8850,7 +9032,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -8905,7 +9087,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -8959,7 +9141,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -9012,7 +9194,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -9060,7 +9242,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -9110,7 +9292,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -9156,7 +9338,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -9210,7 +9392,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -9466,7 +9648,7 @@
         "strategy"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -9520,7 +9702,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -9678,7 +9860,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -9734,7 +9916,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -9783,7 +9965,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -9840,7 +10022,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -10193,8 +10375,27 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
-        "none": true
+        "checked": "2026-12-01",
+        "summary": "Minute's Show HN post got a small, positive response. Commenters liked the design and that the models run fully offline, so nothing leaves the Mac, and asked about speaker diarization. We found no detailed reviews or criticism beyond that thread.",
+        "praise": [
+          "Clean design that commenters liked",
+          "Fully offline: the transcription and summary models run on the Mac"
+        ],
+        "complaints": [
+          "Few reviews so far",
+          "Commenters asked about speaker diarization"
+        ],
+        "sources": [
+          {
+            "title": "Show HN: Minute – Offline meeting notes on macOS with Whisper and llama.cpp",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=49088771",
+            "date": "2026-07-28",
+            "quote": "Clever, and I really like the design. The interface is how my brain works.",
+            "who": "tylerak",
+            "points": "12 points"
+          }
+        ]
       }
     },
     {
@@ -10675,8 +10876,38 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
-        "none": true
+        "checked": "2026-12-01",
+        "summary": "Xs of Y reached the Hacker News front page with a lively thread. Roguelike fans found it fun and nostalgic, compared it to NetHack, ADOM and Dwarf Fortress, and enjoyed its writing. Others noted how closely its look follows Brogue (the author then credited Brogue), reported crashes and sudden deaths, and found that the web version did not load in some browsers. The author fixed some reported issues during the thread.",
+        "praise": [
+          "Fun, classic roguelike that brought back NetHack and ADOM memories",
+          "Witty writing, such as its difficulty descriptions",
+          "Clever engine design"
+        ],
+        "complaints": [
+          "Looks a lot like Brogue, which it did not credit at first",
+          "Bugs at launch, including crashes and deaths from unseen enemies",
+          "Web version did not load in some browsers, such as Safari"
+        ],
+        "sources": [
+          {
+            "title": "Xs of Y – roguelike that names itself every run. Written in 4kLoC",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=48080755",
+            "date": "2026-05-10",
+            "quote": "This brings back ADOM memories from ages past. Thank you for that.",
+            "who": "imdsm",
+            "points": "213 points"
+          },
+          {
+            "title": "Xs of Y – roguelike that names itself every run. Written in 4kLoC",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=48080755",
+            "date": "2026-05-10",
+            "quote": "Pretty fun! I keep getting instantly killed by things though and I'm not sure why, possibly a bug.",
+            "who": "Parcival",
+            "points": "213 points"
+          }
+        ]
       }
     },
     {
@@ -10732,7 +10963,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -10788,7 +11019,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -10846,7 +11077,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -10902,7 +11133,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12089,7 +12320,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12133,7 +12364,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12181,7 +12412,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12224,7 +12455,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12273,7 +12504,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12324,7 +12555,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12371,7 +12602,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12426,7 +12657,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12477,7 +12708,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12537,7 +12768,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12582,7 +12813,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12618,7 +12849,7 @@
         "find my family"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12674,7 +12905,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12725,7 +12956,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       },
       "license": "No licence (source visible)"
@@ -12782,7 +13013,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12839,7 +13070,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12889,7 +13120,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -12945,7 +13176,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13006,7 +13237,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13067,7 +13298,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13128,7 +13359,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13189,7 +13420,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13246,7 +13477,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13305,7 +13536,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13361,7 +13592,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13421,7 +13652,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13481,7 +13712,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13542,7 +13773,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13593,7 +13824,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13637,7 +13868,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13698,7 +13929,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13751,7 +13982,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13802,7 +14033,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13864,7 +14095,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13904,7 +14135,7 @@
         "browser game"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -13960,7 +14191,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14004,7 +14235,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14047,7 +14278,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14095,7 +14326,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14141,7 +14372,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14194,7 +14425,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14247,7 +14478,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14302,7 +14533,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14338,7 +14569,7 @@
         "controller"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14374,7 +14605,7 @@
         "mac"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14433,7 +14664,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14489,7 +14720,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14540,7 +14771,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14586,7 +14817,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14633,7 +14864,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14689,7 +14920,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -14745,7 +14976,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15203,7 +15434,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15240,7 +15471,7 @@
         "rust"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15280,7 +15511,7 @@
         "mobile game"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15335,7 +15566,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15374,7 +15605,7 @@
         "three.js"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15430,7 +15661,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15485,7 +15716,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15523,7 +15754,7 @@
         "webgpu"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15580,8 +15811,27 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
-        "none": true
+        "checked": "2026-12-01",
+        "summary": "Abyssal Garden was shared on Hacker News, where the few commenters were impressed by how good and smooth it is for a single small HTML file, including on an iPhone. One joked that the sunlit setting is not really abyssal. Coverage beyond that short thread is thin.",
+        "praise": [
+          "Beautiful underwater world",
+          "Runs smoothly, even in Safari on an iPhone",
+          "Impressive for a single 96 KB HTML file"
+        ],
+        "complaints": [
+          "Few reviews so far"
+        ],
+        "sources": [
+          {
+            "title": "Abyssal Garden: A dreamy underwater world you can swim through (96 KB HTML)",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50506767",
+            "date": "2026-11-15",
+            "quote": "I’m kinda speechless here. That’s astonishing.",
+            "who": "kstrauser",
+            "points": "49 points"
+          }
+        ]
       }
     },
     {
@@ -15636,7 +15886,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15674,7 +15924,7 @@
         "animation"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15727,7 +15977,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15773,7 +16023,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15810,7 +16060,7 @@
         "laptop"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15849,7 +16099,7 @@
         "geofence"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15885,7 +16135,7 @@
         "screenwriting"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15921,7 +16171,7 @@
         "indie games"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -15957,7 +16207,7 @@
         "public transport"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16022,7 +16272,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16083,7 +16333,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16129,7 +16379,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16167,7 +16417,7 @@
         "one prompt"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16226,7 +16476,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16282,7 +16532,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16332,7 +16582,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16377,7 +16627,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16438,7 +16688,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16498,7 +16748,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16546,7 +16796,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16600,7 +16850,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16656,7 +16906,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16714,7 +16964,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16763,7 +17013,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16812,7 +17062,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -16969,7 +17219,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17031,7 +17281,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17079,7 +17329,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17133,7 +17383,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17180,7 +17430,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-29",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17288,7 +17538,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17337,7 +17587,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17392,7 +17642,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17440,7 +17690,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17484,7 +17734,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17537,7 +17787,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17574,7 +17824,7 @@
         "Windows 11"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17624,7 +17874,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17687,7 +17937,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17739,7 +17989,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17798,7 +18048,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17845,7 +18095,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17892,7 +18142,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -17939,7 +18189,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -18000,7 +18250,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -18061,7 +18311,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -18122,7 +18372,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -18182,7 +18432,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     },
@@ -18237,7 +18487,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-30",
+        "checked": "2026-12-01",
         "none": true
       }
     }
