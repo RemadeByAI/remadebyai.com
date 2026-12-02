@@ -5906,7 +5906,7 @@
       "license": "MIT",
       "price": "Free",
       "maker": "Erkin Pardayev",
-      "longDescription": "BigText describes itself as a free alternative to EmEditor and UltraEdit. It opens very large files (the maker claims 50 GB in under 50 ms using about 100 MB of memory) and searches them with regular expressions at gigabytes per second.\n\nFor day-to-day work it has tabs, multiple cursors, column and block selection (Alt+drag or Shift+Alt+arrows) with a column editor, find in files, a hex view, streaming file compare, syntax highlighting and a folder sidebar with quick open (Ctrl+P). Dark, light and high-contrast themes follow your system setting. Windows gets an installer and a portable zip, and it is also on Scoop.",
+      "longDescription": "BigText describes itself as a free alternative to EmEditor and UltraEdit. It opens very large files (the maker claims 50 GB in under 50 ms using about 100 MB of memory) and searches them with regular expressions at gigabytes per second.\n\nFor day-to-day work it has tabs, multiple cursors, column and block selection (Alt+drag or Shift+Alt+arrows) with a column editor, find in files, a hex view, streaming file compare, syntax highlighting and a folder sidebar with quick open (Ctrl+P). Dark, light and high-contrast themes follow your system setting. Windows gets an installer and a portable zip, Linux gets an AppImage, a .deb and a .tar.gz, and macOS gets an app for Apple Silicon or Intel. It is also available through Scoop (Windows), Homebrew (brew install erkinbek/tap/bigtext), the AUR (bigtext-bin) and crates.io (cargo install bigtext).",
       "builtWithAI": "All 222 commits in the repository are co-authored by Claude (counted 2026-11-22).",
       "screenshots": [
         {
