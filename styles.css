@@ -594,20 +594,20 @@ html[data-theme="light"] .news-card:hover { border-color: #9cc08e; }
 html[data-theme="light"] .hero .hero-tokens .tok-ring { --tok-blue: #1f6fd1; --tok-yellow: #c99400; --tok-orange: #d9661a; --tok-red: #d62828; }
 .tok-ring circle { fill: none; stroke-width: 3; }
 .tok-ring .tok-track { stroke: rgba(150, 160, 155, .28); }
-.tok-ring .tok-fill { stroke: var(--tok-red); stroke-linecap: round; stroke-dasharray: 100 100; animation: tok-fill 51s linear .4s 1 both; }
-/* 51 s (3x slower, 2026-12-02): fills to 80% in ~9.7 s, then clings to the last 20% for ~30 s (tiny nervous creeps and give-backs,
-   like someone refusing to spend their last tokens), then slowly gives in to full red over ~10.7 s. */
+.tok-ring .tok-fill { stroke: var(--tok-red); stroke-linecap: round; stroke-dasharray: 100 100; animation: tok-fill 23.46s linear .4s 1 both; }
+/* 23.46s (2026-12-02): the fill to 80% is 3x slower than before (~9.7 s), then the original timing: clings to the
+   last 20% for ~10 s (tiny nervous creeps and give-backs, like someone refusing to spend their last tokens), then gives in to full red over ~3.5 s. */
 @keyframes tok-fill {
-  0%, 2% { stroke-dasharray: 0 100; stroke: var(--tok-blue); animation-timing-function: ease-in; }
-  9% { stroke-dasharray: 40 100; stroke: var(--tok-blue); animation-timing-function: ease-in-out; }
-  14% { stroke-dasharray: 65 100; stroke: var(--tok-yellow); animation-timing-function: ease-out; }
-  19% { stroke-dasharray: 80 100; stroke: var(--tok-orange); animation-timing-function: ease-in-out; }
-  31% { stroke-dasharray: 81 100; stroke: var(--tok-orange); animation-timing-function: ease-in-out; }
-  40% { stroke-dasharray: 80.3 100; stroke: var(--tok-orange); animation-timing-function: ease-in-out; }
-  53% { stroke-dasharray: 81.8 100; animation-timing-function: ease-in-out; }
-  61% { stroke-dasharray: 81.1 100; animation-timing-function: ease-in-out; }
-  72% { stroke-dasharray: 82.5 100; animation-timing-function: ease-in-out; }
-  79% { stroke-dasharray: 83 100; stroke: var(--tok-orange); animation-timing-function: ease-in; }
+  0%, 4.35% { stroke-dasharray: 0 100; stroke: var(--tok-blue); animation-timing-function: ease-in; }
+  19.57% { stroke-dasharray: 40 100; stroke: var(--tok-blue); animation-timing-function: ease-in-out; }
+  30.43% { stroke-dasharray: 65 100; stroke: var(--tok-yellow); animation-timing-function: ease-out; }
+  41.3% { stroke-dasharray: 80 100; stroke: var(--tok-orange); animation-timing-function: ease-in-out; }
+  50% { stroke-dasharray: 81 100; stroke: var(--tok-orange); animation-timing-function: ease-in-out; }
+  56.52% { stroke-dasharray: 80.3 100; stroke: var(--tok-orange); animation-timing-function: ease-in-out; }
+  65.94% { stroke-dasharray: 81.8 100; animation-timing-function: ease-in-out; }
+  71.74% { stroke-dasharray: 81.1 100; animation-timing-function: ease-in-out; }
+  79.71% { stroke-dasharray: 82.5 100; animation-timing-function: ease-in-out; }
+  84.78% { stroke-dasharray: 83 100; stroke: var(--tok-orange); animation-timing-function: ease-in; }
   100% { stroke-dasharray: 100 100; stroke: var(--tok-red); }
 }
 
