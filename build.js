@@ -218,6 +218,7 @@ function head({ title, description, canonical, ogType = 'website', scripts = '',
   <meta name="description" content="${esc(desc)}">
 ${noindex ? '  <meta name="robots" content="noindex">\n' : ''}${canonical ? `  <link rel="canonical" href="${SITE}${canonical}">\n` : ''}  <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <meta property="og:type" content="${ogType}">
   <meta property="og:site_name" content="RemadeByAI">
