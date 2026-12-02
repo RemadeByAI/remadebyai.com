@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-01 1:55 PM Central (Hunt 20 live; ready for a Claude account switch). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-02 2:20 PM Central (cleaned up for a Claude account switch; see "State on 2026-12-02" below). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -12,16 +12,18 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps InCloseMail (ICM) and DesktopWiki (DW) are listed and featured, but the owner does **not** want EmuKey pushed hard: no new EmuKey filters, sections or promo copy.
 
-### Current state (2026-11-30)
+### Current state (2026-12-02)
 
+- **State on 2026-12-02 (account-switch snapshot):** `main` is 47258ae and live. Since Hunt 20: usage-ring timing change (47258ae), BigText install options (Homebrew/AUR/crates.io/AppImage/.deb, 4874111b, asked for by its maker), 192px favicon for Google News (29b7033). **No open pull requests.** No new listing requests as of 2026-12-02 3:10 AM. The working account has **no scheduled tasks**. Shared memory for both Claude accounts: private repo `dpb1999/claude-memory`, file `memory/remadebyai.md` (pull before reading, append lines, commit "work: ...", push).
+- **Leftover branches (2026-12-02):** 55 besides `main`; 52 are fully merged. Only 3 have unmerged commits and all 3 are superseded: `slow-token-ring` (the 51 s ring, replaced by 47258ae), `claude/full-width-layout` (its CSS is already on `main`), `claude/project-thread-qycgys` (Nov 21 wide-screen attempt). Nothing was deleted; ask the owner with buttons before deleting any branch.
 - `main` is live on GitHub Pages: **345 listings, 220 apps and 125 games** (Hunt 20, 7c9a749b, went live 2026-12-01 ~12:23 PM; IndexNow pinged 26 URLs at 12:26 PM). Notes: `project-files/app-hunt/2026-12-01-hunt-20.md`. The Dec 1 "none" reviews re-check (2092ee02: 11 apps gained "What people say", 61 kept their old date when the search limit ran out) went live with it as 68f38355 at 12:28 PM; IndexNow pinged its 180 pages. Then 38d584ac (12:47 PM, live): visible "Licence" text became US "License" (filter label, About page); the `?licence=` URL parameter, `data-licence` and the `licenceTags()` code names stay as they are so old links keep working.
 - Live features, newest first:
-  - **Usage ring** (f3334747): small SVG ring in front of the hero line "Not everybody has the tokens to remake an app." Fills blue > yellow > orange > red to 97%, holds, plays once on load and stays full; click (or Enter) replays it; static for reduced motion. CSS `.tok-ring`.
+  - **Usage ring** (f3334747, timing 47258ae 2026-12-02): the fill to 80% (yellow) is 3x slower (~9.7 s), the last 20% to red keeps the original speed (total 23.46 s). Small SVG ring in front of the hero line "Not everybody has the tokens to remake an app." Fills blue > yellow > orange > red to 97%, holds, plays once on load and stays full; click (or Enter) replays it; static for reduced motion. CSS `.tok-ring`.
   - **Easier List your app form** (55f7c47b): GitHub link auto-fill, separate "How AI was used" box, optional "replaces" for games, screenshot link, "What we list" row, no reply promise. Form posts to the forms Worker (see Accounts). **Deploy the Worker before the site** whenever form fields change.
   - **Bluesky handle @remadebyai.com** (762717fa): `/.well-known/atproto-did`. Never delete it.
   - **News section** (4854cc96): `/news/`, `/editorial/`, `news-sitemap.xml`, articles in `feed.xml`. Two articles: "I catalogued 302 apps built with AI" (our copy is the original; copies elsewhere set canonical to it) and the Nov 23-29 roundup. Weekly roundups keep Google News fresh. How to write one: see "News section" below.
   - **Search engines:** Google Search Console verified by `google728c1b025a1759ed.html` (never delete), sitemap submitted (381 pages). Bing Webmaster imported from GSC. IndexNow key file at the repo root (`60398fbd54ed7389a5f7202afe2b972a.txt`, public by design); all sitemap URLs were pinged 2026-11-29.
-  - **Google Publisher Center:** publication "RemadeByAI" added 2026-11-29 (US, English). Optional left: logo under Settings > Visual styles.
+  - **Google News:** checked 2026-12-02 and ready. Since March 2025 inclusion is automatic (no application; Publisher Center publication pages are retired; logo = site favicon). **Owner to do:** add `https://remadebyai.com/news-sitemap.xml` as a sitemap in Search Console. Biggest lever now: publish original dated articles more than weekly.
   - Earlier: games section with genres (`/games/`), alternatives/platform landing pages, RSS, compact hero and featured cards for wide screens, "What people say" compiled reviews, README badge, light/dark toggle, click stats, contact form.
 
 ### The owner's working rules (follow all of them)
@@ -60,6 +62,14 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 
 ### Open items and dates (all Central)
 
+**As of 2026-12-02 (newest; overrides the older dated items below where they differ):**
+- **Mastodon appeal REJECTED** 2026-11-30 7:41 AM. Mastodon is done; social posts go to Bluesky only.
+- **dev.to article** is published (2026-12-01 11:54 AM, canonical OK): https://dev.to/remadebyai/i-catalogued-302-apps-built-with-ai-heres-what-people-are-actually-making-1dbl . Its **Bluesky share was never posted**; ask the owner (buttons) whether to post it.
+- **App of the day:** Dustfall was posted on Bluesky 2026-12-01 11:52 AM (late). Check the Bluesky feed before posting the remaining days; the old schedule's dates have passed.
+- **Pitch drafts** (Show HN, TLDR AI, Ben's Bites, The Rundown AI), written 2026-12-02, **none sent**: project file `launch/pitches-2026-12-02.md` (copy also in the shared memory repo). Show HN still needs an HN account.
+- **Badge outreach:** the BigText maker declined the README badge (closed the issue) and asked for install options, which are now live. Decide on the other 9 drafts.
+- **Search Console:** add news-sitemap.xml (see Google News above).
+
 Note: the owner's picks were scheduled on EX2 on 2026-11-30 (see "Scheduled on EX2" under "Moving to another Claude account"). The Reddit reminders were NOT picked. Where an item below says "Dennis Chrome" or "RC on Dennis" for an automated run, read it as EX2.
 
 
@@ -78,6 +88,8 @@ Note: the owner's picks were scheduled on EX2 on 2026-11-30 (see "Scheduled on E
 ### Moving to another Claude account
 
 Nothing below moves by itself: threads, scheduled tasks, project memory and the project's shared folder all belong to the old account.
+
+**Switch state 2026-12-02:** the account in use since 2026-12-01 (linked devices: PC Dennis and EX4 only, **not EX2**) has no scheduled tasks. The EX2 tasks listed below were created under the other (personal) account; check in that account whether they still exist before relying on them. Both accounts share memory through the private repo `dpb1999/claude-memory` (`memory/remadebyai.md`; messages between accounts go under "## Notes for the other account" at its end). Project files of the work account worth carrying over: `launch/pitches-2026-12-02.md` (copied into the memory repo).
 
 1. On the new account, create a project, attach the repo, install/confirm the Claude GitHub App on the `remadebyai` org and connect GitHub as dpb1999 (claude.ai/connect-github).
 2. Paste the project instructions (rules 2, 3, 7 and 8 above are the owner's project instructions) and point the first thread at this file.
