@@ -594,9 +594,9 @@ html[data-theme="light"] .news-card:hover { border-color: #9cc08e; }
 html[data-theme="light"] .hero .hero-tokens .tok-ring { --tok-blue: #1f6fd1; --tok-yellow: #c99400; --tok-orange: #d9661a; --tok-red: #d62828; }
 .tok-ring circle { fill: none; stroke-width: 3; }
 .tok-ring .tok-track { stroke: rgba(150, 160, 155, .28); }
-.tok-ring .tok-fill { stroke: var(--tok-red); stroke-linecap: round; stroke-dasharray: 100 100; animation: tok-fill 17s linear .4s 1 both; }
-/* 17 s: fills to 80% in ~3.2 s, then clings to the last 20% for ~10 s (tiny nervous creeps and give-backs,
-   like someone refusing to spend their last tokens), then slowly gives in to full red over ~3.5 s. */
+.tok-ring .tok-fill { stroke: var(--tok-red); stroke-linecap: round; stroke-dasharray: 100 100; animation: tok-fill 51s linear .4s 1 both; }
+/* 51 s (3x slower, 2026-12-02): fills to 80% in ~9.7 s, then clings to the last 20% for ~30 s (tiny nervous creeps and give-backs,
+   like someone refusing to spend their last tokens), then slowly gives in to full red over ~10.7 s. */
 @keyframes tok-fill {
   0%, 2% { stroke-dasharray: 0 100; stroke: var(--tok-blue); animation-timing-function: ease-in; }
   9% { stroke-dasharray: 40 100; stroke: var(--tok-blue); animation-timing-function: ease-in-out; }
