@@ -19589,6 +19589,623 @@
         "checked": "2026-12-01",
         "none": true
       }
+    },
+    {
+      "name": "Clack",
+      "slug": "clack",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Klack",
+      "description": "A Mac menu bar app that plays a mechanical keyboard sound for every key you press, in any app, with 20 synthesized sound packs.",
+      "category": "Audio",
+      "url": "https://github.com/Alif-Hassan/clack",
+      "linkText": "GitHub",
+      "download": "https://github.com/Alif-Hassan/clack/releases/latest",
+      "source": "https://github.com/Alif-Hassan/clack",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Alif Hassan",
+      "icon": "⌨️",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "Clack sits in the menu bar and plays a switch sound each time you press a key. Every sound is synthesized in real time, so there are no audio samples, and nothing you type is stored or sent anywhere.\n\nThere are 20 packs, from Thock, Creamy and Buckling Spring to Typewriter, 8-bit, Piano and Rain. Each key has its own pitch and stereo position, Space and Return get bigger sounds, and a Song Mode plays a melody one note per keystroke. It goes quiet while your microphone is in use, has a small keycap pet that reacts to your typing speed, and mutes with Control-Option-M. It needs macOS 14 or later; the build isn't notarized yet, so the first launch needs Open Anyway in System Settings.",
+      "builtWithAI": "All 5 commits in the repo are co-authored by Claude (checked 2026-12-03); the repo description says it was built with Claude Code.",
+      "keywords": [
+        "keyboard sounds",
+        "typing sounds",
+        "mechanical keyboard",
+        "klack",
+        "menu bar",
+        "thock"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
+    },
+    {
+      "name": "SimpleTeX",
+      "slug": "simpletex",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to TeXShop, Texifier",
+      "description": "A minimal, native macOS LaTeX editor with a project sidebar, outline, completion, build log and Skim preview.",
+      "category": "Office",
+      "url": "https://github.com/co-NP/SimpleTeX",
+      "linkText": "GitHub",
+      "download": "https://github.com/co-NP/SimpleTeX/releases/latest",
+      "source": "https://github.com/co-NP/SimpleTeX",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Shahid Hussain",
+      "icon": "∑",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "SimpleTeX is a small SwiftUI editor for LaTeX projects. A sidebar shows the project's files, a section outline and project search, and the editor has syntax highlighting, multi-cursor editing, completion for your own macros, labels and citations, quick open, jump to definition and an optional Vim mode.\n\nBuilds run through latexmk, with errors and warnings parsed into an issues panel, a log view and a built-in terminal. PDFs open in Skim with forward and inverse search. It needs macOS 15 or later plus a TeX installation (MacTeX or TeX Live). Release builds are ad-hoc signed, so the first time you right-click the app and choose Open.",
+      "builtWithAI": "The README says it was \"vibe coded with Claude Code\": the maker described what he wanted and tested each build, and Claude wrote the code, tests, icon and GitHub workflows. All 10 commits are co-authored by Claude (checked 2026-12-03).",
+      "keywords": [
+        "latex",
+        "tex",
+        "latexmk",
+        "skim",
+        "math",
+        "academic writing",
+        "overleaf"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/simpletex/1.webp",
+          "alt": "SimpleTeX in light mode: project files and outline in the sidebar, highlighted LaTeX source in tabs and a build status bar",
+          "caption": "Light mode"
+        },
+        {
+          "src": "/assets/apps/simpletex/2.webp",
+          "alt": "The same LaTeX project open in SimpleTeX's dark theme",
+          "caption": "Dark mode"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
+    },
+    {
+      "name": "MicForge",
+      "slug": "micforge",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to NVIDIA Broadcast, EasyEffects",
+      "description": "A microphone processor for Linux that cleans up your mic for Discord, games and streaming, and keeps other people's voices off it.",
+      "category": "Audio",
+      "url": "https://github.com/StuartW-Source/micforge",
+      "linkText": "GitHub",
+      "source": "https://github.com/StuartW-Source/micforge",
+      "platforms": [
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "price": "Free",
+      "maker": "StuartW-Source",
+      "icon": "🎙️",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "MicForge creates a virtual microphone on PipeWire that you pick as the input in Discord, OBS or any other app. A guided setup asks about your mic and room, listens to you for a few seconds and tunes the gain, gate and compressor for your voice.\n\nIts Voice Gate listens for your close-up voice and rejects voices from across the room, even loud ones. There are 15 optional effects, including RNNoise noise removal, de-esser, compressor, a draggable equaliser, reverb and a voice changer with presets like Robot and Old Radio, and you can load your own VST3 or LV2 plugins. It runs in the system tray, has a side-by-side mic test and plain-English help on every control. It is in the AUR (yay -S micforge) or builds from source.",
+      "builtWithAI": "The README has a \"Built with Claude\" section: the code, DSP, tests, packaging and docs are written with Claude through Claude Code, directed by the maintainer, who tests every change on real hardware. 49 of its 63 commits are co-authored by Claude (checked 2026-12-03).",
+      "keywords": [
+        "microphone",
+        "noise suppression",
+        "pipewire",
+        "rnnoise",
+        "voice changer",
+        "discord",
+        "streaming",
+        "noise gate"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/micforge/1.webp",
+          "alt": "MicForge Voice Gate page with live level meters and gate controls",
+          "caption": "Voice Gate"
+        },
+        {
+          "src": "/assets/apps/micforge/2.webp",
+          "alt": "The Effect Library grouped into clean up, shape, space and fun effects",
+          "caption": "Effect Library"
+        },
+        {
+          "src": "/assets/apps/micforge/3.webp",
+          "alt": "Voice changer presets in MicForge",
+          "caption": "Voice changer"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
+    },
+    {
+      "name": "Stillvoice",
+      "slug": "stillvoice",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Krisp, NVIDIA Broadcast",
+      "description": "Real-time AI noise suppression for your microphone on Windows, running on any DirectX 12 graphics card.",
+      "category": "Audio",
+      "url": "https://github.com/yxnkrisnotreal/Stillvoice",
+      "linkText": "GitHub",
+      "download": "https://github.com/yxnkrisnotreal/Stillvoice/releases/latest",
+      "source": "https://github.com/yxnkrisnotreal/Stillvoice",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "yxnkrisnotreal",
+      "icon": "🤫",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "Stillvoice sits between your microphone and the apps that listen to it. A small neural network (NSNet2) runs on your graphics card through DirectML and takes out fans, AC hum and mouse or keyboard clicks, and the cleaned sound comes out of a virtual microphone you pick in Discord, OBS, Zoom or a game.\n\nIt works with NVIDIA, AMD and Intel GPUs on Windows 10 or 11, and has saved profiles, a \"learn my environment\" step, themes and a tray icon. It needs a free virtual audio cable such as VB-Cable. It was previously called OSP Noise Suppressor.",
+      "builtWithAI": "The README says \"This app is 100% vibe coded.\" 33 of its 34 commits are co-authored by Claude (checked 2026-12-03).",
+      "keywords": [
+        "noise suppression",
+        "noise cancellation",
+        "microphone",
+        "rtx voice",
+        "krisp",
+        "directml",
+        "discord"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/stillvoice/1.webp",
+          "alt": "Stillvoice main window with microphone choice, a noise reduction slider and a Start button",
+          "caption": "Main window"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
+    },
+    {
+      "name": "Hashtags for Google Calendar",
+      "slug": "hashtags-for-google-calendar",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Tags for Google Calendar",
+      "description": "A Chrome extension that turns #hashtags in Google Calendar event titles into colored tag chips you can filter by.",
+      "category": "Productivity",
+      "url": "https://github.com/tknx/gcal-hashtags",
+      "linkText": "GitHub",
+      "source": "https://github.com/tknx/gcal-hashtags",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "price": "Free",
+      "maker": "tknx",
+      "icon": "#️⃣",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "Type an event like \"Practice #fencing #kids\" and the calendar shows \"Practice\" with two small colored chips. You can pick a color per tag, and a floating # button lists the tags in the current view so you can dim or hide events that don't match.\n\nClicking a chip switches to a view of every event with that tag, and typing # in an event title offers your existing tags. It makes no network requests and runs only on calendar.google.com in desktop Chrome. For now you install it unpacked from the repo (Developer mode, Load unpacked).",
+      "builtWithAI": "The README says no human wrote any of its code: it was built by Claude Opus 5.5 in a single chat session, reviewed by Google Gemini over several rounds, and directed by its human maker. All 5 commits are co-authored by Claude (checked 2026-12-03).",
+      "keywords": [
+        "google calendar",
+        "tags",
+        "hashtags",
+        "chrome extension",
+        "color coding",
+        "calendar filter"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/hashtags-for-google-calendar/1.webp",
+          "alt": "Google Calendar week view with colored tag chips on events",
+          "caption": "Tag chips in week view"
+        },
+        {
+          "src": "/assets/apps/hashtags-for-google-calendar/2.webp",
+          "alt": "The floating tag panel filtering events by tag",
+          "caption": "Filter by tag"
+        },
+        {
+          "src": "/assets/apps/hashtags-for-google-calendar/3.webp",
+          "alt": "Tag autocomplete while typing an event title",
+          "caption": "Autocomplete"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
+    },
+    {
+      "name": "Pulsr",
+      "slug": "pulsr",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to WHOOP, Bevel",
+      "description": "Recovery, strain and sleep scores for the Apple Watch you already own, with no subscription and no data leaving your iPhone.",
+      "category": "Health and fitness",
+      "url": "https://github.com/0xCodez/pulsr",
+      "linkText": "GitHub",
+      "source": "https://github.com/0xCodez/pulsr",
+      "platforms": [
+        "iOS"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "0xCodez",
+      "icon": "💓",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "Pulsr reads the heart rate, HRV, sleep stages, respiratory rate and workouts your Apple Watch already saves to Apple Health and turns them into daily scores: Recovery (0-100%) against your own 30-day baseline, Strain (0-21) from minute-by-minute heart rate, and a sleep need for tonight with a suggested bedtime.\n\nA journal lets you log things like alcohol, late caffeine or sauna and see how each changes your next-day recovery, and there are 7 and 30-day trends and a watch app. Everything is calculated on the phone with read-only Health access. It isn't on the App Store: you build it yourself with Xcode 26 (about 10 minutes), and it needs iOS 26 and watchOS 26.",
+      "builtWithAI": "All 14 commits in the repo are co-authored by Claude (checked 2026-12-03). It is listed in the fengyiqicoder/awesome-opus-5.5 list of works built with Claude Opus 5.5.",
+      "keywords": [
+        "whoop",
+        "apple watch",
+        "hrv",
+        "recovery score",
+        "sleep tracking",
+        "strain",
+        "healthkit"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pulsr/1.webp",
+          "alt": "Pulsr Today screen with a glowing recovery orb at 52%",
+          "caption": "Today"
+        },
+        {
+          "src": "/assets/apps/pulsr/2.webp",
+          "alt": "Recovery score of 71% with HRV, resting heart rate and respiratory rate",
+          "caption": "Recovery"
+        },
+        {
+          "src": "/assets/apps/pulsr/3.webp",
+          "alt": "Sleep performance ring at 78% with sleep need and consistency",
+          "caption": "Sleep"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
+    },
+    {
+      "name": "Dockly",
+      "slug": "dockly",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Stream Deck",
+      "description": "Turns an old phone into a desk dashboard and control deck for your PC: clock, weather, music, system stats and big buttons for apps and shortcuts.",
+      "category": "Utilities",
+      "url": "https://dharma-09.github.io/dockly/",
+      "linkText": "Website",
+      "source": "https://github.com/Dharma-09/dockly",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Dharmik",
+      "icon": "📱",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "Dockly runs a small server on your PC and shows a dashboard in your phone's browser, so a spare iPhone, iPad or Android phone becomes a panel on your desk. It shows the time, weather, what's playing, CPU and memory, your Claude Code sessions and GitHub pull requests.\n\nTap its big buttons to open apps, switch windows, change the volume, or lock and sleep the PC. Templates cover desk, entertainment, coding, productivity, system and gaming layouts. It needs Python 3.10 or newer on Windows, macOS or Linux; there's no account and no cloud.",
+      "builtWithAI": "118 of its 329 commits are co-authored by Claude (checked 2026-12-03).",
+      "keywords": [
+        "stream deck",
+        "old phone",
+        "desk dashboard",
+        "control deck",
+        "macro pad",
+        "claude code monitor"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/dockly/1.webp",
+          "alt": "Dockly desk page on a phone: big flip clock, weather, focus timer, music player and Lock PC and Sleep buttons",
+          "caption": "Desk page"
+        },
+        {
+          "src": "/assets/apps/dockly/2.webp",
+          "alt": "Coding page with Claude Code sessions, GitHub pull requests and app buttons",
+          "caption": "Coding page"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
+    },
+    {
+      "name": "CoachBoard",
+      "slug": "coachboard",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to GameChanger, Hudl Assist",
+      "description": "A local-first app for basketball coaches: track games live on your phone, read shot charts and season stats, and draw plays.",
+      "category": "Business",
+      "url": "https://modi-91.github.io/coachboard/",
+      "linkText": "Open app",
+      "source": "https://github.com/Modi-91/coachboard",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Ethan Perdrijat",
+      "icon": "🏀",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "CoachBoard is an installable web app that works offline with no account or server. Record shots, free throws and fouls live from your phone, then read box scores, shot charts and season stats per player and per team.\n\nA playbook lets you draw and animate plays. An optional AI assistant answers questions about your own data and cites the figures it uses, with the provider and API key you choose (Claude, OpenAI or a free local model through Ollama). Tap \"Try with demo data\" to see every screen filled in.",
+      "builtWithAI": "24 of its 47 commits are co-authored by Claude (checked 2026-12-03).",
+      "keywords": [
+        "basketball",
+        "coach",
+        "shot chart",
+        "stats",
+        "playbook",
+        "box score",
+        "pwa"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/coachboard/1.webp",
+          "alt": "Game summary with a final score of 81 to 77 and a per-player box score",
+          "caption": "Game summary"
+        },
+        {
+          "src": "/assets/apps/coachboard/2.webp",
+          "alt": "Season statistics with record, points scored and allowed and game results",
+          "caption": "Season stats"
+        },
+        {
+          "src": "/assets/apps/coachboard/3.webp",
+          "alt": "Playbook of half-court plays drawn on orange courts",
+          "caption": "Playbook"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
+    },
+    {
+      "name": "Four Ages",
+      "slug": "four-ages",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by classic age-based RTS games",
+      "description": "A 3D real-time strategy game in the browser: gather resources, advance through four ages and beat up to three computer opponents.",
+      "category": "Games",
+      "genres": [
+        "RTS",
+        "Strategy"
+      ],
+      "url": "https://0xinsiderhq.github.io/four-ages/",
+      "linkText": "Play now",
+      "source": "https://github.com/0xInsiderhq/four-ages",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "0xInsiderhq",
+      "icon": "🏰",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "Start with a few villagers, gather food, wood, stone and gold, and lead your people through the Village, Iron, Keep and Crown ages. There are 12 unit types, from spearmen and crossbowmen to knights, battering rams and great bombards, and 26 upgrades across eight buildings.\n\nYou can play on desert, green or winter maps against up to three computer opponents that advance on their own. It runs in a browser tab with mouse and keyboard, or with one finger on a phone. Scanned rocks, plants and textures come from Poly Haven (CC0); the name, rules and code are original. From the maker of Overdrive Riot.",
+      "builtWithAI": "The README says \"Every line of the game was written by Claude.\" The repo has one commit (checked 2026-12-03).",
+      "keywords": [
+        "rts",
+        "real-time strategy",
+        "age of empires",
+        "medieval",
+        "base building",
+        "three.js",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/four-ages/1.webp",
+          "alt": "An army of spearmen and knights clashing on a desert map",
+          "caption": "Battle on the desert map"
+        },
+        {
+          "src": "/assets/apps/four-ages/2.webp",
+          "alt": "A walled town with farms and a keep on a snowy winter map",
+          "caption": "Town on the winter map"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
+    },
+    {
+      "name": "Cold Signal",
+      "slug": "cold-signal",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Browser first-person shooter",
+      "description": "A browser FPS set in a blizzard: retake a mountain radar station from its rogue defense AI and hold the helipad until dawn.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "url": "https://yusufkuscu.github.io/cold-signal/",
+      "linkText": "Play now",
+      "source": "https://github.com/Yusufkuscu/cold-signal",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Yusufkuscu",
+      "icon": "📡",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "You are the last engineer on Kestrel Ridge. Start in a dark generator hall with a pistol and a flashlight, get the power back on, then fight out into the storm to reboot three antennas while the station's AI sends drones, rolling bombs and shielded sentries after you.\n\nPoints from hits and kills buy weapons, ammo, armor and turrets at lockers and a workbench. The last stand is three minutes on the helipad against a big robot called CYCLOPS before the helicopter lands at sunrise. It runs in the browser with three.js.",
+      "builtWithAI": "The README says \"Claude Fable 5.2 wrote the code in one session from one prompt\", and the 3D assets were made with an MCP tool in the same session; the prompt is included in the repo.",
+      "keywords": [
+        "fps",
+        "first-person shooter",
+        "three.js",
+        "robots",
+        "sci-fi",
+        "browser game",
+        "one prompt"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/cold-signal/1.webp",
+          "alt": "Firing at a robot near an antenna console in a snowstorm",
+          "caption": "Fighting at Antenna A"
+        },
+        {
+          "src": "/assets/apps/cold-signal/2.webp",
+          "alt": "A lit antenna mast on a snowy ridge at night",
+          "caption": "North Ridge"
+        },
+        {
+          "src": "/assets/apps/cold-signal/3.webp",
+          "alt": "A giant radar dome lit up at night",
+          "caption": "Radar dome"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
+    },
+    {
+      "name": "Pixel Plays",
+      "slug": "pixel-plays",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Isometric pixel-art mini-games",
+      "description": "Five small browser sports games shown as isometric pixel dioramas: bocce, bridge diving, laundry, tennis and skateboarding.",
+      "category": "Games",
+      "genres": [
+        "Sports",
+        "Arcade"
+      ],
+      "url": "https://pixel-plays-ruby.vercel.app/",
+      "linkText": "Play now",
+      "source": "https://github.com/amirmushichge/pixel-plays",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Amir Mushich",
+      "icon": "🎾",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "Each game is a tiny isometric scene with one simple action: play bocce against a bot to five, make five dives off an old stone bridge, get the washing in before a storm, win a clay-court tie-break or pump a skateboard ramp for 60 seconds.\n\nEvery game is one page of plain JavaScript with its own software renderer, with no sprites or image files. They play with a mouse, touch or the space bar. Concept by abhi, game by Amir Mushich. The code is MIT; the music has its own terms.",
+      "builtWithAI": "Listed in fengyiqicoder/awesome-opus-5.5 as a work built with Claude Opus 5.5, and one of the repo's two commits is co-authored by Claude Opus 5.5 (checked 2026-12-03). The README itself doesn't describe how it was made.",
+      "keywords": [
+        "isometric",
+        "pixel art",
+        "mini games",
+        "bocce",
+        "tennis",
+        "skateboard",
+        "diving"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pixel-plays/1.webp",
+          "alt": "Isometric pixel bocce court with a player on a grassy island",
+          "caption": "Balote (bocce)"
+        },
+        {
+          "src": "/assets/apps/pixel-plays/2.webp",
+          "alt": "An old stone bridge over a river, ready for a dive",
+          "caption": "Stari Most (diving)"
+        },
+        {
+          "src": "/assets/apps/pixel-plays/3.webp",
+          "alt": "Isometric clay tennis court with two players",
+          "caption": "Tie-Break (tennis)"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
+    },
+    {
+      "name": "ASCII Garden",
+      "slug": "ascii-garden",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Koi pond sim and live wallpaper",
+      "description": "A koi pond and water garden drawn in ASCII or pixel art that runs as a live wallpaper, with a full pond-keeping sim underneath.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Cozy and relaxing"
+      ],
+      "url": "https://github.com/si-oppy/ASCII-Garden",
+      "linkText": "GitHub",
+      "source": "https://github.com/si-oppy/ASCII-Garden",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "si-oppy",
+      "icon": "🐟",
+      "tile": "",
+      "added": "2026-12-03",
+      "longDescription": "New ponds start neglected. A guide walks you through testing the water, netting debris, vacuuming sludge and adding an aerator, filter and plants, then you stock 18 kinds of fish and 12 kinds of wildlife, from koi and trout to turtles, frogs and dragonflies, and watch it live on its own.\n\nThe water chemistry is simulated in detail (oxygen, ammonia, nitrite, pH and more), fish breed, get sick and die, and streams push currents around rocks. You can dig, sculpt streams and place stones. It runs as a live wallpaper across all monitors on Windows, macOS and Linux (Electron), with a web version for Lively Wallpaper and Wallpaper Engine, and switches between ASCII and pixel-art styles.",
+      "builtWithAI": "The README says the project is \"heavily vibe coded\" and most of the code was written with AI help from Claude and Gemini models.",
+      "keywords": [
+        "koi pond",
+        "live wallpaper",
+        "ascii art",
+        "aquarium",
+        "fish",
+        "wallpaper engine",
+        "pond sim"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ascii-garden/1.webp",
+          "alt": "ASCII-art koi pond in daylight with fish, lily pads and rocks",
+          "caption": "ASCII style, day"
+        },
+        {
+          "src": "/assets/apps/ascii-garden/2.webp",
+          "alt": "The same pond drawn in pixel art",
+          "caption": "Pixel-art style"
+        },
+        {
+          "src": "/assets/apps/ascii-garden/3.webp",
+          "alt": "The pond at night",
+          "caption": "Night"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-03",
+        "none": true
+      }
     }
   ]
 }

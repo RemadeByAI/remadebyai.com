@@ -6,8 +6,112 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 01 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>ASCII Garden: Koi pond sim and live wallpaper</title>
+    <link>https://remadebyai.com/apps/ascii-garden/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/ascii-garden/</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Simulation</category>
+    <category>Cozy and relaxing</category>
+    <description>A koi pond and water garden drawn in ASCII or pixel art that runs as a live wallpaper, with a full pond-keeping sim underneath. (Windows, macOS, Linux · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Pixel Plays: Isometric pixel-art mini-games</title>
+    <link>https://remadebyai.com/apps/pixel-plays/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/pixel-plays/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:59:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Sports</category>
+    <category>Arcade</category>
+    <description>Five small browser sports games shown as isometric pixel dioramas: bocce, bridge diving, laundry, tennis and skateboarding. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Cold Signal: Browser first-person shooter</title>
+    <link>https://remadebyai.com/apps/cold-signal/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/cold-signal/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:58:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Shooter</category>
+    <category>Action</category>
+    <description>A browser FPS set in a blizzard: retake a mountain radar station from its rogue defense AI and hold the helipad until dawn. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Four Ages: Inspired by classic age-based RTS games</title>
+    <link>https://remadebyai.com/apps/four-ages/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/four-ages/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:57:00 GMT</pubDate>
+    <category>Games</category>
+    <category>RTS</category>
+    <category>Strategy</category>
+    <description>A 3D real-time strategy game in the browser: gather resources, advance through four ages and beat up to three computer opponents. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>CoachBoard: Alternative to GameChanger, Hudl Assist</title>
+    <link>https://remadebyai.com/apps/coachboard/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/coachboard/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:56:00 GMT</pubDate>
+    <category>Business</category>
+    <description>A local-first app for basketball coaches: track games live on your phone, read shot charts and season stats, and draw plays. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Dockly: Alternative to Stream Deck</title>
+    <link>https://remadebyai.com/apps/dockly/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/dockly/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:55:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Turns an old phone into a desk dashboard and control deck for your PC: clock, weather, music, system stats and big buttons for apps and shortcuts. (Windows, macOS, Linux · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Pulsr: Alternative to WHOOP, Bevel</title>
+    <link>https://remadebyai.com/apps/pulsr/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/pulsr/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:54:00 GMT</pubDate>
+    <category>Health and fitness</category>
+    <description>Recovery, strain and sleep scores for the Apple Watch you already own, with no subscription and no data leaving your iPhone. (iOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Hashtags for Google Calendar: Alternative to Tags for Google Calendar</title>
+    <link>https://remadebyai.com/apps/hashtags-for-google-calendar/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/hashtags-for-google-calendar/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:53:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>A Chrome extension that turns #hashtags in Google Calendar event titles into colored tag chips you can filter by. (Windows, macOS, Linux · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>Stillvoice: Alternative to Krisp, NVIDIA Broadcast</title>
+    <link>https://remadebyai.com/apps/stillvoice/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/stillvoice/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:52:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>Real-time AI noise suppression for your microphone on Windows, running on any DirectX 12 graphics card. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>MicForge: Alternative to NVIDIA Broadcast, EasyEffects</title>
+    <link>https://remadebyai.com/apps/micforge/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/micforge/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:51:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>A microphone processor for Linux that cleans up your mic for Discord, games and streaming, and keeps other people's voices off it. (Linux · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>SimpleTeX: Alternative to TeXShop, Texifier</title>
+    <link>https://remadebyai.com/apps/simpletex/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/simpletex/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:50:00 GMT</pubDate>
+    <category>Office</category>
+    <description>A minimal, native macOS LaTeX editor with a project sidebar, outline, completion, build log and Skim preview. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Clack: Alternative to Klack</title>
+    <link>https://remadebyai.com/apps/clack/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/clack/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:49:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>A Mac menu bar app that plays a mechanical keyboard sound for every key you press, in any app, with 20 synthesized sound packs. (macOS · Free · MIT)</description>
+  </item>
   <item>
     <title>Rogue Memory: First-person roguelike dungeon crawler</title>
     <link>https://remadebyai.com/apps/rogue-memory/</link>
@@ -358,30 +462,6 @@
     <description>A household budget you host yourself, in Docker or as a Home Assistant app. Budgets, bills, debt payoff and a US tax estimate, all kept in one SQLite file on your own machine. (Web · Free · MIT)</description>
   </item>
   <item>
-    <title>Budget: Alternative to YNAB and Quicken</title>
-    <link>https://remadebyai.com/apps/budget/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/budget/</guid>
-    <pubDate>Mon, 30 Nov 2026 11:44:00 GMT</pubDate>
-    <category>Finance</category>
-    <description>A calm, private budget app for Mac and Windows. No account, no subscription and no cloud: your data stays on your computer. (Windows, macOS · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>CablePeek: Alternative to digging through System Information for USB-C speeds</title>
-    <link>https://remadebyai.com/apps/cablepeek/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/cablepeek/</guid>
-    <pubDate>Mon, 30 Nov 2026 11:43:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>A small Mac app that shows the USB-C link speed, or the charger's wattage, at the edge of the screen next to the port when you plug something in. (macOS · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Exo: Alternative to Superhuman</title>
-    <link>https://remadebyai.com/apps/exo/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/exo/</guid>
-    <pubDate>Mon, 30 Nov 2026 11:42:00 GMT</pubDate>
-    <category>Email</category>
-    <description>A fast, native Gmail and Outlook client for the Mac, heavily inspired by Superhuman. It talks to Google and Microsoft directly, with no servers in between. (macOS · Free · MIT)</description>
-  </item>
-  <item>
     <title>New this week: 192 AI-built apps and games, from a free Acrobat Pro rival to a 4X with press</title>
     <link>https://remadebyai.com/news/new-this-week-2026-11-29/</link>
     <guid isPermaLink="true">https://remadebyai.com/news/new-this-week-2026-11-29/</guid>
@@ -400,89 +480,6 @@
     <category>News</category>
     <category>Analysis</category>
     <description>A third are games, cozy beats shooters, and almost all of it is free. What 302 hand-checked, AI-built apps and games say about what people really build with AI coding tools.</description>
-  </item>
-  <item>
-    <title>VoiceFleet: Alternative to answering services and virtual receptionists</title>
-    <link>https://remadebyai.com/apps/voicefleet/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/voicefleet/</guid>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Business</category>
-    <description>An AI phone receptionist for small businesses that answers calls around the clock, handles approved FAQs, takes messages and books appointments. (Web · Paid · Proprietary)</description>
-  </item>
-  <item>
-    <title>Unrust: Alternative to LeetCode and HackerRank</title>
-    <link>https://remadebyai.com/apps/unrust/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/unrust/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:59:00 GMT</pubDate>
-    <category>Developer tools</category>
-    <description>A coding skills check and daily practice for JavaScript, TypeScript and Python, done without AI help or autocomplete, so you can see what you can still do on your own. (Web · Freemium · Proprietary)</description>
-  </item>
-  <item>
-    <title>The Cinder King: Inspired by Game Boy-era RPGs</title>
-    <link>https://remadebyai.com/apps/the-cinder-king/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/the-cinder-king/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:58:00 GMT</pubDate>
-    <category>Games</category>
-    <category>RPG</category>
-    <category>Adventure</category>
-    <description>A Game Boy-style fantasy RPG in eight chapters, about a bell that tolls under a village grave and a villain who has waited three hundred years. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Nguyệt Dạ Sát Thủ: Inspired by action roguelites</title>
-    <link>https://remadebyai.com/apps/nguyet-da-sat-thu/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/nguyet-da-sat-thu/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:57:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Roguelike</category>
-    <category>Action</category>
-    <description>A top-down action roguelite in the browser: an assassin with a forbidden blood-moon sigil cuts through room after room of the Abyss, alone or with up to 4 friends on your LAN. (Windows, macOS, Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Save Christmas!: Inspired by classic arcade games</title>
-    <link>https://remadebyai.com/apps/save-christmas/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/save-christmas/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:56:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Arcade</category>
-    <category>Platformer</category>
-    <description>An arcade advent calendar: 24 doors from December 1 to 24, each opening a mini arcade game, until you face Frostbite the Ice Goblin on Christmas Eve. (Linux · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Pixel Linux Quest: Inspired by retro pixel-art adventure games</title>
-    <link>https://remadebyai.com/apps/pixel-linux-quest/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/pixel-linux-quest/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:55:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <category>Adventure</category>
-    <description>Learn Linux in your browser with Pip the penguin: short lessons, then real commands in a pretend terminal to finish missions and timed boss levels. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Survive Coders: Inspired by 16-bit action platformers</title>
-    <link>https://remadebyai.com/apps/survive-coders/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/survive-coders/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:54:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Platformer</category>
-    <category>Action</category>
-    <description>A 16-bit platformer where a vibe coder fights vibe-coding failures across San Francisco, firing powers by shouting &quot;ship it&quot; or &quot;rollback&quot; at the screen. (Web · Free · Apache-2.0)</description>
-  </item>
-  <item>
-    <title>Legatum: Inspired by turn-based 4X strategy games</title>
-    <link>https://remadebyai.com/apps/legatum/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/legatum/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:53:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Strategy</category>
-    <description>A historical 4X on a hex map where every empire plans its turn at the same time, against up to seven AI rivals or with a friend, free in your browser. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Pauserick: Alternative to Stretchly and Workrave</title>
-    <link>https://remadebyai.com/apps/pauserick/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/pauserick/</guid>
-    <pubDate>Sun, 29 Nov 2026 11:52:00 GMT</pubDate>
-    <category>Health and fitness</category>
-    <description>A tiny, strict break reminder for Windows that blacks out every screen for mini breaks and long breaks you can't skip. (Windows · Free · MIT)</description>
   </item>
 </channel>
 </rss>
