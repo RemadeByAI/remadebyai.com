@@ -20206,6 +20206,1026 @@
         "checked": "2026-12-03",
         "none": true
       }
+    },
+    {
+      "name": "Vscrs",
+      "slug": "vscrs",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Visual Studio Code",
+      "description": "VS Code 1.148 rebuilt as a native Rust app on GPUI, with the same look, keys, settings and extensions at about half the memory.",
+      "category": "Developer tools",
+      "url": "https://github.com/rokartur/vscrs",
+      "linkText": "GitHub",
+      "source": "https://github.com/rokartur/vscrs",
+      "download": "https://github.com/rokartur/vscrs/releases/latest",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "license": "Apache-2.0",
+      "price": "Free",
+      "maker": "Artur Rok",
+      "icon": "</>",
+      "tile": "code",
+      "added": "2026-12-04",
+      "longDescription": "Vscrs is a port of the VS Code 1.148 workbench, editor and services to Rust, drawn with the GPUI framework instead of Electron. Extensions run unchanged in VS Code's own extension host (on Bun), so themes, language servers and keyboard shortcuts carry over. The README tracks the port part by part against the upstream source: 469 of 554 items are done, and 439 parts match VS Code one to one.\n\nIn the maker's benchmark, opening the VS Code source tree, Vscrs is ready in 2.9 seconds against 5.1 for VS Code and peaks at about half the memory. Builds are out for macOS and Linux; Windows is still in progress, and VS Code's built-in AI features are left out.",
+      "builtWithAI": "The README says the port was written by AI agents in 514 sessions, coordinators and their subagents, with the maker directing and checking each part.",
+      "keywords": [
+        "vs code",
+        "code editor",
+        "rust",
+        "gpui",
+        "electron alternative",
+        "ide",
+        "lightweight editor"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/vscrs/1.webp",
+          "alt": "Vscrs with the VS Code source open in the dark theme",
+          "caption": "The workbench, same as VS Code"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "Halo Battery",
+      "slug": "halo-battery",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Logitech G HUB, Razer Synapse and iCUE battery readouts",
+      "description": "Battery rings in the Windows tray for your wireless mouse, keyboard, headset and controller, each with its own low-battery alert.",
+      "category": "Utilities",
+      "url": "https://halobattery.app/",
+      "linkText": "Website",
+      "source": "https://github.com/HeyOkay/HaloBattery",
+      "download": "https://github.com/HeyOkay/HaloBattery/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "HeyOkay",
+      "icon": "🔋",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "Halo Battery puts one small ring per device in the Windows notification area, so you can see at a glance how much charge is left in your mouse, keyboard, headset or game controller without opening each brand's own software. Hover a ring for the exact reading, and set a separate low-battery alert for each device.\n\nIt reads Logitech, Razer, SteelSeries, Corsair, HyperX, Xbox and PlayStation hardware and more, and can also show health trackers and smart home devices. It comes as an installer or a portable ZIP for Windows 10 and 11.",
+      "builtWithAI": "Built with Claude: 199 of its 707 commits are co-authored by Claude, and the maker told Reddit that \"most of the code was written by Claude\", as PC Gamer reported.",
+      "keywords": [
+        "battery level",
+        "wireless mouse battery",
+        "headset battery",
+        "tray icon",
+        "logitech",
+        "razer",
+        "controller battery"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/halo-battery/1.webp",
+          "alt": "Halo Battery rings in the Windows tray with a reading for each device",
+          "caption": "Tray rings"
+        },
+        {
+          "src": "/assets/apps/halo-battery/2.webp",
+          "alt": "The Halo Battery settings window",
+          "caption": "Settings"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "summary": "PC Gamer called it the kind of simple quality-of-life feature that ought to be built into Windows, and took it as a sign that AI-written code is not all bad. We found no other reviews.",
+        "praise": [
+          "Simple and worthwhile",
+          "Fills a gap Windows leaves"
+        ],
+        "complaints": [],
+        "sources": [
+          {
+            "title": "This neat home-brew, vibe-coded Windows tray utility makes it so much easier and more efficient to track wireless kit battery levels",
+            "site": "PC Gamer",
+            "url": "https://www.pcgamer.com/software/windows/this-neat-home-brew-vibe-coded-windows-tray-utility-makes-it-so-much-easier-and-more-efficient-to-track-wireless-kit-battery-levels/",
+            "date": "2026-09-29",
+            "who": "Jeremy Laird",
+            "quote": "Halo Battery is indeed exactly the sort of neat, simple but worthwhile quality-of-life feature that really ought to be in Windows from the get-go."
+          }
+        ]
+      }
+    },
+    {
+      "name": "BatteryHub",
+      "slug": "batteryhub",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Logitech G HUB and Razer Synapse battery readouts",
+      "description": "Battery levels of your wireless mouse, headset, keyboard and controller in a strip on the Windows taskbar, using under 1 MB of RAM.",
+      "category": "Utilities",
+      "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
+      "linkText": "GitHub",
+      "source": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
+      "download": "https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "GPL-3.0",
+      "price": "Free",
+      "maker": "ferloom",
+      "icon": "🔋",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "BatteryHub shows the charge of your wireless gear as a small strip right on the Windows taskbar, next to the notification area. Hover a device for a card with its exact level, an estimate of the time left, a chart of the last 12 hours and a 12-hour forecast. Newer versions add CPU, GPU and RAM widgets.\n\nThis is a Rust rewrite of the original C++ BatteryHub by krisgfx9 (whose GitHub account is suspended, so the original is offline for now). It installs per user without admin rights, runs in under 1 MB of RAM, and adds new devices from user requests. The maker stresses it is free: if someone sold it to you, ask for a refund.",
+      "builtWithAI": "The README credits Claude (AI, by Anthropic) with writing much of the code, and 275 of its 396 commits are co-authored by Claude.",
+      "keywords": [
+        "battery level",
+        "taskbar",
+        "wireless headset battery",
+        "mouse battery",
+        "rust",
+        "logitech",
+        "razer"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/batteryhub/1.webp",
+          "alt": "Hover card for a Logitech PRO 2 LIGHTSPEED at 71% with a 12-hour chart and forecast",
+          "caption": "Device card"
+        },
+        {
+          "src": "/assets/apps/batteryhub/2.webp",
+          "alt": "BatteryHub on the Windows 11 taskbar: headset 72%, mouse 71%",
+          "caption": "On the taskbar"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "summary": "Japan's Mado no Mori (Impress Watch) covered the v2.0 Rust release and recommended it over the original C++ version for availability and speed. It noted that the installer is not code-signed, so Windows SmartScreen may warn when you run it.",
+        "praise": [
+          "Faster than the original",
+          "Easy to get while the original is offline"
+        ],
+        "complaints": [
+          "Installer is not code-signed, so SmartScreen may warn"
+        ],
+        "sources": [
+          {
+            "title": "ワイヤレス機器のバッテリー残量をタスクバーに表示「BatteryHub」、Rust版がv2.0に",
+            "site": "Mado no Mori (Impress Watch)",
+            "url": "https://forest.watch.impress.co.jp/docs/news/2160664.html",
+            "date": "2026-12-01",
+            "who": "Hideto Tarui",
+            "quote": "Considering availability and performance, you would be better off choosing the Rust version. (translated from Japanese)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "rustytsc",
+      "slug": "rustytsc",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Remote Desktop Connection (mstsc) and Remmina",
+      "description": "A Wayland-native Remote Desktop (RDP) client for Linux that aims to match Windows' mstsc, with true multi-monitor fullscreen and GPU rendering.",
+      "category": "Networking",
+      "url": "https://github.com/HLalumiere/rustytsc",
+      "linkText": "GitHub",
+      "source": "https://github.com/HLalumiere/rustytsc",
+      "platforms": [
+        "Linux"
+      ],
+      "license": "MIT or Apache-2.0",
+      "price": "Free",
+      "maker": "HLalumiere",
+      "icon": "🖥️",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "rustytsc connects a Linux desktop to Windows machines over RDP and tries to behave like Windows' own mstsc.exe: one fullscreen surface per monitor, the familiar connection bar, standard .rdp files and mstsc-style command-line options. It is written in Rust on top of FreeRDP 3 and draws with the GPU, including H.264 video decoding.\n\nAlready working: windowed and fullscreen sessions on one or several monitors, HiDPI, keyboard and mouse, remote audio and microphone, shared drives, printers and a rich clipboard. RD Gateway, Entra ID sign-in, RemoteApp and a GTK connection dialog are planned. It is early development, built by someone who remotes into Windows servers all day.",
+      "builtWithAI": "The README says the project is \"entirely vibe coded with Claude\": the maker is a C# developer who has never written Rust, and Claude writes the code, tests and docs. 192 of its 197 commits are co-authored by Claude.",
+      "keywords": [
+        "rdp client",
+        "remote desktop",
+        "wayland",
+        "mstsc",
+        "freerdp",
+        "linux",
+        "multi-monitor"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "Octane for Twitch",
+      "slug": "octane-for-twitch",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to the Twitch TV app",
+      "description": "A native, ad-free Twitch client for LG webOS TVs, written in Rust with its own OpenGL interface instead of a web view.",
+      "category": "TV",
+      "url": "https://github.com/andreswhr/octane-twitch",
+      "linkText": "GitHub",
+      "source": "https://github.com/andreswhr/octane-twitch",
+      "download": "https://github.com/andreswhr/octane-twitch/releases/latest",
+      "license": "GPL-3.0",
+      "price": "Free",
+      "maker": "Andrés R.",
+      "icon": "📺",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "Octane plays Twitch live streams, VODs and clips on LG webOS TVs. Live ad breaks are skipped by a small proxy inside the app that switches to an ad-free copy of the stream until the break ends. Because it draws its own interface with OpenGL ES rather than running a web page, it is quick to respond and uses about 50 MB while browsing.\n\nYou get live rewind with chat replay, side-by-side or overlay chat with many layout options, quality selection up to 1440p when signed in, QR sign-in, a Following view, channel points, local favorites and watch history. It supports D-pad remotes and the LG Magic Remote. It has been tested on webOS 10.3 (an LG C5); it is unofficial and not affiliated with Twitch or Amazon.",
+      "builtWithAI": "The README FAQ answers \"Have you vibecoded this?\" with \"Yes. I used Claude for most of the development\", while the maker directed, reviewed and tested it on a real TV.",
+      "keywords": [
+        "twitch",
+        "webos",
+        "lg tv",
+        "ad-free",
+        "streaming",
+        "tv app",
+        "rust"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/octane-for-twitch/1.webp",
+          "alt": "Octane home screen with live channels on an LG TV",
+          "caption": "Home"
+        },
+        {
+          "src": "/assets/apps/octane-for-twitch/2.webp",
+          "alt": "A live stream playing with chat beside it",
+          "caption": "Player and chat"
+        },
+        {
+          "src": "/assets/apps/octane-for-twitch/3.webp",
+          "alt": "Chat layout settings",
+          "caption": "Chat settings"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "Call Recorder",
+      "slug": "call-recorder",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Cube ACR",
+      "description": "Records Android phone calls automatically without root, with no internet permission so recordings never leave the phone.",
+      "category": "Utilities",
+      "url": "https://github.com/joroizin/call-recorder",
+      "linkText": "GitHub",
+      "source": "https://github.com/joroizin/call-recorder",
+      "download": "https://github.com/joroizin/call-recorder/releases/latest",
+      "platforms": [
+        "Android"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Jonathan Roizin",
+      "icon": "📞",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "Call Recorder starts when a call connects and stops when it ends, labelling each recording with the number, contact name and direction. It can also record internet calls from WhatsApp, Signal, Telegram and similar apps, levels the volume so the quieter side is audible, and deletes old recordings after 90 days unless you change that. A built-in player, search and share are included.\n\nWith the free Shizuku app it can record from the call audio itself for clearer sound on both sides. It needs Android 12 or later and is not on Google Play, since Play does not allow its recording method; get the APK from Releases. Recording laws differ by place, and the app does not announce the recording for you.",
+      "builtWithAI": "The README says the project was vibe-coded: \"All of the code was written by an AI coding assistant\", and every commit is co-authored by Claude.",
+      "keywords": [
+        "call recorder",
+        "android",
+        "no root",
+        "whatsapp call recording",
+        "shizuku",
+        "privacy",
+        "offline"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "Snapmark",
+      "slug": "snapmark",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to CleanShot X and Screen Studio",
+      "description": "A Mac menu bar app for screenshots and screen recordings: freeze the screen, mark it up and copy with one key, then edit recordings with auto zoom.",
+      "category": "Screen capture",
+      "url": "https://github.com/kimmin1kk/snapmark",
+      "linkText": "GitHub",
+      "source": "https://github.com/kimmin1kk/snapmark",
+      "download": "https://github.com/kimmin1kk/snapmark/releases/latest",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "kimmin1kk",
+      "icon": "📸",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "Press Option-A, click a window or drag an area, add arrows, text, highlights or a mosaic over secrets like API keys, and press Return to copy. Snapmark freezes the screen while you choose, so menus and hover states stay put.\n\nFor recordings it has a multitrack editor that zooms in where you clicked, adds gradient backgrounds, captions and music, and exports for formats like 9:16 Shorts. It needs no account and no network, runs on Apple Silicon and Intel Macs with macOS 14 or later, and installs with Homebrew. It is not notarized yet, so macOS asks you to allow it the first time.",
+      "builtWithAI": "The README carries a \"vibe coded with Claude Code\" badge and says most of the code was written by the AI coding agent Claude Code.",
+      "keywords": [
+        "screenshot",
+        "screen recording",
+        "macos",
+        "menu bar",
+        "annotate",
+        "auto zoom",
+        "cleanshot alternative"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/snapmark/1.webp",
+          "alt": "Snapmark recording a window, with a caption saying clicks get recorded",
+          "caption": "Recording with click capture"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "Wrist Canvas",
+      "slug": "wrist-canvas",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to the Da Fit app's watch face store",
+      "description": "Build and upload your own custom watch faces to cheap MoYoung / Da Fit Bluetooth smartwatches from a computer, with no vendor SDK or cloud account.",
+      "category": "Utilities",
+      "url": "https://github.com/vs182/wrist-canvas",
+      "linkText": "GitHub",
+      "source": "https://github.com/vs182/wrist-canvas",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "price": "Free",
+      "maker": "Hari VS",
+      "icon": "⌚",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "Many budget smartwatches sold under brands like Boult, Fire-Boltt and Colmi pair with the Da Fit app, which only offers its own faces. Wrist Canvas is a Python kit that talks to these watches over Bluetooth LE, builds face files in their format and uploads them, including the undocumented commit command that makes a new face actually appear.\n\nIt can cycle your own images on the face by the minute, drive a battery ring that changes with the charge, sync time, find the watch and send notifications. Capture tools help you find the right values for your own model. It was tested on a GoBoult Mirage; other new-format MoYoung watches should work but are unverified, so use it at your own risk.",
+      "builtWithAI": "The README says the kit \"was reverse-engineered and built end-to-end with Claude\" (Claude Code), from capturing the Bluetooth traffic to decoding the face format.",
+      "keywords": [
+        "smartwatch",
+        "watch face",
+        "da fit",
+        "moyoung",
+        "bluetooth le",
+        "python",
+        "custom watch face"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "Smart Albums for Immich",
+      "slug": "immich-smart-albums",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Google Photos live albums",
+      "description": "Self-hosted add-on that keeps Immich albums filled by rules (a person, place, date range or folder) and shares them by link.",
+      "category": "Media server",
+      "url": "https://github.com/rheckly/immich-smart-albums",
+      "linkText": "GitHub",
+      "source": "https://github.com/rheckly/immich-smart-albums",
+      "platforms": [
+        "Web"
+      ],
+      "license": "AGPL-3.0",
+      "price": "Free",
+      "maker": "Roger (rheckly)",
+      "icon": "🖼️",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "Smart Albums runs next to your Immich server (Docker Compose) and keeps albums up to date by themselves. You decide what belongs in each one, such as \"Anna and Ben, 2024\", a place, a folder or a combination with AND, OR and NOT, and new photos are added at every sync. The people you share with see them through their link.\n\nIt also gives each recipient one overview page of their albums, an optional public gallery, a folder tree for external libraries, rule-based tagging, a list of all shared links with views and expiry, e-mail and ntfy notifications. It talks to Immich only through its API with your key and never touches the original files.",
+      "builtWithAI": "The README says it is vibe coded: the idea, concept and design are the maker's, and Claude (an AI by Anthropic) wrote the code under his direction; every commit is co-authored by Claude.",
+      "keywords": [
+        "immich",
+        "photo albums",
+        "self-hosted",
+        "google photos",
+        "live albums",
+        "photo sharing",
+        "docker"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "KiTherm",
+      "slug": "kitherm",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Simcenter Flotherm and Ansys Icepak for PCBs",
+      "description": "3D steady-state thermal simulation for KiCad boards, set up step by step in your browser, with airflow from fans or still air.",
+      "category": "3D and CAD",
+      "url": "https://github.com/samerps/KiTherm",
+      "linkText": "GitHub",
+      "source": "https://github.com/samerps/KiTherm",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "price": "Free",
+      "maker": "Samer Aldhaher",
+      "icon": "🌡️",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "KiTherm reads a .kicad_pcb file with every copper layer, via and part, meshes it with Gmsh and works out how hot the board and each component get. You set up the case in your browser: power per part, heatsinks, a fan or still air. The built-in solver handles conduction plus the air flowing around the board, and Elmer FEM can be used instead.\n\nThe results show temperature maps, the warm wake behind tall parts and the air speed around the board. Its case studies check the numbers against published measurements and textbook solutions. It is early development and not yet a replacement for professional tools, so confirm critical designs by measurement.",
+      "builtWithAI": "The README says \"Written by Claude\": all of the code, documentation and studies were written by Claude through Claude Code, following the author's direction and review.",
+      "keywords": [
+        "kicad",
+        "thermal simulation",
+        "pcb",
+        "electronics",
+        "cfd",
+        "heat",
+        "gmsh"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/kitherm/1.webp",
+          "alt": "Simulated air temperature around an inverter board with a fan",
+          "caption": "Air temperature with a fan"
+        },
+        {
+          "src": "/assets/apps/kitherm/2.webp",
+          "alt": "Board temperature map of a buck DC-DC converter",
+          "caption": "Board temperature"
+        },
+        {
+          "src": "/assets/apps/kitherm/3.webp",
+          "alt": "The mesh KiTherm builds for a buck converter board",
+          "caption": "Mesh"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "MeshTailor",
+      "slug": "meshtailor",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Marvelous Designer for fitting game characters",
+      "description": "Clothe and fit 3D characters automatically in your browser: make garments from a reference, fit boots, belts and gear, and close the holes.",
+      "category": "3D and CAD",
+      "url": "https://khelevaster-ship-it.github.io/MeshTailor/",
+      "linkText": "Try it",
+      "source": "https://github.com/khelevaster-ship-it/MeshTailor",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Khelavaster",
+      "icon": "🧵",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "Open a body and its pieces (glTF, OBJ, FBX, STL, PLY or a zip) and MeshTailor puts clothes and gear on it. It can make a tunic or toga on any body from a real garment pattern, or measure a garment cut out of another model and sew a brand-new one from flat panels. Cloth drapes with physics while knives, boots and buckles stay solid.\n\nRepair tools show where the body pokes through, grow matching cloth over holes, clone good cloth over bad spots and tidy ragged edges, all undoable. It runs offline from a downloaded copy and never uploads your model. It pairs with MeshShears from the same maker, which cuts a fused character into pieces. It is beta.",
+      "builtWithAI": "The README says it is \"Beta, and AI-made\": Claude (Anthropic) wrote the code and the checks, with the developer directing and judging the results by eye.",
+      "keywords": [
+        "3d clothing",
+        "character fitting",
+        "cloth simulation",
+        "gltf",
+        "game assets",
+        "browser 3d",
+        "garment"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/meshtailor/1.webp",
+          "alt": "MeshTailor fitting a tunic and gear on a 3D character",
+          "caption": "Fitting a character"
+        },
+        {
+          "src": "/assets/apps/meshtailor/2.webp",
+          "alt": "A character before and after MeshTailor closed the holes",
+          "caption": "Before and after"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "Layby",
+      "slug": "layby",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to CarStream and AA Mirror",
+      "description": "Your web players, live TV and a screensaver on the Android Auto screen for when you are parked; the picture hides as soon as the car moves.",
+      "category": "TV",
+      "url": "https://github.com/macchinina/layby",
+      "linkText": "GitHub",
+      "source": "https://github.com/macchinina/layby",
+      "download": "https://github.com/macchinina/layby/releases/latest",
+      "platforms": [
+        "Android"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Macchinina",
+      "icon": "🚗",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "Layby turns the car's Android Auto display into a big screen for the moments you are stopped: waiting for someone, charging or taking a break. Add your streaming services as tiles (they open the service's own website with your phone's sign-ins), and pick up where you left off on each one.\n\nIt also has a live TV player for your own M3U or Xtream playlists with a TV guide, automatic fallback between playlists and recording, plus Spotify lyrics in time with the music. For safety the picture hides when the car moves, with no way to turn that off. It ships no channels or playlists.",
+      "builtWithAI": "The README calls it \"an experiment, built with Claude\": it was designed and written together with Claude, and every commit is co-authored by Claude.",
+      "keywords": [
+        "android auto",
+        "car screen",
+        "live tv",
+        "iptv",
+        "parked",
+        "video in car",
+        "spotify lyrics"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "Nabız",
+      "slug": "nabiz",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to iStat Menus",
+      "description": "A native Mac menu bar system monitor that fixes things in one tap, plus dev servers and ports, AI limits, a launcher, clipboard and recordings.",
+      "category": "Utilities",
+      "url": "https://github.com/matakartal/nabiz",
+      "linkText": "GitHub",
+      "source": "https://github.com/matakartal/nabiz",
+      "download": "https://github.com/matakartal/nabiz/releases/latest",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "GPL-3.0",
+      "price": "Free",
+      "maker": "Mata Kartal",
+      "icon": "📈",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "Nabız (Turkish for \"pulse\") lives in the menu bar and shows CPU, memory, disk and network, but goes further than numbers: when memory runs out it says why and offers the one step that frees the most. It also lists the dev servers and ports running on your Mac, so you can stop a forgotten one in a click.\n\nOn top it adds a launcher, clipboard history, screenshots and Screen Studio style recordings, your Claude, Codex and Gemini usage limits, and an AI chat that uses Apple's on-device model or your own account. Komuta, a separate window, gathers notes, to-dos, calendar, habits and reading. It is a native SwiftUI app with no analytics or account, installed with Homebrew.",
+      "builtWithAI": "149 of its 298 commits are co-authored by Claude, and the README says it is built for people who ship with AI.",
+      "keywords": [
+        "system monitor",
+        "menu bar",
+        "macos",
+        "istat menus",
+        "memory",
+        "ports",
+        "launcher"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/nabiz/1.webp",
+          "alt": "Nabız in the Mac menu bar",
+          "caption": "Menu bar"
+        },
+        {
+          "src": "/assets/apps/nabiz/2.webp",
+          "alt": "The Nabız panel with system readings and fixes",
+          "caption": "Panel"
+        },
+        {
+          "src": "/assets/apps/nabiz/3.webp",
+          "alt": "Komuta, the one-window day planner",
+          "caption": "Komuta"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "G15-Retro-HUD",
+      "slug": "g15-retro-hud",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Logitech LCD Manager",
+      "description": "Brings the monochrome LCD and G-keys of old Logitech G15 keyboards back to life on Windows 10 and 11, with no legacy drivers.",
+      "category": "Gaming tools",
+      "url": "https://github.com/DPKoss/G15-Retro-HUD",
+      "linkText": "GitHub",
+      "source": "https://github.com/DPKoss/G15-Retro-HUD",
+      "download": "https://github.com/DPKoss/G15-Retro-HUD/releases",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "DPKoss",
+      "icon": "⌨️",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "Logitech dropped the software for the G15's little 160x43 screen, and the old drivers force you to turn off Windows Memory Integrity. G15-Retro-HUD talks to the keyboard directly over USB and draws its own dashboard: CPU, RAM, NVIDIA GPU load, VRAM and temperature, network and VPN status, an audio meter and the track now playing, across eight screens you flip with the keyboard's own buttons.\n\nIt supports the G15 v1 (blue) and v2 (amber), reconnects after sleep, and sits in the system tray. Get the single .exe from Releases, or run it from Python source. On-screen labels are still in French; English is planned for v0.3.",
+      "builtWithAI": "The README says the project was first vibe-coded (\"vibe-codé\") and used locally for several iterations before release.",
+      "keywords": [
+        "logitech g15",
+        "keyboard lcd",
+        "hud",
+        "system monitor",
+        "retro",
+        "windows 11",
+        "g-keys"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/g15-retro-hud/1.webp",
+          "alt": "The G15 keyboard LCD showing system stats",
+          "caption": "G15 LCD dashboard"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "CodeVerse",
+      "slug": "codeverse",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to VisuAlgo and Python Tutor",
+      "description": "An offline desktop app that turns real C++ and Python code into step-by-step animations of arrays, lists, trees, graphs and DP tables.",
+      "category": "Developer tools",
+      "url": "https://github.com/GGMU2006/data-structure-code-visualization",
+      "linkText": "GitHub",
+      "source": "https://github.com/GGMU2006/data-structure-code-visualization",
+      "download": "https://github.com/GGMU2006/data-structure-code-visualization/releases/latest",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "GGMU2006",
+      "icon": "🧮",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "CodeVerse (星码) runs real C++ (a subset) and Python code statement by statement and animates what happens: arrays, linked lists, trees, graphs, DP tables, the call stack and pointers change in step with the highlighted line. You can debug and step through your own code too.\n\nIt comes with 98 algorithm demos, 143 practice problems with explanations, 54 handbook chapters linked in a knowledge map and a 14-chapter guide, all usable offline. The interface and content are in Chinese. Windows has an installer and a portable build; the macOS builds are still marked beta.",
+      "builtWithAI": "The README calls it a Vibe Coding project: the architecture, interpreter, interface code, tests, algorithm write-ups and problem explanations were mainly generated and iterated by AI in conversation, with the maker setting requirements and checking the results.",
+      "keywords": [
+        "algorithm visualization",
+        "data structures",
+        "learn programming",
+        "c++",
+        "python",
+        "offline",
+        "education"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/codeverse/1.webp",
+          "alt": "Code editor with an animated data structure beside the running code",
+          "caption": "Code and animation in step"
+        },
+        {
+          "src": "/assets/apps/codeverse/2.webp",
+          "alt": "Catalog of algorithm demos",
+          "caption": "Demo catalog"
+        },
+        {
+          "src": "/assets/apps/codeverse/3.webp",
+          "alt": "CodeVerse home screen",
+          "caption": "Home"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "PoolDesk",
+      "slug": "pooldesk",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to installing osu! tournament mappools by hand",
+      "description": "A small Windows app that downloads osu!stable tournament mappools and collections from an osu!Collector link and installs them for you.",
+      "category": "Gaming tools",
+      "url": "https://github.com/abzalzh/PoolDesk",
+      "linkText": "GitHub",
+      "source": "https://github.com/abzalzh/PoolDesk",
+      "download": "https://github.com/abzalzh/PoolDesk/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "abzal",
+      "icon": "🎵",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "Paste an osu!Collector link to a tournament or collection, pick the stage, and PoolDesk downloads the beatmaps and installs them into osu!stable, optionally creating a collection too. It warns about missing maps with their stage, slot and link.\n\nFor each map it shows star rating with the slot's default mods (HR1 is rated with HR, DT1 with DT), compared with the no-mod rating, plus CS, AR, OD, HP, BPM and length. It has a calm dark window and Russian and English interface. It needs Windows 10 or 11 with .NET Framework 4.8.",
+      "builtWithAI": "The README says the project is entirely vibe-coded: 100% of PoolDesk's own application code was generated by AI.",
+      "keywords": [
+        "osu",
+        "mappool",
+        "beatmaps",
+        "tournament",
+        "rhythm game",
+        "osu collector",
+        "windows"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pooldesk/1.webp",
+          "alt": "PoolDesk showing a tournament stage with its maps and star ratings",
+          "caption": "Tournament stage"
+        },
+        {
+          "src": "/assets/apps/pooldesk/2.webp",
+          "alt": "Installing a slot into osu!stable",
+          "caption": "Installing a slot"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "The Unfinished Hand",
+      "slug": "the-unfinished-hand",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Pencil-drawn MMO-lite action RPG",
+      "description": "A pencil-sketch MMO-lite action RPG in the browser with six classes, a shared world, guilds, dungeons, PvP and a player market.",
+      "category": "Games",
+      "genres": [
+        "MMO",
+        "RPG"
+      ],
+      "url": "https://unfinishedhand.birchapps.com/?lang=en",
+      "linkText": "Play",
+      "source": "https://github.com/dongnguyenvie/the-unfinished-hand-online",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Dong Nguyen",
+      "icon": "✏️",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "The world of The Unfinished Hand was drawn on paper over an older one somebody rubbed out, and you play a Wayfarer who walks the page wider. Pick from six classes (Warden, Emberwright, Strider, Tamer, Glossator and Cyborg) with 102 skills, then quest through chapter 1 of the story with dialogue, cutscenes and bounty boards.\n\nThe shared world has parties, chat, guilds and houses, dungeons, rifts, a world boss, PvP arenas, crafting, a player market and seasons. Every class has its own instrument in the procedural soundtrack. It runs in the browser with a Rust simulation in WebAssembly; the server is in Asia, so it may lag elsewhere. Vietnamese by default, with English.",
+      "builtWithAI": "170 of its 379 commits are co-authored by Claude, and the repo starts coding agents at its CLAUDE.md.",
+      "keywords": [
+        "mmo",
+        "browser rpg",
+        "pencil art",
+        "action rpg",
+        "webassembly",
+        "three.js",
+        "free mmorpg"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-unfinished-hand/1.webp",
+          "alt": "A fight in the pencil-drawn world with the HUD",
+          "caption": "Combat"
+        },
+        {
+          "src": "/assets/apps/the-unfinished-hand/2.webp",
+          "alt": "The world map panel",
+          "caption": "World map"
+        },
+        {
+          "src": "/assets/apps/the-unfinished-hand/3.webp",
+          "alt": "The Emberwright class",
+          "caption": "Emberwright class"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "goda-rogue.vim",
+      "slug": "goda-rogue-vim",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Roguelike in Vim and Neovim",
+      "description": "A classic roguelike that runs inside Vim or Neovim, with a full-width character map, kanji monsters colored by rank and shops to steal from.",
+      "category": "Games",
+      "genres": [
+        "Roguelike"
+      ],
+      "url": "https://github.com/Shougo/goda-rogue.vim",
+      "linkText": "GitHub",
+      "source": "https://github.com/Shougo/goda-rogue.vim",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Shougo",
+      "icon": "👹",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "goda-rogue.vim is a roguelike played in your text editor, from Shougo, the maker of many well-known Vim plugins. It looks like the original rogue with no images: the map is drawn with full-width characters, enemies are kanji, and their color shows their rank.\n\nFloors are generated from a seed with big rooms, mazes, monster houses and shops to buy from, sell to or steal from. There are 63 monster families, weapons and shields with seals, grasses, scrolls, staffs and pots to identify, curses, traps, hunger and allies. Runs can be suspended, replayed and compared with bots. The first dungeon (30 floors) is balanced; messages are in Japanese or English, item and monster names stay Japanese.",
+      "builtWithAI": "271 of its 317 commits are co-authored by Claude.",
+      "keywords": [
+        "roguelike",
+        "vim",
+        "neovim",
+        "terminal game",
+        "mystery dungeon",
+        "japanese",
+        "text game"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "The Golden Line",
+      "slug": "the-golden-line",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Endless cinematic train ride",
+      "description": "An endless steam train ride through golden-hour countryside into dusk, in a browser tab, with every mesh, texture and sound made in code.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Cozy and relaxing"
+      ],
+      "url": "https://starknightt.github.io/golden-line/",
+      "linkText": "Ride it",
+      "source": "https://github.com/StarKnightt/golden-line",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Prasenjit Nayak",
+      "icon": "🚂",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "The Golden Line is a relaxing ride rather than a game with goals. A steam train runs through European-style countryside from golden hour through sunset into dusk, past wheat fields, lakes, pine forest, tunnels, station towns and a great stone viaduct, while the train's lights come on.\n\nSwitch between the drone view, the driver's cab and a window seat in the dining car, or add ?director=1 for a hands-off film that cuts between cameras. There are no image files, 3D models or audio recordings: the train, land, water, sky, steam and sound are all generated. It needs WebGPU, so use a current Chrome or Edge with a desktop GPU.",
+      "builtWithAI": "The README says Claude Sonnet Next built it in Claude Code from the brief in PROMPT.md, which is published unedited; 5 of its 6 commits are co-authored by Claude.",
+      "keywords": [
+        "train",
+        "relaxing",
+        "three.js",
+        "webgpu",
+        "procedural",
+        "ambient",
+        "scenic ride"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-golden-line/1.webp",
+          "alt": "The steam train crossing fields at sunset",
+          "caption": "Sunset in the fields"
+        },
+        {
+          "src": "/assets/apps/the-golden-line/2.webp",
+          "alt": "The window seat in the dining car",
+          "caption": "Window seat"
+        },
+        {
+          "src": "/assets/apps/the-golden-line/3.webp",
+          "alt": "The train on the stone viaduct over the valley",
+          "caption": "The viaduct"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "Saltwater Days",
+      "slug": "saltwater-days",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Island survival and base-building game",
+      "description": "A first-person island survival and base-building game for the browser: gather, craft, sail and dive to reopen a lost shipping route.",
+      "category": "Games",
+      "genres": [
+        "Open world",
+        "Adventure",
+        "Simulation"
+      ],
+      "url": "https://github.com/beProactive01/tidecliff",
+      "linkText": "GitHub",
+      "source": "https://github.com/beProactive01/tidecliff",
+      "download": "https://github.com/beProactive01/tidecliff/releases/latest",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Daniel Greenheck",
+      "icon": "🏝️",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "You wake on the south beach of First Isle with a washed-up letter. Signal a ferry, stock up at Whitewall Harbor and follow the chart past salt pans, shipwrecks and a lighthouse that has gone dark. Collect timber and flint, make tools, repair your boat and prepare water and food before you leave camp.\n\nSail through reefs reading navigation marks, dive into a coral canyon, and watch daylight, tides, fog and storms change the coast as you play. You choose how the story ends. It is a playtest that uses WebGPU: download the ZIP from Releases and double-click the launcher on Windows or macOS, or run it from source.",
+      "builtWithAI": "48 of its 53 commits are co-authored by Claude Opus 5.5.",
+      "keywords": [
+        "survival",
+        "island",
+        "base building",
+        "sailing",
+        "webgpu",
+        "browser game",
+        "crafting"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/saltwater-days/1.webp",
+          "alt": "Whitewall Harbor's long pier and distant hills",
+          "caption": "Whitewall Harbor"
+        },
+        {
+          "src": "/assets/apps/saltwater-days/2.webp",
+          "alt": "Coral terraces and tropical fish in the underwater canyon",
+          "caption": "Coral canyon"
+        },
+        {
+          "src": "/assets/apps/saltwater-days/3.webp",
+          "alt": "The bay and treeline at dusk",
+          "caption": "Coast at dusk"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "Hollowmere: The Long Dusk",
+      "slug": "hollowmere",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "PS1-style dark fantasy adventure",
+      "description": "A small third-person PS1-style dark fantasy game in the browser: free the spirits of a village stuck in endless dusk. Touch controls included.",
+      "category": "Games",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "url": "https://dark-fantasy-ps1.netlify.app/",
+      "linkText": "Play",
+      "source": "https://github.com/icurtis1/dark-fantasy",
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "price": "Free",
+      "maker": "Ian Curtis",
+      "icon": "🗡️",
+      "tile": "",
+      "added": "2026-12-04",
+      "longDescription": "You are a knight in Hollowmere, a timber-framed village on the shore of a black mere that has been stuck in endless dusk since the bells of Blackspire Keep fell silent. Gather the glowing spirits, free them, ring the bells again and open the keep's great doors, while the dead walk the land outside.\n\nIt plays as a third-person action adventure with a three-hit sword combo, jump, dash roll and diving, and talks with villagers. The renderer copies what PS1 hardware actually did, so frames could pass for a real PS1 game, with an optional CRT look. It runs in the browser on desktop with keyboard, mouse or gamepad, or on a phone or tablet with touch controls.",
+      "builtWithAI": "All 9 of its commits are co-authored by Claude.",
+      "keywords": [
+        "ps1 style",
+        "dark fantasy",
+        "browser game",
+        "three.js",
+        "retro 3d",
+        "knight",
+        "action adventure"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/hollowmere/1.webp",
+          "alt": "Title screen over the village square at dusk with Blackspire Keep behind",
+          "caption": "Title screen"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-04",
+        "none": true
+      }
     }
   ]
 }
