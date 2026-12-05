@@ -17,7 +17,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - **State on 2026-12-04 (newest):** `main` is bc3cd1a6 and live: **379 listings, 134 games**.
   - **Hunt 21** (f4d2bd5e, live 2026-12-03 ~2:55 AM): 8 apps + 4 games (357). IndexNow pinged 15 URLs from EX2 at 2:57 AM. Notes: `project-files/app-hunt/2026-12-03-hunt-21.md`.
   - **Hunt 22** (8993e382, live 2026-12-04 3:48 AM): 16 apps + 5 games (378). Notes: `project-files/app-hunt/2026-12-04-hunt-22.md`. Awesome lists are mined out; GitHub topic search (vibe-coding, claude-code) and press checks still yield.
-  - **DesktopEdit** (bc3cd1a6, live 2026-12-04 6:46 PM): EmuKey's free Windows text and hex editor (desktopedit.com), under Developer tools, group `emukey`, **not featured** (featured stays ICM + DW). Editorial/About text now says EmuKey makes three apps. **No screenshot yet**: desktopedit.com has none and is blocked from the cloud (read it with the built-in browser on the PC).
+  - **DesktopEdit** (bc3cd1a6, live 2026-12-04 6:46 PM): EmuKey's free Windows text and hex editor (desktopedit.com), under Developer tools, group `emukey`, **not featured** (featured stays ICM + DW). Editorial/About text now says EmuKey makes three apps. Screenshots (light + dark, real app) LIVE 7a13c86c on 2026-12-05; the owner had their DesktopEdit Claude Code save them to C:\Temp on EX2.
 - **Open items (2026-12-04):**
   - **IndexNow pinged** 2026-12-04 7:23 PM: 68 URLs (hunt 22 + DesktopEdit pages and the hub pages they changed), 200 OK, from the built-in browser on EX2 (same-origin POST on api.indexnow.org).
   - **SaaSHub** listing still needs a logo and screenshots from the owner.
