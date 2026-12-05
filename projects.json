@@ -132,6 +132,10 @@
       "icon": "✎",
       "tile": "",
       "added": "2026-12-05",
+      "screenshots": [
+        { "src": "/assets/apps/desktopedit/1.webp", "alt": "DesktopEdit with a project in the Explorer, an HTML file open next to its live preview, and the Find bar highlighting matches", "caption": "Editor with live preview" },
+        { "src": "/assets/apps/desktopedit/2.webp", "alt": "The same DesktopEdit window in the Dark theme", "caption": "Dark theme" }
+      ],
       "download": "https://desktopedit.com/#download",
       "platforms": [
         "Windows"
