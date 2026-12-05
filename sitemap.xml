@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://remadebyai.com/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://remadebyai.com/apps/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://remadebyai.com/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://remadebyai.com/games/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://remadebyai.com/new/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://remadebyai.com/new/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://remadebyai.com/about/</loc></url>
   <url><loc>https://remadebyai.com/editorial/</loc></url>
   <url><loc>https://remadebyai.com/list/</loc></url>
@@ -14,7 +14,7 @@
   <url><loc>https://remadebyai.com/news/302-apps-built-with-ai/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://remadebyai.com/news/authors/dennis-baker/</loc></url>
   <url><loc>https://remadebyai.com/alternatives/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/adobe/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/lightroom/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/microsoft-office/</loc><lastmod>2026-11-23</lastmod></url>
@@ -25,7 +25,7 @@
   <url><loc>https://remadebyai.com/alternatives/wispr-flow/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/sonarr-radarr/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/bartender/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/windows/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/windows/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://remadebyai.com/platforms/macos/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://remadebyai.com/platforms/linux/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://remadebyai.com/platforms/web/</loc><lastmod>2026-12-04</lastmod></url>
@@ -58,7 +58,7 @@
   <url><loc>https://remadebyai.com/categories/audio/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://remadebyai.com/categories/backup/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://remadebyai.com/categories/business/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/developer-tools/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/developer-tools/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://remadebyai.com/categories/documentation/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://remadebyai.com/categories/email/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://remadebyai.com/categories/family/</loc><lastmod>2026-12-01</lastmod></url>
@@ -84,6 +84,7 @@
   <url><loc>https://remadebyai.com/categories/video/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://remadebyai.com/apps/inclosemail/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://remadebyai.com/apps/desktopwiki/</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/desktopedit/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://remadebyai.com/apps/macshot/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://remadebyai.com/apps/locode/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://remadebyai.com/apps/glance/</loc><lastmod>2026-12-01</lastmod></url>

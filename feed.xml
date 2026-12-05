@@ -6,8 +6,16 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>DesktopEdit: Alternative to UltraEdit, Notepad++</title>
+    <link>https://remadebyai.com/apps/desktopedit/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/desktopedit/</guid>
+    <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Developer tools</category>
+    <description>A Windows text and hex editor built with AI assistance. Edit large files, search and replace across folders, and recover unsaved work. (Windows · Free)</description>
+  </item>
   <item>
     <title>Hollowmere: The Long Dusk: PS1-style dark fantasy adventure</title>
     <link>https://remadebyai.com/apps/hollowmere/</link>
@@ -440,14 +448,6 @@
     <pubDate>Tue, 01 Dec 2026 11:45:00 GMT</pubDate>
     <category>Utilities</category>
     <description>A springy Dynamic Island-style pill for Windows with music and live lyrics, timers, weather, screenshot OCR, clipboard history and more. (Windows · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Hermit CRM: Alternative to HubSpot and Pipedrive for one person</title>
-    <link>https://remadebyai.com/apps/hermit-crm/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/hermit-crm/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:44:00 GMT</pubDate>
-    <category>Business</category>
-    <description>A free CRM for founders and freelancers that keeps your pipeline as Markdown files in git on your own computer. (Windows, macOS, Linux · Free · Apache-2.0)</description>
   </item>
   <item>
     <title>New this week: 192 AI-built apps and games, from a free Acrobat Pro rival to a 4X with press</title>

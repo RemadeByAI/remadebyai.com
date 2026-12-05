@@ -121,6 +121,48 @@
       ]
     },
     {
+      "name": "DesktopEdit",
+      "group": "emukey",
+      "owner": "EmuKey LLC",
+      "alternative": "Alternative to UltraEdit, Notepad++",
+      "description": "A Windows text and hex editor built with AI assistance. Edit large files, search and replace across folders, and recover unsaved work.",
+      "category": "Developer tools",
+      "url": "https://desktopedit.com/",
+      "linkText": "Visit site",
+      "icon": "✎",
+      "tile": "",
+      "added": "2026-12-05",
+      "download": "https://desktopedit.com/#download",
+      "platforms": [
+        "Windows"
+      ],
+      "price": "Free",
+      "maker": "EmuKey LLC",
+      "longDescription": "DesktopEdit is a Windows editor for code, large logs, structured data and binary files. It pages through text files over 16 MiB without loading the whole file, jumps to a byte offset and can follow a log as it grows. Find and replace works across a whole workspace with multiline regex and filename filters, and you preview the replacements and approve them file by file. Your tabs, untitled notes, unsaved edits and caret positions come back when you reopen it, and recovery checkpoints help restore recent work after a crash.\n\nFor everyday editing there are projects, tabs and side-by-side or stacked panes, a Command Palette, symbol browsing, a document map, code folding and named bookmarks, plus column editing and multiple carets (fill columns, insert numbered sequences, sum selected values). It compares text, bytes and whole folders, edits binary files in a hex view and calculates checksums. JSON gets a tree editor with JSON Pointer, XML gets XPath queries, CSV opens in a table and converts to and from fixed-width text, and HTML and Markdown have a live preview. It reads and writes UTF-8, UTF-16, UTF-32 and legacy encodings such as Windows-1252, IBM 437 and EBCDIC, and it has macros, JavaScript editor scripts, templates, customizable shortcuts and Dark, Light and High Contrast themes.\n\nIt comes as a portable EXE or an MSI installer for 64-bit Windows, both signed by EmuKey LLC, and needs the Microsoft Edge WebView2 Runtime. Version 2026.12.4+13 came out on December 4, 2026.",
+      "builtWithAI": "Built with AI assistance.",
+      "keywords": [
+        "text editor",
+        "hex editor",
+        "ultraedit",
+        "notepad++",
+        "emeditor",
+        "large files",
+        "log viewer",
+        "find in files",
+        "column mode",
+        "diff",
+        "json",
+        "xml",
+        "csv",
+        "encoding",
+        "portable"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
       "name": "macshot",
       "group": "open",
       "owner": "Open source",
