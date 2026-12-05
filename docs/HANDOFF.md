@@ -19,7 +19,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
   - **Hunt 22** (8993e382, live 2026-12-04 3:48 AM): 16 apps + 5 games (378). Notes: `project-files/app-hunt/2026-12-04-hunt-22.md`. Awesome lists are mined out; GitHub topic search (vibe-coding, claude-code) and press checks still yield.
   - **DesktopEdit** (bc3cd1a6, live 2026-12-04 6:46 PM): EmuKey's free Windows text and hex editor (desktopedit.com), under Developer tools, group `emukey`, **not featured** (featured stays ICM + DW). Editorial/About text now says EmuKey makes three apps. **No screenshot yet**: desktopedit.com has none and is blocked from the cloud (read it with the built-in browser on the PC).
 - **Open items (2026-12-04):**
-  - **Search engines not yet told** about the hunt 22 pages and the DesktopEdit page (IndexNow re-ping; GSC/Bing pick up the sitemap on their own). Must run from EX2 (`C:\dev\remadebyaI`); ask the owner first.
+  - **IndexNow pinged** 2026-12-04 7:23 PM: 68 URLs (hunt 22 + DesktopEdit pages and the hub pages they changed), 200 OK, from the built-in browser on EX2 (same-origin POST on api.indexnow.org).
   - **SaaSHub** listing still needs a logo and screenshots from the owner.
   - **"Add shared rules to PC CLAUDE.md"** change is waiting for the owner's review.
   - **Bluesky app of the day** (Bluesky only, from EX2's Chrome) is scheduled as one-time cloud tasks at 9 AM Central: Day 3 PDF4Free Mon Dec 7, Day 4 Summer Festival Tue Dec 8, Day 5 Monido Wed Dec 9, Day 6 Kestrel Head Thu Dec 10, Day 7 Survive Coders Fri Dec 11 (then asks about week 2). Handled by its own thread; don't post by hand.
