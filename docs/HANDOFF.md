@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-02 2:20 PM Central (cleaned up for a Claude account switch; see "State on 2026-12-02" below). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-04 7:25 PM Central (see "State on 2026-12-04" below; the 2026-12-02 snapshot under it is older). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -11,6 +11,19 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps InCloseMail (ICM) and DesktopWiki (DW) are listed and featured, but the owner does **not** want EmuKey pushed hard: no new EmuKey filters, sections or promo copy.
+
+### Current state (2026-12-04)
+
+- **State on 2026-12-04 (newest):** `main` is bc3cd1a6 and live: **379 listings, 134 games**.
+  - **Hunt 21** (f4d2bd5e, live 2026-12-03 ~2:55 AM): 8 apps + 4 games (357). IndexNow pinged 15 URLs from EX2 at 2:57 AM. Notes: `project-files/app-hunt/2026-12-03-hunt-21.md`.
+  - **Hunt 22** (8993e382, live 2026-12-04 3:48 AM): 16 apps + 5 games (378). Notes: `project-files/app-hunt/2026-12-04-hunt-22.md`. Awesome lists are mined out; GitHub topic search (vibe-coding, claude-code) and press checks still yield.
+  - **DesktopEdit** (bc3cd1a6, live 2026-12-04 6:46 PM): EmuKey's free Windows text and hex editor (desktopedit.com), under Developer tools, group `emukey`, **not featured** (featured stays ICM + DW). Editorial/About text now says EmuKey makes three apps. **No screenshot yet**: desktopedit.com has none and is blocked from the cloud (read it with the built-in browser on the PC).
+- **Open items (2026-12-04):**
+  - **Search engines not yet told** about the hunt 22 pages and the DesktopEdit page (IndexNow re-ping; GSC/Bing pick up the sitemap on their own). Must run from EX2 (`C:\dev\remadebyaI`); ask the owner first.
+  - **SaaSHub** listing still needs a logo and screenshots from the owner.
+  - **"Add shared rules to PC CLAUDE.md"** change is waiting for the owner's review.
+  - **Bluesky app of the day** (Bluesky only, from EX2's Chrome) is scheduled as one-time cloud tasks at 9 AM Central: Day 3 PDF4Free Mon Dec 7, Day 4 Summer Festival Tue Dec 8, Day 5 Monido Wed Dec 9, Day 6 Kestrel Head Thu Dec 10, Day 7 Survive Coders Fri Dec 11 (then asks about week 2). Handled by its own thread; don't post by hand.
+- Listing history: Dec 3 hunt 21 (357). Dec 4 hunt 22 (378), DesktopEdit (379).
 
 ### Current state (2026-12-02)
 
