@@ -1,7 +1,7 @@
 ---
 title: "New this week: 75 AI-built apps and games, from a native VS Code rebuild to a 3D strategy game in your browser"
 description: The week of November 30 to December 6 added 45 apps and 30 games to RemadeByAI. Here are the ones worth trying first, from Exo and RustyFiles to Four Ages and Saltwater Days.
-published: 2026-12-05T17:00:00-06:00
+published: 2026-12-05T16:12:00-06:00
 section: Weekly roundup
 image: /assets/news/new-this-week-2026-12-06/lead.jpg
 imageAlt: Four screenshots from this week's new listings: a Four Ages battle, the Saltwater Days coral canyon, a part in AnvilCAD and Halo Battery's tray rings
