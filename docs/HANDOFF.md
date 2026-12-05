@@ -24,6 +24,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
   - **"Add shared rules to PC CLAUDE.md"** change is waiting for the owner's review.
   - **Bluesky app of the day** (Bluesky only, from EX2's Chrome) is scheduled as one-time cloud tasks at 9 AM Central: Day 3 PDF4Free Mon Dec 7, Day 4 Summer Festival Tue Dec 8, Day 5 Monido Wed Dec 9, Day 6 Kestrel Head Thu Dec 10, Day 7 Survive Coders Fri Dec 11 (then asks about week 2). Handled by its own thread; don't post by hand.
 - Listing history: Dec 3 hunt 21 (357). Dec 4 hunt 22 (378), DesktopEdit (379).
+- **2026-12-05:** weekly roundup "New this week" for Nov 30 to Dec 6 (75 listings: 45 apps, 30 games) LIVE at 4:12 PM Central (`articles/new-this-week-2026-12-06.md`, lead image is a 4-screenshot collage made with Pillow). IndexNow pinged 9 URLs (200) from EX2's built-in browser. Listing requests checked 4:10 PM: nothing new since Nov 29.
 
 ### Current state (2026-12-02)
 
