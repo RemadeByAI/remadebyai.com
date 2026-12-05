@@ -133,8 +133,16 @@
       "tile": "",
       "added": "2026-12-05",
       "screenshots": [
-        { "src": "/assets/apps/desktopedit/1.webp", "alt": "DesktopEdit with a project in the Explorer, an HTML file open next to its live preview, and the Find bar highlighting matches", "caption": "Editor with live preview" },
-        { "src": "/assets/apps/desktopedit/2.webp", "alt": "The same DesktopEdit window in the Dark theme", "caption": "Dark theme" }
+        {
+          "src": "/assets/apps/desktopedit/1.webp",
+          "alt": "DesktopEdit with a project in the Explorer, an HTML file open next to its live preview, and the Find bar highlighting matches",
+          "caption": "Editor with live preview"
+        },
+        {
+          "src": "/assets/apps/desktopedit/2.webp",
+          "alt": "The same DesktopEdit window in the Dark theme",
+          "caption": "Dark theme"
+        }
       ],
       "download": "https://desktopedit.com/#download",
       "platforms": [
@@ -21270,6 +21278,693 @@
       ],
       "whatPeopleSay": {
         "checked": "2026-12-04",
+        "none": true
+      }
+    },
+    {
+      "name": "ASCII Reef",
+      "slug": "ascii-reef",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to aquarium screen savers like Aquarium Live HD",
+      "description": "A macOS screen saver drawn in text characters: a clownfish in its anemone and a crab on the sand, simulated live, with an ambient underwater loop.",
+      "category": "Utilities",
+      "url": "https://github.com/a0s/ascii-reef",
+      "linkText": "GitHub",
+      "source": "https://github.com/a0s/ascii-reef",
+      "download": "https://github.com/a0s/ascii-reef/releases/latest",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Anton Osenenko (a0s)",
+      "icon": "🐠",
+      "tile": "",
+      "longDescription": "ASCII Reef is a screen saver with two scenes, both drawn as a grid of text characters. On the reef, a clownfish lives in a sea anemone while a crab keeps to the sand. In the aquarium, the crab has a small tank to itself with sea grass, a giant clam and bubbles. A slow ambient loop plays along.\n\nThere is no video inside: the animals are simulated on every frame and drawn with Metal, so the fish never swims the same way twice. Sometimes it comes right up to the glass and looks at you. With several displays, each one gets its own fish and crab. Install it with Homebrew or a signed, notarized disk image.",
+      "builtWithAI": "The README says it \"was built with Claude Code\", and the maker wrote up how that went in a post on r/ClaudeCode.",
+      "keywords": [
+        "screen saver",
+        "screensaver",
+        "ascii art",
+        "aquarium",
+        "clownfish",
+        "macos",
+        "metal"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ascii-reef/1.webp",
+          "alt": "A clownfish drawn in text characters swimming by its anemone, with a crab on the sand",
+          "caption": "The reef"
+        },
+        {
+          "src": "/assets/apps/ascii-reef/2.webp",
+          "alt": "ASCII Reef chosen in the macOS Screen Saver settings",
+          "caption": "In Screen Saver settings"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "emdi",
+      "slug": "emdi",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Typora and iA Writer",
+      "description": "A tiny native Markdown editor for the Mac that renders as you type in one pane: no preview pane, no web view and no network access.",
+      "category": "Office",
+      "url": "https://github.com/mproove-gh/emdi",
+      "linkText": "GitHub",
+      "source": "https://github.com/mproove-gh/emdi",
+      "download": "https://github.com/mproove-gh/emdi/releases/latest",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "mproove",
+      "icon": "📝",
+      "tile": "",
+      "longDescription": "Open a .md file and write: emdi hides the Markdown syntax everywhere except the block you're editing, so headings, lists, tables, task-list checkboxes, GitHub-style callouts and code blocks with syntax highlighting look finished while the file stays plain Markdown. It is a 3.7 MB native app that launches instantly.\n\nA Format menu and keyboard shortcuts cover every command, lists continue and renumber themselves, Tab moves through table cells, and you can drop or paste images straight in: pasted screenshots are saved in a folder next to the document. It needs macOS 26 on Apple Silicon.",
+      "builtWithAI": "The README says emdi \"was built entirely with Claude Code\": the maker described what they wanted, chose between designs and tested it, and Claude Code wrote the code. All 49 of its commits are co-authored by Claude.",
+      "keywords": [
+        "markdown editor",
+        "typora alternative",
+        "ia writer",
+        "live preview",
+        "native mac app",
+        "writing"
+      ],
+      "screenshots": [],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Bagel",
+      "slug": "bagel",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to MusicBee and foobar2000",
+      "description": "A light music player for Windows: one portable 220 KB exe with a library, playlists, a queue and album and artist pages.",
+      "category": "Audio",
+      "url": "https://github.com/skroiv/bagel",
+      "linkText": "GitHub",
+      "source": "https://github.com/skroiv/bagel",
+      "download": "https://github.com/skroiv/bagel/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "skroiv",
+      "icon": "🥯",
+      "tile": "",
+      "longDescription": "Bagel is a native Win32 music player in a single C++ file with no frameworks, so the whole app is one small exe that starts instantly. Point it at your music folders and it reads the tags and album art in the background.\n\nIt has Songs, Playlists, Albums and Artists tabs with search and sorting, a queue you can drag to reorder, a big now-playing view, loop, a sleep timer, autoplay of similar songs, media keys and a dark UI. It plays mp3, FLAC, WAV, m4a, AAC, WMA, OGG, Opus and more on Windows 10 and 11, and never changes your music files.",
+      "builtWithAI": "The README says it was \"made entirely with Claude\": every line of code, the build script and the README were written by Claude through Claude Code, directed by the maker.",
+      "keywords": [
+        "music player",
+        "mp3 player",
+        "flac",
+        "musicbee alternative",
+        "foobar2000",
+        "portable",
+        "win32"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/bagel/1.webp",
+          "alt": "Bagel's song list in its dark window",
+          "caption": "Songs"
+        },
+        {
+          "src": "/assets/apps/bagel/2.webp",
+          "alt": "A grid of album covers in the Albums tab",
+          "caption": "Albums"
+        },
+        {
+          "src": "/assets/apps/bagel/3.webp",
+          "alt": "An album page with its track list",
+          "caption": "Album page"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "MoreDesk",
+      "slug": "moredesk",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Rainmeter news skins and Steam Big Picture",
+      "description": "A glass strip for your second monitor with gaming and dev news, Steam deals and a launcher for your Steam library.",
+      "category": "Utilities",
+      "url": "https://github.com/Wannabesesh/MoreDesk",
+      "linkText": "GitHub",
+      "source": "https://github.com/Wannabesesh/MoreDesk",
+      "download": "https://github.com/Wannabesesh/MoreDesk/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Wannabesesh",
+      "icon": "🖥️",
+      "tile": "",
+      "longDescription": "MoreDesk sits on your desktop under every other window. GAME mode shows gaming news from sites you pick, the most wishlisted upcoming Steam releases, today's deals in your own currency and patch notes for the games you play. DEV mode shows tech and AI news, trending GitHub repos, Show HN and new releases of popular dev tools.\n\nPLAY mode is a launcher for your Steam library with your recent games on a shelf, collections, search and a roulette, and Win+G opens it full screen for a controller. Optional reminders tell you to take a break, drink water or stretch. It comes as an installer or a portable exe for Windows 10 and 11, and never asks for your Steam password.",
+      "builtWithAI": "The README credits Claude (Anthropic) as the co-writer and pair-programmer, and all 13 of its commits are co-authored by Claude.",
+      "keywords": [
+        "second monitor",
+        "desktop widget",
+        "steam launcher",
+        "gaming news",
+        "steam deals",
+        "wallpaper"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/moredesk/1.webp",
+          "alt": "GAME mode with gaming news, upcoming releases and deals",
+          "caption": "GAME mode"
+        },
+        {
+          "src": "/assets/apps/moredesk/2.webp",
+          "alt": "DEV mode with tech news and trending repos",
+          "caption": "DEV mode"
+        },
+        {
+          "src": "/assets/apps/moredesk/3.webp",
+          "alt": "PLAY mode showing a Steam library shelf",
+          "caption": "PLAY mode"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Lichtkasten",
+      "slug": "lichtkasten",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Google Photos' map and digiKam",
+      "description": "A lean local photo viewer in your browser with a map, GPX tracks and a timeline, and proper support for Pixel Motion Photos and panoramas.",
+      "category": "Graphics",
+      "url": "https://github.com/rey-puercoespin/lichtkasten",
+      "linkText": "GitHub",
+      "source": "https://github.com/rey-puercoespin/lichtkasten",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "price": "Free",
+      "maker": "El Rey Puercoespín",
+      "icon": "🗺️",
+      "tile": "",
+      "longDescription": "Lichtkasten (German for \"light box\") shows your photo folders next to a map, your GPX tracks and a timeline, and gallery, map and timeline filter each other. You can search by place or file name, and open it from Firefox or a phone or tablet on your home network.\n\nIt handles the special formats of Google Pixel phones that most viewers show as plain pictures: Motion Photos (with Ultra HDR), \"pick best shot\" from the motion video, and panoramas and Photo Spheres in a 3D viewer. It's pure Python with Pillow, with no database server and no Docker, and never changes your original files. The interface is in English, German and Spanish.",
+      "builtWithAI": "The README says it was \"created entirely with Claude\": the code, documentation, icons and translations were written by Claude following the maker's instructions and tests.",
+      "keywords": [
+        "photo viewer",
+        "photo map",
+        "gpx",
+        "motion photos",
+        "google pixel",
+        "panorama viewer",
+        "self-hosted"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/lichtkasten/1.webp",
+          "alt": "Gallery with a map showing a trip's photos, GPX track and folders",
+          "caption": "Trip on the map"
+        },
+        {
+          "src": "/assets/apps/lichtkasten/2.webp",
+          "alt": "A photo with its info panel and a mini map",
+          "caption": "Photo viewer"
+        },
+        {
+          "src": "/assets/apps/lichtkasten/3.webp",
+          "alt": "A panorama in the 3D viewer",
+          "caption": "Panorama"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Glide",
+      "slug": "glide",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Screen Studio",
+      "description": "A native Rust screen recorder for polished product videos on the Mac: automatic zooms on clicks, a smooth re-rendered cursor and styled backgrounds.",
+      "category": "Screen capture",
+      "url": "https://glide-goshen-labs.vercel.app/",
+      "linkText": "Visit site",
+      "source": "https://github.com/galz10/Glide",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT or Apache-2.0",
+      "price": "Free",
+      "maker": "Michael Shimeles (galz10)",
+      "icon": "🎬",
+      "tile": "",
+      "longDescription": "Record your whole screen, a window, an area or a USB-connected iPhone or iPad, with system audio, microphone and camera on separate tracks. Glide then re-renders the cursor at high resolution, zooms into what you click with spring animations and motion blur, and adds a background, shadow, rounded corners and device frames.\n\nEvery change shows on the canvas at once, and exports to MP4 or GIF use the hardware encoder, usually several times faster than real time. It contains no Screen Studio code or assets: its wallpapers, cursors, frames and sounds are generated by its own code.",
+      "builtWithAI": "67 of its 100 commits are co-authored by Claude and 18 more by Cursor's agent, and the README says Screen Studio's behaviour was studied with Claude Code.",
+      "keywords": [
+        "screen recorder",
+        "screen studio alternative",
+        "product video",
+        "auto zoom",
+        "cursor smoothing",
+        "rust",
+        "mac"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/glide/1.webp",
+          "alt": "The Glide editor with a recording on a styled background and a timeline",
+          "caption": "Editor"
+        },
+        {
+          "src": "/assets/apps/glide/2.webp",
+          "alt": "Glide's recording setup with a live preview of the display",
+          "caption": "Recording setup"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Gotero",
+      "slug": "gotero",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Zotero",
+      "description": "A fast native reference manager in Go with its own PDF reader, offline OCR, translation and journal rankings built in, and no web view.",
+      "category": "Reading",
+      "url": "https://gotero.org/en/",
+      "linkText": "Visit site",
+      "source": "https://github.com/Gabyran/gotero",
+      "download": "https://github.com/Gabyran/gotero/releases",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "AGPL-3.0",
+      "price": "Free",
+      "maker": "Gabyran",
+      "icon": "📚",
+      "tile": "",
+      "longDescription": "Gotero manages your papers and citations like Zotero, but as a native desktop app that is light on memory. It has its own PDF renderer with paper themes including dark mode for scans, 12-color annotations and a reading heatmap.\n\nThings that need plugins in Zotero are built in: offline OCR (macOS Vision, Windows WinRT or local models), translation through Microsoft, DeepL and other services, journal rankings and citation counts. It still accepts Zotero .xpi plugins, syncs through WebDAV or S3, and can open your library to AI coding tools over a local MCP server. Builds are available for macOS, Windows and Linux.",
+      "builtWithAI": "85 of its 214 commits are co-authored by Claude (checked 2026-12-05).",
+      "keywords": [
+        "reference manager",
+        "zotero alternative",
+        "citations",
+        "pdf reader",
+        "research",
+        "ocr",
+        "bibliography"
+      ],
+      "screenshots": [],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Abgeholt",
+      "slug": "abgeholt",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to GetMyInvoices and invoicefetcher",
+      "description": "Fetches your invoices from online portals like Amazon, eBay and your phone provider on your own computer, and passes them on to your bookkeeping.",
+      "category": "Finance",
+      "url": "https://speicherstadt.org/abgeholt/",
+      "linkText": "Visit site",
+      "source": "https://github.com/Speicherstadt/abgeholt",
+      "download": "https://github.com/Speicherstadt/abgeholt/releases/latest",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "AGPL-3.0",
+      "price": "Free",
+      "maker": "Tristan Teufel",
+      "icon": "🧾",
+      "tile": "",
+      "longDescription": "Abgeholt (German for \"picked up\") saves you the monthly round of logging in to twenty portals to download invoices. Add an account, sign in once and press Fetch: every invoice arrives exactly once, even on the hundredth run, and can be forwarded to a document archive or bookkeeping app such as Haben.\n\nIt runs on your own computer as one file for Linux, Windows or macOS, with its interface in its own window or the browser. Sessions, tokens and optional passwords stay encrypted in your own data folder, with no account and no cloud service in between. Each portal is a \"recipe\"; recipes can break when a portal changes, so it's still young. There's a browser demo with sample data.",
+      "builtWithAI": "All 97 of its commits are co-authored by Claude (checked 2026-12-05). The same maker built Haben, also listed here.",
+      "keywords": [
+        "invoices",
+        "receipts",
+        "bookkeeping",
+        "amazon invoices",
+        "getmyinvoices alternative",
+        "self-hosted",
+        "germany"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/abgeholt/1.webp",
+          "alt": "Abgeholt's invoice list in dark mode",
+          "caption": "Invoices"
+        },
+        {
+          "src": "/assets/apps/abgeholt/2.webp",
+          "alt": "The accounts page listing connected portals",
+          "caption": "Accounts"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Fjord Flight",
+      "slug": "fjord-flight",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Cinematic seaplane flight",
+      "description": "An endless seaplane flight through Norwegian fjords at sunrise in the browser, with every model, texture and sound made in code.",
+      "category": "Games",
+      "genres": [
+        "Flight",
+        "Cozy and relaxing",
+        "Simulation"
+      ],
+      "url": "https://starknightt.github.io/fjord-flight/",
+      "linkText": "Play now",
+      "source": "https://github.com/StarKnightt/fjord-flight",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Prasenjit Nayak",
+      "icon": "🛩️",
+      "tile": "",
+      "longDescription": "Fly a seaplane through Norwegian fjords at sunrise, past cliffs, waterfalls, mist, forests, villages, a ferry and gulls. Five cameras (chase, skim, wide, cockpit and spray) and a director mode that cuts between them every few seconds make it as much a screensaver as a ride; W and S change speed.\n\nEverything, including the plane, the cockpit, the water and every sound, is generated in code in one self-contained HTML file, with no image, model or audio files. It needs a current Chrome or Edge with WebGPU.",
+      "builtWithAI": "The README says it was \"Built by Claude Sonnet Next in Claude Code\".",
+      "keywords": [
+        "flight",
+        "seaplane",
+        "fjords",
+        "webgpu",
+        "relaxing",
+        "procedural",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/fjord-flight/1.webp",
+          "alt": "The view from the seaplane's cockpit over a fjord",
+          "caption": "Cockpit"
+        },
+        {
+          "src": "/assets/apps/fjord-flight/2.webp",
+          "alt": "The seaplane passing a fjord village",
+          "caption": "Village"
+        },
+        {
+          "src": "/assets/apps/fjord-flight/3.webp",
+          "alt": "Chase camera behind the seaplane",
+          "caption": "Chase camera"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Ashenfort",
+      "slug": "ashenfort",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "End-of-the-world city builder",
+      "description": "A gritty, extremely pixelated city builder in Rust: build a town, wall it, raise an army and hold the line against waves of the dead.",
+      "category": "Games",
+      "genres": [
+        "Strategy",
+        "Simulation"
+      ],
+      "url": "https://ashenfort.com/",
+      "linkText": "Visit site",
+      "source": "https://github.com/ErikTheHox/ashenfort",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Erik",
+      "icon": "🏰",
+      "tile": "",
+      "longDescription": "Build a town, draw walls across the map with gatehouses where roads cross them, and put towers, garrisons and companies of swordsmen and bowmen on the walkways. The dead come in waves of skeletons and wall-breaking giants, more each time. When the town gets too big to manage, build a town planner and the villagers found their own houses, farms and workshops.\n\nThe world has seasons, weather, night and firelight, goods are carried rather than teleported, and every game gets a new map of fjords, highlands, lakes or plains. It draws the world on the CPU across every core. Downloads for Windows and Linux (x64 and ARM64) and a browser version are on ashenfort.com; it's in development but playable.",
+      "builtWithAI": "The README says it \"was built entirely with Claude Code\", by prompting, including the code, builds, art and sound. 2,267 of its 3,611 commits are co-authored by Claude.",
+      "keywords": [
+        "city builder",
+        "zombies",
+        "tower defense",
+        "rust",
+        "pixel art",
+        "colony sim",
+        "walls"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ashenfort/1.webp",
+          "alt": "A walled town in autumn with the game's interface over it",
+          "caption": "A town in autumn"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Dead Ronin",
+      "slug": "dead-ronin",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Arcade zombie brawler",
+      "description": "A bloody arcade pixel-art zombie game in the browser: a samurai slashes and dashes through endless waves on a lantern-lit street.",
+      "category": "Games",
+      "genres": [
+        "Action",
+        "Arcade"
+      ],
+      "url": "https://toltecs101.github.io/dead-ronin/",
+      "linkText": "Play now",
+      "source": "https://github.com/Toltecs101/dead-ronin",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "VOIDMONKX",
+      "icon": "⚔️",
+      "tile": "",
+      "longDescription": "Survive endless waves of the dead with a three-hit slash combo, a dash that cuts through crowds and a crimson wave that clears a lane. Build up a bloodlust aura, a screen-clearing nuke and the MOONFALL ultimate by killing, while runners, spitters, bloaters and brutes close in, with an Oni demon boss every fifth wave.\n\nAn announcer calls your multi-kills. It plays with keyboard and mouse or with touch on a phone held sideways, and the whole game is one HTML file with music and sound synthesized live.",
+      "builtWithAI": "The README says it was \"built with Claude\", and both of its commits are co-authored by Claude.",
+      "keywords": [
+        "zombies",
+        "samurai",
+        "pixel art",
+        "arcade",
+        "hack and slash",
+        "browser game",
+        "mobile"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/dead-ronin/1.webp",
+          "alt": "The samurai fighting a crowd of zombies on a lantern-lit street",
+          "caption": "Gameplay"
+        },
+        {
+          "src": "/assets/apps/dead-ronin/2.webp",
+          "alt": "Dead Ronin poster art",
+          "caption": "Poster"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Skidline",
+      "slug": "skidline",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Rally time trial",
+      "description": "An original browser rally game where every stage comes from a short code: race the daily stage, share challenge links or draw your own track.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving"
+      ],
+      "url": "https://george-coroi.github.io/skidline/",
+      "linkText": "Play now",
+      "source": "https://github.com/george-coroi/skidline",
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "price": "Free",
+      "maker": "George Coroi",
+      "icon": "🏁",
+      "tile": "",
+      "longDescription": "Drive an early-80s box-flared rally coupé against the clock on 2.3 km stages with hairpins, jumps and drops through forest, alpine snow and desert canyon. Tarmac, gravel and snow each grip differently, and every stage has gold, silver and bronze times and four split checkpoints.\n\nThere's a new daily stage for everyone, any code makes a new random stage, and after a run you can copy a challenge link with your time. A track editor lets you draw your own stage point by point, paint the surfaces and share it. It's built with three.js; press Q on slow laptops for low graphics.",
+      "builtWithAI": "The README says it was \"Built with Claude (Anthropic)\", and all 83 of its commits are co-authored by Claude.",
+      "keywords": [
+        "rally",
+        "racing",
+        "time trial",
+        "daily challenge",
+        "track editor",
+        "three.js",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/skidline/1.webp",
+          "alt": "The rally coupé sliding through a forest stage",
+          "caption": "On a stage"
+        },
+        {
+          "src": "/assets/apps/skidline/2.webp",
+          "alt": "The track editor drawing a custom stage",
+          "caption": "Track editor"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "ChordFables",
+      "slug": "chordfables",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Daily harmony and ear-training puzzle",
+      "description": "A daily ear-training puzzle: hear a short chord progression and pick the matching score from a few that each change one chord.",
+      "category": "Games",
+      "genres": [
+        "Puzzle"
+      ],
+      "url": "https://collegeville.github.io/ChordFables/",
+      "linkText": "Play now",
+      "source": "https://github.com/Collegeville/ChordFables",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "price": "Free",
+      "maker": "Mike Heroux",
+      "icon": "🎼",
+      "tile": "",
+      "longDescription": "Press Play to hear a short chord progression, then choose the score that matches from a few that each change exactly one thing about one chord: its quality, root, inversion, a seventh or the cadence. Fewer listens is better, and a wrong guess rules that score out.\n\nThe week climbs from a single chord on Monday to four-voice progressions with secondary dominants on Sunday. After you finish, every chord is labeled and you can hear every choice. All progressions are generated and machine-checked, and there's an Unlimited mode, an archive and stats. It's part of the Fables family of music puzzles.",
+      "builtWithAI": "3 of its 4 commits are co-authored by Claude (checked 2026-12-05).",
+      "keywords": [
+        "ear training",
+        "music theory",
+        "chords",
+        "daily puzzle",
+        "harmony",
+        "sheet music"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/chordfables/1.webp",
+          "alt": "Today's puzzle with a Play button and two scores to choose from",
+          "caption": "Today's puzzle"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Summer, Rewritten",
+      "slug": "summer-rewritten",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Pixel-art visual novel",
+      "description": "A tiny pixel-art visual novel in the browser about one looping summer day in a seaside town, and a girl who remembers you.",
+      "category": "Games",
+      "genres": [
+        "Story and text"
+      ],
+      "url": "https://cryptowluha.github.io/summer-rewritten/",
+      "linkText": "Play now",
+      "source": "https://github.com/cryptowluha/summer-rewritten",
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "price": "Free",
+      "maker": "cryptowluha",
+      "icon": "🌻",
+      "tile": "",
+      "longDescription": "Every summer you spend exactly one day in Hoshimi, a little town by the sea. It's always August 31st, and you always leave on the last train at 19:40. Hina is always waiting at the station, but the station clock is stuck and one of her lines just rewrote itself.\n\nA run takes about 10 minutes, with choices, several endings, saves, a log and auto and skip modes, in English, Chinese and Japanese. It plays on desktop and on phones held sideways; turn the sound on.",
+      "builtWithAI": "The README says \"Everything was built in a conversation with Claude Code\", including the engine, story, translations, music and effects.",
+      "keywords": [
+        "visual novel",
+        "pixel art",
+        "time loop",
+        "story",
+        "browser game",
+        "anime"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/summer-rewritten/1.webp",
+          "alt": "Title screen over a sunflower field with a train passing",
+          "caption": "Title screen"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
         "none": true
       }
     }

@@ -19,10 +19,132 @@
     <description>The week of November 30 to December 6 added 45 apps and 30 games to RemadeByAI. Here are the ones worth trying first, from Exo and RustyFiles to Four Ages and Saltwater Days.</description>
   </item>
   <item>
+    <title>Summer, Rewritten: Pixel-art visual novel</title>
+    <link>https://remadebyai.com/apps/summer-rewritten/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/summer-rewritten/</guid>
+    <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Story and text</category>
+    <description>A tiny pixel-art visual novel in the browser about one looping summer day in a seaside town, and a girl who remembers you. (Web · Free · No license (source visible))</description>
+  </item>
+  <item>
+    <title>ChordFables: Daily harmony and ear-training puzzle</title>
+    <link>https://remadebyai.com/apps/chordfables/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/chordfables/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:59:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Puzzle</category>
+    <description>A daily ear-training puzzle: hear a short chord progression and pick the matching score from a few that each change one chord. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Skidline: Rally time trial</title>
+    <link>https://remadebyai.com/apps/skidline/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/skidline/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:58:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Racing and driving</category>
+    <description>An original browser rally game where every stage comes from a short code: race the daily stage, share challenge links or draw your own track. (Web · Free · No license (source visible))</description>
+  </item>
+  <item>
+    <title>Dead Ronin: Arcade zombie brawler</title>
+    <link>https://remadebyai.com/apps/dead-ronin/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/dead-ronin/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:57:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Action</category>
+    <category>Arcade</category>
+    <description>A bloody arcade pixel-art zombie game in the browser: a samurai slashes and dashes through endless waves on a lantern-lit street. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Ashenfort: End-of-the-world city builder</title>
+    <link>https://remadebyai.com/apps/ashenfort/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/ashenfort/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:56:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Strategy</category>
+    <category>Simulation</category>
+    <description>A gritty, extremely pixelated city builder in Rust: build a town, wall it, raise an army and hold the line against waves of the dead. (Windows, Linux, Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Fjord Flight: Cinematic seaplane flight</title>
+    <link>https://remadebyai.com/apps/fjord-flight/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/fjord-flight/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:55:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Flight</category>
+    <category>Cozy and relaxing</category>
+    <category>Simulation</category>
+    <description>An endless seaplane flight through Norwegian fjords at sunrise in the browser, with every model, texture and sound made in code. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Abgeholt: Alternative to GetMyInvoices and invoicefetcher</title>
+    <link>https://remadebyai.com/apps/abgeholt/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/abgeholt/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:54:00 GMT</pubDate>
+    <category>Finance</category>
+    <description>Fetches your invoices from online portals like Amazon, eBay and your phone provider on your own computer, and passes them on to your bookkeeping. (Windows, macOS, Linux · Free · AGPL-3.0)</description>
+  </item>
+  <item>
+    <title>Gotero: Alternative to Zotero</title>
+    <link>https://remadebyai.com/apps/gotero/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/gotero/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:53:00 GMT</pubDate>
+    <category>Reading</category>
+    <description>A fast native reference manager in Go with its own PDF reader, offline OCR, translation and journal rankings built in, and no web view. (Windows, macOS, Linux · Free · AGPL-3.0)</description>
+  </item>
+  <item>
+    <title>Glide: Alternative to Screen Studio</title>
+    <link>https://remadebyai.com/apps/glide/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/glide/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:52:00 GMT</pubDate>
+    <category>Screen capture</category>
+    <description>A native Rust screen recorder for polished product videos on the Mac: automatic zooms on clicks, a smooth re-rendered cursor and styled backgrounds. (macOS · Free · MIT or Apache-2.0)</description>
+  </item>
+  <item>
+    <title>Lichtkasten: Alternative to Google Photos' map and digiKam</title>
+    <link>https://remadebyai.com/apps/lichtkasten/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/lichtkasten/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:51:00 GMT</pubDate>
+    <category>Graphics</category>
+    <description>A lean local photo viewer in your browser with a map, GPX tracks and a timeline, and proper support for Pixel Motion Photos and panoramas. (Windows, macOS, Linux · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>MoreDesk: Alternative to Rainmeter news skins and Steam Big Picture</title>
+    <link>https://remadebyai.com/apps/moredesk/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/moredesk/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:50:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A glass strip for your second monitor with gaming and dev news, Steam deals and a launcher for your Steam library. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Bagel: Alternative to MusicBee and foobar2000</title>
+    <link>https://remadebyai.com/apps/bagel/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/bagel/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:49:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>A light music player for Windows: one portable 220 KB exe with a library, playlists, a queue and album and artist pages. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>emdi: Alternative to Typora and iA Writer</title>
+    <link>https://remadebyai.com/apps/emdi/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/emdi/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:48:00 GMT</pubDate>
+    <category>Office</category>
+    <description>A tiny native Markdown editor for the Mac that renders as you type in one pane: no preview pane, no web view and no network access. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>ASCII Reef: Alternative to aquarium screen savers like Aquarium Live HD</title>
+    <link>https://remadebyai.com/apps/ascii-reef/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/ascii-reef/</guid>
+    <pubDate>Sat, 05 Dec 2026 11:47:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A macOS screen saver drawn in text characters: a clownfish in its anemone and a crab on the sand, simulated live, with an ambient underwater loop. (macOS · Free · MIT)</description>
+  </item>
+  <item>
     <title>DesktopEdit: Alternative to UltraEdit, Notepad++</title>
     <link>https://remadebyai.com/apps/desktopedit/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/desktopedit/</guid>
-    <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 05 Dec 2026 11:46:00 GMT</pubDate>
     <category>Developer tools</category>
     <description>A Windows text and hex editor built with AI assistance. Edit large files, search and replace across folders, and recover unsaved work. (Windows · Free)</description>
   </item>
@@ -328,136 +450,6 @@
     <category>Simulation</category>
     <category>Puzzle</category>
     <description>Merge materials to craft treats, beds and toys for Cream the cat, grow your bond and tend a little garden. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Undersphere: Multiplayer arena shooter on a tiny planet</title>
-    <link>https://remadebyai.com/apps/undersphere/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/undersphere/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:58:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Shooter</category>
-    <category>Action</category>
-    <description>A fast multiplayer shooter on a tiny haunted planetoid where gravity pulls toward the core and enemies can flank you from the other side of the world. (Web · Free · No license (source visible))</description>
-  </item>
-  <item>
-    <title>Tiny Skies: Cozy flying exploration game</title>
-    <link>https://remadebyai.com/apps/tiny-skies/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/tiny-skies/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:57:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Adventure</category>
-    <category>Flight</category>
-    <category>Cozy and relaxing</category>
-    <description>Fly a biplane, a magic carpet or a boat around a tiny world with other players, light the five eternal braziers and save it from the moon. (Web · Free · No license (source visible))</description>
-  </item>
-  <item>
-    <title>Gravity: Planet-growing arcade game</title>
-    <link>https://remadebyai.com/apps/gravity/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/gravity/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:56:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Arcade</category>
-    <category>Action</category>
-    <description>Start as a pebble with eyes and eat smaller space rocks until you become a black hole. (Web · Free)</description>
-  </item>
-  <item>
-    <title>AGI: Robots Awake: Top-down 8-bit maze shooter</title>
-    <link>https://remadebyai.com/apps/agi-robots-awake/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/agi-robots-awake/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:55:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Shooter</category>
-    <category>Action</category>
-    <category>Arcade</category>
-    <description>The robots in a lab woke up at 3:07 a.m. Fight wing by wing, take the keycard from the carrier robot and get out. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Sky Patent: Crafting shoot 'em up</title>
-    <link>https://remadebyai.com/apps/sky-patent/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/sky-patent/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:54:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Shooter</category>
-    <category>Arcade</category>
-    <description>Draw a flying machine in chalk, fly it over town to shoot down a rival's fleet, then spend scrap and patents to upgrade your blueprint. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Conga Crawl: Snake-style party dungeon crawler</title>
-    <link>https://remadebyai.com/apps/conga-crawl/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/conga-crawl/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:53:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Roguelike</category>
-    <category>Arcade</category>
-    <description>Your adventuring party dances through the dungeon as a conga line. You steer the leader and each hero acts by where they stand in the line. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Mudlark Pottery: Cozy pottery studio game</title>
-    <link>https://remadebyai.com/apps/mudlark-pottery/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/mudlark-pottery/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:52:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Cozy and relaxing</category>
-    <description>Throw, trim, paint, glaze and fire pots for customers around the world in a small studio with a cat. (Web · Free)</description>
-  </item>
-  <item>
-    <title>SNIP: Paper-snowflake cutting puzzle</title>
-    <link>https://remadebyai.com/apps/snip/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/snip/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:51:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <category>Cozy and relaxing</category>
-    <description>Fold a square of paper, make your cuts and unfold it to match the target pattern. One cut can show up a dozen times. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Machete: Alternative to Raycast and a drawer of small Mac utilities</title>
-    <link>https://remadebyai.com/apps/machete/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/machete/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:50:00 GMT</pubDate>
-    <category>Productivity</category>
-    <description>Eight small Mac tools in one menu-bar app: dictation, rewriting, clipboard history, snippets, screenshots, window management and a calculator. (macOS · Free · MIT)</description>
-  </item>
-  <item>
-    <title>ChargeSurf: Alternative to AlDente</title>
-    <link>https://remadebyai.com/apps/chargesurf/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/chargesurf/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:49:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>A menu-bar battery charge limiter for Apple Silicon MacBooks that keeps the battery between 60 and 80% and stops charging when it gets hot. (macOS · Free · GPL-2.0)</description>
-  </item>
-  <item>
-    <title>KeyLayers: Alternative to Karabiner-Elements, for keyboard layers</title>
-    <link>https://remadebyai.com/apps/keylayers/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/keylayers/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:48:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Adds UHK-style layers to any Mac keyboard: hold a key and the keyboard becomes a navigation, symbol or mouse layer. (macOS · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Scry: Alternative to Everything and Windows Search</title>
-    <link>https://remadebyai.com/apps/scry/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/scry/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:47:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Whole-disk file search for Windows that finds files by name as you type, with content search and a search bar on Alt+Shift+Space. (Windows · Free · MIT)</description>
-  </item>
-  <item>
-    <title>AnvilCAD: Alternative to SolidWorks</title>
-    <link>https://remadebyai.com/apps/anvilcad/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/anvilcad/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:46:00 GMT</pubDate>
-    <category>3D and CAD</category>
-    <description>Free parametric 3D CAD written in Rust, with an exact B-rep kernel and a SolidWorks-style workflow. (Windows, macOS, Linux · Free · Apache-2.0)</description>
-  </item>
-  <item>
-    <title>Atoll: Alternative to the iPhone Dynamic Island, for Windows</title>
-    <link>https://remadebyai.com/apps/atoll/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/atoll/</guid>
-    <pubDate>Tue, 01 Dec 2026 11:45:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>A springy Dynamic Island-style pill for Windows with music and live lyrics, timers, weather, screenshot OCR, clipboard history and more. (Windows · Free · MIT)</description>
   </item>
   <item>
     <title>New this week: 192 AI-built apps and games, from a free Acrobat Pro rival to a 4X with press</title>
