@@ -1067,6 +1067,11 @@ function featured(apps) {
     if (app.featureArt) {
       const file = path.join(ROOT, 'partials', `art-${app.featureArt}.html`);
       if (fs.existsSync(file)) art = fs.readFileSync(file, 'utf8').trim();
+    } else if (app.featureImage) {
+      // A real screenshot instead of an illustration (the thumbnail when tools/make-thumbs.py made one).
+      const src = thumbOf(app.featureImage) || app.featureImage;
+      const size = imageSize(src);
+      art = `<figure class="inbox-art shot-art"><img src="${esc(src)}" alt=""${size ? ` width="${size.w}" height="${size.h}"` : ''} decoding="async"></figure>`;
     }
     return `<article class="feature" data-feature aria-labelledby="featured-${app.slug}">
         <div class="feature-copy">
@@ -1084,7 +1089,7 @@ function featured(apps) {
   const label = apps.length > 1 ? 'Featured projects' : 'Featured project';
   return `<section class="wrap" id="featured" aria-label="${label}">
     <p class="section-label">✦ ${label}</p>
-    <div class="feature-grid${apps.length > 1 ? ' pair' : ''}">
+    <div class="feature-grid${apps.length > 1 ? ' pair' : ''}${apps.length === 3 ? ' trio' : ''}">
       ${articles}
     </div>${shuffle}
   </section>`;
