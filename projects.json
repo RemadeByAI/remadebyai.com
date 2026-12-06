@@ -302,7 +302,24 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/glance/1.webp",
+          "alt": "A shared report page with a reviewer adding a comment on a highlighted number",
+          "caption": "Comment right on the page"
+        },
+        {
+          "src": "/assets/apps/glance/2.webp",
+          "alt": "A Slack direct message from Glance telling the author about a new comment",
+          "caption": "Slack DMs the author"
+        },
+        {
+          "src": "/assets/apps/glance/3.webp",
+          "alt": "The report page after the agent fixed the number, with the comment thread resolved",
+          "caption": "Fixed and resolved"
+        }
+      ]
     },
     {
       "name": "FreeFlow",
@@ -357,7 +374,19 @@
             "quote": "This is fast enough not to disrupt your flow."
           }
         ]
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/freeflow/1.webp",
+          "alt": "FreeFlow's recording pill at the top of the screen while dictating",
+          "caption": "Recording"
+        },
+        {
+          "src": "/assets/apps/freeflow/2.webp",
+          "alt": "Dictated text typed into a Google Doc: Look, Mom, I'm talking with no hands!",
+          "caption": "Text lands where you type"
+        }
+      ]
     },
     {
       "name": "Open Source Barware",
@@ -423,7 +452,14 @@
             "points": "4 upvotes"
           }
         ]
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/open-source-barware/1.webp",
+          "alt": "Count your bar by talking: spoken bottle levels turned into a priced count sheet",
+          "caption": "Count by talking"
+        }
+      ]
     },
     {
       "name": "PhotoCraft",
@@ -2954,7 +2990,24 @@
             "quote": "The project has 1,200+ GitHub stars and real momentum, but it has not been production-battle-tested at scale."
           }
         ]
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/rustgis/1.webp",
+          "alt": "RustGIS map on a globe with layers, a ribbon toolbar and an AI assistant panel",
+          "caption": "Globe view and AI assistant"
+        },
+        {
+          "src": "/assets/apps/rustgis/2.webp",
+          "alt": "Graduated symbology for countries with an attribute table",
+          "caption": "Symbology and attributes"
+        },
+        {
+          "src": "/assets/apps/rustgis/3.webp",
+          "alt": "Elevation raster of the Sierra Nevada with raster effects",
+          "caption": "Raster layers"
+        }
+      ]
     },
     {
       "name": "Rackula",
@@ -3832,7 +3885,24 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/game-master-claude/1.webp",
+          "alt": "Terminal session: Claude narrates the player entering The Laughing Crypt, with a character stat line",
+          "caption": "In the crypt"
+        },
+        {
+          "src": "/assets/apps/game-master-claude/2.webp",
+          "alt": "Terminal session with a clown fight, dice checks and loot notes",
+          "caption": "A fight with dice rolls"
+        },
+        {
+          "src": "/assets/apps/game-master-claude/3.webp",
+          "alt": "Terminal session: a long narrated scene with skill checks",
+          "caption": "Narration and skill checks"
+        }
+      ]
     },
     {
       "name": "Sakura Fantasy",
@@ -4001,7 +4071,19 @@
             "url": "https://wccftech.com/ios-developer-made-capybara-game-using-vibe-coding-and-won-25000/"
           }
         ]
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/capybaras-delivering-food/1.webp",
+          "alt": "A capybara on a scooter with a stack of Halloween food on its delivery box, city behind",
+          "caption": "On the road"
+        },
+        {
+          "src": "/assets/apps/capybaras-delivering-food/2.webp",
+          "alt": "Halloween title menu with Play Online and Play Offline over a mountain road",
+          "caption": "Halloween menu"
+        }
+      ]
     },
     {
       "name": "Fable Flight",
@@ -4118,7 +4200,19 @@
             "date": "2026-10"
           }
         ]
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/battle-drones/1.webp",
+          "alt": "Battle Drones title screen with skirmish maps, difficulty and Play buttons over a battle scene",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/battle-drones/2.webp",
+          "alt": "In-game view of a blue base with a gantry building a Goliath",
+          "caption": "A base in play"
+        }
+      ]
     },
     {
       "name": "Tennis Tycoon",
@@ -4178,7 +4272,14 @@
             "who": "Vikki Blake"
           }
         ]
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/tennis-tycoon/1.webp",
+          "alt": "Four iPhone screens: club overview, pre-match coaching, player skills and inbox",
+          "caption": "Club, matches, players and inbox"
+        }
+      ]
     },
     {
       "name": "Void Balls",
@@ -4211,7 +4312,24 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/void-balls/1.webp",
+          "alt": "A white ball rolling through a dark blue level with a kill counter",
+          "caption": "A run in progress"
+        },
+        {
+          "src": "/assets/apps/void-balls/2.webp",
+          "alt": "A ball bursting into red and white squares, level 6",
+          "caption": "Level 6"
+        },
+        {
+          "src": "/assets/apps/void-balls/3.webp",
+          "alt": "Boss fight with Mjolnir, the Hammer",
+          "caption": "Mjolnir boss"
+        }
+      ]
     },
     {
       "name": "38-0-0",
@@ -4281,7 +4399,14 @@
             "who": "Seano7777"
           }
         ]
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/38-0-0/1.webp",
+          "alt": "Drafting screen: Arsenal 2015 player list beside a 4-3-3 pitch with highlighted positions",
+          "caption": "Draft your XI"
+        }
+      ]
     },
     {
       "name": "Sprout Quest",
@@ -4357,7 +4482,24 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/idle-tactics-ascension/1.webp",
+          "alt": "Pixel-art castle level with goblins on stone platforms and equipment slots below",
+          "caption": "Castle level"
+        },
+        {
+          "src": "/assets/apps/idle-tactics-ascension/2.webp",
+          "alt": "Title art with knights, a rider and a dragon, and a Start button",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/idle-tactics-ascension/3.webp",
+          "alt": "Hero select panel with Knight skills and stats",
+          "caption": "Select your hero"
+        }
+      ]
     },
     {
       "name": "The Lost Storm",
@@ -4438,7 +4580,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/escape-from-the-depths/1.webp",
+          "alt": "Top-down dark mine with a party of four heroes, torches and skeletons",
+          "caption": "Find the way out"
+        },
+        {
+          "src": "/assets/apps/escape-from-the-depths/2.webp",
+          "alt": "Pixel-art title screen with four heroes facing a dark shape",
+          "caption": "Begin expedition"
+        }
+      ]
     },
     {
       "group": "open",
@@ -4614,7 +4768,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/opensidian/1.webp",
+          "alt": "A drawing canvas in Opensidian with a hand-drawn diagram",
+          "caption": "Drawings"
+        }
+      ]
     },
     {
       "group": "open",
@@ -5465,7 +5626,24 @@
             "who": "Boris Piletskiy"
           }
         ]
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/codex-mortis/1.webp",
+          "alt": "Pixel-art battle with a giant spider boss in a graveyard garden",
+          "caption": "The Veiled Hagia"
+        },
+        {
+          "src": "/assets/apps/codex-mortis/2.webp",
+          "alt": "A huge purple necromancer boss fight with a soul counter",
+          "caption": "Echo of the First Necromancer"
+        },
+        {
+          "src": "/assets/apps/codex-mortis/3.webp",
+          "alt": "Deck building screen with the hero Olaf and a card library",
+          "caption": "Build your deck"
+        }
+      ]
     },
     {
       "name": "Meet Claude",
@@ -5551,7 +5729,14 @@
             "points": "95% audience score from 21 reviews"
           }
         ]
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/meet-claude/1.webp",
+          "alt": "A dim pixel-art apartment with the player's portrait by the kitchen",
+          "caption": "At home"
+        }
+      ]
     },
     {
       "group": "open",
@@ -5956,7 +6141,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/koshelf/1.webp",
+          "alt": "Books page with the book being read and a grid of unread covers",
+          "caption": "Books"
+        },
+        {
+          "src": "/assets/apps/koshelf/2.webp",
+          "alt": "Reading statistics with totals, a yearly streak heatmap and weekly stats, half light and half dark",
+          "caption": "Statistics"
+        }
+      ]
     },
     {
       "group": "open",
@@ -6549,7 +6746,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/emberwick/1.webp",
+          "alt": "Low-poly village square with festival lights, houses and a tower, with the Emberwick title",
+          "caption": "Harvest Eve in Emberwick"
+        }
+      ]
     },
     {
       "group": "indie",
@@ -6584,7 +6788,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/quarter-sun-cove/1.webp",
+          "alt": "Isometric pumpkin farm on a foggy cove with a barn, fields and a lighthouse",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/quarter-sun-cove/2.webp",
+          "alt": "The farmer, a dog and the mayor on the dock, with a welcome dialogue",
+          "caption": "Welcome to the cove"
+        }
+      ]
     },
     {
       "group": "open",
@@ -7055,7 +7271,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/openaero-dfw/1.webp",
+          "alt": "Approach over Dallas with 3D map tiles, a flight HUD and a landing coach tip",
+          "caption": "Final approach"
+        }
+      ]
     },
     {
       "name": "Sill",
@@ -7254,7 +7477,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/wallpapermachine/1.webp",
+          "alt": "Wallpaper library grid with an active wallpaper and settings panel",
+          "caption": "Library"
+        },
+        {
+          "src": "/assets/apps/wallpapermachine/2.webp",
+          "alt": "A Mac desktop with an anime live wallpaper behind the Dock",
+          "caption": "On the desktop"
+        }
+      ]
     },
     {
       "name": "Prism Download Manager",
@@ -8095,7 +8330,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/playtranslate/1.webp",
+          "alt": "A game's Japanese dialogue shown in English on screen",
+          "caption": "Auto translate"
+        },
+        {
+          "src": "/assets/apps/playtranslate/2.webp",
+          "alt": "A dictionary popup over the game for a word from the dialogue",
+          "caption": "Word lookup"
+        }
+      ]
     },
     {
       "name": "OnAir",
@@ -8909,7 +9156,13 @@
         "Android to PC",
         "OBS"
       ],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "/assets/apps/zenlink/1.webp",
+          "alt": "The site's interactive preview of the ZenLink window mirroring an iPhone with its settings panel",
+          "caption": "Interactive preview from the site"
+        }
+      ],
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
@@ -9005,7 +9258,19 @@
             "who": "corroclaro"
           }
         ]
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/holyarrs/1.webp",
+          "alt": "Home dashboard with a new season banner, items needing attention, requests to approve and recently added",
+          "caption": "Home"
+        },
+        {
+          "src": "/assets/apps/holyarrs/2.webp",
+          "alt": "A movie page with a playing trailer, library status and ratings",
+          "caption": "Movie page"
+        }
+      ]
     },
     {
       "name": "BackupZit",
@@ -9781,7 +10046,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/arena-game/1.webp",
+          "alt": "3D arena with stone walls, towers and ballista platforms on green grass",
+          "caption": "Practice match against the AI"
+        }
+      ]
     },
     {
       "name": "Hack://TheSystem",
@@ -12045,7 +12317,24 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/lyrimuse/1.webp",
+          "alt": "Lyrimuse: synced lyrics shown on the menu bar, desktop and Dynamic Island",
+          "caption": "Every lyric lights up"
+        },
+        {
+          "src": "/assets/apps/lyrimuse/2.webp",
+          "alt": "Settings for the lyric editor, Dynamic Island theme and Touch Bar",
+          "caption": "Customize"
+        },
+        {
+          "src": "/assets/apps/lyrimuse/3.webp",
+          "alt": "Lyrics manager listing tracks and the matching decision for one song",
+          "caption": "Lyrics manager"
+        }
+      ]
     },
     {
       "name": "Excaliself",
@@ -12331,7 +12620,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/hadron/1.webp",
+          "alt": "Hadron window: Ready to play, Steam Play is set up, with Open Steam and Repair buttons",
+          "caption": "Ready to play"
+        }
+      ]
     },
     {
       "group": "open",
@@ -14318,7 +14614,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/aevum/1.webp",
+          "alt": "Aevum's welcome screen over a forest map with a band of soldiers",
+          "caption": "Welcome, Commander"
+        }
+      ]
     },
     {
       "group": "open",
@@ -15425,7 +15728,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/free-physical-modeling-synth/1.webp",
+          "alt": "Synth page with instrument buttons, sliders and an on-screen piano keyboard",
+          "caption": "Instruments and keyboard"
+        }
+      ]
     },
     {
       "group": "open",
@@ -15694,7 +16004,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/tumblebuds/1.webp",
+          "alt": "Tumblebuds title screen over a beach with Play and Settings buttons",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/tumblebuds/2.webp",
+          "alt": "Intro scene: a floating island with a tree and little creatures above the clouds",
+          "caption": "Buddletop"
+        }
+      ]
     },
     {
       "group": "open",
@@ -15788,7 +16110,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/paletterider/1.webp",
+          "alt": "Riding through a 3D town built from Paul Klee's Castle and Sun",
+          "caption": "Inside Castle and Sun"
+        },
+        {
+          "src": "/assets/apps/paletterider/2.webp",
+          "alt": "Home page with four paintings to ride into and seven mini games",
+          "caption": "Pick a painting"
+        }
+      ]
     },
     {
       "group": "open",
@@ -15937,7 +16271,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/shanhe/1.webp",
+          "alt": "Strategy map of China split into colored provinces with a side panel",
+          "caption": "Political map"
+        },
+        {
+          "src": "/assets/apps/shanhe/2.webp",
+          "alt": "Close terrain view with rivers, farmland and city markers",
+          "caption": "Close-up terrain"
+        }
+      ]
     },
     {
       "group": "open",
@@ -16601,7 +16947,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/raccoon-heist/1.webp",
+          "alt": "Raccoon Heist title screen: a house at night under a full moon with a Start the heist button",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/raccoon-heist/2.webp",
+          "alt": "Top-down night yard with the raccoon, guards' flashlight cones and loot to grab",
+          "caption": "Night 1"
+        }
+      ]
     },
     {
       "group": "open",
@@ -17649,7 +18007,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/unrust/1.webp",
+          "alt": "Unrust home page with a sample skill profile chart and a Take the test button",
+          "caption": "Home page"
+        }
+      ]
     },
     {
       "name": "VoiceFleet",
@@ -17682,7 +18047,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/voicefleet/1.webp",
+          "alt": "VoiceFleet home page with a live browser demo panel and booking platform choices",
+          "caption": "Home page and live demo"
+        }
+      ]
     },
     {
       "name": "Exo",
@@ -18017,7 +18389,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/taskbar-battery/1.webp",
+          "alt": "Windows taskbar showing headset at 100% and mouse at 99% battery",
+          "caption": "Taskbar widget"
+        },
+        {
+          "src": "/assets/apps/taskbar-battery/2.webp",
+          "alt": "Taskbar widget with several devices: headset charging at 64%, one device low at 12%, mouse at 87% and keyboard at 45%",
+          "caption": "Several devices"
+        }
+      ]
     },
     {
       "name": "Stella Scope",
@@ -20814,7 +21198,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-04",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/immich-smart-albums/1.webp",
+          "alt": "Start page explaining smart albums, sync and sharing",
+          "caption": "Start"
+        },
+        {
+          "src": "/assets/apps/immich-smart-albums/2.webp",
+          "alt": "List of smart albums with type, selection and photo count",
+          "caption": "Smart albums"
+        }
+      ]
     },
     {
       "name": "KiTherm",
@@ -20954,7 +21350,29 @@
       "whatPeopleSay": {
         "checked": "2026-12-04",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/layby/1.webp",
+          "alt": "Layby car dashboard home: next football match, qualifying time and app tiles",
+          "caption": "Home"
+        },
+        {
+          "src": "/assets/apps/layby/2.webp",
+          "alt": "Spotify playing with synced lyrics on the car screen",
+          "caption": "Spotify with lyrics"
+        },
+        {
+          "src": "/assets/apps/layby/3.webp",
+          "alt": "An audiobook playing beside its text",
+          "caption": "Books"
+        },
+        {
+          "src": "/assets/apps/layby/4.webp",
+          "alt": "Spaceship-style drive dashboard with speed, pitch and trip data",
+          "caption": "Flight deck view"
+        }
+      ]
     },
     {
       "name": "Nabız",
@@ -21748,7 +22166,18 @@
         "ocr",
         "bibliography"
       ],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "/assets/apps/gotero/1.webp",
+          "alt": "Library view with papers, reading progress, ratings and journal rank",
+          "caption": "My Library"
+        },
+        {
+          "src": "/assets/apps/gotero/2.webp",
+          "alt": "PDF reader with a selected Spanish line translated to English in a popup",
+          "caption": "Translate in the reader"
+        }
+      ],
       "added": "2026-12-05",
       "whatPeopleSay": {
         "checked": "2026-12-06",
@@ -23317,7 +23746,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/danfo-run/1.webp",
+          "alt": "A yellow Lagos danfo bus on a night road with the Danfo Run logo",
+          "caption": "Drive the danfo"
+        }
+      ]
     },
     {
       "name": "What the Water Keeps",
