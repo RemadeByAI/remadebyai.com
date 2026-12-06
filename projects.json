@@ -3380,7 +3380,7 @@
     {
       "name": "Voidstruck",
       "group": "indie",
-      "owner": "Open source",
+      "owner": "Source available",
       "alternative": "Inspired by space exploration games",
       "description": "A whole procedural galaxy in one 299 kB web page: fly, land on planets and walk them, mine, trade and find your way back to Earth, with a story that has three endings.",
       "pick": "A whole procedural galaxy you can land on and walk, in a 299 KB web page. XDA was impressed.",
@@ -5007,7 +5007,7 @@
     },
     {
       "group": "indie",
-      "owner": "Open source",
+      "owner": "Source available",
       "added": "2026-11-22",
       "name": "Prism",
       "alternative": "Alternative to Skylight Calendar",
