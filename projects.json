@@ -3696,7 +3696,11 @@
         "wot",
         "world of tanks",
         "tanks"
-      ]
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
     },
     {
       "name": "Tower of Time",
@@ -4664,7 +4668,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -4705,7 +4709,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -4739,7 +4743,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -4778,7 +4782,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -4812,7 +4816,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -4845,7 +4849,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -4878,7 +4882,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -4991,7 +4995,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -5029,7 +5033,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -5067,7 +5071,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -5175,7 +5179,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -5209,7 +5213,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -5247,7 +5251,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -5349,7 +5353,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -5636,7 +5640,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -5748,7 +5752,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -5866,8 +5870,42 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
-        "none": true
+        "checked": "2026-12-06",
+        "summary": "Coverage is thin and recent, but the few people who have written about Bramble like its idea: a password vault that syncs between your own devices without a cloud account. An early AlternativeTo reviewer reports no bugs and prefers it to PearPass, and the Firefox extension has a handful of high ratings. The main doubt is trust: one writer likes the design but won't use it yet because the author is anonymous and the code is fully vibe-coded.",
+        "praise": [
+          "Keeps cross-device sync without a cloud server or account",
+          "Free and open source",
+          "Early users report no bugs and a better implementation than similar tools"
+        ],
+        "complaints": [
+          "Anonymous author and AI-written code make some people hesitant to trust it with passwords",
+          "Very few reviews so far"
+        ],
+        "sources": [
+          {
+            "title": "Bramble (permanent note)",
+            "site": "Sebastien's Notes",
+            "url": "https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Bramble",
+            "date": "2026-08-05",
+            "quote": "So you keep cross-device sync, the one feature that usually justifies the cloud, without the cloud.",
+            "who": "Sebastien Dubois"
+          },
+          {
+            "title": "Bramble reviews",
+            "site": "AlternativeTo",
+            "url": "https://alternativeto.net/software/bramble/about/",
+            "date": "2026-11-11",
+            "quote": "Similar idea to pearpass but a better implementation. I haven't come across any bugs yet.",
+            "who": "Derek Man",
+            "points": "5 out of 5"
+          },
+          {
+            "title": "Bramble by Fly The Nimbus",
+            "site": "Firefox Add-ons",
+            "url": "https://addons.mozilla.org/en-CA/firefox/addon/bramble/",
+            "points": "4.9 out of 5 from 8 ratings"
+          }
+        ]
       }
     },
     {
@@ -5893,7 +5931,7 @@
       "longDescription": "KoShelf reads the data KOReader keeps about your books and comics and turns it into a web library: currently reading, finished and unread, with highlights, notes and ratings on each book, reading time and pages, and activity heatmaps. It can write edits back to KOReader and has a built-in reader for EPUB, FB2, MOBI and CBZ.",
       "builtWithAI": "The README says it \"was built for personal use and relies heavily on AI-generated code.\"",
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -5933,7 +5971,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -5975,7 +6013,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6113,7 +6151,7 @@
         "bookkeeping"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6237,7 +6275,7 @@
         "tivimate"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6366,7 +6404,7 @@
         "onetab"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6414,7 +6452,7 @@
         "notes"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6450,7 +6488,7 @@
         "no-intro"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6483,7 +6521,7 @@
         "simon willison"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6518,7 +6556,7 @@
         "simon willison"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6717,7 +6755,7 @@
         "ancestry"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6761,7 +6799,11 @@
         "cloudflare",
         "gmail",
         "workspace"
-      ]
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
     },
     {
       "group": "open",
@@ -6806,7 +6848,7 @@
         "macos look"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6852,7 +6894,7 @@
         "control panel"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6895,7 +6937,7 @@
         "handheld"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -6945,7 +6987,7 @@
         "relaxing"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-23",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11339,7 +11381,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11383,7 +11425,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11439,7 +11481,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11488,7 +11530,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11545,8 +11587,51 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
-        "none": true
+        "checked": "2026-12-06",
+        "summary": "Early coverage of desigma is mostly launch-week interest: Product Hunt commenters and design newsletters like that it is free, offline and can open existing Figma files. The German site Dr. Web is more cautious, calling it fine for testing with copies of real projects but too early to rely on for professional work. One Product Hunt user reported that large Figma files crash the app on opening.",
+        "praise": [
+          "Free and fully offline, with no account or cloud needed",
+          "Opens existing Figma files, so people can try it on real work",
+          "Native app rather than a browser-based tool"
+        ],
+        "complaints": [
+          "Still an alpha that does not yet replace Figma in daily professional work",
+          "One user reported that large Figma files crash the app on opening",
+          "People want to test it on real component libraries before switching"
+        ],
+        "sources": [
+          {
+            "title": "Desigma: Figma-Alternative in Rust, offline",
+            "site": "Dr. Web",
+            "url": "https://www.drweb.de/desigma-figma-alternative-rust-offline/",
+            "date": "2026-11-03",
+            "quote": "Desigma kostet nichts und braucht als einziges der drei Werkzeuge weder Konto noch Cloud.",
+            "who": "Markus Seyfferth"
+          },
+          {
+            "title": "desigma on Product Hunt",
+            "site": "Product Hunt",
+            "url": "https://www.producthunt.com/posts/desigma",
+            "date": "2026-12-05",
+            "quote": "the fig import plus dev mode means i can test it on a real file instead of a toy",
+            "who": "Shinyoo Kim"
+          },
+          {
+            "title": "desigma on Product Hunt",
+            "site": "Product Hunt",
+            "url": "https://www.producthunt.com/posts/desigma",
+            "date": "2026-12-05",
+            "quote": "I'd test a real component library first, because rebuilding that would be a big part of switching.",
+            "who": "Oleksii Sekundant"
+          },
+          {
+            "title": "TOOOLS #32: Desigma, Pixlpin, Typebook, Stageshow, Blocks",
+            "site": "TOOOLS",
+            "url": "https://www.toools.design/newsletter/issues/desigma-pixlpin-typebook-stageshow-blocks",
+            "date": "2026-11-03",
+            "quote": "The design tool you actually own: free, open source, offline, and a real native app with no browser underneath."
+          }
+        ]
       }
     },
     {
@@ -11588,7 +11673,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11639,7 +11724,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11689,7 +11774,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11736,7 +11821,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11785,7 +11870,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11831,7 +11916,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11877,7 +11962,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11916,7 +12001,7 @@
         "scrobbler"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -11965,7 +12050,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -12013,7 +12098,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -12064,7 +12149,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -12114,7 +12199,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-24",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -12165,7 +12250,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -12202,7 +12287,7 @@
         "Steam Mac"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -12332,7 +12417,7 @@
         "dictation"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -15076,7 +15161,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -15122,7 +15207,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -15166,7 +15251,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -15224,7 +15309,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -15261,7 +15346,7 @@
         "itunes"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -15296,7 +15381,7 @@
         "pianoteq"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -15332,7 +15417,7 @@
         "stl"
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -15386,7 +15471,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -15440,7 +15525,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -17516,7 +17601,11 @@
         "python",
         "leetcode",
         "no ai"
-      ]
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
     },
     {
       "name": "VoiceFleet",
@@ -17545,7 +17634,11 @@
         "ivr",
         "small business",
         "appointments"
-      ]
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
     },
     {
       "name": "Exo",
@@ -21326,7 +21419,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21363,7 +21456,7 @@
       "screenshots": [],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21417,7 +21510,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21470,7 +21563,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21525,7 +21618,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21573,7 +21666,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21613,7 +21706,7 @@
       "screenshots": [],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21664,7 +21757,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21722,7 +21815,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21771,7 +21864,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21823,7 +21916,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21874,7 +21967,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21919,7 +22012,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -21964,7 +22057,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -22008,7 +22101,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -22062,7 +22155,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -22117,7 +22210,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -22170,7 +22263,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -22224,7 +22317,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -22359,7 +22452,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -22569,7 +22662,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -22773,7 +22866,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -22898,7 +22991,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -22952,7 +23045,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -23005,7 +23098,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -23172,7 +23265,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -23220,7 +23313,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -23274,7 +23367,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -23322,7 +23415,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -23370,7 +23463,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     },
@@ -23427,7 +23520,7 @@
       ],
       "added": "2026-12-05",
       "whatPeopleSay": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-06",
         "none": true
       }
     }
