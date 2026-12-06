@@ -271,6 +271,9 @@ html[data-theme="light"] .feature-grid.pair .inbox-art { border-color: #c9d8cc; 
 .review p + p { margin-top: 10px; }
 .review-verdict { color: var(--green); font-size: 1.15rem; font-weight: 700; }
 .review-meta { color: var(--muted); font: .78rem var(--mono); }
+.review .prose p + p { margin-top: 10px; }
+.review .review-meta { margin-top: 18px; }
+.review-meta a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
 /* "What people say": compiled from public discussion */
 .buzz { margin-top: 14px; padding: 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
 .buzz .prose p + p { margin-top: 10px; }

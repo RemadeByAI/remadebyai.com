@@ -18,7 +18,7 @@ const SITE = 'https://remadebyai.com';
 const NEW_ON_HOME = 6;
 const GROUPS = { emukey: 'EmuKey app', open: 'Open source', indie: 'Independent' }; // indie = closed source, not by EmuKey
 const PLATFORMS = ['Windows', 'macOS', 'Linux', 'Web', 'iOS', 'Android'];
-const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial', 'picks', 'press'];
+const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial', 'picks', 'press', 'reviews'];
 
 // Games are their own section (/games/), apart from the app categories. Every entry with category "Games"
 // lists one or more of these genres in "genres"; the first one is its main genre (card label, "More in").
@@ -165,7 +165,13 @@ function load() {
         problems.push(`${where}: screenshot file ${shot.src} does not exist.`);
       }
     }
-    if (app.review && (!app.review.date || !app.review.body)) problems.push(`${where}: a review needs "date" and "body".`);
+    if (app.review) {
+      const r = app.review;
+      if (!r.date || !/^\d{4}-\d{2}-\d{2}$/.test(r.date) || !r.body) problems.push(`${where}: a review needs "date" (like 2026-12-06) and "body".`);
+      if (!r.verdict || !r.tested) problems.push(`${where}: a review needs a one-line "verdict" and "tested" (what we tried it on, and for how long).`);
+      if (app.group === 'emukey') problems.push(`${where}: we never review EmuKey's own apps.`);
+      for (const k of ['good', 'bad']) if (r[k] && (!Array.isArray(r[k]) || r[k].some(i => typeof i !== 'string'))) problems.push(`${where}: review "${k}" must be a list of short lines.`);
+    }
     if (app.whatPeopleSay) {
       const w = app.whatPeopleSay;
       if (!w.checked || !/^\d{4}-\d{2}-\d{2}$/.test(w.checked)) problems.push(`${where}: whatPeopleSay needs "checked" like 2026-11-23.`);
@@ -269,7 +275,7 @@ function header() {
 const footer = () => `<footer>
   <div class="wrap foot">
     <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/">EmuKey LLC</a>.)</em></p></div>
-    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/picks/">Editor's picks</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/press/">Press</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
+    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/picks/">Editor's picks</a><a href="/reviews/">Our reviews</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/press/">Press</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
   </div>
 </footer>`;
 const foot = `</main>
@@ -294,7 +300,8 @@ const sectionLink = app => isGame(app)
 const isPick = app => Boolean(app.pick) && app.group !== 'emukey';
 const PICK_MARK = `<span class="pick-mark" title="Editor's pick">★ Pick</span>`;
 // whyPick: on /picks/ the card shows why we picked it in place of the description.
-function card(app, level = 3, { whyPick = false } = {}) {
+// blurb: show this line in place of the description (the verdict on /reviews/).
+function card(app, level = 3, { whyPick = false, blurb = '' } = {}) {
   const search = [app.name, app.alternative, app.description, app.category, ...app.genreList.map(g => g.name), app.owner, app.maker, ...(app.platforms || []), app.license, app.price, ...(app.keywords || [])]
     .filter(Boolean).join(' ').toLowerCase();
   const list = values => esc(values.join('|'));
@@ -303,12 +310,12 @@ function card(app, level = 3, { whyPick = false } = {}) {
   <div class="card-top">${tile(app)}<span class="card-tags">${isPick(app) ? PICK_MARK : ''}<small>${esc(app.owner)}</small></span></div>
   <h${level} class="card-title"><a class="card-link" href="/apps/${app.slug}/">${esc(app.name)}</a></h${level}>
   <p class="alternative">${esc(app.alternative)}</p>
-  <p${whyPick ? ' class="pick-why"' : ''}>${esc(whyPick ? app.pick : app.description)}</p>
+  <p${whyPick || blurb ? ' class="pick-why"' : ''}>${esc(blurb || (whyPick ? app.pick : app.description))}</p>
   <div class="card-bottom"><a class="card-category" href="${label.href}">${esc(label.text)}</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>`;
 }
 // level: the heading level of each card's name (2 on pages where the cards sit right under the h1).
-const cardGrid = (apps, level = 3, opts = {}) => `<div class="cards">\n${apps.map(a => card(a, level, opts)).join('\n')}\n</div>`;
+const cardGrid = (apps, level = 3, opts = {}) => `<div class="cards">\n${apps.map(a => card(a, level, { ...opts, blurb: opts.blurb ? opts.blurb(a) : '' })).join('\n')}\n</div>`;
 
 function categoriesOf(apps) {
   const map = new Map();
@@ -398,8 +405,9 @@ function appPage(app, all) {
   const review = app.review ? `
     <div class="review">
       ${app.review.verdict ? `<p class="review-verdict">${esc(app.review.verdict)}</p>` : ''}
-      ${paragraphs(app.review.body)}
-      <p class="review-meta">Reviewed ${esc(formatDate(app.review.date))}${app.review.version ? ` · version ${esc(app.review.version)}` : ''}${app.review.author ? ` · by ${esc(app.review.author)}` : ''}</p>
+      <div class="prose">${paragraphs(app.review.body)}</div>
+      ${(app.review.good || []).length || (app.review.bad || []).length ? `<div class="buzz-cols">${reviewList('Good', app.review.good, 'good')}${reviewList('Watch out for', app.review.bad, 'bad')}</div>` : ''}
+      <p class="review-meta">Reviewed ${esc(formatDate(app.review.date))}${app.review.version ? ` · version ${esc(app.review.version)}` : ''}${app.review.tested ? ` · tested: ${esc(app.review.tested)}` : ''}${app.review.author ? ` · by ${esc(app.review.author)}` : ''} · <a href="/editorial/#reviews">how we review</a></p>
     </div>` : `<p class="muted">We haven't reviewed ${esc(app.name)} yet.</p>`;
 
   const buzz = whatPeopleSay(app);
@@ -482,6 +490,10 @@ ${foot}`;
 // Our own summary of what others say about an app, with short attributed quotes and links to the
 // full threads/reviews. Never paste whole reviews. Apps without a whatPeopleSay entry show nothing;
 // { checked, none: true } means we looked and found no real outside coverage, and shows one short line.
+// Our own review's "Good" / "Watch out for" lists (same look as What people say).
+function reviewList(title, items, cls) {
+  return items && items.length ? `<div class="buzz-col ${cls}"><h3>${title}</h3><ul>${items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>` : '';
+}
 function whatPeopleSay(app) {
   const w = app.whatPeopleSay;
   if (!w) return '';
@@ -1222,6 +1234,28 @@ function picksPage(picks, total) {
 </div>
 ${foot}`;
 }
+// Our own hands-on reviews (/reviews/): every listing with a "review", newest first, verdict on the card.
+function reviewsPage(reviewed) {
+  const list = [...reviewed].sort((a, b) => b.review.date.localeCompare(a.review.date) || byName(a, b));
+  const apps = list.filter(a => !isGame(a));
+  const games = list.filter(isGame);
+  const block = (id, title, items) => items.length ? `
+  <section class="app-section" aria-labelledby="${id}">
+    <div class="block-head"><h2 id="${id}">${title} <small class="muted">${items.length}</small></h2></div>
+    ${cardGrid(items, 3, { blurb: a => a.review.verdict })}
+  </section>` : '';
+  return `${head({ title: siteTitle('Our reviews: AI-built apps and games we tried ourselves'), canonical: '/reviews/',
+    description: `Short hands-on reviews of AI-built apps and games: ${andList(list.slice(0, 3).map(a => a.name))}${list.length > 3 ? ' and more' : ''}. We say what we tried, for how long, and what to watch out for.`,
+    jsonLd: [itemList('Our reviews', list), breadcrumbs([['Home', '/'], ['Our reviews', '/reviews/']])] })}
+<div class="wrap list-page">
+  <p class="section-label">✦ Our reviews</p>
+  <h1 class="page-title">We tried them ourselves</h1>
+  <p class="page-intro">Short, hands-on reviews: we open the app or start the game, try the main thing it's for, and write down what worked and what to watch out for. Each review says what we tested it on, for how long and on which date. No star ratings, and makers can't pay for a review. See <a href="/editorial/#reviews">how we review</a>.</p>
+  ${block('reviews-apps', 'Apps', apps)}
+  ${block('reviews-games', 'Games', games)}
+</div>
+${foot}`;
+}
 // A different handful of picks on the home page each build, alternating apps and games.
 function homePicks(picks, seed) {
   const shuffle = list => list.map(a => ({ a, k: hash32(`${seed}:${a.slug}`) })).sort((x, y) => x.k - y.k).map(x => x.a);
@@ -1385,6 +1419,8 @@ ${foot}`);
   write('badge/index.html', badgePage(apps));
   const picks = apps.filter(isPick);
   write('picks/index.html', picksPage(picks, apps.length));
+  const reviewed = apps.filter(a => a.review && a.group !== 'emukey');
+  if (reviewed.length) write('reviews/index.html', reviewsPage(reviewed));
   write('press/index.html', pressPage({ apps, software, games, categories, genres, picks, articles }));
   write('list/index.html', partialPage({ canonical: '/list/', title: 'List your app | RemadeByAI', partial: 'list.html',
     description: 'Made a working alternative to familiar software with AI? Ask to have it listed on RemadeByAI.',
@@ -1412,7 +1448,7 @@ ${foot}`);
   const newestOf = list => list.map(appDate).sort().pop();
   const all = newestOf(apps);
   const urls = [['/', all], ['/apps/', newestOf(software)], ['/games/', newestOf(games)], ['/categories/', all], ['/new/', newestOf(apps.map(a => ({ added: a.added })))],
-    ['/about/'], ['/editorial/'], ['/press/'], ['/picks/', newestOf(apps.filter(isPick))], ['/list/'], ['/badge/'], ['/news/', articles.length ? (articles[0].updated || articles[0].published).slice(0, 10) : undefined],
+    ['/about/'], ['/editorial/'], ['/press/'], ['/picks/', newestOf(apps.filter(isPick))], ...(apps.some(a => a.review) ? [['/reviews/', apps.filter(a => a.review).map(a => a.review.date).sort().pop()]] : []), ['/list/'], ['/badge/'], ['/news/', articles.length ? (articles[0].updated || articles[0].published).slice(0, 10) : undefined],
     ...articles.filter(a => !a.canonical).map(a => [`/news/${a.slug}/`, (a.updated || a.published).slice(0, 10)]),
     ...Object.values(AUTHORS).map(au => [`/news/authors/${au.slug}/`]), ['/alternatives/', newestOf(topics.flatMap(t => t.apps))], ['/platforms/', all],
     ...topics.map(t => [`/alternatives/${t.slug}/`, newestOf(t.apps)]), ...platforms.map(g => [`/platforms/${g.slug}/`, newestOf(g.apps)]),

@@ -3029,6 +3029,20 @@
             "url": "https://korben.info/en/rackula-open-source-server-rack-designer-homelab.html"
           }
         ]
+      },
+      "review": {
+        "date": "2026-12-06",
+        "verdict": "A fast, friendly rack planner that does one job well.",
+        "body": "We opened the web app, kept the default 24U rack and dragged in a 2U server and a 24-port switch. Both snapped straight into the right rack units and showed up on the rear view as well, which helps when you're planning cabling.\n\nThe device library is the strong point: besides 65 generic parts there are real models from 30 brands, including Dell, HPE, APC and Cisco. Rack height, width, depth and U numbering are one click away in the side panel. One thing to know: layouts live only in your browser until you save a file, and the app tells you so up front. Self-hosting it with Docker adds storage on your own server.",
+        "good": [
+          "Drag and drop that just works",
+          "Real device models from 30 brands",
+          "Front and rear views side by side"
+        ],
+        "bad": [
+          "Layouts stay in your browser unless you save a file"
+        ],
+        "tested": "web app in a desktop browser, about 5 minutes; we didn't try the PNG, PDF or NetBox exports"
       }
     },
     {
@@ -4118,6 +4132,21 @@
             "date": "2026-10"
           }
         ]
+      },
+      "review": {
+        "date": "2026-12-06",
+        "verdict": "A surprisingly deep browser RTS, if you're ready to read the rules.",
+        "body": "We started a Normal skirmish on the Riverlands map. Every match opens with a choice of three openers (Blitz, Industry or Air Wing), and the computer picks one too. We took Industry: our harvesters started mining on their own, scrap ticked up, and we built and placed a turret. Buildings go up one at a time and you place each one when it's ready, which will feel familiar to Command & Conquer players.\n\nThere's far more here than most free browser games have: skirmishes, Last Stand waves, a short Ops campaign, seven maps plus random ones, a daily challenge, mutators, replays, online duels and an AI-versus-AI mode. The How to play page is clear but long, and commander powers, uplinks, supply drops and orbital strikes are a lot to take in on a first match.",
+        "good": [
+          "Lots of modes for a free browser game",
+          "The opener choice makes every match start differently",
+          "Helpful hints during the first match"
+        ],
+        "bad": [
+          "Many systems to learn at once",
+          "A long rules page"
+        ],
+        "tested": "web, desktop browser, about 8 minutes (the opening of one skirmish, not a full match)"
       }
     },
     {
@@ -8057,6 +8086,22 @@
             "who": "danynos"
           }
         ]
+      },
+      "review": {
+        "date": "2026-12-06",
+        "version": "1.194.0",
+        "verdict": "Tinkercad-easy, with real CAD tools underneath, free in the browser.",
+        "body": "We started a new design, dropped a 20 mm box on the plate with one click; its exact sizes sit in the side panel, ready to type over. Then we rounded all 12 edges with a 4 mm fillet. The preview appeared right away, along with a useful printing note: on the print bed, the rounded bottom edges overhang more than the 45 degrees that print without supports, and a chamfer would print cleanly there. The rounded edges stay editable, so they can be changed later.\n\nThe ribbon will feel familiar to Tinkercad users, but there's much more in it: holes and cut-outs, threads, hinges, gears, Gridfinity bins, a print check, and a command search (Ctrl+K). It can be installed as an app and works offline. Designs are kept on your own computer, so use the backup option.",
+        "good": [
+          "Quick for beginners, with depth for later",
+          "Printing advice built into the tools",
+          "Free, with no account"
+        ],
+        "bad": [
+          "So many tools that the ribbon gets busy",
+          "Designs live in your browser, so back them up"
+        ],
+        "tested": "web, desktop browser, about 8 minutes; we didn't try export, sketches or threads"
       }
     },
     {
@@ -8311,6 +8356,22 @@
             "url": "https://techradar.com/computing/office-suites/developer-vibe-codes-another-free-microsoft-office-clone-for-your-browser-and-its-a-perfect-privacy-match-for-signal-fans-with-no-logins-and-local-only-storage"
           }
         ]
+      },
+      "review": {
+        "date": "2026-12-06",
+        "version": "1.2.45 (beta)",
+        "verdict": "Clever and quick for small jobs; the link-size limit is the catch.",
+        "body": "There are ten tools: a word processor, outliner, slides, spreadsheet, calculator, drawing tool, diagram maker, animator, calendar and trip planner. We tried the spreadsheet. Numbers and a formula (=SUM(A1:A2)*1.1) worked as expected, Enter moves down a row like in Excel, and the Insert menu explains at least 30 functions in plain English, from SUM and COUNTIF to loan payments and working days.\n\nThere's no account. The whole document is packed into the page link, so sharing it means sending the link. The catch shows in a corner of the screen: a counter of link characters left, about 2,000 in total. That's plenty for a budget, a packing list or a short note, but not for a long report.",
+        "good": [
+          "No account and nothing to install",
+          "Plain-English help for formulas",
+          "Sharing is just sending a link"
+        ],
+        "bad": [
+          "Documents are limited to about 2,000 link characters",
+          "Still marked beta"
+        ],
+        "tested": "web, desktop browser, about 6 minutes; we tried the spreadsheet only"
       }
     },
     {
