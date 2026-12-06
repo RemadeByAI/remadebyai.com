@@ -180,6 +180,7 @@
       "owner": "Open source",
       "alternative": "Alternative to the macOS screenshot tool",
       "description": "Capture, annotate, and record your screen. Includes scrolling capture and text recognition.",
+      "pick": "A free, light alternative to paid Mac screenshot tools, with scrolling capture and text recognition.",
       "category": "Screen capture",
       "url": "https://github.com/sw33tLie/macshot",
       "linkText": "GitHub",
@@ -749,6 +750,7 @@
       "owner": "Open source",
       "alternative": "Alternative to home-maintenance spreadsheets",
       "description": "Track home projects, maintenance schedules, appliances and vendor quotes from the terminal on Windows, Mac or Linux.",
+      "pick": "Home maintenance, appliances and quotes tracked in a polished terminal app, kept in one local file.",
       "category": "Home",
       "url": "https://github.com/micasa-dev/micasa",
       "linkText": "GitHub",
@@ -1299,6 +1301,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Docker Desktop",
       "description": "A native Mac app for running and managing Linux containers on Apple silicon, built on Apple's own container platform.",
+      "pick": "A small native Mac app for Linux containers on Apple silicon. Hacker News testers liked that it just worked, with less memory than Docker Desktop.",
       "category": "Developer tools",
       "url": "https://davit.app",
       "linkText": "Visit site",
@@ -1898,6 +1901,7 @@
       "owner": "Open source",
       "alternative": "Alternative to the stock Google TV home screen",
       "description": "Strips the ads, tracking and preloaded bloat from an Android TV or Google TV over Wi-Fi and swaps in a clean, Apple TV-style home screen. No root, nothing uninstalled, and one command undoes it all.",
+      "pick": "Strips ads and bloat from Android and Google TVs with no root, and one command undoes it all. Tech press covered it in October.",
       "category": "TV",
       "url": "https://cleanyour.tv",
       "linkText": "Visit site",
@@ -2045,6 +2049,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Kindle and Apple Books",
       "description": "A modern ebook reader for EPUB, PDF, MOBI, AZW3, FB2 and comics, with highlights and notes, text-to-speech, translation and sync across all your devices. On Mac, Windows, Linux, iPhone, Android and the web.",
+      "pick": "Readers call it one of the best cross-platform ebook readers, with a generous free feature set and no ads.",
       "category": "Reading",
       "url": "https://readest.com",
       "linkText": "Visit site",
@@ -2150,6 +2155,7 @@
       "owner": "Open source",
       "alternative": "Alternative to WhatsApp",
       "description": "Jack Dorsey's peer-to-peer messenger that works without the internet over a Bluetooth mesh, and over Nostr relays when you are online. No accounts, no phone numbers, no servers.",
+      "pick": "A messenger that keeps working with no internet at all, over a Bluetooth mesh. Nothing else on the list is quite like it.",
       "category": "Messaging",
       "url": "https://bitchat.free",
       "linkText": "Visit site",
@@ -2253,6 +2259,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Typora",
       "description": "A fast, native text editor for Markdown, JSON, YAML and TOML with a live rendered view, split view, Mermaid diagrams and PDF export, for Windows and Linux (Mac experimental).",
+      "pick": "A fast native editor for Markdown, JSON and YAML with live preview and Mermaid diagrams built in.",
       "category": "Productivity",
       "url": "https://getferrite.dev",
       "linkText": "Visit site",
@@ -2499,6 +2506,7 @@
       "owner": "Open source",
       "alternative": "Alternative to ElevenLabs and Wispr Flow",
       "description": "A local AI voice studio: clone a voice from a few seconds of audio, generate speech in 23 languages, and dictate into any app with a hotkey. Everything runs on your own computer.",
+      "pick": "A free, private alternative to paid voice studios, with voice cloning and dictation that never leave your computer.",
       "category": "Audio",
       "url": "https://voicebox.sh",
       "linkText": "Visit site",
@@ -2596,6 +2604,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Strong and Hevy",
       "description": "A gym and body-weight tracker you host yourself: plan routines, log every set and watch your progress, synced across your phone and laptop.",
+      "pick": "A self-hosted gym tracker that averages 4.9 out of 5 on the App Store, with no ads or subscription.",
       "category": "Health and fitness",
       "url": "https://opengym.ch",
       "linkText": "Visit site",
@@ -2670,6 +2679,7 @@
       "owner": "Open source",
       "alternative": "Alternative to SolidWorks and Fusion 360",
       "description": "A free parametric 3D CAD app: sketch, constrain and build solids on a feature timeline, then change a dimension and watch the model rebuild. For Windows, Mac, Linux and the web.",
+      "pick": "Parametric 3D CAD that already does a surprising amount, which is why Hackaday wrote it up.",
       "category": "3D and CAD",
       "url": "https://solidcraft.io",
       "linkText": "Visit site",
@@ -2749,6 +2759,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Internet Download Manager",
       "description": "A free download manager with the familiar IDM-style window, faster downloads, a browser extension, video grabbing and torrents. For Windows and Linux, with an experimental Mac version.",
+      "pick": "The familiar IDM-style download manager, free and open source. MajorGeeks called it promising.",
       "category": "Utilities",
       "url": "https://misterdownloadmanager.com",
       "linkText": "Visit site",
@@ -2808,6 +2819,7 @@
       "owner": "Open source",
       "alternative": "Alternative to ArcGIS and QGIS",
       "description": "A free, lightweight GIS for viewing and analyzing map data, with over 1,000 processing tools that run right in your browser. On the web, Windows, Mac, Linux, iPhone and Android.",
+      "pick": "A real GIS with over 1,000 tools that runs in your browser. Its 1.0 release was a popular Hacker News story.",
       "category": "Maps and GIS",
       "url": "https://geolibre.app",
       "linkText": "Visit site",
@@ -2950,6 +2962,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Visio rack diagrams",
       "description": "A drag-and-drop rack layout designer with real device images, for planning and documenting server, network and AV racks. Runs in the browser or self-hosted.",
+      "pick": "Plan a server or AV rack by dragging real device images around, then share it as a link.",
       "category": "Networking",
       "url": "https://racku.la",
       "linkText": "Open app",
@@ -3196,6 +3209,7 @@
       "owner": "Open source",
       "alternative": "Inspired by 1990s online text adventures",
       "description": "An award-winning 1992 online text adventure from CompuServe, lost when it shut down in 1999 and rebuilt by its original creator from the surviving game scripts. Free to play in your browser.",
+      "pick": "A lost 1992 CompuServe world, rebuilt by its original creator from the old game scripts.",
       "category": "Games",
       "genres": [
         "MMO",
@@ -3271,6 +3285,7 @@
       "owner": "Open source",
       "alternative": "Inspired by space exploration games",
       "description": "A whole procedural galaxy in one 299 kB web page: fly, land on planets and walk them, mine, trade and find your way back to Earth, with a story that has three endings.",
+      "pick": "A whole procedural galaxy you can land on and walk, in a 299 KB web page. XDA was impressed.",
       "category": "Games",
       "genres": [
         "Open world",
@@ -3444,6 +3459,7 @@
       "owner": "Open source",
       "alternative": "Inspired by arcade action games",
       "description": "A cosmic musical arcade game about an alien who fights corrupted sound with a stringed saz, over six stages and a boss. Its \"designer\" is a dog whose keystrokes Claude Code turned into a game.",
+      "pick": "The game a dog designed by mashing keys and Claude Code built. Six stages and a boss.",
       "category": "Games",
       "genres": [
         "Shooter",
@@ -3708,6 +3724,7 @@
       "owner": "Open source",
       "alternative": "Inspired by tower defense games",
       "description": "A tower defense game where you can rewind time: build turrets, manage energy, and when the waves break through, roll the clock back and try a new plan. Free to play in your browser.",
+      "pick": "Tower defense where you can rewind time and try another plan. A popular Show HN.",
       "category": "Games",
       "genres": [
         "Tower defense"
@@ -3864,6 +3881,7 @@
       "owner": "Open source",
       "alternative": "Inspired by fishing games",
       "description": "An island fishing game in your browser: cast from the pier, the beach or your own boat, fight the fish, sell your catch and buy better gear, on a real-time tropical island and ocean.",
+      "pick": "A relaxing island fishing game on a real-time tropical island and ocean, and one of the most-starred games we list.",
       "category": "Games",
       "genres": [
         "Sports",
@@ -3910,6 +3928,7 @@
       "owner": "Independent",
       "alternative": "Inspired by cozy delivery games",
       "description": "A cozy multiplayer open world where you ride a scooter around a European-style city as a capybara delivering food orders, alone or with friends. Winner of Cursor Vibe Jam 2026.",
+      "pick": "Ride a scooter around a city as a capybara, with friends. Winner of Cursor Vibe Jam 2026.",
       "category": "Games",
       "genres": [
         "Cozy and relaxing",
@@ -4027,6 +4046,7 @@
       "owner": "Open source",
       "alternative": "Inspired by Command & Conquer",
       "description": "A phone-friendly real-time strategy game where two armies of flying and ground drones fight for territory and resources. Play skirmishes against the computer or duel a friend online.",
+      "pick": "Simon Willison's phone-friendly drone RTS, with multiplayer that works over sound.",
       "category": "Games",
       "genres": [
         "RTS",
@@ -4106,6 +4126,7 @@
       "owner": "Independent",
       "alternative": "Inspired by sports management games",
       "description": "A tennis club management game made by a retired pro player: pick coaches for young players, repair courts or hire scouts, and balance training surfaces before tournaments.",
+      "pick": "A tennis club management game by a retired pro player. Players call it addictive.",
       "category": "Games",
       "genres": [
         "Sports",
@@ -5453,6 +5474,7 @@
       "owner": "Independent",
       "alternative": "Inspired by choice-driven narrative games",
       "description": "A free one-to-two-hour satire on Steam about saying yes to an AI, with choices that lead to multiple endings.",
+      "pick": "A short, thought-provoking satire about leaning on an AI, with several endings. Free on Steam.",
       "category": "Games",
       "genres": [
         "Story and text"
@@ -5763,6 +5785,7 @@
       "name": "FluentTaskScheduler",
       "alternative": "Alternative to Windows Task Scheduler",
       "description": "A modern, easier front end for Windows Task Scheduler built with WinUI 3, with a dashboard, run history and quick actions for creating automation tasks.",
+      "pick": "A long-overdue modern face for Windows Task Scheduler that fits right in on Windows 11.",
       "category": "Utilities",
       "url": "https://github.com/TRGamer-tech/FluentTaskScheduler",
       "linkText": "GitHub",
@@ -6024,6 +6047,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Sublime Text, Notepad++",
       "description": "A fast, easy text editor with menus, tabs, multiple cursors, block selection and themes. Runs in the terminal or as Fresh Desktop on Windows, macOS and Linux.",
+      "pick": "A terminal text editor that feels like VS Code: menus, tabs and smooth multiple cursors, no modes to learn.",
       "category": "Developer tools",
       "url": "https://getfresh.dev/",
       "linkText": "Visit site",
@@ -6163,6 +6187,7 @@
       "slug": "concat",
       "alternative": "Alternative to CapCut, Adobe Premiere Pro",
       "description": "A free, local video editor for Windows, macOS, Linux, Android and iOS with auto-captions, voice isolation, background removal, keyframes and 4K export. No watermark, no account.",
+      "pick": "A CapCut-style video editor with auto-captions and 4K export, and no watermark, account or paywall.",
       "category": "Video",
       "url": "https://concat.standalones.org/",
       "linkText": "Visit site",
@@ -6287,6 +6312,7 @@
       "slug": "appgrid",
       "alternative": "Alternative to KDE Kickoff, macOS Launchpad",
       "description": "A full-screen grid app launcher for the KDE Plasma 6 desktop on Linux, with fast search, categories, favourites and KRunner results, like Launchpad on a Mac.",
+      "pick": "A Launchpad-style full-screen app grid for KDE Plasma, and Linux news sites liked the look.",
       "category": "Utilities",
       "url": "https://appgrid.xarbit.dev/",
       "linkText": "Visit site",
@@ -6568,6 +6594,7 @@
       "slug": "starfall",
       "alternative": "Inspired by Homeworld",
       "description": "A 3D space real-time strategy game in the browser: build and command fleets from scouts to a two-kilometre mothership in full 3D, against a computer opponent.",
+      "pick": "Homeworld-style 3D space strategy in your browser, every ship and nebula drawn by code.",
       "category": "Games",
       "genres": [
         "RTS",
@@ -7037,6 +7064,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Sidecar and Duet Display",
       "description": "Shows any Mac window, or the whole desktop, on your iPhone or iPad, where you use it with touch, a trackpad, keys or Apple Pencil. No account and no server in between.",
+      "pick": "Use any Mac window from your iPhone or iPad with touch or Pencil. Early users say it beats VNC apps.",
       "category": "Utilities",
       "url": "https://getsill.app",
       "linkText": "Visit site",
@@ -7455,6 +7483,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Adobe Photoshop",
       "description": "A free, native Mac image editor built around a Photoshop-style workflow, with layers, masks, adjustment layers, selections, retouching tools and filters.",
+      "pick": "A 12 MB Photoshop-style editor for the Mac that readers found far easier than GIMP.",
       "category": "Graphics",
       "url": "https://robbietilton.com/compositor",
       "linkText": "Visit site",
@@ -7739,6 +7768,7 @@
       "owner": "Open source",
       "alternative": "Inspired by factory-building games",
       "description": "An idle factory game that runs in your terminal. Mine, process and sell, research your way up, and the factory keeps earning while you are away.",
+      "pick": "An idle factory game in your terminal that made the Hacker News front page.",
       "category": "Games",
       "genres": [
         "Idle",
@@ -7936,6 +7966,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Tinkercad",
       "description": "Easy 3D design for people with a 3D printer: drop shapes on a plate, turn shapes into holes, round edges and export for your slicer. Runs in the browser with no account.",
+      "pick": "Easy 3D design for 3D printing. Lots of Tinkercad users in its forums say they have switched.",
       "category": "3D printing",
       "url": "https://layerling.com",
       "linkText": "Visit site",
@@ -8183,6 +8214,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Google Docs, Microsoft Office",
       "description": "Ten small office apps in the browser, from a word processor and spreadsheet to slides and a calendar, where the whole document is stored in the link. No account: share the link to share the document.",
+      "pick": "Ten small office apps where the link is the document. More than 700 points on Hacker News.",
       "category": "Office",
       "url": "https://tinylittleoffice.com",
       "linkText": "Visit site",
@@ -8750,6 +8782,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Send Files to TV, ADB tools",
       "description": "A phone app that looks after your Android TV, Google TV or Fire TV over Wi-Fi: remove bloatware, install apps, send files and use it as a remote. No root and no PC.",
+      "pick": "Cleans up a Google TV or Fire TV from your phone, with no PC, no root and an undo.",
       "category": "TV",
       "url": "https://man15h.github.io/tellyscope/",
       "linkText": "Visit site",
@@ -9499,6 +9532,7 @@
       "owner": "Independent",
       "alternative": "Inspired by real-time strategy games",
       "description": "A fast top-down pixel-art strategy game in your browser: build a base, mine crystals, click enemies and cast abilities to destroy the enemy pyramid before yours falls.",
+      "pick": "Fast pixel-art strategy matches with more depth than you'd expect. First place in its jam.",
       "category": "Games",
       "genres": [
         "RTS",
@@ -9607,6 +9641,7 @@
       "owner": "Independent",
       "alternative": "Inspired by whack-a-mole arcade games",
       "description": "A one-button tapping game: whack the glowing worms that possess appliances before they escape, across eleven worlds from the kitchen to outer space. Best on a phone.",
+      "pick": "A silly, chaotic one-button whack-a-mole with eleven worlds. Best on a phone.",
       "category": "Games",
       "genres": [
         "Arcade"
@@ -9809,6 +9844,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Arc",
       "description": "A small, native Mac browser for people leaving Arc, with spaces, pinned tabs and split view. It runs on Safari's WebKit engine rather than Chromium, yet installs Chrome Web Store extensions.",
+      "pick": "A fast, light Arc replacement on Safari's engine that still installs Chrome extensions.",
       "category": "Utilities",
       "url": "https://zigzagbrowser.com",
       "linkText": "Visit site",
@@ -10129,6 +10165,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Obsidian",
       "description": "A desktop app for a Markdown knowledge base kept as plain files, where every vault is a git repo and notes get types and relationships. Set up for AI agents to work in the same vault.",
+      "pick": "Plain Markdown notes in a git repo, with a clean editor that Hacker News compared to the best of Obsidian.",
       "category": "Productivity",
       "url": "https://tolaria.md",
       "linkText": "Visit site",
@@ -10501,6 +10538,7 @@
       "owner": "Independent",
       "alternative": "Inspired by cooking games",
       "description": "A short browser cooking game set in a tiny Paris bistro: sweep a kitchen torch over desserts and fish until they turn gold, not black, while a feared food critic watches.",
+      "pick": "Brown desserts with a kitchen torch while a food critic watches. The sugar effect is very satisfying.",
       "category": "Games",
       "genres": [
         "Arcade",
@@ -10720,6 +10758,7 @@
       "owner": "Independent",
       "alternative": "Inspired by turn-based puzzle games",
       "description": "A short turn-based puzzle game in your browser: a little coal creature carries the last fire through a cold temple, and the order you collect and spend that fire is the puzzle.",
+      "pick": "A tidy turn-based puzzle game where each room teaches one idea. Tied for first in its jam.",
       "category": "Games",
       "genres": [
         "Puzzle"
@@ -10822,6 +10861,7 @@
       "owner": "Independent",
       "alternative": "Inspired by arcade guiding games",
       "description": "Keep a lighthouse through seven stormy nights. Ships can only plot a course across water your beam has lit, so you sweep and hold the light to guide them past the rocks.",
+      "pick": "Guide ships past the rocks with your lighthouse beam over seven stormy nights. Lovely music and rain.",
       "category": "Games",
       "genres": [
         "Arcade",
@@ -10930,6 +10970,7 @@
       "owner": "Open source",
       "alternative": "Inspired by roguelike games",
       "description": "An unfinished but playable terminal-style roguelike that names itself every run. Its magic is a small Lisp: runes stand for code, and you piece spells together.",
+      "pick": "A witty terminal roguelike where spells are little Lisp programs. Fans compared it to NetHack.",
       "category": "Games",
       "genres": [
         "Roguelike"
@@ -11240,6 +11281,7 @@
       "owner": "Open source",
       "alternative": "Alternative to Upright and other posture apps",
       "description": "A Mac menu bar app that watches your posture through the camera or AirPods and gradually blurs the screen when you slouch. Sit up straight and the blur clears.",
+      "pick": "Blurs your screen when you slouch. People who tried it say their posture changed within days.",
       "category": "Health and fitness",
       "url": "https://dorso.app",
       "linkText": "Visit site",
@@ -15907,6 +15949,7 @@
       "slug": "abyssal-garden",
       "alternative": "Inspired by underwater exploration games",
       "description": "Swim through a dreamy underwater world of kelp forests, sunbeams, a sunken ship and manta rays, all in one 96 KB HTML file.",
+      "pick": "A dreamy underwater swim in a single 96 KB file that runs smoothly even on an iPhone.",
       "category": "Games",
       "genres": [
         "Open world",
@@ -17215,6 +17258,7 @@
       "slug": "legatum",
       "alternative": "Inspired by turn-based 4X strategy games",
       "description": "A historical 4X on a hex map where every empire plans its turn at the same time, against up to seven AI rivals or with a friend, free in your browser.",
+      "pick": "A simultaneous-turn historical 4X, free in your browser. Gizmodo said it is really coming together.",
       "category": "Games",
       "genres": [
         "Strategy"
@@ -20245,6 +20289,7 @@
       "owner": "Open source",
       "alternative": "Isometric pixel-art mini-games",
       "description": "Five small browser sports games shown as isometric pixel dioramas: bocce, bridge diving, laundry, tennis and skateboarding.",
+      "pick": "Five tiny sports games as isometric pixel dioramas, from bocce to laundry.",
       "category": "Games",
       "genres": [
         "Sports",
@@ -22328,6 +22373,7 @@
       "owner": "Independent",
       "alternative": "Helicopter vs medieval army",
       "description": "Fly one modern attack helicopter against a medieval warlord's castle, army, ballistae and trebuchets, with ten minutes to bring it all down.",
+      "pick": "One attack helicopter against a medieval castle, with surprisingly real flight physics.",
       "category": "Games",
       "genres": [
         "Shooter",
@@ -22463,6 +22509,7 @@
       "owner": "Independent",
       "alternative": "Lead-the-cat puzzle",
       "description": "You are only a robot's laser pointer: lead a cat around seven rooms to knock things off tables, ride a cat taxi and set off a chain reaction, against the clock.",
+      "pick": "You are a robot's laser pointer, steering a cat into chaos. Cute and original.",
       "category": "Games",
       "genres": [
         "Puzzle"
@@ -22673,6 +22720,7 @@
       "owner": "Independent",
       "alternative": "Social-feed parody rhythm game",
       "description": "Keep a tiny candle alive with a steady scrolling rhythm while an endless fake social feed throws scams, hot takes, CAPTCHAs from hell and algorithm surprises at you.",
+      "pick": "Keep a candle alive by scrolling through an endless, very silly fake social feed.",
       "category": "Games",
       "genres": [
         "Arcade"
@@ -22753,6 +22801,7 @@
       "owner": "Independent",
       "alternative": "Chess castling puzzle",
       "description": "Twenty chess puzzles with a single goal: clear and protect the path so your King can castle into the tower before the siege arrives.",
+      "pick": "Twenty chess puzzles with one goal: clear the way so your king can castle.",
       "category": "Games",
       "genres": [
         "Puzzle"
@@ -22877,6 +22926,7 @@
       "owner": "Independent",
       "alternative": "Candle-cat puzzle platformer",
       "description": "A puzzle platformer about a candle-cat whose wax is its health, height and light: drip it to build steps and bridges, but don't burn down before the next torch.",
+      "pick": "A puzzle platformer where a candle-cat's wax is its health, its height and its light.",
       "category": "Games",
       "genres": [
         "Platformer",

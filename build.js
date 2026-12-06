@@ -18,7 +18,7 @@ const SITE = 'https://remadebyai.com';
 const NEW_ON_HOME = 6;
 const GROUPS = { emukey: 'EmuKey app', open: 'Open source', indie: 'Independent' }; // indie = closed source, not by EmuKey
 const PLATFORMS = ['Windows', 'macOS', 'Linux', 'Web', 'iOS', 'Android'];
-const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial'];
+const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial', 'picks', 'press'];
 
 // Games are their own section (/games/), apart from the app categories. Every entry with category "Games"
 // lists one or more of these genres in "genres"; the first one is its main genre (card label, "More in").
@@ -257,7 +257,7 @@ function header() {
   return `<header>
   <div class="wrap nav">
     <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="35" height="35"><span>RemadeBy<em>AI</em><small>.com</small></span></a>
-    <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/apps/">All apps</a><a href="/news/">News</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
+    <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/picks/">Picks</a><a href="/apps/">All apps</a><a href="/news/">News</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
     <form class="site-search" action="/apps/" method="get" role="search"${ANALYTICS.clicksEndpoint ? ` data-clicks="${esc(ANALYTICS.clicksEndpoint)}"` : ''}>
       <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
       <ul class="site-search-results" id="site-search-results" role="listbox" aria-label="Matching apps" hidden></ul>
@@ -269,7 +269,7 @@ function header() {
 const footer = () => `<footer>
   <div class="wrap foot">
     <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/">EmuKey LLC</a>.)</em></p></div>
-    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
+    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/picks/">Editor's picks</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/press/">Press</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
   </div>
 </footer>`;
 const foot = `</main>
@@ -290,21 +290,25 @@ function externalLabel(app) {
 const sectionLink = app => isGame(app)
   ? { href: `/games/${app.genreList[0].slug}/`, text: app.genreList[0].name }
   : { href: `/categories/${app.categorySlug}/`, text: app.category };
-function card(app, level = 3) {
+// Editor's picks: listings with a "pick" line in projects.json (why we recommend it). Never EmuKey's own apps.
+const isPick = app => Boolean(app.pick) && app.group !== 'emukey';
+const PICK_MARK = `<span class="pick-mark" title="Editor's pick">★ Pick</span>`;
+// whyPick: on /picks/ the card shows why we picked it in place of the description.
+function card(app, level = 3, { whyPick = false } = {}) {
   const search = [app.name, app.alternative, app.description, app.category, ...app.genreList.map(g => g.name), app.owner, app.maker, ...(app.platforms || []), app.license, app.price, ...(app.keywords || [])]
     .filter(Boolean).join(' ').toLowerCase();
   const list = values => esc(values.join('|'));
   const label = sectionLink(app);
-  return `<article class="card" data-group="${esc(app.group)}" data-category="${esc(app.categorySlug)}"${isGame(app) ? ` data-genre="${list(app.genreList.map(g => g.slug))}"` : ''} data-platform="${list(app.platforms || [])}" data-price="${list(priceTags(app))}" data-licence="${list(licenceTags(app))}" data-search="${esc(search)}">
-  <div class="card-top">${tile(app)}<small>${esc(app.owner)}</small></div>
+  return `<article class="card${isPick(app) ? ' is-pick' : ''}" data-group="${esc(app.group)}" data-category="${esc(app.categorySlug)}"${isGame(app) ? ` data-genre="${list(app.genreList.map(g => g.slug))}"` : ''} data-platform="${list(app.platforms || [])}" data-price="${list(priceTags(app))}" data-licence="${list(licenceTags(app))}" data-search="${esc(search)}">
+  <div class="card-top">${tile(app)}<span class="card-tags">${isPick(app) ? PICK_MARK : ''}<small>${esc(app.owner)}</small></span></div>
   <h${level} class="card-title"><a class="card-link" href="/apps/${app.slug}/">${esc(app.name)}</a></h${level}>
   <p class="alternative">${esc(app.alternative)}</p>
-  <p>${esc(app.description)}</p>
+  <p${whyPick ? ' class="pick-why"' : ''}>${esc(whyPick ? app.pick : app.description)}</p>
   <div class="card-bottom"><a class="card-category" href="${label.href}">${esc(label.text)}</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>`;
 }
 // level: the heading level of each card's name (2 on pages where the cards sit right under the h1).
-const cardGrid = (apps, level = 3) => `<div class="cards">\n${apps.map(a => card(a, level)).join('\n')}\n</div>`;
+const cardGrid = (apps, level = 3, opts = {}) => `<div class="cards">\n${apps.map(a => card(a, level, opts)).join('\n')}\n</div>`;
 
 function categoriesOf(apps) {
   const map = new Map();
@@ -450,6 +454,7 @@ function appPage(app, all) {
       <h1 id="app-title">${esc(app.name)}</h1>
       <p class="lede">${esc(app.alternative)}</p>
       <p class="app-summary">${esc(app.description)}</p>
+      ${isPick(app) ? `<p class="pick-line"><a href="/picks/">★ Editor's pick</a> ${esc(app.pick)}</p>` : ''}
       <div class="app-actions">${actions.join('')}</div>
     </div>
     <dl class="facts">
@@ -1194,6 +1199,106 @@ function searchIndex(apps) {
   });
 }
 
+// ---------- Editor's picks (/picks/) and the press kit (/press/) ----------
+// Picks are set by hand: a "pick" line on the listing in projects.json says why we recommend it.
+const PICKS_ON_HOME = 6;
+function picksPage(picks, total) {
+  const apps = picks.filter(a => !isGame(a)).sort(byName);
+  const games = picks.filter(isGame).sort(byName);
+  const block = (id, title, list, more) => list.length ? `
+  <section class="app-section" aria-labelledby="${id}">
+    <div class="block-head"><h2 id="${id}">${title} <small class="muted">${list.length}</small></h2>${more}</div>
+    ${cardGrid(list, 3, { whyPick: true })}
+  </section>` : '';
+  return `${head({ title: siteTitle(`Editor's picks: ${plural(apps.length, 'app')} and ${plural(games.length, 'game')} built with AI`), canonical: '/picks/',
+    description: `The AI-built apps and games we'd point a friend to first: ${andList([...apps.slice(0, 2), ...games.slice(0, 1)].map(a => a.name))} and more, each with a line on why.`,
+    jsonLd: [itemList("Editor's picks", [...apps, ...games]), breadcrumbs([['Home', '/'], ["Editor's picks", '/picks/']])] })}
+<div class="wrap list-page">
+  <p class="section-label">✦ Editor's picks</p>
+  <h1 class="page-title">The ones worth your time</h1>
+  <p class="page-intro">Out of ${total} listings, these are the apps and games we'd point a friend to first. We pick them on what players and reviewers say, how finished they are, and how much use they get. They are marked <span class="pick-mark">★ Pick</span> across the site. EmuKey's own apps are never picked. See <a href="/editorial/">how we choose</a>.</p>
+  ${block('picks-apps', 'Apps', apps, '<a href="/apps/">All apps →</a>')}
+  ${block('picks-games', 'Games', games, '<a href="/games/">All games →</a>')}
+</div>
+${foot}`;
+}
+// A different handful of picks on the home page each build, alternating apps and games.
+function homePicks(picks, seed) {
+  const shuffle = list => list.map(a => ({ a, k: hash32(`${seed}:${a.slug}`) })).sort((x, y) => x.k - y.k).map(x => x.a);
+  const apps = shuffle(picks.filter(a => !isGame(a)));
+  const games = shuffle(picks.filter(isGame));
+  const out = [];
+  for (let i = 0; out.length < PICKS_ON_HOME && (i < apps.length || i < games.length); i++) {
+    if (apps[i]) out.push(apps[i]);
+    if (games[i] && out.length < PICKS_ON_HOME) out.push(games[i]);
+  }
+  return cardGrid(out, 3, { whyPick: true });
+}
+function hash32(text) {
+  let h = 2166136261;
+  for (let i = 0; i < text.length; i++) { h ^= text.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+function pressPage({ apps, software, games, categories, genres, picks, articles }) {
+  const data = articles.filter(a => a.section === 'Analysis');
+  const facts = [
+    [`${apps.length}`, 'listings, all free to browse'],
+    [`${software.length}`, `apps in ${categories.length} categories`],
+    [`${games.length}`, `games in ${genres.length} genres`],
+    [`${picks.length}`, "editor's picks"],
+    ['Nov 21, 2026', 'first listings went up'],
+    ['$0', 'to be listed; we sell no listings, rankings or reviews'],
+  ];
+  const boiler = `RemadeByAI (remadebyai.com) is a free directory of software built mostly with AI: ${software.length} apps and ${games.length} games so far, each checked by hand to make sure it works today and that it really was built with AI. It also publishes data stories on AI-built software. RemadeByAI is run by EmuKey LLC.`;
+  return `${head({ title: 'Press kit | RemadeByAI', canonical: '/press/',
+    description: `Facts, data, logos and contacts for writing about RemadeByAI, a hand-checked directory of ${software.length} apps and ${games.length} games built with AI.` })}
+<section class="wrap list-page editorial-page press-page" aria-labelledby="press-title">
+  <p class="section-label">✦ Press</p>
+  <div class="news-top"><h1 class="page-title" id="press-title">Press kit</h1><p class="page-intro">Everything you need to write about RemadeByAI or use our numbers. Questions go to <a href="mailto:info@remadebyai.com">info@remadebyai.com</a>.</p></div>
+  <ul class="press-facts">
+${facts.map(([n, t]) => `    <li><strong>${esc(n)}</strong><span>${esc(t)}</span></li>`).join('\n')}
+  </ul>
+  <div class="policy-grid">
+    <section class="policy" id="about" aria-labelledby="press-about-title">
+      <h2 id="press-about-title">About RemadeByAI</h2>
+      <p>Use this as written, or shorten it:</p>
+      <blockquote class="press-boiler">${esc(boiler)}</blockquote>
+    </section>
+    <section class="policy" id="data" aria-labelledby="press-data-title">
+      <h2 id="press-data-title">Our data</h2>
+      <p>Every number in our analysis comes from public sources anyone can re-run, with the method and raw data linked in the article. You're welcome to use the numbers and charts with credit and a link to the article.</p>
+      <ul class="press-list">
+${data.map(a => `        <li><a href="${articleUrl(a)}">${esc(a.title)}</a> <span class="muted">(${esc(newsDate(a.published))})</span></li>`).join('\n')}
+      </ul>
+    </section>
+    <section class="policy" id="checks" aria-labelledby="press-checks-title">
+      <h2 id="press-checks-title">How a listing gets in</h2>
+      <p>It has to be something a normal person can use today: a download, a live site or a working build. There has to be visible evidence it was built mostly with AI, such as AI co-authored commits, an AI instructions file in the code, or the maker saying so. Each app page shows that evidence under "How it was built with AI". We skip clones of commercial games and demos. Full rules: <a href="/editorial/">editorial policy</a>.</p>
+    </section>
+    <section class="policy" id="picks" aria-labelledby="press-picks-title">
+      <h2 id="press-picks-title">Where to start</h2>
+      <p>Our <a href="/picks/">editor's picks</a> are the ${picks.length} apps and games we'd recommend first. Also useful: the <a href="/new/">newest listings</a>, <a href="/games/">games by genre</a>, <a href="/alternatives/">alternatives to popular software</a> and the weekly roundups in <a href="/news/">News</a>.</p>
+    </section>
+    <section class="policy" id="assets" aria-labelledby="press-assets-title">
+      <h2 id="press-assets-title">Logos and images</h2>
+      <p>Free to use when writing about RemadeByAI.</p>
+      <ul class="press-list">
+        <li><a href="/assets/mark.svg">Logo mark (SVG)</a></li>
+        <li><a href="/assets/icon-512.png">Logo mark (PNG, 512 × 512)</a></li>
+        <li><a href="/assets/og-image.png">Logo with tagline (PNG, 1200 × 630)</a></li>
+        <li><a href="/badge/">"Listed on RemadeByAI" badges</a></li>
+      </ul>
+    </section>
+    <section class="policy" id="contact" aria-labelledby="press-contact-title">
+      <h2 id="press-contact-title">Contact and disclosure</h2>
+      <p>Editor: <a href="/news/authors/dennis-baker/">Dennis Baker</a>. Email <a href="mailto:info@remadebyai.com">info@remadebyai.com</a>, or Bluesky <a href="https://bsky.app/profile/remadebyai.com">@remadebyai.com</a>.</p>
+      <p>RemadeByAI is owned by <a href="https://emukey.com/">EmuKey LLC</a>, which also makes three of the listed apps (InCloseMail, DesktopWiki and DesktopEdit). They are marked as EmuKey apps and are never editor's picks.</p>
+    </section>
+  </div>
+</section>
+${foot}`;
+}
+
 // ---------- run ----------
 function main() {
   const apps = load();
@@ -1278,6 +1383,9 @@ ${foot}`);
   write('about/index.html', partialPage({ canonical: '/about/', title: 'About | RemadeByAI', partial: 'about.html',
     description: 'RemadeByAI is a directory from EmuKey LLC of practical software that rebuilds familiar tools with AI.' }));
   write('badge/index.html', badgePage(apps));
+  const picks = apps.filter(isPick);
+  write('picks/index.html', picksPage(picks, apps.length));
+  write('press/index.html', pressPage({ apps, software, games, categories, genres, picks, articles }));
   write('list/index.html', partialPage({ canonical: '/list/', title: 'List your app | RemadeByAI', partial: 'list.html',
     description: 'Made a working alternative to familiar software with AI? Ask to have it listed on RemadeByAI.',
     scripts: `\n  <script src="/contact.js?v=${ASSET_VERSION.contact}" defer></script>` }));
@@ -1289,6 +1397,7 @@ ${foot}`);
   home = replaceRegion(home, 'stats', `${software.length} apps in ${categories.length} categories · ${games.length} games in ${genres.length} genres`);
   home = replaceRegion(home, 'featured', featured(apps.filter(a => a.featured)));
   home = replaceRegion(home, 'new', cardGrid(newest.slice(0, NEW_ON_HOME)));
+  home = replaceRegion(home, 'picks', homePicks(apps.filter(isPick), new Date().toISOString().slice(0, 10)));
   home = replaceRegion(home, 'news', homeNews(articles));
   home = replaceRegion(home, 'categories', categoryTiles(categories));
   home = replaceRegion(home, 'games', genreChips(genres));
@@ -1303,7 +1412,7 @@ ${foot}`);
   const newestOf = list => list.map(appDate).sort().pop();
   const all = newestOf(apps);
   const urls = [['/', all], ['/apps/', newestOf(software)], ['/games/', newestOf(games)], ['/categories/', all], ['/new/', newestOf(apps.map(a => ({ added: a.added })))],
-    ['/about/'], ['/editorial/'], ['/list/'], ['/badge/'], ['/news/', articles.length ? (articles[0].updated || articles[0].published).slice(0, 10) : undefined],
+    ['/about/'], ['/editorial/'], ['/press/'], ['/picks/', newestOf(apps.filter(isPick))], ['/list/'], ['/badge/'], ['/news/', articles.length ? (articles[0].updated || articles[0].published).slice(0, 10) : undefined],
     ...articles.filter(a => !a.canonical).map(a => [`/news/${a.slug}/`, (a.updated || a.published).slice(0, 10)]),
     ...Object.values(AUTHORS).map(au => [`/news/authors/${au.slug}/`]), ['/alternatives/', newestOf(topics.flatMap(t => t.apps))], ['/platforms/', all],
     ...topics.map(t => [`/alternatives/${t.slug}/`, newestOf(t.apps)]), ...platforms.map(g => [`/platforms/${g.slug}/`, newestOf(g.apps)]),
