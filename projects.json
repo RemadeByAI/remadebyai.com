@@ -3913,8 +3913,8 @@
     },
     {
       "name": "Game Master Claude",
-      "group": "open",
-      "owner": "Open source",
+      "group": "indie",
+      "owner": "Source available",
       "alternative": "Inspired by tabletop role-playing games",
       "description": "Turns Claude Code into a persistent game master for text role-playing campaigns, with lasting memory, real dice rolls and a world that keeps moving between sessions.",
       "category": "Games",
@@ -4486,8 +4486,8 @@
     },
     {
       "name": "Sprout Quest",
-      "group": "open",
-      "owner": "Open source",
+      "group": "indie",
+      "owner": "Source available",
       "alternative": "Inspired by cozy mobile action RPGs",
       "description": "A cute action RPG for your phone's browser: fight with a sword, chop trees, mine crystal, craft armour and take on the Emberwyrm boss.",
       "category": "Games",
