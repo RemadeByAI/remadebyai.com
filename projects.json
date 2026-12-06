@@ -2786,6 +2786,22 @@
             "who": "tenbaht"
           }
         ]
+      },
+      "review": {
+        "date": "2026-12-06",
+        "version": "0.57.0",
+        "verdict": "Proper parametric CAD in the browser, with the learning curve that comes with it.",
+        "body": "The start page offers new designs, parts, assemblies and drawings, STEP and mesh import, and six sample models. We opened the Vent Plate sample, a plate with rows of slots driven by named parameters. Changing the rows from 3 to 4 rebuilt the model at once. The extra row ran past the plate's edge, because in this sample the plate size isn't tied to the slot count. That shows how parametric CAD works: a model only adapts the way it was set up to. Undo put it back.\n\nWe then added a 2 mm fillet to a slot's edge. You pick the edge in the 3D view, set the radius, and the fillet lands on the feature timeline, where you can edit it later. The ribbon has tabs for surfaces, assemblies, sheet metal and weldments, so there's a lot here. A first-visit notice says it shares anonymous usage statistics (which tools you use, never your designs), and you can change that in Settings.",
+        "good": [
+          "Real parametric modeling with an editable timeline",
+          "Helpful samples to learn from",
+          "Free and open source, also as a desktop app"
+        ],
+        "bad": [
+          "A lot to learn if you're new to CAD",
+          "Anonymous usage statistics are on until you turn them off"
+        ],
+        "tested": "web app in a desktop browser, about 7 minutes; we edited a sample and didn't start a design from scratch or try export"
       }
     },
     {
@@ -2931,6 +2947,21 @@
             "quote": "So the Jupyter side feels finished rather than bolted on."
           }
         ]
+      },
+      "review": {
+        "date": "2026-12-06",
+        "verdict": "A real GIS in a browser tab, best for people who already know maps and data.",
+        "body": "We opened the web version, which starts on a 3D globe after a short first load. From the Add data menu we loaded US state boundaries (one of many built-in sources). The 56 states and territories appeared on the map right away, and the attribute table opened under it with one click.\n\nThen we tried the SQL workspace, which runs DuckDB inside the browser. A query for the five largest states by area came back in a moment: Alaska, Texas, California, Montana and New Mexico. Our first try returned blanks until we swapped the coordinate order, a DuckDB detail that will trip up newcomers. The menus go deep: dozens of file and web map formats, a Processing menu with the Whitebox toolbox, a Python console and a Jupyter notebook. It's free and needs no install, but it assumes you know some GIS.",
+        "good": [
+          "Opens dozens of map and data formats",
+          "Spatial SQL right in the browser",
+          "Free, with nothing to install"
+        ],
+        "bad": [
+          "Dense menus that assume GIS know-how",
+          "Spatial SQL has quirks to learn"
+        ],
+        "tested": "web app in a desktop browser, about 10 minutes; we didn't try the processing tools, plugins or exports"
       }
     },
     {
@@ -3425,6 +3456,22 @@
             "quote": "A tiny file doesn't mean it runs everywhere."
           }
         ]
+      },
+      "review": {
+        "date": "2026-12-06",
+        "version": "1.8",
+        "verdict": "A big, moody space trip in a tiny web page, with a story that hooks you fast.",
+        "body": "You start in orbit around Earth with a new jump drive fitted and a message from home: \"Dad, will you be back for dinner?\" A five-step tutorial teaches the basics: steer with the mouse, thrust and boost, hold F to scan Earth, fly clear, switch on the cruise drive and jump. We won't spoil what the first jump does, but it leaves you thousands of light-years from home with a damaged hull.\n\nThe galaxy map marks stations, raiders and stars where you can't refuel, and a journey screen keeps count of how many years have passed on Earth. You pick one of four ships, Normal or one-life Hardcore, and the music and sound sliders are in the pause menu. The whole game is about 342 kB, and the original 299 kB version is still there to play. It's made for a desktop with mouse and keyboard.",
+        "good": [
+          "A strong story hook from the first minute",
+          "Clear step-by-step tutorial",
+          "Loads in a moment"
+        ],
+        "bad": [
+          "Needs a mouse and keyboard",
+          "The cruise drive won't start near planets, so setting off takes a while"
+        ],
+        "tested": "web, desktop browser, about 12 minutes (the tutorial, first jump and galaxy map)"
       }
     },
     {
@@ -23353,6 +23400,21 @@
             "quote": "I love this. I had to turn off the music. As a cutesy chess-ish puzzle game though this is fantastic."
           }
         ]
+      },
+      "review": {
+        "date": "2026-12-06",
+        "verdict": "A charming chess puzzle with one clever rule: every level ends in castling.",
+        "body": "Each level asks one thing: castle before the siege arrives, within a few turns. The King and Rook can't move, so you clear and guard the path with your other pieces. On level 1 we used a turn badly and the bishop got stuck. Undo is free and gives the turn back, so we tried again and castled on the last of four turns. Level 2 adds an enemy bishop that watches a square the King has to cross. We blocked its line with a knight and castled in two moves.\n\nThe rules screen is short and clear, there's a Hint button, and later levels add warlock beams that freeze pieces and rune chains. The game is built for phones in portrait mode, so on a wide monitor it plays in a narrow column. Music and sound share one button with three settings.",
+        "good": [
+          "One simple goal that keeps every puzzle fresh",
+          "Free undo and hints",
+          "Cheerful look and clear rules"
+        ],
+        "bad": [
+          "Narrow portrait layout on desktop screens",
+          "Only 20 levels"
+        ],
+        "tested": "web, desktop browser, about 6 minutes (levels 1 and 2 of 20)"
       }
     },
     {
