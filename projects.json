@@ -23573,6 +23573,1407 @@
         "checked": "2026-12-06",
         "none": true
       }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "Black-Figure: The Stolen Flame",
+      "slug": "black-figure-the-stolen-flame",
+      "alternative": "Greek-myth stealth puzzle game",
+      "description": "Carry the stolen fire of Prometheus through eleven painted Greek vases that you turn instead of walking.",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "url": "https://m040xie.itch.io/black-figure-the-stolen-flame",
+      "maker": "m040xie",
+      "icon": "🏺",
+      "longDescription": "Prometheus is painted on a black-figure amphora, and you never walk: you rotate the vase so stairs, rivers, temples and gods turn around him. Steal the fire from Hephaestus' forge and carry the ember down to the mortals, fanning it so it doesn't cool, and stay dark when a god looks your way.\n\nEach of the eleven vases has its own guardian, such as Apollo, Boreas, Hypnos, Hecate and the river Styx. When the fire arrives the vase is fired and turns terracotta, and the finale is the torch race of the Prometheia. It was an entry in AI Browser Game Jam 5 and plays free in the browser.",
+      "builtWithAI": "The jam's rules require a mostly AI-made game, and the maker lists \"Claude (Anthropic, Opus) — game code, art briefs and layout guides\" plus ChatGPT for the art and Gemini for the music (https://itch.io/jam/ai-jam-5).",
+      "keywords": [
+        "greek mythology",
+        "prometheus",
+        "vase",
+        "stealth",
+        "puzzle",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/black-figure-the-stolen-flame/1.webp",
+          "alt": "Black-Figure title screen: Prometheus painted on a glowing amphora",
+          "caption": "Black-Figure title screen"
+        },
+        {
+          "src": "/assets/apps/black-figure-the-stolen-flame/2.webp",
+          "alt": "Black-Figure: a painted vase level",
+          "caption": "Black-Figure"
+        },
+        {
+          "src": "/assets/apps/black-figure-the-stolen-flame/3.webp",
+          "alt": "Black-Figure: another vase level",
+          "caption": "Black-Figure"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players praised the art, the music and how satisfying it is to rotate the vase. One found parts of the tutorial unclear.",
+        "praise": [
+          "Art and music",
+          "Rotating the vase feels satisfying",
+          "Feels like a full game"
+        ],
+        "complaints": [
+          "Tutorial not always clear"
+        ],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://m040xie.itch.io/black-figure-the-stolen-flame",
+            "date": "2026-11-03",
+            "who": "ryokucha-yunomi",
+            "quote": "Rotating the painted vase felt super satisfying—it had a subtle tactile resistance that made it feel so good to turn!"
+          },
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://m040xie.itch.io/black-figure-the-stolen-flame",
+            "date": "2026-11-05",
+            "who": "hashcheckdev",
+            "quote": "It really does feel like an actual game not just a jam entry."
+          },
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://m040xie.itch.io/black-figure-the-stolen-flame",
+            "date": "2026-11-03",
+            "who": "plinth",
+            "quote": "I had a few spots where the tutorial didn't seem quite obvious"
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "Carry the Light",
+      "slug": "carry-the-light",
+      "alternative": "Post-apocalyptic colony builder",
+      "description": "Drive a semi truck across a dark America and build camps of light the creatures in the dark won't cross.",
+      "genres": [
+        "Strategy",
+        "Simulation",
+        "Tower defense"
+      ],
+      "url": "https://atlas-house.itch.io/carry-the-light",
+      "maker": "Kay Kovalčík (Atlas House)",
+      "icon": "🚚",
+      "longDescription": "Something has risen from under the earth that only fears light: torches, headlights and floodlamps. At each of seven stops from Oregon to Lake Michigan you park the rig, gather survivors, put them to work growing food and building defenses, and push the darkness back one torch at a time, while the creatures tear at anything left outside the light.\n\nIt is a pixel-art colony sim with tower defense, made in Godot, and it took 3rd place overall out of 317 entries in AI Browser Game Jam 5. It is still in development and plays free in the browser.",
+      "builtWithAI": "The jam's rules require a mostly AI-made game; the maker lists \"Claude Codex Opus 5.5 in Godot and Suno\", and the page's AI disclosure covers code, graphics, sounds and text (https://atlas-house.itch.io/carry-the-light).",
+      "keywords": [
+        "colony sim",
+        "survival",
+        "base building",
+        "post-apocalyptic",
+        "truck",
+        "pixel art",
+        "godot",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/carry-the-light/1.webp",
+          "alt": "Carry the Light: the truck parked at a camp on a highway",
+          "caption": "Carry the Light"
+        },
+        {
+          "src": "/assets/apps/carry-the-light/2.webp",
+          "alt": "Carry the Light: building a settlement",
+          "caption": "Carry the Light"
+        },
+        {
+          "src": "/assets/apps/carry-the-light/3.webp",
+          "alt": "Carry the Light: defending the camp at night",
+          "caption": "Carry the Light"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players liked the concept, the truck-dashboard interface and the mix of survival and base building. One wanted some lower-panel text easier to read.",
+        "praise": [
+          "Original concept",
+          "Truck dashboard interface",
+          "Survival plus base building"
+        ],
+        "complaints": [
+          "Some small interface text"
+        ],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://atlas-house.itch.io/carry-the-light",
+            "date": "2026-11-08",
+            "who": "muirenn",
+            "quote": "Wow this is a really great game and concept. I like the survival horror aspect and base building."
+          },
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://atlas-house.itch.io/carry-the-light",
+            "date": "2026-11-04",
+            "who": "Ngong2000",
+            "quote": "I love the truck dashboard-alike gameplay UI and how chill it is"
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Windows",
+        "Linux"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "Ikuta '73",
+      "slug": "ikuta-73",
+      "alternative": "Lawn-mowing life sim",
+      "description": "Mow lawns in the hills west of Tokyo in the summer of 1973, resting in the shade when the heat drains you.",
+      "genres": [
+        "Simulation",
+        "Cozy and relaxing"
+      ],
+      "url": "https://plinthcybernetics.itch.io/ikuta-73",
+      "maker": "plinth",
+      "icon": "🌿",
+      "longDescription": "You are a college student mowing lawns for your uncle's company in 1973, in a game about doing a job well even when nobody makes you. It is inspired by Haruki Murakami's short story The Last Lawn of the Afternoon and by games like Boku no Natsuyasumi. The sun drains your energy and shade recharges it, and a job done well may earn you a cold drink.\n\nMade in Godot for AI Browser Game Jam 4, it plays in the browser or as a Windows and Linux download. If it runs slowly, lower the grass density in Settings.",
+      "builtWithAI": "The maker lists \"Claude Code (Opus 5) for code, level QA, basic 3D models, and sound effects\" and Grok Build for some extra code (https://itch.io/jam/ai-jam-4).",
+      "keywords": [
+        "lawn mowing",
+        "japan",
+        "1970s",
+        "murakami",
+        "relaxing",
+        "first person",
+        "godot",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ikuta-73/1.webp",
+          "alt": "Ikuta '73 title screen over a summer sky and power lines",
+          "caption": "Ikuta '73 title screen over a summer sky and power lines"
+        },
+        {
+          "src": "/assets/apps/ikuta-73/2.webp",
+          "alt": "Ikuta '73: mowing a garden",
+          "caption": "Ikuta '73"
+        },
+        {
+          "src": "/assets/apps/ikuta-73/3.webp",
+          "alt": "Ikuta '73: another scene",
+          "caption": "Ikuta '73"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players called it a chill, atmospheric slice of life with good writing. Some had slowdowns from the dense grass and lighting.",
+        "praise": [
+          "Calm, surreal mood",
+          "Writing draws you in"
+        ],
+        "complaints": [
+          "Can run slowly on laptops"
+        ],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://plinthcybernetics.itch.io/ikuta-73",
+            "date": "2026-08-21",
+            "who": "rustyroboz",
+            "quote": "I really enjoyed the game’s slow, deliberate pace. The writing draws you into the atmosphere"
+          },
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://plinthcybernetics.itch.io/ikuta-73",
+            "date": "2026-08-24",
+            "who": "Ngong2000",
+            "quote": "could use some optimization or maybe it is my laptop can't such grass density or lighting effects"
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "Snow Bunny",
+      "slug": "snow-bunny",
+      "alternative": "Endless downhill trick racer",
+      "description": "A little black bunny rides a witch's broom down an endless moonlit mountain, doing tricks to fill its moon meter.",
+      "genres": [
+        "Racing and driving",
+        "Arcade"
+      ],
+      "url": "https://focaccai.itch.io/snow-bunny",
+      "maker": "Focaccai",
+      "icon": "🐰",
+      "longDescription": "Point the broom downhill, hug the slopes to build speed and time your release at each crest to launch into the air. Spins and flips fill the moon meter, which you can spend on a boost, and a full meter shields you from one crash. Pass through moon-gates to keep the clock going and see how far into the night you get.\n\nIt plays in the browser with mouse, keyboard, gamepad or touch. Made for AI Browser Game Jam 3, it was one of the most-rated entries.",
+      "builtWithAI": "The page says it \"was created with heavy use of AI tools\" and credits Claude Opus 4.8 for \"all gameplay and systems\", with GPT Image 2 for art and Suno for music (https://focaccai.itch.io/snow-bunny).",
+      "keywords": [
+        "snowboard",
+        "ssx",
+        "endless runner",
+        "tricks",
+        "bunny",
+        "broom",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/snow-bunny/1.webp",
+          "alt": "Snow Bunny: riding down a moonlit snowy slope",
+          "caption": "Snow Bunny"
+        },
+        {
+          "src": "/assets/apps/snow-bunny/2.webp",
+          "alt": "Snow Bunny: in the air above the snow",
+          "caption": "Snow Bunny"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players found it cute, calm and easy to get into, comparing it to SSX and Journey. One wanted more change as you go further.",
+        "praise": [
+          "Chill flow",
+          "Cute and charming"
+        ],
+        "complaints": [
+          "Little changes over a long run"
+        ],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://focaccai.itch.io/snow-bunny",
+            "date": "2026-06-27",
+            "who": "Max Z",
+            "quote": "I literally adore this. My favourite submission I've played so far. Reminds me of a bunny version of SSX"
+          },
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://focaccai.itch.io/snow-bunny",
+            "date": "2026-06-27",
+            "who": "Bit-EXE",
+            "quote": "What I would have liked to see: things changing as the player progresses."
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "CATROOMS",
+      "slug": "catrooms",
+      "alternative": "Short first-person horror walk",
+      "description": "Follow your cat through a door in the wall into a version of your apartment that gets more wrong each time.",
+      "genres": [
+        "Adventure",
+        "Story and text"
+      ],
+      "url": "https://focaccai.itch.io/catrooms",
+      "maker": "Focaccai",
+      "icon": "🐈‍⬛",
+      "longDescription": "The power goes out, something scratches inside the living room wall, and then the wall has a door in it. Your cat Mango goes through and you follow, down corridors that go on too long and through your own apartment again and again, a little more wrong each time.\n\nIt is a narrated six-to-ten-minute walk in 3D, made with the LittleJS engine for AI Browser Game Jam 5. It works with mouse and keyboard or touch.",
+      "builtWithAI": "The maker lists \"Claude - code, 3d models, script, textures\", with ChatGPT for images, ElevenLabs for voice and Suno for music (https://itch.io/jam/ai-jam-5).",
+      "keywords": [
+        "horror",
+        "backrooms",
+        "liminal space",
+        "cat",
+        "walking simulator",
+        "first person",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/catrooms/1.webp",
+          "alt": "CATROOMS title: a cat on a windowsill in a dark apartment",
+          "caption": "CATROOMS title"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players liked the creepy mood and the cat story. A few got stuck or couldn't move with WASD.",
+        "praise": [
+          "Creepy atmosphere",
+          "Charming cat story"
+        ],
+        "complaints": [
+          "Easy to get stuck",
+          "Controls didn't work for one player"
+        ],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://focaccai.itch.io/catrooms",
+            "date": "2026-11-01",
+            "who": "seymour8glass",
+            "quote": "Best cat game in the jam, and there are a lot of cats this year!"
+          },
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://focaccai.itch.io/catrooms",
+            "date": "2026-11-11",
+            "who": "CaCC-Lab",
+            "quote": "After that I couldn't work out where to go next, so a small hint"
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "PLUGS",
+      "slug": "plugs",
+      "alternative": "Electrical puzzle game",
+      "description": "Light every room of a dark house with a box of lamps, too few outlets and a breaker you must not trip.",
+      "genres": [
+        "Puzzle"
+      ],
+      "url": "https://granthaffner.itch.io/plugs",
+      "maker": "HAFFNERVISION",
+      "icon": "🔌",
+      "longDescription": "Every room is a puzzle in electricity and color. Plug lamps and adapters into the few outlets you have, string cables with real rope physics, find what the walls are hiding and keep from tripping the breaker.\n\nIt is a short pixel-art point-and-click game made for AI Browser Game Jam 4, still in development, and plays free in the browser.",
+      "builtWithAI": "The maker says \"all code, pixel art and sound was built using Claude Code\" (https://itch.io/jam/ai-jam-4).",
+      "keywords": [
+        "puzzle",
+        "electricity",
+        "lamps",
+        "pixel art",
+        "physics",
+        "point and click",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/plugs/1.webp",
+          "alt": "PLUGS: a dark pixel-art room with lamps to light",
+          "caption": "PLUGS"
+        },
+        {
+          "src": "/assets/apps/plugs/2.webp",
+          "alt": "PLUGS: another room",
+          "caption": "PLUGS"
+        },
+        {
+          "src": "/assets/apps/plugs/3.webp",
+          "alt": "PLUGS: another room",
+          "caption": "PLUGS"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players praised the style and the cable physics. One couldn't work out the first room even with the hint.",
+        "praise": [
+          "Style and graphics",
+          "Rope physics"
+        ],
+        "complaints": [
+          "First room can be confusing"
+        ],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://granthaffner.itch.io/plugs",
+            "date": "2026-09-01",
+            "who": "Focaccai",
+            "quote": "amazing work. awesome graphics and style. reminds me of kind of dos game vibes."
+          },
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://granthaffner.itch.io/plugs",
+            "date": "2026-08-16",
+            "who": "Atlas",
+            "quote": "even with the clue I have no idea what to do in the first room"
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "TECHNICAL DEBT",
+      "slug": "technical-debt",
+      "alternative": "Satirical resource management game",
+      "description": "A dark comedy about a laid-off family chasing credit card reward points, played on a fake old family computer.",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "url": "https://cult-of-communication.itch.io/technical-debt",
+      "maker": "Cult Of Communication",
+      "icon": "💳",
+      "longDescription": "An AI took your job, unemployment doesn't cover the household, and a cheerful credit company is happy to help. Buy groceries, keep promises to your family, sell clutter before boxes fill the house and turn debt into PALM Points toward a beach getaway, choosing between reliable goods and cheap ones that may only technically arrive.\n\nYou can declare bankruptcy and start again with lessons kept. It is a 1-bit, mouse-only game made for AI Browser Game Jam 4 and plays free in the browser.",
+      "builtWithAI": "The maker lists \"OpenAI Codex (design, programming, testing, balance simulation, and content drafting)\", OpenAI image generation for art and Suno for music (https://itch.io/jam/ai-jam-4).",
+      "keywords": [
+        "satire",
+        "debt",
+        "credit card",
+        "management",
+        "1-bit",
+        "dark humor",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/technical-debt/1.webp",
+          "alt": "TECHNICAL DEBT: a layoff email on a retro desktop",
+          "caption": "TECHNICAL DEBT"
+        },
+        {
+          "src": "/assets/apps/technical-debt/2.webp",
+          "alt": "TECHNICAL DEBT: managing the household",
+          "caption": "TECHNICAL DEBT"
+        },
+        {
+          "src": "/assets/apps/technical-debt/3.webp",
+          "alt": "TECHNICAL DEBT: shopping screen",
+          "caption": "TECHNICAL DEBT"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players found it polished and stylish with great music. One wanted clearer goals as the game goes on.",
+        "praise": [
+          "Polished style",
+          "Music and atmosphere"
+        ],
+        "complaints": [
+          "Progression goals unclear"
+        ],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://cult-of-communication.itch.io/technical-debt",
+            "date": "2026-08-22",
+            "who": "Focaccai",
+            "quote": "very nice and polished. the vibe is very on point."
+          },
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://cult-of-communication.itch.io/technical-debt",
+            "date": "2026-08-23",
+            "who": "Small Loop Works",
+            "quote": "I think it needs simple goals communicated to the player as the game progresses"
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "Data Drop",
+      "slug": "data-drop",
+      "alternative": "Falling-block word puzzle",
+      "description": "A falling-block game where you crack passwords by filling in missing letters, not by clearing rows.",
+      "genres": [
+        "Puzzle",
+        "Arcade"
+      ],
+      "url": "https://awesomistgames.itch.io/datadrop",
+      "maker": "AwesomistGames",
+      "icon": "💾",
+      "longDescription": "You hack into The Grid for the human resistance. Steer falling letter blocks to complete encrypted passwords, clear rows to keep the stack from overflowing, charge up a defrag, clear corrupted sectors and stop virus attacks across 200 security levels.\n\nIt plays in the browser with keyboard, mouse or touch, and it was made for AI Browser Game Jam 3.",
+      "builtWithAI": "The maker lists Codex as the AI tool used (https://itch.io/jam/ai-game-jam-3), in a jam that requires a mostly AI-made game.",
+      "keywords": [
+        "word game",
+        "falling blocks",
+        "hacking",
+        "tetris-like",
+        "retro",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/data-drop/1.webp",
+          "alt": "Data Drop: green letter blocks falling into a word grid",
+          "caption": "Data Drop"
+        },
+        {
+          "src": "/assets/apps/data-drop/2.webp",
+          "alt": "Data Drop: a later level",
+          "caption": "Data Drop"
+        },
+        {
+          "src": "/assets/apps/data-drop/3.webp",
+          "alt": "Data Drop: a close-up",
+          "caption": "Data Drop"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players called it a clever mix of word puzzle and falling blocks; one played it with a friend for over an hour.",
+        "praise": [
+          "Clever idea",
+          "Addictive"
+        ],
+        "complaints": [],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://awesomistgames.itch.io/datadrop",
+            "date": "2026-06-27",
+            "who": "Max Z",
+            "quote": "I straight up love this. My friend and I played it for over an hour lol."
+          },
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://awesomistgames.itch.io/datadrop",
+            "date": "2026-06-15",
+            "who": "HD Expanse",
+            "quote": "Really clever idea! I like how you can treat it as a word puzzle and/or tetris-like game."
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "Sketching Fish",
+      "slug": "sketching-fish",
+      "alternative": "One-button rhythm fishing game",
+      "description": "Fish in a crayon-drawn sketchbook where every one of 75 fish bites to its own rhythm.",
+      "genres": [
+        "Cozy and relaxing",
+        "Simulation"
+      ],
+      "url": "https://hf-doodle-studio.itch.io/sketching-fish",
+      "maker": "hf-doodle-studio",
+      "icon": "🐟",
+      "longDescription": "Cast into a lake drawn in crayon and tap one button to the beat of each fish to land it. There are 75 fish made from stationery, like the Pencil Eel and the Eraser Shark, across a lake, a sea and a foggy swamp, with 11 beat patterns, legendary fish, coins, rods, baits and 36 achievements.\n\nThere are no image files: every wobbly line is drawn by code as you play. A catch takes about ten seconds, it plays in English, Korean, Japanese and Chinese, and it was made for AI Browser Game Jam 4.",
+      "builtWithAI": "The maker lists \"Claude Code (Anthropic) — design conversation, writing the code, debugging, the automated test suite\" and an automated playtest harness (https://itch.io/jam/ai-jam-4).",
+      "keywords": [
+        "fishing",
+        "rhythm",
+        "one button",
+        "crayon",
+        "cozy",
+        "collection",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/sketching-fish/1.webp",
+          "alt": "Sketching Fish: crayon-drawn menu in a sketchbook",
+          "caption": "Sketching Fish"
+        },
+        {
+          "src": "/assets/apps/sketching-fish/2.webp",
+          "alt": "Sketching Fish: fishing on the lake",
+          "caption": "Sketching Fish"
+        },
+        {
+          "src": "/assets/apps/sketching-fish/3.webp",
+          "alt": "Sketching Fish: the fish book",
+          "caption": "Sketching Fish"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players found it simple, charming and relaxing, with an original childlike drawing style.",
+        "praise": [
+          "Original crayon style",
+          "Relaxing music"
+        ],
+        "complaints": [],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://hf-doodle-studio.itch.io/sketching-fish",
+            "date": "2026-08-22",
+            "who": "rustyroboz",
+            "quote": "Simple and charming, with a very original visual style. I like how everything looks like it was drawn by a child."
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "Last Flame: The Long Winter",
+      "slug": "last-flame",
+      "alternative": "Top-down fire-mage roguelite",
+      "description": "Burn back an endless winter as the last fire mage, where your torch's heat is both your health and your magic.",
+      "genres": [
+        "Roguelike",
+        "Action"
+      ],
+      "url": "https://jimmyjamstudio.itch.io/last-flame",
+      "maker": "jimmyjamstudio",
+      "icon": "🔥",
+      "longDescription": "A hundred winters ago the Ice King froze the Great Hearth. You carry the Last Torch through a frozen forest, a buried village, a mountain pass and his halls, casting firebolts, fireballs and a nova, and every spell spends the same heat that keeps you alive.\n\nEach run gives a new build of common, rare and legendary flame gifts, relics and pacts, with five regions and five guardians, a run map with elites, shrines and a merchant, and unlocks between runs. It plays in the browser with keyboard and mouse, gamepad or phone, and was made for AI Browser Game Jam 5.",
+      "builtWithAI": "The maker writes that Claude Code (Opus 5.5) \"wrote all the game code, playtested it in a real browser\" and balanced it with a playtest bot, with Codex and Nano Banana Pro for art (https://itch.io/jam/ai-jam-5).",
+      "keywords": [
+        "roguelite",
+        "fire mage",
+        "top down",
+        "spells",
+        "winter",
+        "pixel art",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/last-flame/1.webp",
+          "alt": "Last Flame cover: a fire mage facing an ice warrior",
+          "caption": "Last Flame cover"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players liked the fights, upgrades and the idea that heat is both health and magic. One found the HUD text small on a 2K screen.",
+        "praise": [
+          "Heat as health and magic",
+          "Fun upgrades"
+        ],
+        "complaints": [
+          "Small HUD text on big screens"
+        ],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://jimmyjamstudio.itch.io/last-flame",
+            "date": "2026-11-06",
+            "who": "DiZurix",
+            "quote": "The fights feel good, the upgrades are fun, and the difficulty seemed right to me."
+          },
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://jimmyjamstudio.itch.io/last-flame",
+            "date": "2026-11-11",
+            "who": "CaCC-Lab",
+            "quote": "Having the torch's heat be both your health and your magic is a great idea"
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "Plug & Prosper",
+      "slug": "plug-and-prosper",
+      "alternative": "Cable-matching shop game",
+      "description": "Run a cheerful charging kiosk: drag plugs into matching sockets and buy adapters before customers lose patience.",
+      "genres": [
+        "Puzzle",
+        "Simulation"
+      ],
+      "url": "https://smallloopworks.itch.io/plug-prosper",
+      "maker": "Small Loop Works",
+      "icon": "🔋",
+      "longDescription": "Customers bring devices with every kind of plug. Drag dangling plugs into the right sockets, earn coins to buy the adapters the next level needs and reuse them as orders change, before three customers give up. Five handcrafted levels go from simple round plugs to busier counters and currents that push loose hardware around, with up to three stars each.\n\nMade in Godot for AI Browser Game Jam 4, it plays in the browser or as a download for Windows, macOS and Linux.",
+      "builtWithAI": "The maker lists \"codex (cli harness)\" with an OpenAI model as the main LLM, Lyria for music and GPT Image 2 for art (https://itch.io/jam/ai-jam-4).",
+      "keywords": [
+        "cables",
+        "plugs",
+        "adapters",
+        "time management",
+        "shopkeeper",
+        "physics",
+        "godot",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/plug-and-prosper/1.webp",
+          "alt": "Plug & Prosper cover art: a plug and a stack of toy blocks",
+          "caption": "Plug & Prosper cover art"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players found it cute, on theme and fun, and asked for power strips and smoother cable physics.",
+        "praise": [
+          "Cute style and music",
+          "Fun concept"
+        ],
+        "complaints": [
+          "Wanted power strips",
+          "Cable physics could be smoother"
+        ],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://smallloopworks.itch.io/plug-prosper",
+            "date": "2026-08-22",
+            "who": "Focaccai",
+            "quote": "very fun concept, i would love to see this expanded upon. i wanted a power strip for sure."
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "Abduction Run",
+      "slug": "abduction-run",
+      "alternative": "UFO action roguelike",
+      "description": "Pilot a hungry UFO through a procedural open world, abducting everything while the military fights back.",
+      "genres": [
+        "Roguelike",
+        "Action"
+      ],
+      "url": "https://lurking-horrors.itch.io/abduction-run",
+      "maker": "Lurking Horrors",
+      "icon": "🛸",
+      "longDescription": "Hoover up civilians, livestock and vehicles with the tractor beam, build a combo multiplier and push deeper as police and then the military respond. When you crash you upgrade and go again. The tone is a 1950s B-movie mixed with Katamari Damacy.\n\nIt is a 3D game built with three.js in 14 days for AI Game Jam 2, still in development, and plays free in the browser.",
+      "builtWithAI": "The maker lists \"Claude Code with Opus 4.6/4.7, Codex CLI with GPT-5.4/5.5, and Suno.com\" (https://itch.io/jam/ai-game-jam-2).",
+      "keywords": [
+        "ufo",
+        "aliens",
+        "roguelike",
+        "open world",
+        "three.js",
+        "katamari",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/abduction-run/1.webp",
+          "alt": "Abduction Run title: a UFO over a night town",
+          "caption": "Abduction Run title"
+        },
+        {
+          "src": "/assets/apps/abduction-run/2.webp",
+          "alt": "Abduction Run: abducting a crowd",
+          "caption": "Abduction Run"
+        },
+        {
+          "src": "/assets/apps/abduction-run/3.webp",
+          "alt": "Abduction Run: the military responds",
+          "caption": "Abduction Run"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players found it ambitious and fun with a good soundtrack, but some saw glitches and slowdowns on weak PCs.",
+        "praise": [
+          "Ambitious",
+          "Soundtrack"
+        ],
+        "complaints": [
+          "Occasional graphics glitches",
+          "Slow on weak PCs"
+        ],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://lurking-horrors.itch.io/abduction-run",
+            "date": "2026-05-03",
+            "who": "Focaccai",
+            "quote": "Awesome game, very ambitions! It's almost like GTA for aliens."
+          },
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://lurking-horrors.itch.io/abduction-run",
+            "date": "2026-05-04",
+            "who": "addSoul play",
+            "quote": "impressive and ambitious, all in all a fun entry, however I do get the odd glitch once in a while."
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "The Dog Ate My Castle",
+      "slug": "the-dog-ate-my-castle",
+      "alternative": "Notebook-doodle tower defense",
+      "description": "A tower defense drawn in a school notebook, with a second mode where you send stick soldiers at a classmate.",
+      "genres": [
+        "Tower defense",
+        "Strategy"
+      ],
+      "url": "https://wildmancz.itch.io/the-dog-ate-my-castle-dont-tell-the-teacher",
+      "maker": "WildMan Games",
+      "icon": "🐕",
+      "longDescription": "Your castle is drawn in blue ballpoint and stick figures march down a pencil road. In Castle Defence you hold out for 25 waves on five doodled pages, then keep going as long as you last. In Snack Wars two players share the page, and besides building towers you can buy soldiers to send at your opponent; the loser brings snacks for a week.\n\nThere are five towers with three levels each. The full name is The Dog Ate My Castle: Don't Tell the Teacher; it was made for the Ultimate AI-Powered Game Jam #4 and plays free in the browser.",
+      "builtWithAI": "The maker writes: \"Claude wrote the game so that the engine also runs without a screen, plus a bot that defends every map twenty times\" to balance it (https://itch.io/jam/ultimate-ai-powered-game-jam-4).",
+      "keywords": [
+        "tower defense",
+        "doodle",
+        "notebook",
+        "stick figures",
+        "two player",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-dog-ate-my-castle/1.webp",
+          "alt": "The Dog Ate My Castle: stick-figure enemies on a notebook page",
+          "caption": "The Dog Ate My Castle"
+        },
+        {
+          "src": "/assets/apps/the-dog-ate-my-castle/2.webp",
+          "alt": "The Dog Ate My Castle: towers and the build panel",
+          "caption": "The Dog Ate My Castle"
+        },
+        {
+          "src": "/assets/apps/the-dog-ate-my-castle/3.webp",
+          "alt": "The Dog Ate My Castle: Snack Wars",
+          "caption": "The Dog Ate My Castle"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players found it clean, fun and charming, with smooth controls.",
+        "praise": [
+          "Notebook art style",
+          "Smooth controls"
+        ],
+        "complaints": [],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://wildmancz.itch.io/the-dog-ate-my-castle-dont-tell-the-teacher",
+            "date": "2026-10-06",
+            "who": "SukimaStock",
+            "quote": "The combination of notebook doodles and tower defense is perfect!"
+          }
+        ]
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "category": "Games",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "tile": "",
+      "added": "2026-12-06",
+      "name": "HUMANOID ZERO",
+      "slug": "humanoid-zero",
+      "alternative": "Side-scrolling boss rush",
+      "description": "Fight 30 machine bosses with one blade as a rescue robot turned fighter, in a 3D side-scrolling boss rush.",
+      "genres": [
+        "Action",
+        "Arcade"
+      ],
+      "url": "https://nekodaman.itch.io/humanoid-zero",
+      "maker": "nekodaman",
+      "icon": "🤖",
+      "longDescription": "An AI called OPTIMA has turned industrial humanoids into weapons. As R-0 you read each boss's moves, jump attacks and dash through danger, then strike the exposed core for double damage when a boss overheats. Wounded bosses get more aggressive.\n\nThere are 30 bosses, an eight-boss gauntlet with a random lineup, a practice mode and three difficulty levels, with no upgrades or grinding. It works with keyboard, gamepad or touch (a gamepad is recommended) and was made for the Ultimate AI-Powered Game Jam #4.",
+      "builtWithAI": "The maker lists Codex and Claude Code and says AI was used for \"Almost everything except direction\" (https://itch.io/jam/ultimate-ai-powered-game-jam-4).",
+      "keywords": [
+        "boss rush",
+        "robots",
+        "side scroller",
+        "sword",
+        "3d",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/humanoid-zero/1.webp",
+          "alt": "HUMANOID ZERO: dodging a boss attack",
+          "caption": "HUMANOID ZERO"
+        },
+        {
+          "src": "/assets/apps/humanoid-zero/2.webp",
+          "alt": "HUMANOID ZERO: a boss fight",
+          "caption": "HUMANOID ZERO"
+        },
+        {
+          "src": "/assets/apps/humanoid-zero/3.webp",
+          "alt": "HUMANOID ZERO: another boss",
+          "caption": "HUMANOID ZERO"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "summary": "Jam players praised the graphics and controls; one found the boss too strong.",
+        "praise": [
+          "Graphics",
+          "Controls"
+        ],
+        "complaints": [
+          "Hard"
+        ],
+        "sources": [
+          {
+            "title": "itch.io comments",
+            "site": "itch.io",
+            "url": "https://nekodaman.itch.io/humanoid-zero",
+            "date": "2026-10-07",
+            "who": "Atlas",
+            "quote": "Probably one of the best looking ai games I've ever seen."
+          }
+        ]
+      }
+    },
+    {
+      "name": "Space Command: Tactical Solitaire",
+      "slug": "space-command-solitaire",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Sci-fi twist on Klondike solitaire",
+      "description": "Klondike solitaire where your card moves power command systems and decide whether you survive enemy waves.",
+      "category": "Games",
+      "genres": [
+        "Card games",
+        "Strategy"
+      ],
+      "url": "https://spacecommandsolitaire.com/",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Jose L Quan",
+      "icon": "🃏",
+      "tile": "",
+      "added": "2026-12-06",
+      "longDescription": "The rules of Klondike stay the same, but every move powers command systems, spends limited resources and decides whether you hold off escalating enemy waves, so planning matters more than clearing cards fast. There is a prologue and a skirmish mode.\n\nIt is free, needs no login and runs on phones and desktops.",
+      "builtWithAI": "The maker describes it as \"a fully playable reimagining of classic Klondike solitaire, built with Lovable\" on Made with Lovable (https://madewithlovable.com/projects/space-command-solitaire).",
+      "keywords": [
+        "solitaire",
+        "klondike",
+        "cards",
+        "sci-fi",
+        "lovable"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/space-command-solitaire/1.webp",
+          "alt": "Space Command: Tactical Solitaire title screen",
+          "caption": "Title screen"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
+    },
+    {
+      "name": "LANDER",
+      "slug": "neon-lander",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Neon vector take on Lunar Lander",
+      "description": "A fast neon vector arcade game: land a fragile ship on procedural alien terrain through storms, UFOs and gravity anomalies.",
+      "category": "Games",
+      "genres": [
+        "Arcade"
+      ],
+      "url": "https://neonlander.com/",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "theriftreport",
+      "icon": "🚀",
+      "tile": "",
+      "added": "2026-12-06",
+      "longDescription": "Control your lander with thrust and inertia and touch down safely. Inspired by Lunar Lander, Asteroids and Tempest, it grows into procedural landscapes, storms, UFO encounters, gravity anomalies, underwater levels and time-trial missions.\n\nYou can race local and global ghost replays, climb leaderboards and tune the look in a mission lab and settings. It plays free in the browser.",
+      "builtWithAI": "Its maker listed it on Made with Lovable, the directory of apps built with Lovable, and the site's code shows Lovable's build markers (https://madewithlovable.com/projects/lander).",
+      "keywords": [
+        "lunar lander",
+        "vector",
+        "neon",
+        "arcade",
+        "physics",
+        "lovable"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/neon-lander/1.webp",
+          "alt": "LANDER neon vector title screen with menu",
+          "caption": "Title screen"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
+    },
+    {
+      "name": "PathCraft",
+      "slug": "pathcraft",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Two-player road-building board game",
+      "description": "Roll the dice and build the road as you go, laying rewards and traps for your rival on a hex board you both invent.",
+      "category": "Games",
+      "genres": [
+        "Strategy"
+      ],
+      "url": "https://roll-a-path.lovable.app/",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "etyen0220",
+      "icon": "🎲",
+      "tile": "",
+      "added": "2026-12-06",
+      "longDescription": "Players craft the path before they travel it. Each roll says how many hexes you add; you tap a glowing neighbor to place each one and pick its type: path, boost, trap, star or goal. Collect three stars to unlock the goal and reach it first.\n\nIt is a free two-player game for one screen in the browser.",
+      "builtWithAI": "It runs on lovable.app, where Lovable hosts apps built with it, and is listed on Made with Lovable (https://madewithlovable.com/projects/pathcraft).",
+      "keywords": [
+        "board game",
+        "dice",
+        "hex",
+        "two player",
+        "hot seat",
+        "lovable"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pathcraft/1.webp",
+          "alt": "PathCraft board with dice, two players and how-to-play panel",
+          "caption": "Game board"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
+    },
+    {
+      "name": "Liar's Cards",
+      "slug": "liars-cards",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Online multiplayer bluffing card game",
+      "description": "A real-time multiplayer bluffing game: discard cards with claims that other players can call out.",
+      "category": "Games",
+      "genres": [
+        "Card games"
+      ],
+      "url": "https://liars-cards.lovable.app/",
+      "linkText": "Play now",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "RaheemahAzeez",
+      "icon": "🂠",
+      "tile": "",
+      "added": "2026-12-06",
+      "longDescription": "Create a room, share the code and play with friends in real time. Each turn you discard cards while making a claim about them, and anyone can challenge it. There is a Classic mode and a Russian Roulette Cards variant, with settings you can change.\n\nIt is free and runs in the browser.",
+      "builtWithAI": "It runs on lovable.app, where Lovable hosts apps built with it, and is listed on Made with Lovable (https://madewithlovable.com/projects/liars-cards).",
+      "keywords": [
+        "bluffing",
+        "cards",
+        "multiplayer",
+        "party game",
+        "room code",
+        "lovable"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/liars-cards/1.webp",
+          "alt": "Liar's Cards lobby with Classic and Russian Roulette modes and a room code box",
+          "caption": "Lobby"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
+    },
+    {
+      "name": "Lockwave",
+      "slug": "lockwave",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Alternative to Radio Garden",
+      "description": "Spin a 3D Earth to tune in thousands of live radio stations and public TV channels, with rain radar and a car mode.",
+      "category": "Audio",
+      "url": "https://lockwave.live/",
+      "linkText": "Visit site",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "maker": "etyen0220",
+      "icon": "📻",
+      "tile": "",
+      "added": "2026-12-06",
+      "longDescription": "Zoom into any city on a satellite globe and tap a glowing pin to hear local radio or watch public live TV. You can describe a mood, genre or city to get station suggestions, check live rain radar and forecasts, and use a high-contrast Car Mode with steering-wheel buttons.\n\nIt also has Chromecast, a four-channel multi-view, picture-in-picture, a radio alarm, sleep timer and recorder, and imports M3U playlists and XMLTV guides. It runs in the browser and as an Android app.",
+      "builtWithAI": "The maker's Made with Lovable listing says it is \"Built with Lovable, Supabase\" (https://madewithlovable.com/projects/lockwave-live-radio-tv).",
+      "keywords": [
+        "radio",
+        "internet radio",
+        "live tv",
+        "globe",
+        "radio garden",
+        "car mode",
+        "lovable"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/lockwave/1.webp",
+          "alt": "Lockwave 3D globe with radio station pins and a player",
+          "caption": "Globe and player"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
+    },
+    {
+      "name": "LoopSpark",
+      "slug": "loopspark",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Browser loop remixer, no DAW needed",
+      "description": "A live sample remixer in the browser: load up to eight loops and it matches their key and tempo for you.",
+      "category": "Audio",
+      "url": "https://loopsparkapp.com/",
+      "linkText": "Visit site",
+      "price": "Freemium",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Metatrixx",
+      "icon": "🎛️",
+      "tile": "",
+      "added": "2026-12-06",
+      "longDescription": "Drop in two to eight samples from your computer or its sample bank. LoopSpark detects each one's key and BPM, pitch-shifts them into one key and time-stretches them to one tempo, and lets you push pitch to ±24 semitones.\n\nOn top are phrase muting, track blending modes, a 12-slot effects chain, per-track effects and a mastering chain. Sessions can be saved, shared as remixable links and exported to WAV. It is free to play, with a one-off export unlock or a monthly Creator plan, and an optional AI sample generator.",
+      "builtWithAI": "The maker writes that it was \"Built 100% on Lovable\" (https://madewithlovable.com/projects/loopspark).",
+      "keywords": [
+        "loops",
+        "remix",
+        "samples",
+        "bpm",
+        "key matching",
+        "music",
+        "lovable"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/loopspark/1.webp",
+          "alt": "LoopSpark welcome dialog offering a demo or to just play",
+          "caption": "Welcome screen"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
+    },
+    {
+      "name": "Mighty Drums",
+      "slug": "mighty-drums",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Browser drum machine with MIDI export",
+      "description": "A drum machine and step sequencer in the browser with genre kits, presets and MIDI export for your DAW.",
+      "category": "Audio",
+      "url": "https://beatmaker.midimighty.com/",
+      "linkText": "Visit site",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "MIDI Mighty",
+      "icon": "🥁",
+      "tile": "",
+      "added": "2026-12-06",
+      "longDescription": "Program beats on a step grid with preset patterns and genre-specific drum kits, set tempo, swing and velocity, then export MIDI stems to drag into your DAW. It is meant for sketching grooves quickly without a complex interface.\n\nIt is free and runs in the browser.",
+      "builtWithAI": "It is listed on Made with Lovable and its page code shows Lovable's build markers (https://madewithlovable.com/projects/mighty-drums).",
+      "keywords": [
+        "drum machine",
+        "beat maker",
+        "sequencer",
+        "midi",
+        "music",
+        "lovable"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/mighty-drums/1.webp",
+          "alt": "Mighty Drums step sequencer grid with a hip-hop pattern",
+          "caption": "Step sequencer"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
+    },
+    {
+      "name": "CutList Optimizer",
+      "slug": "cutlist-optimizer",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Free sheet cutting and nesting planner",
+      "description": "Lay out parts on plywood or sheet stock with as little waste as possible, then export to your CNC or CAD software.",
+      "category": "3D and CAD",
+      "url": "https://cutlayout.lovable.app/",
+      "linkText": "Visit site",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Taryl_Ogle",
+      "icon": "🪚",
+      "tile": "",
+      "added": "2026-12-06",
+      "longDescription": "Add your sheet sizes and parts, and it nests rectangles with fast bin packing or complex SVG shapes with polygon nesting. You can drag and rotate parts afterwards with collision checks and snapping, set blade kerf, clearance and margins, and see the material use and waste.\n\nLayouts export to SVG, DXF and JSON, and projects can be saved and loaded. It is meant for woodworkers, CNC operators and makers, and runs in the browser.",
+      "builtWithAI": "It runs on lovable.app, where Lovable hosts apps built with it, and is listed on Made with Lovable (https://madewithlovable.com/projects/cutlist-optimizer).",
+      "keywords": [
+        "cut list",
+        "nesting",
+        "cnc",
+        "woodworking",
+        "sheet goods",
+        "dxf",
+        "svg",
+        "lovable"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/cutlist-optimizer/1.webp",
+          "alt": "CutList Optimizer start dialog explaining materials, parts, optimize and export",
+          "caption": "Start screen"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-06",
+        "none": true
+      }
     }
   ]
 }
