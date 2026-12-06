@@ -6,8 +6,18 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 05 Dec 2026 22:12:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 00:44:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>AI app and game building has grown about 6% a week since June</title>
+    <link>https://remadebyai.com/news/ai-built-software-growth-2026-12/</link>
+    <guid isPermaLink="true">https://remadebyai.com/news/ai-built-software-growth-2026-12/</guid>
+    <pubDate>Sun, 06 Dec 2026 00:44:00 GMT</pubDate>
+    <dc:creator>Dennis Baker</dc:creator>
+    <category>News</category>
+    <category>Analysis</category>
+    <description>We counted six months of public GitHub activity. Commits co-written by Claude grew 4.7x and new game projects built with Claude Code grew 3.7x, while GitHub as a whole grew 1.4x. Here is the data, the method and the caveats.</description>
+  </item>
   <item>
     <title>New this week: 75 AI-built apps and games, from a native VS Code rebuild to a 3D strategy game in your browser</title>
     <link>https://remadebyai.com/news/new-this-week-2026-12-06/</link>

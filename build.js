@@ -861,6 +861,12 @@ function renderMd(md) {
       continue;
     }
     if (/^---+$/.test(b)) { current.push('<hr>'); continue; }
+    if (b.split('\n').length >= 3 && b.split('\n').every(l => /^\|.*\|$/.test(l.trim())) && /^\|[\s:|-]+\|$/.test(b.split('\n')[1].trim())) {
+      const cells = l => l.trim().slice(1, -1).split('|').map(c => inlineMd(c.trim()));
+      const [h, , ...rows] = b.split('\n');
+      current.push(`<div class="article-table"><table><thead><tr>${cells(h).map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${cells(r).map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+      continue;
+    }
     if (b.split('\n').every(l => /^[-*]\s+/.test(l))) {
       current.push(`<ul>${b.split('\n').map(l => `<li>${inlineMd(l.replace(/^[-*]\s+/, ''))}</li>`).join('')}</ul>`); continue;
     }
