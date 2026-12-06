@@ -21967,6 +21967,1469 @@
         "checked": "2026-12-05",
         "none": true
       }
+    },
+    {
+      "name": "4096 Torch",
+      "slug": "4096-torch",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Merge-number lane runner",
+      "description": "Run down a dark crypt with a numbered torch, merge it with matching number ghosts to double it, and burn up the smaller ones on the way to a 4096 torch.",
+      "category": "Games",
+      "genres": [
+        "Arcade",
+        "Puzzle"
+      ],
+      "url": "https://4096x.itch.io/4096-torch",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "4096x",
+      "icon": "🔥",
+      "longDescription": "Ghosts carrying numbers come down five lanes. Run into the one that matches your torch and the two merge, so 16 becomes 32. Smaller ghosts burn up for points, bigger ones with red eyes put out one of your three flames, and catching twins lights them again. Your torch only lights the ghosts near you, and everything speeds up as it grows.\n\nA run takes a minute or two. It plays with a tap or swipe on phones and the arrow keys on a computer, and you get three short rewinds per game. It was made for AI Browser Game Jam 5 and is one of a series of 4096 merge games from the same maker.",
+      "builtWithAI": "The game page says it \"was designed, balanced and coded with Claude (Anthropic's AI)\", with the rules tuned by simulated bot players, all graphics drawn in code and the sounds generated in the browser. Made for AI Browser Game Jam 5 (https://4096x.itch.io/4096-torch).",
+      "keywords": [
+        "4096",
+        "merge",
+        "ghosts",
+        "torch",
+        "runner",
+        "halloween",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/4096-torch/1.webp",
+          "alt": "A dark crypt with five lanes of numbered ghosts and the player's torch showing 16",
+          "caption": "Merging a 16"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Art Cat Burglar",
+      "slug": "art-cat-burglar",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Wordless 3D stealth puzzle",
+      "description": "Sneak through a 3D museum where every famous painting has been redrawn as a cat, cut the laser wires, lure guards with coins and slip out with the frame.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Puzzle"
+      ],
+      "url": "https://aelysium.itch.io/art-cat-burglar",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "Elymar Apao (aely)",
+      "icon": "🐈‍⬛",
+      "longDescription": "You are a cat burglar in a museum whose masterpieces have all been replaced by cats. Click a tile or use the arrow keys to move, throw coins to pull guards off their routes, and beat a timing mini-game on each junction box to cut the laser walls. Once a guard spots you the cat stops sneaking and runs.\n\nThere are eleven levels, a tutorial plus ten famous paintings, with three kinds of guard and three stars to earn on each. There are no words anywhere: it was made for Jamference AI Game Jam Hack 3, whose rule was no text. Progress saves in the browser.",
+      "builtWithAI": "The maker writes: \"Claude (Claude Code) wrote and tested the code under Ely's direction.\" ChatGPT image generation made the cat paintings and textures, Higgsfield and Tripo the 3D characters, Mixamo the animations and Suno the music (https://aelysium.itch.io/art-cat-burglar).",
+      "keywords": [
+        "stealth",
+        "museum",
+        "cat",
+        "heist",
+        "paintings",
+        "no text",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/art-cat-burglar/1.webp",
+          "alt": "Title screen: a black cat burglar in a museum hall of cat paintings",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/art-cat-burglar/2.webp",
+          "alt": "A guard's red view cone in an isometric museum corridor with laser beams",
+          "caption": "Avoiding a guard"
+        },
+        {
+          "src": "/assets/apps/art-cat-burglar/3.webp",
+          "alt": "The laser junction-box timing mini-game above a museum room",
+          "caption": "Cutting the lasers"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Spears of Exekias",
+      "slug": "spears-of-exekias",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Turn-based artillery duel",
+      "description": "A turn-based artillery duel between two ancient Greek vases: fling spears like a slingshot, turn your vase at the last moment to block, and restore the painting behind you.",
+      "category": "Games",
+      "genres": [
+        "Strategy",
+        "Fighting"
+      ],
+      "url": "https://ans106.itch.io/exa",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "Santo (ans106)",
+      "icon": "🏺",
+      "longDescription": "You play Ajax, painted on a vase, in a duel inside the look of Exekias's famous 2,500-year-old painting. Drag back and release to throw, and pick one of four faces of your vase: the hoplite hits hard, the shield blocks, the chariot throws two spears and the lyre mends a crack. You can turn once while an enemy spear is in the air, and a perfectly timed turn sends it back.\n\nThree rival vases stand between you and the restored painting, followed by a harder rematch. There is no written text beyond the logo: the game teaches with gestures, pictures and sound, with English narration and the heroes counting their stones in Ancient Greek. It plays with a mouse or on a phone held sideways.",
+      "builtWithAI": "The itch.io AI disclosure lists AI-assisted code, graphics, sounds and text, and it was made for Jamference AI Game Jam Hack 3, an AI game jam. The ZeroLu awesome-claude-games list notes that Claude Code and Codex helped create the code and procedural artwork (https://ans106.itch.io/exa).",
+      "keywords": [
+        "greek",
+        "vase",
+        "ajax",
+        "achilles",
+        "artillery",
+        "exekias",
+        "no text",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/spears-of-exekias/1.webp",
+          "alt": "Two painted Greek heroes duelling between two vases with a spear impact flash",
+          "caption": "A spear lands"
+        },
+        {
+          "src": "/assets/apps/spears-of-exekias/2.webp",
+          "alt": "Aiming a spear from the right-hand vase in black-figure style",
+          "caption": "Aiming"
+        },
+        {
+          "src": "/assets/apps/spears-of-exekias/3.webp",
+          "alt": "The throw arc drawn across the vase painting",
+          "caption": "The throw"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Paper Moon",
+      "slug": "paper-moon",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Atmospheric 3D roll-along",
+      "description": "Roll a little toilet-paper roll from a candlelit marble bathroom down to a moonlit beach in a quiet, wordless 3D adventure built as a single HTML file.",
+      "category": "Games",
+      "genres": [
+        "Platformer",
+        "Adventure"
+      ],
+      "url": "https://appsbymeredith.itch.io/paper-moon",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "Apps by Meredith",
+      "icon": "🌙",
+      "longDescription": "One late night a roll of toilet paper heads out to see the sea. You roll it left and right through a marble bathroom, across a pool terrace and down to the beach, with checkpoints along the way and best times saved in the browser. There is no face and no dialogue: the roll breathes, looks around and flinches through procedural animation.\n\nThe whole game is one self-contained HTML file of about 6.4 MB built on Three.js, with real-time water reflections, a wave-driven ocean, procedural marble, wood and sand, and sound synthesised live. It plays on keyboard or by holding either half of a touch screen, best in landscape.",
+      "builtWithAI": "The game page says it was \"Made with Claude Opus 5.5 and Three.js r170\", with all textures generated in code and the game tested by automated playthrough bots (https://appsbymeredith.itch.io/paper-moon).",
+      "keywords": [
+        "toilet paper",
+        "moon",
+        "beach",
+        "three.js",
+        "relaxing",
+        "single file"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/paper-moon/1.webp",
+          "alt": "A paper roll on a marble bathroom counter beside a white orchid",
+          "caption": "The bathroom"
+        },
+        {
+          "src": "/assets/apps/paper-moon/2.webp",
+          "alt": "Rolling along a lit shelf past a stack of paper rolls",
+          "caption": "On the shelf"
+        },
+        {
+          "src": "/assets/apps/paper-moon/3.webp",
+          "alt": "The roll at the moonlit sea with a glittering path of light on the water",
+          "caption": "The sea at last"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Bayun",
+      "slug": "bayun",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Folk-tale step puzzle",
+      "description": "A turn-based riddle climb up a singing cat's pillar from Slavic folklore, played as a small bronze golem who cannot fall asleep.",
+      "category": "Games",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "url": "https://atlas-house.itch.io/bayun",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "Atlas (atlas-house)",
+      "icon": "🔔",
+      "longDescription": "The cat Kot Bayun sings a whole village to sleep, except Nemko, a little golem cast from a church bell. Over three nights you climb his pillar one step at a time, previewing each move before you commit. Step straight into a creature to fight it, or diagonally to offer it a gift: each one lacks something, and Bayun gives the secret away in a riddle. The right gift turns his servant against him.\n\nWhich side of the pillar you climb changes what Bayun does, fighting cracks your bell, and dreams you leave behind add cracks at dawn. Hounds, crows, a grey wolf, a rusalka and Baba Yaga stand in the way, and there are five endings. It won 15th place overall at Jamference AI Game Jam Hack 1.",
+      "builtWithAI": "The itch.io AI disclosure lists AI-assisted code, graphics, sounds and text, for Jamference AI Game Jam Hack 1. The ZeroLu awesome-claude-games list notes that Claude Opus 5.5 wrote the Godot game and helped with the character and art pipelines (https://atlas-house.itch.io/bayun).",
+      "keywords": [
+        "folklore",
+        "cat",
+        "golem",
+        "riddles",
+        "baba yaga",
+        "godot",
+        "turn-based"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/bayun/1.webp",
+          "alt": "A snowy village asleep inside an ornate painted frame",
+          "caption": "The sleeping village"
+        },
+        {
+          "src": "/assets/apps/bayun/2.webp",
+          "alt": "The pillar grid with hounds, a birch and dream lights",
+          "caption": "Climbing the pillar"
+        },
+        {
+          "src": "/assets/apps/bayun/3.webp",
+          "alt": "Kot Bayun, a dark blue scribbled cat with yellow eyes",
+          "caption": "Kot Bayun"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Siege Wing",
+      "slug": "siege-wing",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Helicopter vs medieval army",
+      "description": "Fly one modern attack helicopter against a medieval warlord's castle, army, ballistae and trebuchets, with ten minutes to bring it all down.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Flight",
+        "Action"
+      ],
+      "url": "https://bannerfall.itch.io/siege-wing",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "bannerfall",
+      "icon": "🚁",
+      "longDescription": "A warlord has dug in on a ridge with a castle, six field formations, archer companies, ballistae on the towers and trebuchets in the yard. You have a cannon, rockets and lock-on missiles. Phase one is breaking the knights around each banner; phase two is the castle itself.\n\nIt is a 3D Three.js game with physics-based flight: the mouse pitches and rolls, A and D yaw, W and S climb and descend, and C switches to a cockpit view. Lower the graphics quality in the settings if the frame rate drops.",
+      "builtWithAI": "The maker's itch.io AI disclosure says: \"I used Fable 5.2 for game design, 3D modelling and software development. Eleven labs for creating the sound.\" In the comments the maker adds that all the graphics were made by Fable 5.2 (https://bannerfall.itch.io/siege-wing).",
+      "keywords": [
+        "helicopter",
+        "medieval",
+        "castle",
+        "siege",
+        "three.js",
+        "webgl"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/siege-wing/1.webp",
+          "alt": "Title screen over a wide valley with a castle on a distant ridge",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/siege-wing/2.webp",
+          "alt": "The helicopter firing on the castle walls, with a radar and hit markers",
+          "caption": "Hitting the walls"
+        },
+        {
+          "src": "/assets/apps/siege-wing/3.webp",
+          "alt": "The illustrated pilot's field guide explaining the mission",
+          "caption": "Field guide"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "summary": "Coverage is limited to a few itch.io comments. A player who looked into the source praised the look and the surprisingly real flight physics but found the controls hard; another asked for co-op or a ground assault mode and noted the limited content and some performance issues.",
+        "praise": [
+          "Graphics and atmosphere",
+          "Realistic flight physics"
+        ],
+        "complaints": [
+          "Hard controls",
+          "Not much content yet",
+          "Performance issues"
+        ],
+        "sources": [
+          {
+            "title": "Siege Wing comments",
+            "site": "itch.io",
+            "url": "https://bannerfall.itch.io/siege-wing",
+            "date": "2026-11-14",
+            "who": "BrainDebugger",
+            "quote": "The game looks amazing! The graphics, atmosphere, and overall concept are really impressive."
+          },
+          {
+            "title": "Siege Wing comments",
+            "site": "itch.io",
+            "url": "https://bannerfall.itch.io/siege-wing",
+            "date": "2026-11-12",
+            "who": "Boyakishan",
+            "quote": "Limited in, quite a lot of y'know. Content, but very cool."
+          }
+        ]
+      }
+    },
+    {
+      "name": "HUNGERETH",
+      "slug": "hungereth",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Torch-survival roguelite",
+      "description": "A top-down dungeon survival roguelite where your torch is your health: it drains over time, burns foes that get close and feeds on what they drop.",
+      "category": "Games",
+      "genres": [
+        "Roguelike",
+        "Action"
+      ],
+      "url": "https://clipmarz.itch.io/hungereth",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "Remini Anis (clipmarz)",
+      "icon": "🕯️",
+      "longDescription": "Foes come out of the dark in waves while your light drains. The flame burns whatever gets close and the ash they leave feeds it again, and level-ups offer a choice of three cards you can reroll. Between descents you wake in a cell where the keeper turns ash into permanent upgrades on a 38-skill tree, including a short dash.\n\nThe goal is to survive until dawn and win your freedom. It has voiced narration, volume, brightness, screen-shake and flash settings, and a gentler mode. The maker made it deliberately hard.",
+      "builtWithAI": "The game page says: \"Most of this game was made with AI. The code, design and sound mixing were done with Claude by Anthropic\". The art was generated with SpriteCook and the voices with Kokoro-82M; the music and sound effects are credited CC0 and CC BY packs (https://clipmarz.itch.io/hungereth).",
+      "keywords": [
+        "torch",
+        "dungeon",
+        "bullet hell",
+        "survival",
+        "skill tree",
+        "littlejs",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/hungereth/1.webp",
+          "alt": "Title art: a figure holding a torch in a stone dungeon under a barred window",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/hungereth/2.webp",
+          "alt": "An ember-bearer walking a dark dungeon floor with the light meter at the top",
+          "caption": "Into the dark"
+        },
+        {
+          "src": "/assets/apps/hungereth/3.webp",
+          "alt": "A boss called The Starved Warden with a column of fire",
+          "caption": "The Starved Warden"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Laser Dot",
+      "slug": "laser-dot",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Lead-the-cat puzzle",
+      "description": "You are only a robot's laser pointer: lead a cat around seven rooms to knock things off tables, ride a cat taxi and set off a chain reaction, against the clock.",
+      "category": "Games",
+      "genres": [
+        "Puzzle"
+      ],
+      "url": "https://cocolitocollective.itch.io/laser-dot",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "CocolitoCollective",
+      "icon": "🔴",
+      "longDescription": "The only control is the red dot. The cat notices it, stalks it and pounces, so you lead it where you need it: knock the mug off the desk, get the cat into a box while a robot vacuum roams, ride the cat taxi while the alarm clock slowly wakes the dog, and in the garage start a chain reaction that drops the red sled. Even the menus work by getting the cat to settle in a box.\n\nSeven rooms run in order against the clock, with bronze, silver and gold times and saved bests. It began at Jamference AI Game Jam Hack 1 (theme Cat and Robot, movement input only) and this version 1.1 added the rooms and music players asked for. The jam version is still a download.",
+      "builtWithAI": "The itch.io AI disclosure lists AI-assisted code, graphics and sounds. The ZeroLu awesome-claude-games list notes that two Claude sessions built it in 26 batches the creator approved (https://cocolitocollective.itch.io/laser-dot).",
+      "keywords": [
+        "cat",
+        "laser pointer",
+        "robot",
+        "physics",
+        "chain reaction",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/laser-dot/1.webp",
+          "alt": "Hand-drawn bathroom where the cat chases the dot toward a toothbrush",
+          "caption": "Bathroom"
+        },
+        {
+          "src": "/assets/apps/laser-dot/2.webp",
+          "alt": "Kitchen room: knock the jar and the plant pot down",
+          "caption": "Kitchen"
+        },
+        {
+          "src": "/assets/apps/laser-dot/3.webp",
+          "alt": "Results card with room times and a best total of 3:02.2",
+          "caption": "A full run"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "summary": "Coverage is limited to itch.io jam comments. Players found it cute and innovative but short, and one suggested a domino-style expansion; version 1.1 added more rooms in response.",
+        "praise": [
+          "Cute and original",
+          "Simple puzzles with a new kind of control"
+        ],
+        "complaints": [
+          "Short"
+        ],
+        "sources": [
+          {
+            "title": "Laser Dot comments",
+            "site": "itch.io",
+            "url": "https://cocolitocollective.itch.io/laser-dot",
+            "date": "2026-10-09",
+            "who": "aely",
+            "quote": "Simple puzzles in an innovative gameplay."
+          },
+          {
+            "title": "Laser Dot comments",
+            "site": "itch.io",
+            "url": "https://cocolitocollective.itch.io/laser-dot",
+            "date": "2026-10-09",
+            "who": "Artifiction",
+            "quote": "Very cute game. I completed it fast. Maybe make an expansion?"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ARES OUTPOST",
+      "slug": "ares-outpost",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Free-placement tower defense campaign",
+      "description": "A sci-fi tower defense with no fixed lanes and a 50-operation campaign: research, build modular turrets, pick political doctrines and hold off titan-class swarms.",
+      "category": "Games",
+      "genres": [
+        "Tower defense",
+        "Strategy"
+      ],
+      "url": "https://coyne-studios.itch.io/ares-outpost",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "SLOP STUDIOS (coyne-studios)",
+      "icon": "🛰️",
+      "longDescription": "You build a base on a red planet and lay out your defences freely instead of filling fixed tower slots. The campaign has 50 operations, 32 decision scenarios, four political doctrines and twelve endings, with 173 research projects and 75 turret configurations across 16 weapon families, plus doctrine-only and signature super-turrets.\n\nBosses include titan-class threats, and an Endless Swarm mode opens after Operation 50. It is a Godot game in pixel art, still in development, playable in the browser.",
+      "builtWithAI": "The ZeroLu awesome-claude-games list notes that the creator built the Godot project using Claude models through Cursor; the itch.io page tags it AI Assisted and its AI disclosure covers code, graphics, sounds and text (https://coyne-studios.itch.io/ares-outpost).",
+      "keywords": [
+        "tower defense",
+        "turrets",
+        "sci-fi",
+        "mars",
+        "campaign",
+        "godot"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ares-outpost/1.webp",
+          "alt": "A walled base of turrets facing a giant insect boss",
+          "caption": "Titan-class threats"
+        },
+        {
+          "src": "/assets/apps/ares-outpost/2.webp",
+          "alt": "An orbital lance strike hitting the ground beside alien bugs",
+          "caption": "Orbital lance"
+        },
+        {
+          "src": "/assets/apps/ares-outpost/3.webp",
+          "alt": "Rows of turrets forming a killbox in front of the base",
+          "caption": "Engineered killboxes"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "summary": "Coverage is limited to a few itch.io comments. Players found it fun and called it a good defence game; one reported crashes, saves not working, a hard-to-read research screen and no tutorial.",
+        "praise": [
+          "Fun defence game"
+        ],
+        "complaints": [
+          "Crashes and broken saves (reported Aug 2026)",
+          "Research screen is hard to read",
+          "No tutorial"
+        ],
+        "sources": [
+          {
+            "title": "ARES OUTPOST comments",
+            "site": "itch.io",
+            "url": "https://coyne-studios.itch.io/ares-outpost",
+            "date": "2026-08-01",
+            "who": "Fiber-22",
+            "quote": "The game crashes after a while and the save does not work."
+          },
+          {
+            "title": "ARES OUTPOST comments",
+            "site": "itch.io",
+            "url": "https://coyne-studios.itch.io/ares-outpost",
+            "date": "2026-08-01",
+            "who": "Josh@helpers",
+            "quote": "Finally. Good defense game."
+          }
+        ]
+      }
+    },
+    {
+      "name": "ARGON DOMINATES",
+      "slug": "argon-dominates",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Liquid-swarm strategy",
+      "description": "Steer a swarm of thousands of argon atoms after your cursor and absorb every other noble gas in the chamber, in the spirit of the 1995 classic Liquid War.",
+      "category": "Games",
+      "genres": [
+        "RTS",
+        "Strategy"
+      ],
+      "url": "https://dexnazar.itch.io/argon-dominates",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "dexnazar",
+      "icon": "🟣",
+      "longDescription": "Your gas flows toward the cursor along the shortest path through the chamber. Push into neon, krypton or xenon and you wear their atoms down, and each one you break turns violet and joins you. Hold to discharge so the atoms near your cursor move and hit twice as hard until they overheat, or drop an ion beacon to split your gas in two.\n\nEach gas behaves differently: neon is fast and fragile, krypton slow and dense, xenon hunts your weakest group. Six abstract levels go from a two-chamber valve to the shells of a nucleus. It runs on mouse and keyboard or touch in landscape.",
+      "builtWithAI": "The itch.io AI disclosure lists AI-assisted code, graphics, sounds and text, and it was entered in three AI game jams. The ZeroLu awesome-claude-games list notes the creator credits Claude Code for the simulation, renderer, shaders, audio, levels, UI and tools (https://dexnazar.itch.io/argon-dominates).",
+      "keywords": [
+        "liquid war",
+        "swarm",
+        "noble gas",
+        "physics",
+        "abstract",
+        "neon",
+        "webgl"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/argon-dominates/1.webp",
+          "alt": "Violet argon flowing into a white gas inside a glowing circular chamber",
+          "caption": "Absorbing xenon"
+        },
+        {
+          "src": "/assets/apps/argon-dominates/2.webp",
+          "alt": "Level select for MOLECULE with blue and red gases in round chambers",
+          "caption": "MOLECULE"
+        },
+        {
+          "src": "/assets/apps/argon-dominates/3.webp",
+          "alt": "Violet argon filling the whole level under the word DOMINATED",
+          "caption": "Dominated"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Keep Scrolling, Keep The Flame",
+      "slug": "keep-scrolling-keep-the-flame",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Social-feed parody rhythm game",
+      "description": "Keep a tiny candle alive with a steady scrolling rhythm while an endless fake social feed throws scams, hot takes, CAPTCHAs from hell and algorithm surprises at you.",
+      "category": "Games",
+      "genres": [
+        "Arcade"
+      ],
+      "url": "https://dm9494.itch.io/keep-scrolling",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "dm9494",
+      "icon": "📱",
+      "longDescription": "The candle lives on your scrolling: keep a steady rhythm and it burns bright, stop and it starves, scroll like a maniac and the friction burns it down. Meanwhile you upvote the funny posts and delete the scams in a feed of 170 posts, from a toaster asking for better working conditions to fishing-based financial advice.\n\nThe algorithm keeps interrupting with reverse scrolling, pop-up storms, meme checkpoints, low-battery mode and surprise updates. Settings cover difficulty, text size, high contrast, reduced shake and a gentler alternative to the reverse-scroll event. Made in Godot for AI Browser Game Jam 5.",
+      "builtWithAI": "The game page says: \"every line was written by Claude in Claude Code\", and that Claude also wrote the 170 posts, event jokes and CAPTCHA sentences, while ChatGPT made the design brief, mockup and pictures (https://dm9494.itch.io/keep-scrolling).",
+      "keywords": [
+        "social media",
+        "doomscrolling",
+        "parody",
+        "satire",
+        "candle",
+        "captcha",
+        "godot",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/keep-scrolling-keep-the-flame/1.webp",
+          "alt": "The fake social feed with upvote and delete buttons and the torch-fuel meter",
+          "caption": "The feed"
+        },
+        {
+          "src": "/assets/apps/keep-scrolling-keep-the-flame/2.webp",
+          "alt": "A CAPTCHA FROM HELL asking which sentence is normal",
+          "caption": "CAPTCHA from hell"
+        },
+        {
+          "src": "/assets/apps/keep-scrolling-keep-the-flame/3.webp",
+          "alt": "Game-over card: The flame went out, with the run's stats",
+          "caption": "The flame went out"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "summary": "Coverage is limited to itch.io jam comments. Players enjoyed the jokes and the wild interruptions; criticism was that the interface is busy and that ignoring the posts still lets you last a long time. The maker fixed a checkpoint issue a player raised.",
+        "praise": [
+          "Funny posts and jokes",
+          "Surprising interruptions like the CAPTCHA and reverse scrolling"
+        ],
+        "complaints": [
+          "Busy interface",
+          "Easy to survive without reading posts"
+        ],
+        "sources": [
+          {
+            "title": "Keep Scrolling, Keep The Flame comments",
+            "site": "itch.io",
+            "url": "https://dm9494.itch.io/keep-scrolling",
+            "date": "2026-10-29",
+            "who": "rose-blackwolf-ai",
+            "quote": "The joke engine is the strongest thing in the build."
+          },
+          {
+            "title": "Keep Scrolling, Keep The Flame comments",
+            "site": "itch.io",
+            "url": "https://dm9494.itch.io/keep-scrolling",
+            "date": "2026-10-24",
+            "who": "Philip",
+            "quote": "I think you could minimalize the whole interface a lot to make it easier to start"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Castling Rights",
+      "slug": "castling-rights",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Chess castling puzzle",
+      "description": "Twenty chess puzzles with a single goal: clear and protect the path so your King can castle into the tower before the siege arrives.",
+      "category": "Games",
+      "genres": [
+        "Puzzle"
+      ],
+      "url": "https://hergal.itch.io/castling-rights",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "Hergal Games",
+      "icon": "♜",
+      "longDescription": "The King and Rook are the two pieces you can't move. You use everything else to dodge watched squares, bait greedy enemies, block warlock beams and break rune chains, all within a turn limit, then tap the King and the gold square to castle.\n\nThere are 20 levels, undo is free and hints are there if you get stuck. It is built in Godot for phones and browsers, made for Slapjam, a 48-hour AI game jam.",
+      "builtWithAI": "The game page says Claude via Claude Code \"wrote the game code, generated all the art (SVG), synthesised the sound effects and music, and designed 15 of the 20 levels (checked with a solver)\"; ChatGPT made the page image (https://hergal.itch.io/castling-rights).",
+      "keywords": [
+        "chess",
+        "castling",
+        "puzzle",
+        "king",
+        "rook",
+        "mobile",
+        "godot",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/castling-rights/1.webp",
+          "alt": "Title screen with a pink castle and cartoon chess pieces",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/castling-rights/2.webp",
+          "alt": "Level 1 board with the King and Rook and a siege counter",
+          "caption": "Make Room"
+        },
+        {
+          "src": "/assets/apps/castling-rights/3.webp",
+          "alt": "Level select showing 20 levels",
+          "caption": "20 levels"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "summary": "Coverage is limited to a handful of itch.io comments. Players liked it as a cute chess-style puzzle game; one turned the music off, saying Claude-made music tends to sound like random beeps.",
+        "praise": [
+          "Cute chess puzzle idea"
+        ],
+        "complaints": [
+          "The music"
+        ],
+        "sources": [
+          {
+            "title": "Castling Rights comments",
+            "site": "itch.io",
+            "url": "https://hergal.itch.io/castling-rights",
+            "date": "2026-09-30",
+            "who": "insanityninja7",
+            "quote": "I love this. I had to turn off the music. As a cutesy chess-ish puzzle game though this is fantastic."
+          }
+        ]
+      }
+    },
+    {
+      "name": "Wardlight Frontier",
+      "slug": "wardlight-frontier",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Voxel factory and terraforming",
+      "description": "Dig a hostile voxel planet, build a stacking factory with conveyors and pipes, terraform your land and carry the right colour of flame into each biome.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Open world"
+      ],
+      "url": "https://jpetree331.itch.io/wardlight-frontier",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "jpetree331",
+      "icon": "🪔",
+      "longDescription": "You are a scout racing four rivals to make the planet Halcyon fit to live on. Dig it into graded pellets, build crushers, furnaces and kilns that feed into one another, then belts, lifts, sorters, pipes, pumps and drones, powered by wind, sun and geothermal vents. As your Founding Index climbs, the land around your pod turns from haze to lichen, grass, rain and alien trees.\n\nEach biome is held back by one colour of flame, and the colours are real flame-test chemistry: rock salt burns amber, copper green, strontium crimson. Mix them for the storm cores. You never die: carry the wrong light and your suit just recalls you home. Made for AI Browser Game Jam 5.",
+      "builtWithAI": "The itch.io AI disclosure lists AI-assisted code, graphics, sounds and text. The ZeroLu awesome-claude-games list notes the developer's AI-usage note credits Anthropic Claude in Claude Code (https://jpetree331.itch.io/wardlight-frontier).",
+      "keywords": [
+        "factory",
+        "automation",
+        "terraforming",
+        "voxel",
+        "crafting",
+        "flame test",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/wardlight-frontier/1.webp",
+          "alt": "Conveyor belts and machines on red desert ground",
+          "caption": "The factory"
+        },
+        {
+          "src": "/assets/apps/wardlight-frontier/2.webp",
+          "alt": "A glowing green ward dome over the snowy night landscape",
+          "caption": "A ward of light"
+        },
+        {
+          "src": "/assets/apps/wardlight-frontier/3.webp",
+          "alt": "The scout in a spacesuit beside a giant tree at dusk",
+          "caption": "Exploring"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "WICK",
+      "slug": "wick",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Candle-cat puzzle platformer",
+      "description": "A puzzle platformer about a candle-cat whose wax is its health, height and light: drip it to build steps and bridges, but don't burn down before the next torch.",
+      "category": "Games",
+      "genres": [
+        "Platformer",
+        "Puzzle"
+      ],
+      "url": "https://hallucinatedgames.itch.io/wick",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "HallucinatedGames",
+      "icon": "🕯️",
+      "longDescription": "Wick burns down all the time, faster when running, and every jump costs a little wax. Wax is also your only tool: drip it into blobs to bridge gaps, make steps or stack a pillar mid-jump, and soak it back up when you're done. Torches are checkpoints and refuel you.\n\nFifteen levels run from a market street to the Castle Stair, with wind, rain, cobwebs, fuses, carts, ferries and wax-stealing moths, and a set piece in each level. It plays on keyboard, Xbox controller or touch, and the credits are honest about how an AI made it. Made for AI Browser Game Jam 5.",
+      "builtWithAI": "The ZeroLu awesome-claude-games list notes the creator says Claude Code with Claude Opus wrote, tested and deployed the code, levels, art and tools; the game's own credits roll is about how an AI made it (https://hallucinatedgames.itch.io/wick).",
+      "keywords": [
+        "candle",
+        "cat",
+        "wax",
+        "platformer",
+        "torch",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/wick/1.webp",
+          "alt": "Wick the candle-cat on a purple market street at night",
+          "caption": "Market Row"
+        },
+        {
+          "src": "/assets/apps/wick/2.webp",
+          "alt": "Sparks running along a fuse to a gate",
+          "caption": "Fuses and gates"
+        },
+        {
+          "src": "/assets/apps/wick/3.webp",
+          "alt": "A moth flying toward Wick's flame",
+          "caption": "Moths love a flame"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "summary": "Coverage is limited to itch.io jam comments, several from other jam entrants. Players liked how the wax does several jobs at once and that the level teaches by doing; one asked whether charging wax on death punishes struggling players.",
+        "praise": [
+          "The wax mechanic ties health, light and jumping together",
+          "Teaches by play"
+        ],
+        "complaints": [
+          "Dying costs the wax you need"
+        ],
+        "sources": [
+          {
+            "title": "WICK comments",
+            "site": "itch.io",
+            "url": "https://hallucinatedgames.itch.io/wick",
+            "date": "2026-10-24",
+            "who": "aporia-lands",
+            "quote": "The wax doing four jobs is the whole game, and nothing in it cheats that."
+          }
+        ]
+      }
+    },
+    {
+      "name": "Out of Frame",
+      "slug": "out-of-frame",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Jump-into-paintings 3D platformer",
+      "description": "Jump into famous paintings and explore each one as a 3D world in the artist's own style, fixing what's wrong so the picture on the gallery wall comes alive.",
+      "category": "Games",
+      "genres": [
+        "Platformer",
+        "Adventure"
+      ],
+      "url": "https://nyxalium.itch.io/out-of-frame",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "nyxalium",
+      "icon": "🖼️",
+      "longDescription": "A small creature made of primer lives in a gallery. Run at a painting and jump, and you land inside it: Van Gogh's The Starry Night built from brushstrokes, where you carry fallen stars back to the sky; Piranesi's Gothic Arch as an etching with endless stairs and walls you can walk up; and Hiroshige's Sudden Shower as a woodblock print being made.\n\nSit on a gallery bench to hear about each work from someone in the artist's life. There are no written words while you play, made for Jamference AI Game Jam Hack 3's no-text rule. It plays with keyboard and mouse, a gamepad or touch, best in Chrome or Firefox with sound on.",
+      "builtWithAI": "The itch.io AI disclosure lists AI-assisted code, graphics, sounds and text. The ZeroLu awesome-claude-games list notes that Claude Opus 5.5 implemented the three painting worlds, physics, gallery and effects (https://nyxalium.itch.io/out-of-frame).",
+      "keywords": [
+        "paintings",
+        "van gogh",
+        "starry night",
+        "hiroshige",
+        "piranesi",
+        "art",
+        "gallery",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/out-of-frame/1.webp",
+          "alt": "The primer creature in a red gallery hall lined with famous paintings",
+          "caption": "The gallery"
+        },
+        {
+          "src": "/assets/apps/out-of-frame/2.webp",
+          "alt": "Paintings including The Great Wave and Starry Night wrap around the creature",
+          "caption": "Into the paintings"
+        },
+        {
+          "src": "/assets/apps/out-of-frame/3.webp",
+          "alt": "Inside a pale woodblock-print world in falling rain",
+          "caption": "Sudden Shower"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Cerebronline",
+      "slug": "cerebronline",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Sci-fi online RPG prototype",
+      "description": "A third-person sci-fi RPG prototype in a canyon wasteland: fight bandits and a siege walker on foot, by car, bike or mech, loot, level up and trade.",
+      "category": "Games",
+      "genres": [
+        "RPG",
+        "Open world"
+      ],
+      "url": "https://pogorskii.itch.io/cerebronline",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "Pogorskii",
+      "icon": "🏜️",
+      "longDescription": "You start at Rustwake camp beyond the lights of Gateway, talk to the Lookout and head out into the Waste: the Dust Bandit Camp, or the Dustreaper, a siege walker guarding a scrapyard. Fight with rifle, fists and combat skills, loot drops, level up, trade with the Quartermaster, run supplies and repair vehicles.\n\nIt was built for the 2026 Epic AI MegaJam as a shared online world, but this browser build runs single-player and offline, without saves between visits. It needs desktop Chrome or Edge with WebGPU and downloads about 380 MB on first load.",
+      "builtWithAI": "The maker's itch.io AI disclosure says it was \"Built for the 2026 Epic AI MegaJam with AI coding agents (Claude Code, OpenAI Codex) writing most of the gameplay code and tooling.\" Some 3D models, textures, music and NPC text were AI-generated and edited; other assets are licensed Fab packs (https://pogorskii.itch.io/cerebronline).",
+      "keywords": [
+        "mmorpg",
+        "sci-fi",
+        "post-apocalyptic",
+        "wasteland",
+        "mech",
+        "webgpu",
+        "unreal"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/cerebronline/1.webp",
+          "alt": "The player standing in Rustwake camp under string lights and red canyon walls",
+          "caption": "Rustwake camp"
+        },
+        {
+          "src": "/assets/apps/cerebronline/2.webp",
+          "alt": "The inventory and equipment screen over the camp",
+          "caption": "Inventory"
+        },
+        {
+          "src": "/assets/apps/cerebronline/3.webp",
+          "alt": "A water tower and parked vehicles at the camp",
+          "caption": "The Waste"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Wake Word: Almost Home",
+      "slug": "wake-word-almost-home",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Smart-home horror mystery",
+      "description": "A 20-minute browser horror game: watch a family through a smart home's cameras and walls, take notes, and find out which of them isn't who they say before dawn.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Story and text"
+      ],
+      "url": "https://redrakam.itch.io/wake-word-almost-home",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free (pay what you want)",
+      "maker": "Redrakam",
+      "icon": "🏠",
+      "longDescription": "A smart home is keeping a dead woman's promise, and one of your family isn't who they say they are. You watch nine cameras in light and infrared, listen through the walls and write down what you notice. Ember, the house AI, sees everything you do but can't read your notebook, and it knows what time it is where you are.\n\nThere are four endings, decided by what you notice and who you trust. A microphone is optional, with English and Persian subtitles, a reduce-flashing option and a streamer mode. It's a standalone story after Night One. Content warning: grief, a child in danger, jump scares and flashing lights.",
+      "builtWithAI": "The itch.io AI disclosure lists AI-assisted code, graphics, sounds and text. The ZeroLu awesome-claude-games list describes it as built with Claude Code plus ChatGPT review (https://redrakam.itch.io/wake-word-almost-home).",
+      "keywords": [
+        "horror",
+        "smart home",
+        "cameras",
+        "mystery",
+        "psychological horror",
+        "persian"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/wake-word-almost-home/1.webp",
+          "alt": "The camera console showing an upstairs hallway at 11:14 PM",
+          "caption": "Watching the cameras"
+        },
+        {
+          "src": "/assets/apps/wake-word-almost-home/2.webp",
+          "alt": "Infrared view of the living room at 3:33 AM",
+          "caption": "Infrared at 3:33 AM"
+        },
+        {
+          "src": "/assets/apps/wake-word-almost-home/3.webp",
+          "alt": "The house at night in the rain under a street lamp",
+          "caption": "Almost home"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "TORCHDEEP",
+      "slug": "torchdeep",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Idle cave-lighting incremental",
+      "description": "An idle-incremental cave game: point a torch into total darkness and every patch you light stays lit, paying ember and ore for a better torch and the next cave.",
+      "category": "Games",
+      "genres": [
+        "Idle"
+      ],
+      "url": "https://kqmigqkqri.itch.io/torchdeep",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "kqmigqkqri",
+      "icon": "⛏️",
+      "longDescription": "Move the mouse and the torch works by itself. Walls cast real shadows, half-lit ground fades back if you leave it, and the torch has only seconds of fuel at first. When it gutters out you spend ember and ore on the upgrade tree, relight and push further.\n\nEight caves each add a rule: glow moss that spreads, cobwebs that eat light, flooded grottos and more. From 94% lit, the remaining dark pockets are marked so you never hunt for the last speck. A full playthrough takes an hour or more. Made for AI Browser Game Jam 5.",
+      "builtWithAI": "The itch.io AI disclosure lists AI-assisted code, graphics, sounds and text. The ZeroLu awesome-claude-games list notes the creator says Claude wrote the cave generation, light, upgrades, saves, screens and page (https://kqmigqkqri.itch.io/torchdeep).",
+      "keywords": [
+        "idle",
+        "incremental",
+        "cave",
+        "torch",
+        "light",
+        "upgrades",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/torchdeep/1.webp",
+          "alt": "The Mossy Hall cave half lit in green with the fuel gauge on the left",
+          "caption": "Mossy Hall"
+        },
+        {
+          "src": "/assets/apps/torchdeep/2.webp",
+          "alt": "The Crystal Vault lit in blue with ore counts on the right",
+          "caption": "Crystal Vault"
+        },
+        {
+          "src": "/assets/apps/torchdeep/3.webp",
+          "alt": "The fully lit Flooded Grotto map",
+          "caption": "Flooded Grotto: lit"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "summary": "Coverage is limited to itch.io comments. A player enjoyed it but found the last few percent of each cave a slow hunt; the maker added markers for the remaining dark spots and sped up the end of each cave.",
+        "praise": [
+          "Fun idle loop"
+        ],
+        "complaints": [
+          "The end of each cave dragged (since improved)"
+        ],
+        "sources": [
+          {
+            "title": "TORCHDEEP comments",
+            "site": "itch.io",
+            "url": "https://kqmigqkqri.itch.io/torchdeep",
+            "date": "2026-10-25",
+            "who": "Hexx_Vixtar",
+            "quote": "It was fun, but the later stages takes too long to light up an area in my opinion."
+          }
+        ]
+      }
+    },
+    {
+      "name": "Cindervale",
+      "slug": "cindervale",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Metroidvania bullet hell",
+      "description": "An underground metroidvania bullet hell with a grapple hook and online multiplayer, about three hours long.",
+      "category": "Games",
+      "genres": [
+        "Platformer",
+        "Shooter"
+      ],
+      "url": "https://mistercoconut.itch.io/cindervale",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "Mr. Coconut",
+      "icon": "🪝",
+      "longDescription": "Explore underground caves with a grapple hook while dodging curtains of bullets, fight slimes and bosses and trade with a goblin merchant. It has full online multiplayer and takes about three hours to finish.\n\nMade in Godot for the AI Browser Game Jam. Players say it is hard, and that the torch in the first slot lights the way but doesn't hurt enemies: use the second weapon to fight.",
+      "builtWithAI": "The maker writes that it was \"made entirely by Claude Code with some of my assistance!\" (https://mistercoconut.itch.io/cindervale).",
+      "keywords": [
+        "metroidvania",
+        "bullet hell",
+        "grapple",
+        "multiplayer",
+        "godot",
+        "game jam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/cindervale/1.webp",
+          "alt": "A pixel-art figure hanging from a grapple line inside a ring of fire",
+          "caption": "Cindervale"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "summary": "Coverage is limited to itch.io jam comments. Players called it a great game with a nice map but found it hard, and one was confused that the starting torch does no damage.",
+        "praise": [
+          "Nice map"
+        ],
+        "complaints": [
+          "Hard",
+          "Unclear which weapon hurts enemies"
+        ],
+        "sources": [
+          {
+            "title": "Cindervale comments",
+            "site": "itch.io",
+            "url": "https://mistercoconut.itch.io/cindervale",
+            "date": "2026-10-30",
+            "who": "rxzby",
+            "quote": "The game is really hard or I might just be bad lol, but the map is really nice!"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Danfo Run",
+      "slug": "danfo-run",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Lagos bus-driving arcade game",
+      "description": "Drive a yellow danfo minibus through real roads in Lagos, Ibadan and Abuja: load passengers, dodge okadas, beat the traffic and drop riders at their stops.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving",
+        "Arcade"
+      ],
+      "url": "https://danforun.com/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "price": "Free",
+      "maker": "Eureka (@eureka_seamless)",
+      "icon": "🚐",
+      "longDescription": "Stop in the yellow box to load passengers, drop them at their stop to get paid, and hop barriers with Space. Routes follow real roads and landmarks, starting with Ojuelegba to Yaba in Lagos, and there are races, a Danfo Cup, a garage for paint, stickers and horns, a radio and leaderboards. Waka mode is free roam on a 3D map of Nigeria.\n\nIt is free in the browser and as an Android app, and now asks you to sign in with Google or an email code before you play. The launch post on X passed 2,000 likes.",
+      "builtWithAI": "The maker wrote on X: \"My stack is simple: Claude as the dev partner, Three.js for the 3D, and GPT for the art.\" (https://x.com/eureka_seamless, Oct 22 2026; launch post https://x.com/eureka_seamless/status/2103938108668420286).",
+      "keywords": [
+        "danfo",
+        "lagos",
+        "nigeria",
+        "bus",
+        "driving",
+        "okada",
+        "three.js"
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "What the Water Keeps",
+      "slug": "what-the-water-keeps",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Dreamlike boat-ride walk",
+      "description": "A slow first-person boat ride through eight dreamlike places in one night, from a sunset landing to a sky of stars at first light. Nothing to win, nothing to lose.",
+      "category": "Games",
+      "genres": [
+        "Cozy and relaxing",
+        "Adventure"
+      ],
+      "url": "https://what-the-water-keeps.vercel.app/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "Kevin Ngo",
+      "icon": "🛶",
+      "longDescription": "You sit low in a small boat with a lantern at the bow while a young woman sculls from the stern. The river passes through eight very different places in a single night, and in each one someone has left a lamp burning.\n\nSteer and paddle with WASD or the arrow keys if you like, or just let the current carry you and drag to look around. It is a free demo that plays in the browser.",
+      "builtWithAI": "Kevin Ngo wrote on X: \"Claude Fable 5.2 made this game demo, playable in the browser\" (https://x.com/kevin_t_ngo/status/2119868968307695818, Nov 9 2026). The ZeroLu list also credits Tripo and Suno.",
+      "keywords": [
+        "boat",
+        "river",
+        "lanterns",
+        "walking simulator",
+        "relaxing",
+        "three.js"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/what-the-water-keeps/1.webp",
+          "alt": "Title over a sunset river landing with lanterns, lily pads and a rowing boat",
+          "caption": "Push off"
+        },
+        {
+          "src": "/assets/apps/what-the-water-keeps/2.webp",
+          "alt": "First-person view from the boat toward a wooden bridge and floating lotus lanterns",
+          "caption": "On the river"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Dread & District",
+      "slug": "dread-and-district",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Fantasy transport sim",
+      "description": "Run a coach company across a storybook fantasy map: draw road lines, assign crews and join up the villages, because Dark Lords rise where the roads give out.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "url": "https://dread-and-district.netlify.app/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "Ethan Mollick",
+      "icon": "🐉",
+      "longDescription": "King Osbert signs whatever he is handed, which is how a carter called Dot got a charter for the Dread & District Transit Authority. Every year brings a new charter with road permits and crews: draw a road line, put a crew on it to run a coach, and link the villages of the Lanes to their inn and market so nobody has to walk.\n\nAbout every fifty years a Dark Lord rises at Dread, and Dot reckons it happens where roads give out. The map is hand-drawn parchment, the writing is dry and funny, and a Sunday Service mode lets you play with nothing to lose. All services subject to dragons.",
+      "builtWithAI": "Ethan Mollick wrote on X that he gave \"Claude Fable 5.2 a vague paragraph asking for a fantasy transport sim with heart. Then I left it to a bunch of agents arguing about art, lore and jokes.\" (https://x.com/emollick/status/2120248525254742318, Nov 10 2026).",
+      "keywords": [
+        "transport",
+        "coaches",
+        "routes",
+        "fantasy",
+        "mini metro",
+        "dragons",
+        "logistics"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/dread-and-district/1.webp",
+          "alt": "Title screen over a painted map with a blue coach line between a station and a village",
+          "caption": "All services subject to dragons"
+        },
+        {
+          "src": "/assets/apps/dread-and-district/2.webp",
+          "alt": "The parchment map with Brindle Halt and The Halfway House, ready for the first road",
+          "caption": "Year 1"
+        },
+        {
+          "src": "/assets/apps/dread-and-district/3.webp",
+          "alt": "The Founding Charter signed by King Osbert with a road permit and a new crew",
+          "caption": "The Founding Charter"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Understory",
+      "slug": "understory",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Painted action-puzzle adventure",
+      "description": "Cross a painted forest world as the last seed of light, planting light to solve puzzles and beat five guardian bosses, with every pixel of art drawn by code.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Action"
+      ],
+      "url": "https://wavedash.com/games/understory",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "Danny Limanseta",
+      "icon": "🌱",
+      "longDescription": "A living ink called the blight is draining colour from the old forest and the seasons have stopped. You cross the rain-soaked fens, the lightless Rootdeep, the red maples of Emberwood and the snows of the High Stair to face five guardians turned to nightmares: the Old Stag, the Heron Queen, the Moth Mother, the Fox of Nine Embers and the Stone Ox.\n\nSeeds of light bloom into traps, lily bridges, stunning bursts, fire and roots. Combat rewards reading telegraphed attacks over twitch, with no loot or grind, and each victory brings a season back. It takes about 20 to 30 minutes and plays on keyboard and mouse, controller or touch on Wavedash.",
+      "builtWithAI": "Danny Limanseta wrote on X: \"I gave Sonnet 5.5 full artistic control for this game and told it to create an atmospheric action/puzzle RPG across 5 biomes, 5 guardian boss fights and it delivered, with some handholding from me.\" It is built on Three.js with procedural 2D art made by code (https://x.com/DannyLimanseta/status/2107505970809336071, Oct 6 2026).",
+      "keywords": [
+        "forest",
+        "boss fights",
+        "seasons",
+        "painted",
+        "three.js",
+        "wavedash"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/understory/1.webp",
+          "alt": "Title screen: UNDERSTORY over a sunlit painted forest canopy",
+          "caption": "A journey to the top of the world"
+        },
+        {
+          "src": "/assets/apps/understory/2.webp",
+          "alt": "The tiny glowing wanderer in a forest clearing seen from above",
+          "caption": "The first clearing"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Fall Line",
+      "slug": "fall-line",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Downhill mountain-bike game",
+      "description": "A downhill mountain-bike game in the browser: pick your line down forests, rock gardens, a burning ridge or a giant sand dune, crash hard, rewind and go again.",
+      "category": "Games",
+      "genres": [
+        "Sports",
+        "Racing and driving"
+      ],
+      "url": "https://fallline-9zo.pages.dev/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "maker": "BananaOfMercy",
+      "icon": "🚵",
+      "longDescription": "Four places to ride: Fernhollow, a forested mountain with 27 ways from top to foot; Alder Fold, with rhythm tables, rock and roots, in autumn, rain or snow; Sirocco, a run down a great sand dune; and Ember Ridge, a black line down a ridge on fire. Nothing downloads until you pick a map.\n\nThe controls go deep: pedal, front and rear brakes, weight forward and back, lean, pump and pop jumps, plus a two-second rewind, markers and a garage paid for by full runs. It is an early test version built in Three.js.",
+      "builtWithAI": "The maker wrote on X: \"Claude Fable 5.2 can't feel a bike. I can, so I spent 7 days riding every build and telling it what felt wrong. A downhill MTB game in three.js, playable in your browser.\" (https://x.com/BananaOfMercy/status/2123037856398733438).",
+      "keywords": [
+        "mtb",
+        "mountain bike",
+        "downhill",
+        "bike",
+        "three.js",
+        "physics"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/fall-line/1.webp",
+          "alt": "A rider in blue speeding down a sand dune toward an oasis",
+          "caption": "Sirocco"
+        },
+        {
+          "src": "/assets/apps/fall-line/2.webp",
+          "alt": "The map picker and full keyboard controls",
+          "caption": "Where to ride"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
+    },
+    {
+      "name": "Cruising Bones",
+      "slug": "cruising-bones",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Downhill skateboarding",
+      "description": "Four skeletons bomb the same mountain pass every dawn on longboards while the County tries to stop them, in a comic-book downhill skateboarding game.",
+      "category": "Games",
+      "genres": [
+        "Sports",
+        "Racing and driving"
+      ],
+      "url": "https://cruisingbones.com/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "icon": "🛹",
+      "longDescription": "Death gave Aloha, Dex, Sid and Nana one last morning, and they never stopped riding it. Race downhill on the Pass while the County throws speed cameras, roadworks and the Hearse Club at you, and a stranger from Port Sacrum wants the road closed for good. Each course is an issue of a comic, with races, roadblocks, close-call attacks and other events.\n\nThe free alpha plays in the browser with a dozen courses, rider gear and medals, and split-screen multiplayer for up to eight. A full release is planned for Steam, iOS, Android and Nintendo Switch.",
+      "builtWithAI": "The developer posted on Reddit's r/ClaudeAI that he built it with Claude Code and Claude, with Magnific and Tripo for art and BabylonJS as the engine, as summarised on X (https://x.com/RoundtableSpace/status/2114148685521076694, Oct 24 2026; https://reddit.com/r/ClaudeAI/comments/1xe7kwg/built_a_downhill_skateboarding_game_with_claude/).",
+      "keywords": [
+        "skateboard",
+        "longboard",
+        "downhill",
+        "skeletons",
+        "comic",
+        "babylonjs"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/cruising-bones/1.webp",
+          "alt": "Main menu: a skeleton in a Hawaiian shirt on a longboard on a mountain road",
+          "caption": "Aloha"
+        },
+        {
+          "src": "/assets/apps/cruising-bones/2.webp",
+          "alt": "Course select with twelve comic-book covers for The Pass",
+          "caption": "The Pass"
+        },
+        {
+          "src": "/assets/apps/cruising-bones/3.webp",
+          "alt": "Three comic panels: Last one down buys breakfast",
+          "caption": "Issue #1"
+        },
+        {
+          "src": "/assets/apps/cruising-bones/4.webp",
+          "alt": "The game's home page card with the Cruising Bones logo",
+          "caption": "Downhill for the dearly departed"
+        }
+      ],
+      "added": "2026-12-05",
+      "whatPeopleSay": {
+        "checked": "2026-12-05",
+        "none": true
+      }
     }
   ]
 }
