@@ -517,9 +517,6 @@ html[data-theme="light"] .feature-art .art-label { color: #2d6a22; }
 /* Featured card with a real screenshot (featureImage) instead of an illustration. */
 .shot-art img { display: block; width: 100%; height: auto; border-radius: 7px; box-shadow: 0 10px 26px #0008; }
 .feature-grid.pair .shot-art { padding: 8px; }
-/* Three featured cards: three across on very wide screens; otherwise two across and the odd one spans the row. */
-@media (min-width: 1061px) { .feature-grid.trio .feature:last-child:nth-child(odd) { grid-column: 1 / -1; } }
-@media (min-width: 2300px) { .feature-grid.trio { grid-template-columns: repeat(3, minmax(0, 1fr)); } .feature-grid.trio .feature:last-child:nth-child(odd) { grid-column: auto; } }
 
 /* News (/news/), articles, authors and the editorial policy (2026-11-29).
    Wide screens: the header, intro and panels spread across the window; text panels sit side by side. */

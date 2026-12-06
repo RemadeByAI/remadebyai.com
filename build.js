@@ -1084,12 +1084,13 @@ function featured(apps) {
       </article>`;
   }).join('\n      ');
   const shuffle = apps.length > 1
-    ? `\n    <script>(function(){var g=document.querySelector('#featured .feature-grid'),f=[].slice.call(g.children);for(var i=f.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=f[i];f[i]=f[j];f[j]=t;}f.forEach(function(a){g.appendChild(a);});})();</script>`
+    ? `\n    <script>(function(){var g=document.querySelector('#featured .feature-grid'),f=[].slice.call(g.children);for(var i=f.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=f[i];f[i]=f[j];f[j]=t;}f.forEach(function(a,i){if(i<2)g.appendChild(a);else g.removeChild(a);});})();</script>`
     : '';
+  // Shows 2 of the featured apps at a time, picked at random on each visit (user, 2026-12-06).
   const label = apps.length > 1 ? 'Featured projects' : 'Featured project';
   return `<section class="wrap" id="featured" aria-label="${label}">
     <p class="section-label">✦ ${label}</p>
-    <div class="feature-grid${apps.length > 1 ? ' pair' : ''}${apps.length === 3 ? ' trio' : ''}">
+    <div class="feature-grid${apps.length > 1 ? ' pair' : ''}">
       ${articles}
     </div>${shuffle}
   </section>`;
