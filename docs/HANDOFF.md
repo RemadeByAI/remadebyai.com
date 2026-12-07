@@ -12,6 +12,17 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps InCloseMail (ICM) and DesktopWiki (DW) are listed and featured, but the owner does **not** want EmuKey pushed hard: no new EmuKey filters, sections or promo copy.
 
+### Current state (2026-12-07, account switch, 4:40 AM Central)
+
+- **`main` is 2cc75e43 and live: 463 listings, 191 games.**
+  - **Hunt 26** (8ca9350f, live 2026-12-07 ~12:35 AM Central, owner tapped Go live): 15 apps + 8 games. IndexNow pinged 53 URLs (200) from the linked PC's built-in browser. Notes: `project-files/app-hunt/2026-12-07-hunt-26.md` (sources, held list). No screenshots yet: ProtoFlix, VoiceCraft, SHIP IT! Pinball, TheTerminal. GitHub README-phrase and topic searches still find good new picks; dedupe source URLs case-insensitively.
+  - **System / Light / Dark theme switch** (2cc75e43, same as browsedark.com), from another thread after hunt 26.
+  - Since 2026-12-06: 8 of our own hands-on reviews live (/reviews/), license labels fixed ("Source available" for NC/PolyForm/no-license), DesktopEdit featured, featured row shows 2 of the 3 featured apps (ICM, DW, DE) at random per visit, editor's picks (/picks/) and press page (/press/) live.
+- **Waiting on the owner:**
+  - **PC Gamer pitch** (thread "Get RemadeByAI picked up by a news site"): owner creates the pcgamer@remadebyai.com distribution list and grants Send As, then it goes out on a weekday morning.
+- **Scheduled:** Bluesky app of the day Day 3 (PDF4Free) posts by itself at 9 AM Central Mon Dec 7; Days 4-7 follow Tue-Fri at 9 AM.
+- **Next options offered (pick on a card):** hands-on review batch 3 (browser-playable picks, built-in browser, muted), hunt 27, the "test 200 vibe-coded games" study (see Ideas).
+
 ### Current state (2026-12-04)
 
 - **State on 2026-12-04 (newest):** `main` is bc3cd1a6 and live: **379 listings, 134 games**.
