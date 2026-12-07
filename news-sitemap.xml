@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://remadebyai.com/news/weekend-update-2026-12-06/</loc>
+    <news:news>
+      <news:publication><news:name>RemadeByAI</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-07T04:59:00-06:00</news:publication_date>
+      <news:title>61 more AI-built games and apps this weekend, plus our first hands-on reviews</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://remadebyai.com/news/ai-built-software-growth-2026-12/</loc>
     <news:news>
       <news:publication><news:name>RemadeByAI</news:name><news:language>en</news:language></news:publication>
