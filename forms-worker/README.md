@@ -56,3 +56,11 @@ Local sends are written to `.wrangler/tmp/email/` as .eml files instead of being
 delivered. Turnstile's test site key is `1x00000000000000000000AA`.
 `TURNSTILE_VERIFY_URL` can point the check at a local stub when
 challenges.cloudflare.com is unreachable.
+
+## Blocked senders (2026-12-07)
+
+`BLOCKED_EMAIL_DOMAINS` in `src/lib.js` lists bulk directory-submission services
+(first: `pingcub.com`, which sent 10 paid AI-tool requests on 2026-12-07). A request
+whose email is on that domain or a subdomain gets the normal "thanks" reply but
+sends no email. An optional comma-separated `BLOCKED_EMAIL_DOMAINS` Worker variable
+adds more domains without a code change.

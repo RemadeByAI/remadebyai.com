@@ -2,7 +2,7 @@
 // POST /submit with the "List your app" form fields. Checks Turnstile,
 // validates the fields, then emails the request via Cloudflare Email Routing.
 import { EmailMessage } from 'cloudflare:email';
-import { buildSubmission, buildMime, json } from './lib.js';
+import { buildSubmission, buildMime, isBlockedSender, json } from './lib.js';
 
 export default {
   async fetch(request, env) {
@@ -37,6 +37,9 @@ export default {
 
     const { data, errors } = buildSubmission(form);
     if (errors.length) return json({ ok: false, error: errors.join(' ') }, 400, cors);
+
+    // Blocked bulk submitters: pretend success so they don't retry, but send nothing.
+    if (isBlockedSender(data.email, env.BLOCKED_EMAIL_DOMAINS || '')) return json({ ok: true }, 200, cors);
 
     const raw = buildMime({
       from: env.FROM_ADDRESS, fromName: env.FROM_NAME || 'RemadeByAI forms', to: env.TO_ADDRESS,

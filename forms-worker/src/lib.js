@@ -20,6 +20,17 @@ const LONG = ['about', 'ai_how'];
 // required when the form actually has them (keeps old cached pages working).
 const NEW_FIELDS = ['ai_how'];
 
+// Bulk directory-submission services whose requests we never list (owner's pick, 2026-12-07).
+// A match on the email domain (or a subdomain of it) is dropped quietly, like the honeypot.
+export const BLOCKED_EMAIL_DOMAINS = ['pingcub.com'];
+
+export function isBlockedSender(email, extra = '') {
+  const domain = (email || '').toLowerCase().split('@')[1] || '';
+  if (!domain) return false;
+  const list = BLOCKED_EMAIL_DOMAINS.concat(extra.split(',').map(s => s.trim().toLowerCase()).filter(Boolean));
+  return list.some(d => domain === d || domain.endsWith('.' + d));
+}
+
 const EMAIL_RE = /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[^\s@<>()",;:]+$/;
 const URL_RE = /^https?:\/\/[^\s]+$/i;
 
