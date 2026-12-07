@@ -376,17 +376,18 @@ html.viewer-open { overflow: hidden; }
 .badge-pick span { color: var(--muted); font-size: .85rem; }
 .badge-page code { font-family: var(--mono); font-size: .88em; }
 /* ---------- Light / dark mode (2026-11-22) ----------
-   Dark is the default. A tiny script at the top of every page's <head> sets html[data-theme] from
-   localStorage "theme" (same key as InCloseMail and DesktopWiki) before anything paints; the header
-   button (site.js) flips it. Without JavaScript there is no data-theme, the page stays dark and the
-   button is hidden. Dark Reader is told to leave the site alone in both modes (meta darkreader-lock). */
-.theme-toggle { display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; min-height: 36px; padding: 0 12px; border: 1px solid #3b5141; border-radius: 6px; background: transparent; color: var(--muted); cursor: pointer; font-size: .88rem; white-space: nowrap; }
-.theme-toggle:hover { border-color: var(--green); color: var(--green); }
-.theme-toggle .icon { font-size: 1rem; line-height: 1; }
-html:not([data-theme]) .theme-toggle { display: none; }
-html[data-theme="dark"] .theme-toggle .to-dark, html[data-theme="light"] .theme-toggle .to-light { display: none; }
-.theme-toggle > span { display: inline-flex; align-items: center; gap: 6px; }
-@media (max-width: 470px) { .theme-toggle .label { display: none; } }
+   System is the default (2026-12-07; dark before). A tiny script at the top of every page's <head> sets
+   html[data-theme] from localStorage "theme" (same key as the other EmuKey sites) or the system setting
+   before anything paints; the header switch (System / Light / Dark, site.js) changes it. Without
+   JavaScript there is no data-theme, the page stays dark and the switch is hidden. Dark Reader is told to leave the site alone in both modes (meta darkreader-lock). */
+
+.theme-switch { flex: 0 0 auto; display: flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 11px; background: var(--panel); }
+.theme-switch button { display: grid; place-items: center; width: 34px; height: 32px; padding: 0; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; }
+.theme-switch button:hover { color: var(--ink); }
+.theme-switch button[aria-pressed="true"] { background: #c2ff94; color: #101a12; }
+html[data-theme="light"] .theme-switch button[aria-pressed="true"] { background: var(--green); color: #ffffff; }
+.theme-switch svg { width: 18px; height: 18px; }
+html:not([data-theme]) .theme-switch { display: none; }
 
 html[data-theme="light"] {
   color-scheme: light;
@@ -397,7 +398,6 @@ html[data-theme="light"] {
   --muted: #4d5f52;
   --green: #2f7a1c;
 }
-html[data-theme="light"] .theme-toggle { border-color: #b9cbbd; }
 html[data-theme="light"] .skip { color: #fff; }
 html[data-theme="light"] .site-search input { border-color: #b9cbbd; background-color: #fff; }
 html[data-theme="light"] .site-search input:focus { border-color: #6c9a5f; }

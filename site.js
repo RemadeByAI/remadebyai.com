@@ -256,25 +256,36 @@
   });
 })();
 
-// Light/dark mode button in the header. The <head> script (build.js siteAssets) has already applied the
-// saved choice; this flips html[data-theme], saves it under localStorage "theme" and keeps the
-// color-scheme and theme-color metas in step. Dark is the default.
+// Color theme switch in the header: System (the default), Light or Dark, the same switch as browsedark.com.
+// The <head> script (build.js siteAssets) has already applied the choice; this keeps html[data-theme], the
+// color-scheme and theme-color metas and the pressed button in step, and saves the choice under localStorage "theme".
 (() => {
   const root = document.documentElement;
   const metaScheme = document.querySelector('meta[name="color-scheme"]');
   const metaColor = document.querySelector('meta[name="theme-color"]');
-  const label = theme => theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode';
-  const apply = theme => {
+  const media = window.matchMedia('(prefers-color-scheme: light)');
+  let choice = 'system';
+  try {
+    const saved = localStorage.getItem('theme');
+    if (saved === 'light' || saved === 'dark') choice = saved;
+  } catch (e) { /* storage may be off */ }
+  const apply = () => {
+    const theme = choice === 'system' ? (media.matches ? 'light' : 'dark') : choice;
     root.setAttribute('data-theme', theme);
+    root.setAttribute('data-theme-choice', choice);
     if (metaScheme) metaScheme.content = theme;
     if (metaColor) metaColor.content = theme === 'light' ? '#f5f8f3' : '#090d0b';
-    document.querySelectorAll('.theme-toggle').forEach(b => b.setAttribute('aria-label', label(theme)));
+    document.querySelectorAll('[data-theme-set]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.themeSet === choice)));
   };
-  apply(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
-  document.querySelectorAll('.theme-toggle').forEach(button => button.addEventListener('click', () => {
-    const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-    apply(next);
-    try { localStorage.setItem('theme', next); } catch (e) { /* private mode: still switches for this page */ }
+  apply();
+  media.addEventListener('change', () => { if (choice === 'system') apply(); });
+  document.querySelectorAll('[data-theme-set]').forEach(button => button.addEventListener('click', () => {
+    choice = button.dataset.themeSet;
+    try {
+      if (choice === 'system') localStorage.removeItem('theme');
+      else localStorage.setItem('theme', choice);
+    } catch (e) { /* private mode: still switches for this page */ }
+    apply();
   }));
 })();
 
