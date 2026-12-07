@@ -26697,6 +26697,749 @@
         "checked": "2026-12-07",
         "none": true
       }
+    },
+    {
+      "name": "NekoDrop",
+      "slug": "nekodrop",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Apple AirDrop (on Windows)",
+      "description": "Send and receive AirDrop on a Windows laptop with its own Wi-Fi card, and stay online while you do.",
+      "category": "File sharing",
+      "url": "https://github.com/zheznanohana/nekodrop",
+      "linkText": "Download",
+      "source": "https://github.com/zheznanohana/nekodrop",
+      "download": "https://github.com/zheznanohana/nekodrop/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "GPL-2.0",
+      "maker": "zheznanohana",
+      "icon": "📲",
+      "longDescription": "NekoDrop makes a Windows PC show up in an iPhone, iPad or Mac AirDrop list, using the laptop's built-in Intel, MediaTek or Realtek Wi-Fi card. No USB adapter, no Linux VM and no turning off Secure Boot: it runs in user mode, and on Intel and MediaTek cards the same card keeps you on Wi-Fi while AirDrop works. The maker measured about 53 MB/s both ways.\n\nIt also speaks several Android sharing systems (Quick Share, Xiaomi, Huawei Share, the Mutual Transmission Alliance) and LocalSend, most marked experimental, and can relay files between them. Files go out from an AirDrop-style radar view, an Explorer right-click, drag and drop, or Ctrl+V. Only download it from the GitHub Releases page: the README warns about fake sites.",
+      "builtWithAI": "425 of its 889 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "airdrop",
+        "windows airdrop",
+        "file transfer",
+        "quick share",
+        "localsend",
+        "iphone to pc",
+        "wifi"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/nekodrop/1.webp",
+          "alt": "The AirDrop radar showing nearby devices",
+          "caption": "Radar"
+        },
+        {
+          "src": "/assets/apps/nekodrop/2.webp",
+          "alt": "Sending files to an iPhone",
+          "caption": "Send"
+        },
+        {
+          "src": "/assets/apps/nekodrop/3.webp",
+          "alt": "The device list in dark mode",
+          "caption": "Devices"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "RDCManagerX",
+      "slug": "rdcmanagerx",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Microsoft Remote Desktop Connection Manager (RDCMan)",
+      "description": "An RDP connection manager that opens RDCMan files and adds split-screen sessions and window-sized resolution.",
+      "category": "Networking",
+      "url": "https://mvanrijnen.github.io/RDCManagerX/",
+      "linkText": "Download",
+      "source": "https://github.com/mvanrijnen/RDCManagerX",
+      "download": "https://github.com/mvanrijnen/RDCManagerX/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "Maurits van Rijnen",
+      "icon": "🖥️",
+      "longDescription": "RDCManagerX keeps your servers in a tree like Microsoft's Remote Desktop Connection Manager, reads and writes its .rdg files, and adds what RDCMan never had: the remote desktop follows the size of the window, and the session area splits into a grid of up to 6 by 3 panes, each with its own tabs that you drag between panes.\n\nIt also has a password vault, Wake-on-LAN, an optional check that shows which hosts are reachable, Active Directory groups, and routes through Tailscale or an RD Gateway. English and Dutch, 64-bit Windows, built with Delphi 12, with a full manual in HTML and PDF.",
+      "builtWithAI": "82 of its 83 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "rdp",
+        "remote desktop",
+        "rdcman",
+        "rdp manager",
+        "tailscale",
+        "rd gateway",
+        "sysadmin"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/rdcmanagerx/1.webp",
+          "alt": "Two panes of live sessions beside an Active Directory group",
+          "caption": "Split view"
+        },
+        {
+          "src": "/assets/apps/rdcmanagerx/2.webp",
+          "alt": "Four sessions in a 2 by 2 grid in the dark theme",
+          "caption": "2 x 2 grid"
+        },
+        {
+          "src": "/assets/apps/rdcmanagerx/3.webp",
+          "alt": "Sessions in tabs",
+          "caption": "Tabs"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Sténo",
+      "slug": "steno",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Otter.ai and Granola",
+      "description": "A meeting assistant that transcribes calls on your own Mac or Linux PC and writes the notes with your own AI agent.",
+      "category": "Productivity",
+      "url": "https://getsteno.app",
+      "linkText": "Visit site",
+      "source": "https://github.com/NakileSolutions/Steno",
+      "download": "https://github.com/NakileSolutions/Steno/releases/latest",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "Nakile Solutions",
+      "icon": "📝",
+      "longDescription": "Sténo transcribes Teams, Zoom, Slack, Meet, Discord and FaceTime calls as well as in-person meetings, live and on your computer, with your voice kept apart from the other side. Afterwards it writes the summary and action items, and you can ask it questions out loud; it can look things up in your code, Jira, Confluence or Datadog.\n\nThe writing is done by an AI coding agent you already pay for (Claude Code, Codex, Gemini CLI, OpenCode) or by a local model that works offline. Audio and transcripts never leave the machine, there is no account or telemetry, and it never posts anything for you. Nothing is recorded until you start it. English and French.",
+      "builtWithAI": "595 commit messages are co-authored by Claude across its 562 commits (checked 2026-12-07).",
+      "keywords": [
+        "meeting notes",
+        "transcription",
+        "otter",
+        "granola",
+        "zoom",
+        "teams",
+        "local",
+        "privacy",
+        "linux"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/steno/1.webp",
+          "alt": "A meeting summary in the light theme",
+          "caption": "Summary"
+        },
+        {
+          "src": "/assets/apps/steno/2.webp",
+          "alt": "Live transcription in the dark theme",
+          "caption": "Live"
+        },
+        {
+          "src": "/assets/apps/steno/3.webp",
+          "alt": "Searching past meetings",
+          "caption": "Search"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Stenografista",
+      "slug": "stenografista",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Otter.ai and MacWhisper",
+      "description": "A Mac call recorder that keeps both sides on separate tracks, then transcribes, names speakers and summarizes locally.",
+      "category": "Audio",
+      "url": "https://stenografista.com",
+      "linkText": "Visit site",
+      "source": "https://github.com/pantafive/stenografista",
+      "download": "https://github.com/pantafive/stenografista/releases/latest",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "pantafive",
+      "icon": "🎙️",
+      "longDescription": "Stenografista notices when any app takes the microphone (Zoom, Telegram, Discord, FaceTime, Meet in a browser) and asks before it records. Your voice and the call's sound go on separate tracks, and only the calling app's audio is captured, so music and notifications stay out.\n\nTranscription runs on the Mac with Whisper, Parakeet or GigaAM, voices are told apart and remembered once you name them, and a local language model writes a summary by topic. A Firefox extension passes participant names from Google Meet and Jitsi. Apple Silicon, macOS 14.2 or later; DMG or Homebrew.",
+      "builtWithAI": "All 18 of its commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "call recorder",
+        "transcription",
+        "whisper",
+        "meeting notes",
+        "mac",
+        "local",
+        "speaker diarization"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/stenografista/1.webp",
+          "alt": "A call transcript with speakers",
+          "caption": "Transcript"
+        },
+        {
+          "src": "/assets/apps/stenografista/2.webp",
+          "alt": "The topic summary of a call",
+          "caption": "Summary"
+        },
+        {
+          "src": "/assets/apps/stenografista/3.webp",
+          "alt": "Speakers recognized in a call",
+          "caption": "Speakers"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Paddock",
+      "slug": "paddock",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to the Home Assistant dashboard",
+      "description": "A wall-tablet interface for Home Assistant: lights, shutters, heating, cameras, music, energy and schedules.",
+      "category": "Home",
+      "url": "https://github.com/paduction/paddock",
+      "linkText": "Get it",
+      "source": "https://github.com/paduction/paddock",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "Paduction (David Cellier)",
+      "icon": "🏠",
+      "longDescription": "Paddock turns a tablet on the wall into a calm control panel for a Home Assistant house, with screens for lights, shutters, heating, cameras, music, a home cinema, energy and cleaning. It also runs on a phone and as a desktop app. Screens you don't configure simply don't appear.\n\nSchedules and modes (\"Leaving\", \"Good night\", the pool pump from 6 to 8, shutters at sunset) are made on the wall and run by Home Assistant. Everything about your home lives in one paddock.yaml in your Home Assistant, and a discover command writes the first draft for you. Setup needs Node and a terminal. The full Figma design kit is free too.",
+      "builtWithAI": "24 of its 79 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "home assistant",
+        "wall tablet",
+        "dashboard",
+        "smart home",
+        "kiosk",
+        "lights",
+        "energy"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/paddock/1.webp",
+          "alt": "The Paddock home screen in the dark theme",
+          "caption": "Home"
+        },
+        {
+          "src": "/assets/apps/paddock/2.webp",
+          "alt": "The lights screen",
+          "caption": "Lights"
+        },
+        {
+          "src": "/assets/apps/paddock/3.webp",
+          "alt": "The energy screen",
+          "caption": "Energy"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Windows Chosen Utilities",
+      "slug": "windows-chosen-utilities",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to CCleaner and Windows tweak tools",
+      "description": "One portable Windows 11 app for clean-up, repair, updates, tweaks, Windows ISOs and app installs.",
+      "category": "Utilities",
+      "url": "https://github.com/misal1337/windows-chosen-utilities",
+      "linkText": "Download",
+      "source": "https://github.com/misal1337/windows-chosen-utilities",
+      "download": "https://github.com/misal1337/windows-chosen-utilities/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "misal1337",
+      "icon": "🧰",
+      "longDescription": "A single portable exe with no installer, drawn in the Windows 11 style with Mica and your accent colour. It gathers the jobs people usually do with a pile of scripts: disk clean-up, Windows repair (SFC, DISM and friends), manual updates, everyday tweaks, network fixes, downloading Windows ISOs, building ISOs from ESD files, installing and removing apps, and installing Microsoft 365 apps straight from Microsoft's CDN.\n\nAnything that needs admin rights asks once through UAC. The README says the only official download is the GitHub Releases page and shows how to check the SHA-256; the built-in updater checks it too.",
+      "builtWithAI": "21 of its 31 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "windows 11",
+        "cleanup",
+        "tweaks",
+        "repair",
+        "iso",
+        "debloat",
+        "portable"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/windows-chosen-utilities/1.webp",
+          "alt": "Disk Clean-up page",
+          "caption": "Clean-up"
+        },
+        {
+          "src": "/assets/apps/windows-chosen-utilities/2.webp",
+          "alt": "Windows Repair page",
+          "caption": "Repair"
+        },
+        {
+          "src": "/assets/apps/windows-chosen-utilities/3.webp",
+          "alt": "Misc Tweaks page",
+          "caption": "Tweaks"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "ArcDockWin",
+      "slug": "arcdockwin",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to the Windows taskbar (macOS-style dock)",
+      "description": "A macOS-style dock and menu bar for Windows 11, written in Rust as one small exe.",
+      "category": "Utilities",
+      "url": "https://github.com/claudsondouglas/ArcDockWin",
+      "linkText": "Download",
+      "source": "https://github.com/claudsondouglas/ArcDockWin",
+      "download": "https://github.com/claudsondouglas/ArcDockWin/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "Claudson Douglas",
+      "icon": "⚓",
+      "longDescription": "ArcDockWin replaces the Windows 11 taskbar with a Mac-like dock and a menu bar across the top. The dock has real blurred glass, magnifies icons under the pointer, shows a dot under running apps, bounces an icon that wants attention, and lets you drag to pin, unpin and reorder. Scroll over an app to cycle through its windows.\n\nIt is a single exe with no runtime, drawn natively with Win32, Direct2D and Composition, and can show on every monitor. The maker calls it a hobby project shared as is, in English, Brazilian Portuguese and Traditional Chinese.",
+      "builtWithAI": "36 of its 124 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "dock",
+        "taskbar",
+        "macos dock",
+        "menu bar",
+        "windows 11",
+        "rust"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/arcdockwin/1.webp",
+          "alt": "The dock and menu bar on a Windows 11 desktop",
+          "caption": "Desktop"
+        },
+        {
+          "src": "/assets/apps/arcdockwin/2.webp",
+          "alt": "Dock settings",
+          "caption": "Settings"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "SubCast",
+      "slug": "subcast",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Snipd and Language Reactor",
+      "description": "Follow English podcasts and YouTube with side-by-side Chinese subtitles, AI study notes and questions answered with timestamps.",
+      "category": "Audio",
+      "url": "https://subcast.qiaomu.ai",
+      "linkText": "Visit site",
+      "source": "https://github.com/joeseesun/subcast",
+      "download": "https://github.com/joeseesun/subcast/releases/latest",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "Joe Sun (向阳乔木)",
+      "icon": "🎧",
+      "longDescription": "SubCast is a desktop app for Chinese speakers who want to follow long English podcasts and YouTube shows. Subscribe to YouTube channels, Apple Podcasts, Xiaoyuzhou or any RSS feed and new episodes come in by themselves. It uses official subtitles when there are any, otherwise transcribes on your computer, then translates line by line so both languages sit side by side.\n\nFor a quick start there is an AI guide to each episode and a deep-read view, and you can ask questions: every answer links its timestamps back to the spoken words. The interface is in Chinese.",
+      "builtWithAI": "254 of its 453 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "podcast",
+        "youtube",
+        "subtitles",
+        "bilingual",
+        "chinese",
+        "language learning",
+        "transcription"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/subcast/1.webp",
+          "alt": "SubCast home with subscribed shows",
+          "caption": "Home"
+        },
+        {
+          "src": "/assets/apps/subcast/2.webp",
+          "alt": "An episode with side-by-side subtitles",
+          "caption": "Episode"
+        },
+        {
+          "src": "/assets/apps/subcast/3.webp",
+          "alt": "Asking questions about an episode",
+          "caption": "Ask"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Spool",
+      "slug": "spool",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Superhuman",
+      "description": "A fast, keyboard-driven email client for macOS, drawn on the GPU in Rust with Zed's gpui.",
+      "category": "Email",
+      "url": "https://joedesigns.com/spool",
+      "linkText": "Download",
+      "source": "https://github.com/wes/spool",
+      "download": "https://github.com/wes/spool/releases/latest/download/Spool.dmg",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "Wes Edling",
+      "icon": "🧵",
+      "longDescription": "Spool asks what email would feel like if Zed were a mail client: Rust end to end, no Electron, the interface drawn on the GPU, and a web view only for showing HTML mail the way its sender laid it out. It is driven from the keyboard with a command palette and vim-style keys, and works with Gmail and IMAP.\n\nYou can try it without connecting an account: the first window offers a demo mailbox of 50,000 made-up messages, kept apart from your mail and deleted in one click. Signed and notarized, updates itself, macOS 13 or later on Apple silicon and Intel.",
+      "builtWithAI": "6 of its 13 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "email client",
+        "mac mail",
+        "superhuman",
+        "gmail",
+        "imap",
+        "keyboard",
+        "rust"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/spool/1.webp",
+          "alt": "The Spool inbox",
+          "caption": "Inbox"
+        },
+        {
+          "src": "/assets/apps/spool/2.webp",
+          "alt": "The priority view",
+          "caption": "Priority"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Laeticia's Corner",
+      "slug": "laeticias-corner",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Download",
+      "alternative": "Cozy isometric decorating in an ancient world",
+      "genres": [
+        "Cozy and relaxing",
+        "Simulation"
+      ],
+      "description": "Decorate a small corner of land in an isometric pixel-art world; what you build decides who comes to stay.",
+      "url": "https://github.com/yappologistic/laeticias-corner",
+      "source": "https://github.com/yappologistic/laeticias-corner",
+      "download": "https://github.com/yappologistic/laeticias-corner/releases",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "license": "MPL-2.0",
+      "maker": "yappologistic",
+      "icon": "🌷",
+      "longDescription": "Paint the ground, plant trees and flowers, place a cottage and garden pieces. There is no score, money, timer or way to fail. What you build decides who moves in: ducks find the pond, a cat naps on the bench, hens peck between the beds and fireflies come out at night. Laeticia, who lives there, now and then makes a small wish, and granting it unlocks new pieces and opens up the land around you.\n\nBeyond the corner the world goes on, with roads, rivers, harbours and three busy ancient cities, Rome, Athens and Pārsa. Seasons and weather move across the map, and every sprite, sound and piece of music comes from the project's own generators. Pre-alpha, for Windows and Linux.",
+      "builtWithAI": "583 of its 656 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "cozy",
+        "decorating",
+        "pixel art",
+        "isometric",
+        "rome",
+        "athens",
+        "relaxing"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/laeticias-corner/1.webp",
+          "alt": "The amphitheatre in Rome on a winter day",
+          "caption": "Rome"
+        },
+        {
+          "src": "/assets/apps/laeticias-corner/2.webp",
+          "alt": "Laeticia's home corner",
+          "caption": "The corner"
+        },
+        {
+          "src": "/assets/apps/laeticias-corner/3.webp",
+          "alt": "The agora in Athens",
+          "caption": "Athens"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Cold Smoke",
+      "slug": "cold-smoke",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Play now",
+      "alternative": "Endless, calm downhill skiing",
+      "genres": [
+        "Sports",
+        "Cozy and relaxing"
+      ],
+      "description": "Ski an endless mountain that never repeats, from morning to aurora night. One HTML file, every picture and sound made by code.",
+      "url": "https://huisky.xyz/cold-smoke/play",
+      "source": "https://github.com/huiskylabs/cold-smoke",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Huisky",
+      "icon": "⛷️",
+      "longDescription": "A calm, endless run down a mountain that never repeats. There is no score to chase and nothing to unlock: you carve, jump and tuck while the light turns from morning to sunset to night under the aurora.\n\nThe whole game is one page of about 1.6 MB with no image, sound or model files: the snow, trees, clouds, skier, animals, music and wind are all generated by about 18,000 lines of JavaScript and shaders, WebGPU first with a WebGL2 fallback.",
+      "builtWithAI": "The README says it was \"made by talking to an AI\", built with Claude (mostly Claude Fable 5.2); 354 of its 445 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "skiing",
+        "snow",
+        "endless",
+        "relaxing",
+        "webgpu",
+        "procedural",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/cold-smoke/1.webp",
+          "alt": "Skiing above a sea of clouds by day",
+          "caption": "Day"
+        },
+        {
+          "src": "/assets/apps/cold-smoke/2.webp",
+          "alt": "A jump at sunset",
+          "caption": "Sunset"
+        },
+        {
+          "src": "/assets/apps/cold-smoke/3.webp",
+          "alt": "Night skiing under the aurora",
+          "caption": "Night"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "trainsworld",
+      "slug": "trainsworld",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Play now",
+      "alternative": "Build railways on a map of the whole world",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "description": "Lay track and stations on a real world map and watch who rides your trains and who takes the car.",
+      "url": "https://anita.garden/trainsworld/",
+      "source": "https://github.com/circularsquare/trainsworld",
+      "platforms": [
+        "Web"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "Anita Chen",
+      "icon": "🚆",
+      "longDescription": "Start in New York, London, Paris, Guangzhou, Tokyo or anywhere on the map, then lay track, place stations and set up lines (buses and ferries too). The game models where people live and want to go and works out, trip by trip, who rides your trains and who drives, shown as bubbles that turn from red to green.\n\nA tutorial walks you through your first line. Normal and sandbox modes, in a dozen languages. The simulation runs in Rust compiled to WebAssembly on a MapLibre map.",
+      "builtWithAI": "The README says most of the code was written by Claude, with Anita designing, playing and reviewing the changes (checked 2026-12-07).",
+      "keywords": [
+        "trains",
+        "railway",
+        "transit",
+        "city builder",
+        "map",
+        "simulation",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/trainsworld/1.webp",
+          "alt": "New York at the start of a game, homes shown as bubbles",
+          "caption": "New York"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "I Would Have Gotten Away With It",
+      "slug": "i-would-have-gotten-away-with-it",
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Play now",
+      "alternative": "Play the villain of a cartoon haunted-house mystery",
+      "genres": [
+        "Strategy",
+        "Puzzle"
+      ],
+      "description": "You are the villain of Grimsby Manor: dress up as a monster and scare off every visitor before the meddling kids unmask you.",
+      "url": "https://i-would-have-gotten-away-with-it.netlify.app",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Ethan Mollick",
+      "icon": "👻",
+      "longDescription": "A haunting in three nights, told from the other side of the classic cartoon mystery. You run Grimsby Manor, pick a monster costume and set up scares to send visitors running, while a group of nosy kids (and their capybara) try to catch you and pull off the mask.\n\nA rehearsal night teaches the controls, then each night adds rooms and new visitors. The game calls itself an original parody. Free in the browser.",
+      "builtWithAI": "Ethan Mollick posted it on X as made with Claude Fable 5.2 (via awesome-claude-fable-games; game checked 2026-12-07).",
+      "keywords": [
+        "haunted house",
+        "villain",
+        "parody",
+        "mystery",
+        "ethan mollick",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/i-would-have-gotten-away-with-it/1.webp",
+          "alt": "Title screen at the gates of Grimsby Manor",
+          "caption": "Title"
+        },
+        {
+          "src": "/assets/apps/i-would-have-gotten-away-with-it/2.webp",
+          "alt": "The grand foyer on the rehearsal night",
+          "caption": "Grand foyer"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "The Waking River",
+      "slug": "the-waking-river",
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Play now",
+      "alternative": "Sail a golden boat through sleeping worlds",
+      "genres": [
+        "Adventure",
+        "Cozy and relaxing"
+      ],
+      "description": "Steer a golden boat down a river through five sleeping worlds that wake as you pass.",
+      "url": "https://rivergame-kappa.vercel.app",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Florence (@flxrnc)",
+      "icon": "⛵",
+      "longDescription": "A short, dreamy 3D voyage. You steer with A and D or the arrow keys while the river carries you through five worlds, from a misty golden marsh to drowned marble ruins, gathering lights along the way (26 in all). Drag to look around, and press C for a film camera.\n\nThe maker shared the full prompt used to make it.",
+      "builtWithAI": "The maker posted it on X as made with Claude Fable 5.2 and shared the prompt (via awesome-claude-fable-games; game checked 2026-12-07).",
+      "keywords": [
+        "boat",
+        "river",
+        "relaxing",
+        "3d",
+        "fantasy",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-waking-river/1.webp",
+          "alt": "The boat on a golden misty marsh",
+          "caption": "Marsh"
+        },
+        {
+          "src": "/assets/apps/the-waking-river/2.webp",
+          "alt": "Sailing between white marble ruins",
+          "caption": "Ruins"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
     }
   ]
 }

@@ -9,10 +9,132 @@
   <lastBuildDate>Mon, 07 Dec 2026 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
   <item>
+    <title>The Waking River: Sail a golden boat through sleeping worlds</title>
+    <link>https://remadebyai.com/apps/the-waking-river/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/the-waking-river/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Adventure</category>
+    <category>Cozy and relaxing</category>
+    <description>Steer a golden boat down a river through five sleeping worlds that wake as you pass. (Web · Free)</description>
+  </item>
+  <item>
+    <title>I Would Have Gotten Away With It: Play the villain of a cartoon haunted-house mystery</title>
+    <link>https://remadebyai.com/apps/i-would-have-gotten-away-with-it/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/i-would-have-gotten-away-with-it/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:59:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Strategy</category>
+    <category>Puzzle</category>
+    <description>You are the villain of Grimsby Manor: dress up as a monster and scare off every visitor before the meddling kids unmask you. (Web · Free)</description>
+  </item>
+  <item>
+    <title>trainsworld: Build railways on a map of the whole world</title>
+    <link>https://remadebyai.com/apps/trainsworld/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/trainsworld/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:58:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Simulation</category>
+    <category>Strategy</category>
+    <description>Lay track and stations on a real world map and watch who rides your trains and who takes the car. (Web · Free · AGPL-3.0)</description>
+  </item>
+  <item>
+    <title>Cold Smoke: Endless, calm downhill skiing</title>
+    <link>https://remadebyai.com/apps/cold-smoke/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/cold-smoke/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:57:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Sports</category>
+    <category>Cozy and relaxing</category>
+    <description>Ski an endless mountain that never repeats, from morning to aurora night. One HTML file, every picture and sound made by code. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Laeticia's Corner: Cozy isometric decorating in an ancient world</title>
+    <link>https://remadebyai.com/apps/laeticias-corner/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/laeticias-corner/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:56:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Cozy and relaxing</category>
+    <category>Simulation</category>
+    <description>Decorate a small corner of land in an isometric pixel-art world; what you build decides who comes to stay. (Windows, Linux · Free · MPL-2.0)</description>
+  </item>
+  <item>
+    <title>Spool: Alternative to Superhuman</title>
+    <link>https://remadebyai.com/apps/spool/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/spool/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:55:00 GMT</pubDate>
+    <category>Email</category>
+    <description>A fast, keyboard-driven email client for macOS, drawn on the GPU in Rust with Zed's gpui. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>SubCast: Alternative to Snipd and Language Reactor</title>
+    <link>https://remadebyai.com/apps/subcast/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/subcast/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:54:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>Follow English podcasts and YouTube with side-by-side Chinese subtitles, AI study notes and questions answered with timestamps. (Windows, macOS, Linux · Free · AGPL-3.0)</description>
+  </item>
+  <item>
+    <title>ArcDockWin: Alternative to the Windows taskbar (macOS-style dock)</title>
+    <link>https://remadebyai.com/apps/arcdockwin/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/arcdockwin/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:53:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A macOS-style dock and menu bar for Windows 11, written in Rust as one small exe. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Windows Chosen Utilities: Alternative to CCleaner and Windows tweak tools</title>
+    <link>https://remadebyai.com/apps/windows-chosen-utilities/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/windows-chosen-utilities/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:52:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>One portable Windows 11 app for clean-up, repair, updates, tweaks, Windows ISOs and app installs. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Paddock: Alternative to the Home Assistant dashboard</title>
+    <link>https://remadebyai.com/apps/paddock/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/paddock/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:51:00 GMT</pubDate>
+    <category>Home</category>
+    <description>A wall-tablet interface for Home Assistant: lights, shutters, heating, cameras, music, energy and schedules. (Web, Windows, macOS, Linux · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Stenografista: Alternative to Otter.ai and MacWhisper</title>
+    <link>https://remadebyai.com/apps/stenografista/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/stenografista/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:50:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>A Mac call recorder that keeps both sides on separate tracks, then transcribes, names speakers and summarizes locally. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Sténo: Alternative to Otter.ai and Granola</title>
+    <link>https://remadebyai.com/apps/steno/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/steno/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:49:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>A meeting assistant that transcribes calls on your own Mac or Linux PC and writes the notes with your own AI agent. (macOS, Linux · Free · MIT)</description>
+  </item>
+  <item>
+    <title>RDCManagerX: Alternative to Microsoft Remote Desktop Connection Manager (RDCMan)</title>
+    <link>https://remadebyai.com/apps/rdcmanagerx/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/rdcmanagerx/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:48:00 GMT</pubDate>
+    <category>Networking</category>
+    <description>An RDP connection manager that opens RDCMan files and adds split-screen sessions and window-sized resolution. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>NekoDrop: Alternative to Apple AirDrop (on Windows)</title>
+    <link>https://remadebyai.com/apps/nekodrop/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/nekodrop/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:47:00 GMT</pubDate>
+    <category>File sharing</category>
+    <description>Send and receive AirDrop on a Windows laptop with its own Wi-Fi card, and stay online while you do. (Windows · Free · GPL-2.0)</description>
+  </item>
+  <item>
     <title>Wrongly Drawn: 3D doodle action-puzzle</title>
     <link>https://remadebyai.com/apps/wrongly-drawn/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/wrongly-drawn/</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:46:00 GMT</pubDate>
     <category>Games</category>
     <category>Puzzle</category>
     <category>Action</category>
@@ -23,7 +145,7 @@
     <title>Claw Survival: Pixel-art island survival roguelike</title>
     <link>https://remadebyai.com/apps/claw-survival/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/claw-survival/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:59:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:45:00 GMT</pubDate>
     <category>Games</category>
     <category>Roguelike</category>
     <category>Action</category>
@@ -33,7 +155,7 @@
     <title>Vibe Jet: Browser multiplayer jet flying game</title>
     <link>https://remadebyai.com/apps/vibe-jet/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/vibe-jet/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:58:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:44:00 GMT</pubDate>
     <category>Games</category>
     <category>Flight</category>
     <category>Arcade</category>
@@ -43,7 +165,7 @@
     <title>GitHub Dungeons: Terminal roguelike built from your code</title>
     <link>https://remadebyai.com/apps/gh-dungeons/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/gh-dungeons/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:57:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:43:00 GMT</pubDate>
     <category>Games</category>
     <category>Roguelike</category>
     <description>A GitHub CLI extension that turns any repository into a procedurally generated roguelike dungeon in your terminal. (Windows, macOS, Linux · Free · No license file (free))</description>
@@ -52,7 +174,7 @@
     <title>TheTerminal: 3D container port management sim</title>
     <link>https://remadebyai.com/apps/the-terminal/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/the-terminal/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:56:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:42:00 GMT</pubDate>
     <category>Games</category>
     <category>Simulation</category>
     <category>Strategy</category>
@@ -62,7 +184,7 @@
     <title>SHIP IT! Pinball: Original pinball table about vibe coding</title>
     <link>https://remadebyai.com/apps/ship-it-pinball/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/ship-it-pinball/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:55:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:41:00 GMT</pubDate>
     <category>Games</category>
     <category>Arcade</category>
     <description>An original web pinball table where a coder who cannot read code ships app after app by clicking Accept All. (Web · Free · MIT)</description>
@@ -71,7 +193,7 @@
     <title>HALDANE-4: Procedural ASCII deep-sea horror</title>
     <link>https://remadebyai.com/apps/haldane-4/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/haldane-4/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:54:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:40:00 GMT</pubDate>
     <category>Games</category>
     <category>Adventure</category>
     <category>Story and text</category>
@@ -81,7 +203,7 @@
     <title>Michi-Neko: The Cat Philosopher's Path: Cozy cat exploration in a Kyoto valley</title>
     <link>https://remadebyai.com/apps/michi-neko/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/michi-neko/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:53:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:39:00 GMT</pubDate>
     <category>Games</category>
     <category>Cozy and relaxing</category>
     <category>Adventure</category>
@@ -92,7 +214,7 @@
     <title>TempSweep: Alternative to CCleaner</title>
     <link>https://remadebyai.com/apps/tempsweep/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/tempsweep/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:52:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:38:00 GMT</pubDate>
     <category>Utilities</category>
     <description>A tiny portable Windows cleaner for temp folders and developer build caches like node_modules, .gradle and .next. (Windows · Free · MIT)</description>
   </item>
@@ -100,7 +222,7 @@
     <title>MacroHard Todo: Alternative to Microsoft To Do</title>
     <link>https://remadebyai.com/apps/macrohard-todo/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/macrohard-todo/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:51:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:37:00 GMT</pubDate>
     <category>Productivity</category>
     <description>A local-first to-do app that keeps the Microsoft To Do workflow, imports your lists in one click and syncs over WebDAV. (Windows, macOS, Linux, Android, iOS · Free · MIT)</description>
   </item>
@@ -108,7 +230,7 @@
     <title>VoiceCraft: Alternative to Wispr Flow and Otter</title>
     <link>https://remadebyai.com/apps/voicecraft/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/voicecraft/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:50:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:36:00 GMT</pubDate>
     <category>Audio</category>
     <description>Dictation in any app and meeting notes on your Mac, with speech recognition running on the Mac itself. (macOS · Free · PolyForm Noncommercial 1.0.0 (source available))</description>
   </item>
@@ -116,7 +238,7 @@
     <title>kdraft: Alternative to Altium Draftsman</title>
     <link>https://remadebyai.com/apps/kdraft/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/kdraft/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:49:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:35:00 GMT</pubDate>
     <category>3D and CAD</category>
     <description>Fabrication and assembly drawings for KiCad boards, with a desktop editor and a command-line tool. (Windows, macOS, Linux · Free · GPL-3.0)</description>
   </item>
@@ -124,7 +246,7 @@
     <title>StellarVisor: Alternative to Adobe Acrobat Reader and Universal Viewer</title>
     <link>https://remadebyai.com/apps/stellarvisor/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/stellarvisor/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:48:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:34:00 GMT</pubDate>
     <category>Office</category>
     <description>One light reader and editor for 350+ file types: PDFs you can edit and sign, Word documents, Markdown, ebooks, music and more. (Windows, Linux · Free · GPL-3.0)</description>
   </item>
@@ -132,7 +254,7 @@
     <title>OpenRecover: Alternative to Recuva and EaseUS Data Recovery</title>
     <link>https://remadebyai.com/apps/openrecover/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/openrecover/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:47:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:33:00 GMT</pubDate>
     <category>Backup</category>
     <description>Free, open-source file recovery for SSDs, hard drives, USB sticks, SD cards and disk images, with no size limit or paywall. (Windows, Linux · Free · MIT)</description>
   </item>
@@ -140,7 +262,7 @@
     <title>What Leaves Home: Alternative to Fing and Firewalla insights</title>
     <link>https://remadebyai.com/apps/what-leaves-home/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/what-leaves-home/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:46:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:32:00 GMT</pubDate>
     <category>Networking</category>
     <description>Shows what each device in your home talks to on the internet, graded A to F in plain words, on top of AdGuard Home or Pi-hole. (Linux, Web · Free · Apache-2.0)</description>
   </item>
@@ -148,7 +270,7 @@
     <title>SnipKeep: Alternative to Greenshot (auto-save)</title>
     <link>https://remadebyai.com/apps/snipkeep/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/snipkeep/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:45:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:31:00 GMT</pubDate>
     <category>Screen capture</category>
     <description>Saves every Win+Shift+S and Print Screen screenshot to a folder you pick, the way macOS does. (Windows · Free · Freeware (all rights reserved, source on GitHub))</description>
   </item>
@@ -156,7 +278,7 @@
     <title>TV Tender: Alternative to IPTV Editor</title>
     <link>https://remadebyai.com/apps/tv-tender/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/tv-tender/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:44:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:30:00 GMT</pubDate>
     <category>TV</category>
     <description>Look after family members' TVs from one place: a self-hosted manager for the IPTV subscriptions you already pay for. (Linux, Web · Free · AGPL-3.0)</description>
   </item>
@@ -164,7 +286,7 @@
     <title>ProtoFlix: Alternative to Plex and Jellyfin</title>
     <link>https://remadebyai.com/apps/protoflix/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/protoflix/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:43:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:29:00 GMT</pubDate>
     <category>Media server</category>
     <description>A free self-hosted media server for films, shows and music that plays files as they are and explains every conversion. (Linux, Web, Android · Free · AGPL-3.0)</description>
   </item>
@@ -172,7 +294,7 @@
     <title>Scrift: Alternative to Microsoft Word and LaTeX</title>
     <link>https://remadebyai.com/apps/scrift/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/scrift/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:42:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:28:00 GMT</pubDate>
     <category>Office</category>
     <description>A desktop writing app for papers and theses that edits like Word and typesets like LaTeX, with the typeset pages shown as you write. (Windows, macOS, Linux · Free · GPL-3.0)</description>
   </item>
@@ -180,7 +302,7 @@
     <title>Storytime: Alternative to Goodreads and StoryGraph</title>
     <link>https://remadebyai.com/apps/storytime/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/storytime/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:41:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:27:00 GMT</pubDate>
     <category>Reading</category>
     <description>Catalog, track and read your books on your own computer: barcode scanning, Goodreads import, reading stats and a built-in reader. (Windows, macOS, Linux, Web · Free · MIT)</description>
   </item>
@@ -188,7 +310,7 @@
     <title>Longboard: Alternative to TV Bro and Silk Browser</title>
     <link>https://remadebyai.com/apps/longboard/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/longboard/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:40:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:26:00 GMT</pubDate>
     <category>TV</category>
     <description>A web browser for the TV: drive any website from the couch with a remote, a game controller or a keyboard. (Android · Free · GPL-3.0)</description>
   </item>
@@ -196,7 +318,7 @@
     <title>Rollcall: Alternative to Spoolman</title>
     <link>https://remadebyai.com/apps/rollcall/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/rollcall/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:39:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:25:00 GMT</pubDate>
     <category>3D printing</category>
     <description>A self-hosted home for your 3D printing: every filament spool, how much is left, the prints it went into and the models you print. (Web, Linux · Free · MIT)</description>
   </item>
@@ -204,7 +326,7 @@
     <title>Image Viewer: Alternative to ACDSee and FastStone Image Viewer</title>
     <link>https://remadebyai.com/apps/image-viewer/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/image-viewer/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:38:00 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:24:00 GMT</pubDate>
     <category>Graphics</category>
     <description>A fast photo viewer and light editor for Windows and Linux: thumbnails, a big view one key away, and everyday edits. (Windows, Linux · Free · MIT)</description>
   </item>
@@ -328,96 +450,6 @@
     <description>Burn back an endless winter as the last fire mage, where your torch's heat is both your health and your magic. (Web · Free)</description>
   </item>
   <item>
-    <title>Sketching Fish: One-button rhythm fishing game</title>
-    <link>https://remadebyai.com/apps/sketching-fish/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/sketching-fish/</guid>
-    <pubDate>Sun, 06 Dec 2026 11:47:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Cozy and relaxing</category>
-    <category>Simulation</category>
-    <description>Fish in a crayon-drawn sketchbook where every one of 75 fish bites to its own rhythm. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Data Drop: Falling-block word puzzle</title>
-    <link>https://remadebyai.com/apps/data-drop/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/data-drop/</guid>
-    <pubDate>Sun, 06 Dec 2026 11:46:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <category>Arcade</category>
-    <description>A falling-block game where you crack passwords by filling in missing letters, not by clearing rows. (Web · Free)</description>
-  </item>
-  <item>
-    <title>TECHNICAL DEBT: Satirical resource management game</title>
-    <link>https://remadebyai.com/apps/technical-debt/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/technical-debt/</guid>
-    <pubDate>Sun, 06 Dec 2026 11:45:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Strategy</category>
-    <description>A dark comedy about a laid-off family chasing credit card reward points, played on a fake old family computer. (Web · Free)</description>
-  </item>
-  <item>
-    <title>PLUGS: Electrical puzzle game</title>
-    <link>https://remadebyai.com/apps/plugs/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/plugs/</guid>
-    <pubDate>Sun, 06 Dec 2026 11:44:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <description>Light every room of a dark house with a box of lamps, too few outlets and a breaker you must not trip. (Web · Free)</description>
-  </item>
-  <item>
-    <title>CATROOMS: Short first-person horror walk</title>
-    <link>https://remadebyai.com/apps/catrooms/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/catrooms/</guid>
-    <pubDate>Sun, 06 Dec 2026 11:43:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Adventure</category>
-    <category>Story and text</category>
-    <description>Follow your cat through a door in the wall into a version of your apartment that gets more wrong each time. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Snow Bunny: Endless downhill trick racer</title>
-    <link>https://remadebyai.com/apps/snow-bunny/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/snow-bunny/</guid>
-    <pubDate>Sun, 06 Dec 2026 11:42:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Racing and driving</category>
-    <category>Arcade</category>
-    <description>A little black bunny rides a witch's broom down an endless moonlit mountain, doing tricks to fill its moon meter. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Ikuta '73: Lawn-mowing life sim</title>
-    <link>https://remadebyai.com/apps/ikuta-73/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/ikuta-73/</guid>
-    <pubDate>Sun, 06 Dec 2026 11:41:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Cozy and relaxing</category>
-    <description>Mow lawns in the hills west of Tokyo in the summer of 1973, resting in the shade when the heat drains you. (Web, Windows, Linux · Free)</description>
-  </item>
-  <item>
-    <title>Carry the Light: Post-apocalyptic colony builder</title>
-    <link>https://remadebyai.com/apps/carry-the-light/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/carry-the-light/</guid>
-    <pubDate>Sun, 06 Dec 2026 11:40:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Strategy</category>
-    <category>Simulation</category>
-    <category>Tower defense</category>
-    <description>Drive a semi truck across a dark America and build camps of light the creatures in the dark won't cross. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Black-Figure: The Stolen Flame: Greek-myth stealth puzzle game</title>
-    <link>https://remadebyai.com/apps/black-figure-the-stolen-flame/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/black-figure-the-stolen-flame/</guid>
-    <pubDate>Sun, 06 Dec 2026 11:39:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <category>Adventure</category>
-    <description>Carry the stolen fire of Prometheus through eleven painted Greek vases that you turn instead of walking. (Web · Free)</description>
-  </item>
-  <item>
     <title>AI app and game building has grown about 6% a week since June</title>
     <link>https://remadebyai.com/news/ai-built-software-growth-2026-12/</link>
     <guid isPermaLink="true">https://remadebyai.com/news/ai-built-software-growth-2026-12/</guid>
@@ -436,56 +468,6 @@
     <category>News</category>
     <category>Weekly roundup</category>
     <description>The week of November 30 to December 6 added 45 apps and 30 games to RemadeByAI. Here are the ones worth trying first, from Exo and RustyFiles to Four Ages and Saltwater Days.</description>
-  </item>
-  <item>
-    <title>Cruising Bones: Downhill skateboarding</title>
-    <link>https://remadebyai.com/apps/cruising-bones/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/cruising-bones/</guid>
-    <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Sports</category>
-    <category>Racing and driving</category>
-    <description>Four skeletons bomb the same mountain pass every dawn on longboards while the County tries to stop them, in a comic-book downhill skateboarding game. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Fall Line: Downhill mountain-bike game</title>
-    <link>https://remadebyai.com/apps/fall-line/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/fall-line/</guid>
-    <pubDate>Sat, 05 Dec 2026 11:59:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Sports</category>
-    <category>Racing and driving</category>
-    <description>A downhill mountain-bike game in the browser: pick your line down forests, rock gardens, a burning ridge or a giant sand dune, crash hard, rewind and go again. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Understory: Painted action-puzzle adventure</title>
-    <link>https://remadebyai.com/apps/understory/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/understory/</guid>
-    <pubDate>Sat, 05 Dec 2026 11:58:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Adventure</category>
-    <category>Action</category>
-    <description>Cross a painted forest world as the last seed of light, planting light to solve puzzles and beat five guardian bosses, with every pixel of art drawn by code. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Dread &amp; District: Fantasy transport sim</title>
-    <link>https://remadebyai.com/apps/dread-and-district/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/dread-and-district/</guid>
-    <pubDate>Sat, 05 Dec 2026 11:57:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Strategy</category>
-    <description>Run a coach company across a storybook fantasy map: draw road lines, assign crews and join up the villages, because Dark Lords rise where the roads give out. (Web · Free)</description>
-  </item>
-  <item>
-    <title>What the Water Keeps: Dreamlike boat-ride walk</title>
-    <link>https://remadebyai.com/apps/what-the-water-keeps/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/what-the-water-keeps/</guid>
-    <pubDate>Sat, 05 Dec 2026 11:56:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Cozy and relaxing</category>
-    <category>Adventure</category>
-    <description>A slow first-person boat ride through eight dreamlike places in one night, from a sunset landing to a sky of stars at first light. Nothing to win, nothing to lose. (Web · Free)</description>
   </item>
   <item>
     <title>New this week: 192 AI-built apps and games, from a free Acrobat Pro rival to a 4X with press</title>

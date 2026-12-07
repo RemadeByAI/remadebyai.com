@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d0b">
+  <meta name="color-scheme" content="dark">
+  <meta name="darkreader-lock">
+  <title>Spool: Alternative to Superhuman | RemadeByAI</title>
+  <meta name="description" content="Spool, alternative to Superhuman. A fast, keyboard-driven email client for macOS, drawn on the GPU in Rust with Zed's gpui.">
+  <link rel="canonical" href="https://remadebyai.com/apps/spool/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RemadeByAI">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Spool: Alternative to Superhuman | RemadeByAI">
+  <meta property="og:description" content="Spool, alternative to Superhuman. A fast, keyboard-driven email client for macOS, drawn on the GPU in Rust with Zed's gpui.">
+  <meta property="og:url" content="https://remadebyai.com/apps/spool/">
+  <meta property="og:image" content="https://remadebyai.com/assets/apps/spool/1.webp">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="818">
+  <meta property="og:image:alt" content="The Spool inbox">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Spool: Alternative to Superhuman | RemadeByAI">
+  <meta name="twitter:description" content="Spool, alternative to Superhuman. A fast, keyboard-driven email client for macOS, drawn on the GPU in Rust with Zed's gpui.">
+  <meta name="twitter:image" content="https://remadebyai.com/assets/apps/spool/1.webp">
+  <meta name="twitter:image:alt" content="The Spool inbox">
+  <script>(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';var d=document.documentElement;d.setAttribute('data-theme',t);if(t==='light'){var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content='light';m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#f5f8f3'}})();</script>
+  <link rel="stylesheet" href="/styles.css?v=82271f79ce">
+  <script src="/site.js?v=99dde2b378" defer></script>
+  <link rel="alternate" type="application/rss+xml" title="RemadeByAI: new apps and news" href="https://remadebyai.com/feed.xml">
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"0f5ef649282441df8c6138452124737d"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://remadebyai.com/apps/spool/#app","name":"Spool","description":"A fast, keyboard-driven email client for macOS, drawn on the GPU in Rust with Zed's gpui.","applicationCategory":"CommunicationApplication","applicationSubCategory":"Email","url":"https://joedesigns.com/spool","mainEntityOfPage":"https://remadebyai.com/apps/spool/","operatingSystem":"macOS","license":"MIT","downloadUrl":"https://github.com/wes/spool/releases/latest/download/Spool.dmg","screenshot":["https://remadebyai.com/assets/apps/spool/1.webp","https://remadebyai.com/assets/apps/spool/2.webp"],"image":"https://remadebyai.com/assets/apps/spool/1.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Wes Edling"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://remadebyai.com/"},{"@type":"ListItem","position":2,"name":"Email","item":"https://remadebyai.com/categories/email/"},{"@type":"ListItem","position":3,"name":"Spool","item":"https://remadebyai.com/apps/spool/"}]}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="35" height="35"><span>RemadeBy<em>AI</em><small>.com</small></span></a>
+    <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/picks/">Picks</a><a href="/apps/">All apps</a><a href="/news/">News</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
+    <form class="site-search" action="/apps/" method="get" role="search" data-clicks="https://remadebyai-clicks.remadebyai.workers.dev/click">
+      <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
+      <ul class="site-search-results" id="site-search-results" role="listbox" aria-label="Matching apps" hidden></ul>
+    </form>
+    <div class="theme-switch" role="group" aria-label="Color theme">
+      <button type="button" data-theme-set="system" aria-pressed="false" aria-label="Match my system" title="Match my system"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
+      <button type="button" data-theme-set="light" aria-pressed="false" aria-label="Light" title="Light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button type="button" data-theme-set="dark" aria-pressed="false" aria-label="Dark" title="Dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="wrap app-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/categories/email/">Email</a> / <span>Spool</span></nav>
+  <section class="app-hero" aria-labelledby="app-title">
+    <div>
+      <div class="app-title-row"><span class="tile" aria-hidden="true">🧵</span><small class="owner">Open source</small></div>
+      <h1 id="app-title">Spool</h1>
+      <p class="lede">Alternative to Superhuman</p>
+      <p class="app-summary">A fast, keyboard-driven email client for macOS, drawn on the GPU in Rust with Zed's gpui.</p>
+      
+      <div class="app-actions"><a class="button primary" href="https://github.com/wes/spool/releases/latest/download/Spool.dmg" data-track="download" data-app="spool" target="_blank" rel="noopener">Download</a><a class="button" href="https://joedesigns.com/spool" data-track="site" data-app="spool" target="_blank" rel="noopener">Download</a></div>
+    </div>
+    <dl class="facts">
+      <div><dt>Category</dt><dd><a href="/categories/email/">Email</a></dd></div>
+      <div><dt>Replaces</dt><dd>Superhuman</dd></div>
+      <div><dt>Platforms</dt><dd>macOS</dd></div>
+      <div><dt>License</dt><dd>MIT</dd></div>
+      <div><dt>Price</dt><dd>Free</dd></div>
+      <div><dt>Made by</dt><dd>Wes Edling</dd></div>
+      <div><dt>Source code</dt><dd><a href="https://github.com/wes/spool" data-track="source" data-app="spool" target="_blank" rel="noopener">github.com/wes/spool</a></dd></div>
+      <div><dt>Listed</dt><dd>December 7, 2026</dd></div>
+    </dl>
+  </section>
+  <section class="app-section" aria-labelledby="about-app-title"><h2 id="about-app-title">About Spool</h2><div class="prose"><p>Spool asks what email would feel like if Zed were a mail client: Rust end to end, no Electron, the interface drawn on the GPU, and a web view only for showing HTML mail the way its sender laid it out. It is driven from the keyboard with a command palette and vim-style keys, and works with Gmail and IMAP.</p>
+<p>You can try it without connecting an account: the first window offers a demo mailbox of 50,000 made-up messages, kept apart from your mail and deleted in one click. Signed and notarized, updates itself, macOS 13 or later on Apple silicon and Intel.</p></div></section>
+  
+  <section class="app-section" aria-labelledby="shots-title">
+    <h2 id="shots-title">Screenshots</h2>
+    <div class="shots"><figure><a href="/assets/apps/spool/1.webp"><img src="/assets/apps/spool/thumb/1.webp" alt="The Spool inbox" width="960" height="491" loading="lazy" decoding="async"></a><figcaption>Inbox</figcaption></figure><figure><a href="/assets/apps/spool/2.webp"><img src="/assets/apps/spool/thumb/2.webp" alt="The priority view" width="960" height="436" loading="lazy" decoding="async"></a><figcaption>Priority</figcaption></figure></div>
+  </section>
+  <section class="app-section" aria-labelledby="built-title">
+    <h2 id="built-title">How it was built with AI</h2>
+    <div class="prose"><p>6 of its 13 commits are co-authored by Claude (checked 2026-12-07).</p></div>
+  </section>
+  
+  <section class="app-section" aria-labelledby="buzz-title">
+    <h2 id="buzz-title">What people say</h2>
+    <p class="muted">No outside reviews of Spool yet. We last checked December 7, 2026.</p>
+  </section>
+  <section class="app-section" aria-labelledby="review-title">
+    <h2 id="review-title">Our review</h2>
+    <p class="muted">We haven't reviewed Spool yet.</p>
+  </section>
+  
+  <section class="app-section" aria-labelledby="related-title">
+    <h2 id="related-title">More in Email</h2>
+    <div class="cards">
+<article class="card" data-group="open" data-category="email" data-platform="macOS" data-price="Free" data-licence="MIT" data-search="exo alternative to superhuman a fast, native gmail and outlook client for the mac, heavily inspired by superhuman. it talks to google and microsoft directly, with no servers in between. email open source miguel piedrafita (m1guelpf) macos mit free superhuman gmail client outlook client mac email native email app rust keyboard email">
+  <div class="card-top"><span class="tile" aria-hidden="true">✉</span><span class="card-tags"><small>Open source</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/exo/">Exo</a></h3>
+  <p class="alternative">Alternative to Superhuman</p>
+  <p>A fast, native Gmail and Outlook client for the Mac, heavily inspired by Superhuman. It talks to Google and Microsoft directly, with no servers in between.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/email/">Email</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card" data-group="open" data-category="email" data-platform="Web" data-price="Freemium" data-licence="AGPL-3.0" data-search="mailflare alternative to google workspace self-hosted email on your own domain, plus calendar, booking links and file storage, that runs on cloudflare or in one docker container. receiving and sending can be free. email open source hieunc229 web agpl-3.0 freemium self-hosted email custom domain email cloudflare gmail workspace">
+  <div class="card-top"><span class="tile" aria-hidden="true">✉</span><span class="card-tags"><small>Open source</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/mailflare/">Mailflare</a></h3>
+  <p class="alternative">Alternative to Google Workspace</p>
+  <p>Self-hosted email on your own domain, plus calendar, booking links and file storage, that runs on Cloudflare or in one Docker container. Receiving and sending can be free.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/email/">Email</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card" data-group="open" data-category="email" data-platform="macOS|Linux" data-price="Free" data-licence="MIT" data-search="neomd alternative to neomutt and hey a keyboard-first email app for the terminal: write in neovim, read as markdown, screen new senders hey-style and process your inbox once. email open source simon späti macos linux mit free">
+  <div class="card-top"><span class="tile code" aria-hidden="true">✉</span><span class="card-tags"><small>Open source</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/neomd/">neomd</a></h3>
+  <p class="alternative">Alternative to Neomutt and HEY</p>
+  <p>A keyboard-first email app for the terminal: write in Neovim, read as Markdown, screen new senders HEY-style and process your inbox once.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/email/">Email</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+</div>
+  </section>
+  
+  <details class="badge-box">
+    <summary>Made Spool? Add a “Listed on RemadeByAI” badge to your README</summary>
+    <div class="badge-body">
+      <p class="badge-previews"><img src="/assets/badge/listed-dark.svg" alt="Listed on RemadeByAI (dark)" width="172" height="28"> <img src="/assets/badge/listed-light.svg" alt="Listed on RemadeByAI (light)" width="172" height="28"></p>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, dark badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-dark.svg)](https://remadebyai.com/apps/spool/)</code></pre></div>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, light badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-light.svg)](https://remadebyai.com/apps/spool/)</code></pre></div>
+      <p class="muted">Want it to follow the reader's light or dark mode on GitHub? See <a href="/badge/?app=spool">the badge page</a>.</p>
+    </div>
+  </details>
+</div>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/" target="_blank" rel="noopener">EmuKey LLC</a>.)</em></p></div>
+    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/picks/">Editor's picks</a><a href="/reviews/">Our reviews</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/press/">Press</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
+  </div>
+</footer>
+</body>
+</html>
