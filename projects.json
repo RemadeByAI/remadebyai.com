@@ -25568,6 +25568,1135 @@
         "checked": "2026-12-06",
         "none": true
       }
+    },
+    {
+      "name": "Image Viewer",
+      "slug": "image-viewer",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to ACDSee and FastStone Image Viewer",
+      "description": "A fast photo viewer and light editor for Windows and Linux: thumbnails, a big view one key away, and everyday edits.",
+      "category": "Graphics",
+      "url": "https://github.com/pavel-perina/image-viewer",
+      "linkText": "Download",
+      "source": "https://github.com/pavel-perina/image-viewer",
+      "download": "https://github.com/pavel-perina/image-viewer/releases/latest",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "Pavel Perina",
+      "icon": "🖼️",
+      "tile": "",
+      "longDescription": "Browse a folder as thumbnails with a folder tree, then open the big view and step through photos with the arrow keys, the way ACDSee and FastStone worked. Huge images are decoded in tiles, so even gigapixel TIFFs pan and zoom smoothly, and colour is handled properly with ICC profiles, 16-bit images and 10-bit displays.\n\nThe edits cover what a photo needs before you send it: crop, resize, colour adjustments, annotations, and a Straighten tool that fixes perspective as if the camera had been turned. JPEGs can be rotated without loss or repacked as JPEG XL. Nothing changes on disk until you save, and it makes no network connections. Windows installer and Linux AppImage.",
+      "builtWithAI": "The README says \"Much of the code is written with Claude Code\"; 309 of its 333 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "image viewer",
+        "photo viewer",
+        "acdsee",
+        "faststone",
+        "thumbnails",
+        "jpeg xl",
+        "photo editor",
+        "linux"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/image-viewer/1.webp",
+          "alt": "Image Viewer browser with folder tree, thumbnails and preview",
+          "caption": "Browser"
+        },
+        {
+          "src": "/assets/apps/image-viewer/2.webp",
+          "alt": "The large view with histogram and photo info",
+          "caption": "Large view"
+        },
+        {
+          "src": "/assets/apps/image-viewer/3.webp",
+          "alt": "The Straighten tool fixing perspective on a photo of a board",
+          "caption": "Straighten"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Rollcall",
+      "slug": "rollcall",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Spoolman",
+      "description": "A self-hosted home for your 3D printing: every filament spool, how much is left, the prints it went into and the models you print.",
+      "category": "3D printing",
+      "url": "https://github.com/tronyx/rollcall",
+      "linkText": "Source code",
+      "source": "https://github.com/tronyx/rollcall",
+      "platforms": [
+        "Web",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "Chris Yocum (tronyx)",
+      "icon": "🧵",
+      "tile": "",
+      "longDescription": "Add a spool by pasting a store link, searching the Open Filament Database or SpoolmanDB, scanning a barcode or photographing its label. Bambu Lab, Klipper, Prusa and OctoPrint printers on your network then take each print off the spool it used, so you always know what is left, what each print cost in filament and power, and what to reorder.\n\nIt also tracks drying, prints QR labels and OpenSpool NFC tags, keeps a 3D model library with the filament each model needs, stores tuned settings per filament and printer, and sends alerts and Home Assistant sensors. It runs as one Docker image on PostgreSQL, MySQL or SQLite. Beta software.",
+      "builtWithAI": "The README says \"Rollcall was largely written with Claude\"; 299 of its 327 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "filament",
+        "spool",
+        "3d printing",
+        "spoolman",
+        "bambu lab",
+        "klipper",
+        "self-hosted",
+        "inventory"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/rollcall/1.webp",
+          "alt": "Rollcall dashboard listing filament spools with weights left",
+          "caption": "Dashboard"
+        },
+        {
+          "src": "/assets/apps/rollcall/2.webp",
+          "alt": "The Rollcall dashboard in dark mode",
+          "caption": "Dark mode"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Longboard",
+      "slug": "longboard",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to TV Bro and Silk Browser",
+      "description": "A web browser for the TV: drive any website from the couch with a remote, a game controller or a keyboard.",
+      "category": "TV",
+      "url": "https://andrewgbest.github.io/Longboard/",
+      "linkText": "Visit site",
+      "source": "https://github.com/AndrewGBest/Longboard",
+      "download": "https://github.com/AndrewGBest/Longboard/releases/latest",
+      "platforms": [
+        "Android"
+      ],
+      "license": "GPL-3.0",
+      "maker": "Andrew Best",
+      "icon": "🛹",
+      "tile": "",
+      "longDescription": "Websites are built for a mouse or a finger. Longboard makes them work with six buttons (up, down, left, right, OK and Back) by finding what you can press on a page and moving a highlight between them, with nothing to set up per site. It is a full Chromium browser, so protected video from streaming services plays too.\n\nAn on-screen keyboard appears on text fields, or you type from your phone. Any site can be pinned to Home and to the TV's app list, a pointer is one button away for pages the highlight can't handle, ad blocking is per site and there is no telemetry. Early, but in daily use on its maker's TV.",
+      "builtWithAI": "The README says \"The code is written with Claude Code, an AI coding agent, directed and tested\" by its maker; all 231 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "tv browser",
+        "android tv",
+        "google tv",
+        "remote control",
+        "couch",
+        "web browser",
+        "d-pad"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/longboard/1.webp",
+          "alt": "Longboard home screen on a TV with pinned sites",
+          "caption": "Home"
+        },
+        {
+          "src": "/assets/apps/longboard/2.webp",
+          "alt": "A streaming page with the highlight on a card and the menu open",
+          "caption": "Menu"
+        },
+        {
+          "src": "/assets/apps/longboard/3.webp",
+          "alt": "The on-screen keyboard filling in a form",
+          "caption": "Keyboard"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Storytime",
+      "slug": "storytime",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Goodreads and StoryGraph",
+      "description": "Catalog, track and read your books on your own computer: barcode scanning, Goodreads import, reading stats and a built-in reader.",
+      "category": "Reading",
+      "url": "https://mechplaysgames.github.io/Storytime/",
+      "linkText": "Visit site",
+      "source": "https://github.com/mechplaysgames/Storytime",
+      "download": "https://github.com/mechplaysgames/Storytime/releases/latest",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "mechplaysgames",
+      "icon": "📚",
+      "tile": "",
+      "longDescription": "Storytime keeps your reading life in one place without an online account. Catalog books by scanning barcodes or importing from Goodreads, StoryGraph or Calibre, then track what you are reading, rereads, goals, quarter-star ratings and notes, with a reading calendar and a year-in-books page.\n\nIt follows series and authors, reads your EPUBs and comics, and comes with themes and five languages. There are builds for Windows, macOS, Linux (AppImage, Flatpak, .deb) and Chromebooks, plus a live demo in the browser. Your library stays on your computer.",
+      "builtWithAI": "Storytime started as an app inside Claude, per its README; all 143 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "books",
+        "reading tracker",
+        "goodreads",
+        "storygraph",
+        "library",
+        "ebook reader",
+        "calibre",
+        "barcode"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/storytime/1.webp",
+          "alt": "Storytime library as a grid of book covers with stats and filters",
+          "caption": "Library"
+        },
+        {
+          "src": "/assets/apps/storytime/2.webp",
+          "alt": "The reader in two-page mode",
+          "caption": "Reader"
+        },
+        {
+          "src": "/assets/apps/storytime/3.webp",
+          "alt": "Covers on shelves in the Galaxy theme",
+          "caption": "Shelves"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Scrift",
+      "slug": "scrift",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Microsoft Word and LaTeX",
+      "description": "A desktop writing app for papers and theses that edits like Word and typesets like LaTeX, with the typeset pages shown as you write.",
+      "category": "Office",
+      "url": "https://github.com/WillyBoj/Scrift",
+      "linkText": "Download",
+      "source": "https://github.com/WillyBoj/Scrift",
+      "download": "https://github.com/WillyBoj/Scrift/releases/latest",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "maker": "WillyBoj",
+      "icon": "✒️",
+      "tile": "",
+      "longDescription": "Write in a Word-style editor with a ribbon, styles, footnotes, comments, track changes and a navigation pane, while Typst lays the document out beside it so the PDF looks like it came from LaTeX. No code to write.\n\nPick a design (Paper, Journal, Thesis or Report) for fonts, headings and columns, insert vector figures, design tables, draw diagrams and build a front page. Documents are single .scrift files that save automatically, in light or dark mode. Brand new (December 2026).",
+      "builtWithAI": "The README has a \"Made with Claude\" section: \"Scrift was made with Claude (Anthropic)\"; 20 of its 29 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "word processor",
+        "typst",
+        "latex",
+        "thesis",
+        "academic writing",
+        "pdf",
+        "microsoft word"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/scrift/1.webp",
+          "alt": "Scrift editor on the left and typeset pages on the right",
+          "caption": "Editor"
+        },
+        {
+          "src": "/assets/apps/scrift/2.webp",
+          "alt": "A paper in the two-column Journal design",
+          "caption": "Designs"
+        },
+        {
+          "src": "/assets/apps/scrift/3.webp",
+          "alt": "The table designer",
+          "caption": "Tables"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "ProtoFlix",
+      "slug": "protoflix",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Plex and Jellyfin",
+      "description": "A free self-hosted media server for films, shows and music that plays files as they are and explains every conversion.",
+      "category": "Media server",
+      "url": "https://protoflix.club",
+      "linkText": "Visit site",
+      "source": "https://github.com/avryn-studio/protoflix",
+      "platforms": [
+        "Linux",
+        "Web",
+        "Android"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "AVRYN (studio in Aveyron, France)",
+      "icon": "🎞️",
+      "tile": "",
+      "longDescription": "ProtoFlix plays your films, shows and music directly where it can, and when it has to convert something the playback plan tells you why, line by line, instead of re-encoding silently. A sleeping disk or an unplugged cable does not make titles or watch history vanish.\n\nIt has its own apps for the browser, Android TV and phones, hardware transcoding on Intel, AMD and Nvidia, signed modules for extras like live TV, and an import that brings over watch history and favourites from Jellyfin or Emby. It runs on Debian or Ubuntu as a .deb, an archive or Docker. No account, telemetry or ads.",
+      "builtWithAI": "The README says \"A large part of the code is written with Claude, Anthropic's AI model\"; all 11 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "media server",
+        "plex",
+        "jellyfin",
+        "emby",
+        "self-hosted",
+        "android tv",
+        "transcoding",
+        "movies"
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "TV Tender",
+      "slug": "tv-tender",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to IPTV Editor",
+      "description": "Look after family members' TVs from one place: a self-hosted manager for the IPTV subscriptions you already pay for.",
+      "category": "TV",
+      "url": "https://github.com/tvtender/tvtender",
+      "linkText": "Source code",
+      "source": "https://github.com/tvtender/tvtender",
+      "platforms": [
+        "Linux",
+        "Web"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "TV Tender",
+      "icon": "📺",
+      "tile": "",
+      "longDescription": "Add each person's Xtream Codes or M3U subscription once, pick the channel categories they actually watch, fix up the TV guide, and give every TV its own login for TiviMate, IPTV Smarters or any other Xtream Codes player. When something changes you change it on your server, and nobody has to touch their TV.\n\nIt was built for running the TVs of parents and grandparents who live elsewhere. Video never goes through your server: players get the list and guide from TV Tender and stream straight from the provider, so a Raspberry Pi or small VPS is enough. It hosts and sells no channels; it only organises subscriptions you already have.",
+      "builtWithAI": "The README says it \"is written by one person, with Claude Code as a coding assistant\"; 51 of its 55 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "iptv",
+        "xtream codes",
+        "m3u",
+        "tivimate",
+        "epg",
+        "tv guide",
+        "self-hosted",
+        "family"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/tv-tender/1.webp",
+          "alt": "TV Tender admin home showing everyone's TVs at a glance",
+          "caption": "Admin home"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "SnipKeep",
+      "slug": "snipkeep",
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free",
+      "alternative": "Alternative to Greenshot (auto-save)",
+      "description": "Saves every Win+Shift+S and Print Screen screenshot to a folder you pick, the way macOS does.",
+      "category": "Screen capture",
+      "url": "https://github.com/asher-wertheim/SnipKeep",
+      "linkText": "Download",
+      "source": "https://github.com/asher-wertheim/SnipKeep",
+      "download": "https://github.com/asher-wertheim/SnipKeep/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "Freeware (all rights reserved, source on GitHub)",
+      "maker": "Asher Wertheim",
+      "icon": "✂️",
+      "tile": "",
+      "longDescription": "Windows puts a snip on the clipboard and forgets it. SnipKeep runs in the background and saves each Snipping Tool or Print Screen capture to your folder in under a second, with your own name pattern, PNG or JPG, and an optional sub-folder per month. Images copied from apps and websites are skipped.\n\nIt needs no admin rights or account, sends no data anywhere, and warns you if OneDrive or Google Drive syncs the folder. Installer or portable zip, light and dark themes, an optional tray icon, and a mascot with 1,036 dad jokes.",
+      "builtWithAI": "The README says \"The code was written with Claude Code, an AI coding assistant\" and the jokes were written by the same AI; 4 of its 5 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "screenshot",
+        "snipping tool",
+        "print screen",
+        "win+shift+s",
+        "auto save",
+        "windows"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/snipkeep/1.webp",
+          "alt": "SnipKeep settings window while a snip is saved to the Screenshots folder",
+          "caption": "Settings"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "What Leaves Home",
+      "slug": "what-leaves-home",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Fing and Firewalla insights",
+      "description": "Shows what each device in your home talks to on the internet, graded A to F in plain words, on top of AdGuard Home or Pi-hole.",
+      "category": "Networking",
+      "url": "https://swapanshridhar.github.io/what-leaves-home/",
+      "linkText": "Live demo",
+      "source": "https://github.com/swapanshridhar/what-leaves-home",
+      "platforms": [
+        "Linux",
+        "Web"
+      ],
+      "license": "Apache-2.0",
+      "maker": "Swapan Shridhar",
+      "icon": "🏠",
+      "tile": "",
+      "longDescription": "Point your devices at the DNS filter you already run and What Leaves Home tells you which companies and countries each one talks to, how much, and whether any of it is ads or tracking, with an A to F grade and the reasons (\"Looked up ad or tracking services 400 times\").\n\nIt gives ready-to-paste block rules for AdGuard Home or Pi-hole, tells apart which container or service on your home servers phones home, and lists every request it makes itself. Try the live demo, run it on a laptop with Docker, or install it on a Raspberry Pi or NAS for the whole home. Early (0.8).",
+      "builtWithAI": "The README says \"Most of the code was written with Claude, an AI coding assistant, working to my direction\" (checked 2026-12-07).",
+      "keywords": [
+        "privacy",
+        "network monitor",
+        "adguard home",
+        "pi-hole",
+        "smart tv tracking",
+        "dns",
+        "iot",
+        "self-hosted"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/what-leaves-home/1.webp",
+          "alt": "Overview with devices graded A to F and the biggest finding first",
+          "caption": "Overview"
+        },
+        {
+          "src": "/assets/apps/what-leaves-home/2.webp",
+          "alt": "A smart TV's page explaining its F grade and the rule to block it",
+          "caption": "Device page"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "OpenRecover",
+      "slug": "openrecover",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Recuva and EaseUS Data Recovery",
+      "description": "Free, open-source file recovery for SSDs, hard drives, USB sticks, SD cards and disk images, with no size limit or paywall.",
+      "category": "Backup",
+      "url": "https://apps.microsoft.com/detail/9p7107gzt7rv",
+      "linkText": "Microsoft Store",
+      "source": "https://github.com/Cukkoo12/OpenRecover",
+      "download": "https://github.com/Cukkoo12/OpenRecover/releases/latest",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "Musa (Cukkoo12)",
+      "icon": "🛟",
+      "tile": "",
+      "longDescription": "Its maker wrote it after recovery tools asked for money past a size limit, and used it to bring back over 268,000 deleted files (about 40 GB) from their own SSD. It scans internal NVMe and SATA drives, USB sticks, SD cards, raw partitions and .img/.dd/.raw disk images.\n\nIt keeps the folder tree where it can, runs a deep sector scan for the rest, and shows a live preview before you recover. Written in Rust, in English and Turkish. Windows from the Microsoft Store or as a portable exe; Linux AppImage is experimental.",
+      "builtWithAI": "The README says \"I built it with AI assistance (Claude) and I don't hide that\" (checked 2026-12-07).",
+      "keywords": [
+        "data recovery",
+        "file recovery",
+        "undelete",
+        "recuva",
+        "ssd",
+        "sd card",
+        "rust"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/openrecover/1.webp",
+          "alt": "OpenRecover choosing a drive to recover from",
+          "caption": "Choose a source"
+        },
+        {
+          "src": "/assets/apps/openrecover/2.webp",
+          "alt": "Recovered files with a live preview",
+          "caption": "Results"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "StellarVisor",
+      "slug": "stellarvisor",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Adobe Acrobat Reader and Universal Viewer",
+      "description": "One light reader and editor for 350+ file types: PDFs you can edit and sign, Word documents, Markdown, ebooks, music and more.",
+      "category": "Office",
+      "url": "https://github.com/estebanarosemena/StellarVisor",
+      "linkText": "Download",
+      "source": "https://github.com/estebanarosemena/StellarVisor",
+      "download": "https://github.com/estebanarosemena/StellarVisor/releases/latest",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "maker": "Esteban Arosemena",
+      "icon": "🪐",
+      "tile": "",
+      "longDescription": "StellarVisor opens almost anything in one calm window: Markdown on a real sheet, Word documents and PDFs you can edit, highlight and sign, presentations, notebooks, books, emails, archives, databases, code, logs, subtitles, calendars, fonts, 3D models, photos, music and video, through 43 viewers.\n\nA home page shows where you left off and your recent files, extra viewers come from a built-in store, and it works offline. Built with Rust and Tauri for Windows and Linux.",
+      "builtWithAI": "The README says it was \"Created by Esteban Arosemena and Claude\" (checked 2026-12-07).",
+      "keywords": [
+        "file viewer",
+        "pdf editor",
+        "universal viewer",
+        "markdown",
+        "docx",
+        "ebook",
+        "tauri"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/stellarvisor/1.webp",
+          "alt": "A document shown on a sheet with its folder beside it",
+          "caption": "Reader"
+        },
+        {
+          "src": "/assets/apps/stellarvisor/2.webp",
+          "alt": "Home with recent files",
+          "caption": "Home"
+        },
+        {
+          "src": "/assets/apps/stellarvisor/3.webp",
+          "alt": "The light theme",
+          "caption": "Light theme"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "kdraft",
+      "slug": "kdraft",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Altium Draftsman",
+      "description": "Fabrication and assembly drawings for KiCad boards, with a desktop editor and a command-line tool.",
+      "category": "3D and CAD",
+      "url": "https://github.com/mgandler/kdraft",
+      "linkText": "Source code",
+      "source": "https://github.com/mgandler/kdraft",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "maker": "mgandler",
+      "icon": "📐",
+      "tile": "",
+      "longDescription": "kdraft reads a .kicad_pcb file and lays out a full drawing set on KiCad sheets: fabrication view, top and bottom assembly views, drill drawing and table, layer stack, bill of materials, notes, dimensions and callouts, exported as PDF, SVG or PNG. Callouts and dimensions snap to pads and holes and follow the board when you move a view.\n\nIt highlights net groups, shows STEP models as front, top, side and isometric views, and targets KiCad 9 and 10. Written in Rust.",
+      "builtWithAI": "The README says \"Written entirely by AI agents. Every line of code, every test and all documentation... was written by AI coding agents (Anthropic's Claude)\" (checked 2026-12-07).",
+      "keywords": [
+        "kicad",
+        "pcb",
+        "fabrication drawing",
+        "assembly drawing",
+        "electronics",
+        "draftsman",
+        "bom"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/kdraft/1.webp",
+          "alt": "kdraft drawing set created from a board file",
+          "caption": "Drawing set"
+        },
+        {
+          "src": "/assets/apps/kdraft/2.webp",
+          "alt": "STEP model views in kdraft",
+          "caption": "STEP views"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "VoiceCraft",
+      "slug": "voicecraft",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "Alternative to Wispr Flow and Otter",
+      "description": "Dictation in any app and meeting notes on your Mac, with speech recognition running on the Mac itself.",
+      "category": "Audio",
+      "url": "https://github.com/mael-lczz/VoiceCraft",
+      "linkText": "Download",
+      "source": "https://github.com/mael-lczz/VoiceCraft",
+      "download": "https://github.com/mael-lczz/VoiceCraft/releases/latest",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "PolyForm Noncommercial 1.0.0 (source available)",
+      "maker": "mael_lczz",
+      "icon": "🎙️",
+      "tile": "",
+      "longDescription": "Hold the right Option key, speak and release: your words are pasted into whatever app you are in, with hesitations removed, numbers written as digits, voice commands and your own vocabulary. Start a meeting and it records your mic and the Mac's sound, writes the transcript as people talk and summarises it.\n\nSpeech recognition runs on the Apple Silicon Neural Engine, so your voice is never sent anywhere; there is no account or telemetry. AI tidy-up is optional. English and French.",
+      "builtWithAI": "All 56 of its commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "dictation",
+        "speech to text",
+        "meeting notes",
+        "transcription",
+        "wispr flow",
+        "otter",
+        "mac"
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "MacroHard Todo",
+      "slug": "macrohard-todo",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Microsoft To Do",
+      "description": "A local-first to-do app that keeps the Microsoft To Do workflow, imports your lists in one click and syncs over WebDAV.",
+      "category": "Productivity",
+      "url": "https://lei-ctyh.github.io/MacroHardTodo/",
+      "linkText": "Visit site",
+      "source": "https://github.com/lei-ctyh/MacroHardTodo",
+      "download": "https://github.com/lei-ctyh/MacroHardTodo/releases/latest",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "license": "MIT",
+      "maker": "zhanglei (lei-ctyh)",
+      "icon": "✅",
+      "tile": "",
+      "longDescription": "My Day, lists, steps, due dates and reminders work the way Microsoft To Do users expect, and one-click migration brings your existing lists over. Tasks are stored on your device and sync between desktop and phone through any WebDAV server, with no account.\n\nIt has 14 original theme wallpapers, English and Chinese, a live demo in the browser, and an optional bridge that lets AI agents read and update tasks. Desktop app built with Tauri, mobile with Expo. Not affiliated with Microsoft.",
+      "builtWithAI": "61 of its 163 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "to do",
+        "todo list",
+        "microsoft to do",
+        "tasks",
+        "webdav",
+        "local-first",
+        "my day"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/macrohard-todo/1.webp",
+          "alt": "MacroHard Todo My Day list with task details",
+          "caption": "My Day"
+        },
+        {
+          "src": "/assets/apps/macrohard-todo/2.webp",
+          "alt": "Theme wallpapers",
+          "caption": "Themes"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "TempSweep",
+      "slug": "tempsweep",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to CCleaner",
+      "description": "A tiny portable Windows cleaner for temp folders and developer build caches like node_modules, .gradle and .next.",
+      "category": "Utilities",
+      "url": "https://github.com/saleheen-dev/TempSweep",
+      "linkText": "Download",
+      "source": "https://github.com/saleheen-dev/TempSweep",
+      "download": "https://github.com/saleheen-dev/TempSweep/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "saleheen-dev",
+      "icon": "🧹",
+      "tile": "",
+      "longDescription": "TempSweep measures 13 kinds of clutter, from %TEMP% to node_modules, Gradle, Next.js and package stores, and frees anything from a few MB to tens of GB depending on how much build history the machine is carrying. A scan of a 300 GB tree takes about a fifth of a second.\n\nIt is one 11 MB portable exe written in Rust, with no Electron, and it is careful with junctions so it never follows a link out of the folder it is cleaning.",
+      "builtWithAI": "The README says \"Vibecoded. An AI coding agent wrote most of the code; I directed\" (checked 2026-12-07).",
+      "keywords": [
+        "cleaner",
+        "temp files",
+        "disk space",
+        "node_modules",
+        "ccleaner",
+        "portable",
+        "rust"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/tempsweep/1.webp",
+          "alt": "TempSweep after cleaning 89 MB in 330 ms",
+          "caption": "Clean"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Michi-Neko: The Cat Philosopher's Path",
+      "slug": "michi-neko",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Play now",
+      "alternative": "Cozy cat exploration in a Kyoto valley",
+      "genres": [
+        "Cozy and relaxing",
+        "Adventure",
+        "Open world"
+      ],
+      "description": "Wander a sunlit Kyoto valley as a tabby cat: climb rooftops, chase koi and befriend the valley cats. No enemies, no timers.",
+      "url": "https://c1t1zen1.github.io/Michi-Neko-The-Cat-Philosophers-Path/",
+      "source": "https://github.com/c1t1zen1/Michi-Neko-The-Cat-Philosophers-Path",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "c1t1zen1",
+      "icon": "🐈",
+      "tile": "",
+      "longDescription": "You are Michi, a curious tabby in a Ghibli-inspired Kyoto valley of cobblestone lanes, cherry blossoms and lantern-lit twilight. Climb machiya rooftops, perch on the bridge, wade after koi and chase butterflies while the day turns from misty morning to rain and snow, with generative koto music.\n\nMeet Luna, Mochi and Kuro, each with routines and quests, and find hidden places like the Moon Pool, the Tea House and the Summit Clearing. Free in the browser on desktop and mobile, built with Three.js.",
+      "builtWithAI": "The README says it was built with \"vibe coding alongside SOTA AI models\"; 607 of its 774 commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "cat game",
+        "cozy",
+        "kyoto",
+        "exploration",
+        "three.js",
+        "relaxing",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/michi-neko/1.webp",
+          "alt": "Michi sitting before a torii gate and shrine",
+          "caption": "Shrine"
+        },
+        {
+          "src": "/assets/apps/michi-neko/2.webp",
+          "alt": "Michi walking a lane toward the pagoda",
+          "caption": "Pagoda lane"
+        },
+        {
+          "src": "/assets/apps/michi-neko/3.webp",
+          "alt": "Inside the tatami Tea House",
+          "caption": "Tea House"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "HALDANE-4",
+      "slug": "haldane-4",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Play now",
+      "alternative": "Procedural ASCII deep-sea horror",
+      "genres": [
+        "Adventure",
+        "Story and text"
+      ],
+      "description": "Pilot a submersible into a cave under Antarctic ice in 1972, rendered in ASCII on a fake CRT. Best with headphones.",
+      "url": "https://haldane4.denisbondare.com",
+      "source": "https://github.com/denisbondare/haldane-4",
+      "platforms": [
+        "Web"
+      ],
+      "license": "CC BY-NC 4.0",
+      "maker": "Denis Bondarev",
+      "icon": "🌊",
+      "tile": "",
+      "longDescription": "You are Dr. Harlan Webb, sealed inside the HALDANE-4 submersible beneath the Ross Ice Shelf. A surface assistant talks you down by radio: reach the deepest point, collect a sample and climb back. Something is waiting down there.\n\nThe caves, lighting, creatures and HUD are all drawn in ASCII, and the caves, music and horror effects are procedural. You move slowly through a 3D world seen as a 2D cross-section, rotating the view to find hidden passages, with only a lamp keeping the dark off you. It was among the award winners of Vibe Jam 2026.",
+      "builtWithAI": "The README says it was \"vibecoded with Cursor and Claude Code\" (checked 2026-12-07).",
+      "keywords": [
+        "horror",
+        "ascii",
+        "submarine",
+        "antarctica",
+        "procedural",
+        "vibe jam",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/haldane-4/1.webp",
+          "alt": "HALDANE-4 title on an ASCII CRT screen",
+          "caption": "HALDANE-4"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "SHIP IT! Pinball",
+      "slug": "ship-it-pinball",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Play now",
+      "alternative": "Original pinball table about vibe coding",
+      "genres": [
+        "Arcade"
+      ],
+      "description": "An original web pinball table where a coder who cannot read code ships app after app by clicking Accept All.",
+      "url": "https://shipit-pinball.pages.dev",
+      "source": "https://github.com/interesting-labs/pinball",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "interesting-labs",
+      "icon": "🎰",
+      "tile": "",
+      "longDescription": "A cheerful vibe coder types \"make it better\", clicks Accept All and ships, while the user count stays stuck near zero. The table is drawn with three.js and the physics run in Rapier at 480 Hz, so the ball feels right.\n\nFlippers are on Shift, the arrow keys or Z and M. The repository also includes a starter table for making your own.",
+      "builtWithAI": "Both commits are co-authored by Claude (checked 2026-12-07).",
+      "keywords": [
+        "pinball",
+        "vibe coding",
+        "three.js",
+        "arcade",
+        "browser game",
+        "physics"
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "TheTerminal",
+      "slug": "the-terminal",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Play now",
+      "alternative": "3D container port management sim",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "description": "Run a container terminal at a fictional Port Mumbai: berth ships, move imports and exports, and handle tide, wind and gate traffic.",
+      "url": "https://datoway.github.io/TheTerminal/",
+      "source": "https://github.com/Datoway/TheTerminal",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Jayesh (Datoway)",
+      "icon": "🚢",
+      "tile": "",
+      "longDescription": "You run Terminal 2 at Port Mumbai in live 3D: berth ships, discharge imports, receive and load exports, plan import and export yard blocks, and keep the carriers' trust while tide, wind and gate traffic push back.\n\nIt is a single static page built with three.js that plays in the browser with nothing to install.",
+      "builtWithAI": "The README says \"Vibe-coded with Claude Code + Opus 5.5\" (checked 2026-12-07).",
+      "keywords": [
+        "port",
+        "containers",
+        "logistics",
+        "management sim",
+        "three.js",
+        "browser game"
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "GitHub Dungeons",
+      "slug": "gh-dungeons",
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Source code",
+      "alternative": "Terminal roguelike built from your code",
+      "genres": [
+        "Roguelike"
+      ],
+      "description": "A GitHub CLI extension that turns any repository into a procedurally generated roguelike dungeon in your terminal.",
+      "url": "https://github.com/leereilly/gh-dungeons",
+      "source": "https://github.com/leereilly/gh-dungeons",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "No license file (free)",
+      "maker": "Lee Reilly",
+      "icon": "🗡️",
+      "tile": "",
+      "longDescription": "Install it with \"gh extension install leereilly/gh-dungeons\" and run it in any repository: the rooms, corridors and enemies are built from your code and drawn right in the terminal, so every repository makes a different map.\n\nIts maker wrote it for the GitHub Copilot CLI Challenge and described the build on the GitHub Blog.",
+      "builtWithAI": "The README says it was \"Built using GitHub Copilot CLI\", and the maker's GitHub Blog post describes building it with Copilot CLI (https://github.blog/ai-and-ml/github-copilot/dungeons-desktops-building-a-procedurally-generated-roguelike-with-github-copilot-cli/).",
+      "keywords": [
+        "roguelike",
+        "terminal game",
+        "github cli",
+        "ascii",
+        "procedural",
+        "dungeon crawler"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/gh-dungeons/1.webp",
+          "alt": "GitHub Dungeons map built from code identifiers in a terminal",
+          "caption": "Dungeon"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Vibe Jet",
+      "slug": "vibe-jet",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Play now",
+      "alternative": "Browser multiplayer jet flying game",
+      "genres": [
+        "Flight",
+        "Arcade"
+      ],
+      "description": "A browser-based 3D multiplayer flying game with arcade handling, made in two days of vibe coding with Gemini 2.5 Pro.",
+      "url": "https://vibejet.cedricchee.com",
+      "source": "https://github.com/cedrickchee/vibe-jet",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Cedric Chee",
+      "icon": "✈️",
+      "tile": "",
+      "longDescription": "Fly a jet over a blocky 3D world with arcade-style controls and other players in the same sky. It was made on March 26 and 27, 2025, one of the early wave of vibe-coded flying games.\n\nUnlike most of those, its maker documented the whole process: every prompt is a commit, and the README walks through how the game was built.",
+      "builtWithAI": "The README says \"I created this project using the Gemini 2.5 Pro experimental model through a technique called vibe coding\" (checked 2026-12-07).",
+      "keywords": [
+        "flight",
+        "jet",
+        "multiplayer",
+        "three.js",
+        "gemini",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/vibe-jet/1.webp",
+          "alt": "A jet flying over a blocky 3D landscape",
+          "caption": "In flight"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Claw Survival",
+      "slug": "claw-survival",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Play now",
+      "alternative": "Pixel-art island survival roguelike",
+      "genres": [
+        "Roguelike",
+        "Action"
+      ],
+      "description": "Survive five rounds of crabs, coconuts and skeleton pirates on a tropical island, alone or online with up to six players.",
+      "url": "https://brandocorti.github.io/Claw-Survival/",
+      "source": "https://github.com/brandocorti/Claw-Survival",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "brandocorti and team",
+      "icon": "🦀",
+      "tile": "",
+      "longDescription": "Castaways wash up on an island and fight through five timed rounds of crabs, coconuts, skeleton pirates and tiki spirits, levelling up with ability cards and buying random buffs from a salesman before facing the Crab Emperor.\n\nOnline, two to six players each play their own island, curse each other through their level-up cards, get one comeback chance in the Gulag, and the survivors fight for the only seat on the rescue boat. It was a university project on generative AI, built in about two weeks.",
+      "builtWithAI": "The README says it was \"built in about two weeks mainly with Claude Code\", with every prompt logged in the repository (checked 2026-12-07).",
+      "keywords": [
+        "roguelike",
+        "survival",
+        "pixel art",
+        "multiplayer",
+        "island",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/claw-survival/1.webp",
+          "alt": "Fighting crabs on the island",
+          "caption": "Island fight"
+        },
+        {
+          "src": "/assets/apps/claw-survival/2.webp",
+          "alt": "The Crab Emperor boss intro",
+          "caption": "Crab Emperor"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
+    },
+    {
+      "name": "Wrongly Drawn",
+      "slug": "wrongly-drawn",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "category": "Games",
+      "linkText": "Play now",
+      "alternative": "3D doodle action-puzzle",
+      "genres": [
+        "Puzzle",
+        "Action",
+        "Adventure"
+      ],
+      "description": "Play a margin doodle who repaints \"corrected\" monsters instead of fighting them, in a 3D action-puzzle that runs in the browser.",
+      "url": "https://wrongdraw.maequeen.top/",
+      "source": "https://github.com/IDKhow2do/WronglyDrawn",
+      "download": "https://github.com/IDKhow2do/WronglyDrawn/releases/latest",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android"
+      ],
+      "license": "PolyForm Noncommercial 1.0.0 (source available)",
+      "maker": "ButWAI",
+      "icon": "🖍️",
+      "tile": "",
+      "longDescription": "The Red Pen has crossed out a city. You are WAI, a little doodle from the margin, and you win by drawing it wrong: spray paint creatures back into colour instead of killing them, and wear the Eye, Mouth and Legs stickers yourself or lend them to lamp posts and the world around you.\n\nIt is a third-person 3D game in Chinese and English, playable in the browser, with builds for Windows, macOS, Linux and Android.",
+      "builtWithAI": "The README says all of the game's code was written by AI, with Claude Code and Codex, while the maker designed, directed and accepted the work (checked 2026-12-07).",
+      "keywords": [
+        "doodle",
+        "action puzzle",
+        "three.js",
+        "paint",
+        "pacifist",
+        "browser game",
+        "chinese"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/wrongly-drawn/1.webp",
+          "alt": "Wrongly Drawn title art with WAI on a painted plaza",
+          "caption": "Wrongly Drawn"
+        },
+        {
+          "src": "/assets/apps/wrongly-drawn/2.webp",
+          "alt": "Spraying a monster until it wobbles",
+          "caption": "Spray"
+        },
+        {
+          "src": "/assets/apps/wrongly-drawn/3.webp",
+          "alt": "On a cliff edge",
+          "caption": "Cliff"
+        }
+      ],
+      "added": "2026-12-07",
+      "whatPeopleSay": {
+        "checked": "2026-12-07",
+        "none": true
+      }
     }
   ]
 }
