@@ -207,20 +207,6 @@
       "whatPeopleSay": {
         "checked": "2026-12-05",
         "none": true
-      },
-      "insideLook": {
-        "date": "2026-12-08",
-        "version": "2026.12.8+2",
-        "tested": "the signed portable EXE on Windows 10 Pro 22H2, about 25 minutes over two sessions on December 8, 2026",
-        "body": "We downloaded the portable EXE from desktopedit.com, checked that its signature belongs to EmuKey LLC and that its SHA-256 matches the published hash, and ran it with throwaway test files. A first pass on version 2026.12.8+1 found two small save problems: saving again after the file had been deleted outside the app skipped the check for a new file at that path, and overwriting bytes from the hex view wrote straight into the file instead of through a temporary copy. Version 2026.12.8+2 fixes both, and we checked each one again.\n\nNow, if a file you have open is deleted and another program puts a new file at the same path, saving shows \"File changed on disk\" and leaves the other file alone. Overwriting four bytes in the hex view asks first, then saves through a temporary file that replaces the original, so a failure partway leaves the file as it was. A UTF-8 file with Windows line endings and accented letters came back byte for byte after an edit and an undo, with no BOM added.\n\nAn 18 MB log opened in a paged large-file view in under six seconds, and Find jumped straight to a line near the end. Replace All changed six matches and one Undo put them back. The Text toolbox under Advanced has 12 groups, from Case and Lines to JSON, Dates and Generators, and Compare can diff a file against its last Git commit, the copy on disk, the last save, the clipboard or another tab. Theme changes between Dark, Light, Soft Light and High Contrast are instant.\n\nThings to know before you start: Ctrl+H switches to the hex view rather than opening Replace (Replace is Ctrl+R), the menus are long, much like Notepad++, and only one copy runs at a time, so opening a second one hands the file to the window you already have. We didn't try SFTP or FTPS, macros, or the MSI installer this time.",
-        "highlights": [
-          "Signature checked: EmuKey LLC, hash matches the website",
-          "Re-save after an outside delete: conflict shown, other file kept",
-          "Hex overwrite: saved through a temporary copy, size unchanged",
-          "UTF-8 with CRLF and accents: identical bytes, no BOM",
-          "18 MB log: paged view in under 6 seconds",
-          "Replace All with one-step Undo, Compare with Git, 4 themes"
-        ]
       }
     },
     {
