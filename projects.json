@@ -26527,7 +26527,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-07",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/ship-it-pinball/1.webp",
+          "alt": "The SHIP IT! pinball table in 3D, with its backglass and the how-to-play panel",
+          "caption": "The table"
+        }
+      ]
     },
     {
       "name": "TheTerminal",
@@ -26566,7 +26573,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-07",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-terminal/1.webp",
+          "alt": "The 3D container port at night with ships at berth, cranes and the dashboard panels",
+          "caption": "Port Mumbai, Terminal 2"
+        },
+        {
+          "src": "/assets/apps/the-terminal/2.webp",
+          "alt": "Treasury, throughput and berth panels around the port view",
+          "caption": "Running the terminal"
+        }
+      ]
     },
     {
       "name": "GitHub Dungeons",
