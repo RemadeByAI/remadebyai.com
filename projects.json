@@ -27440,6 +27440,916 @@
         "checked": "2026-12-07",
         "none": true
       }
+    },
+    {
+      "name": "Bamboo Files",
+      "slug": "bamboo-files",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "Alternative to Finder (and Windows Explorer on a Mac)",
+      "description": "A Mac file manager that works like a cross between Windows Explorer and Finder, with network folders that stay connected.",
+      "category": "Utilities",
+      "url": "https://github.com/TursiThePanda/bamboo-files",
+      "linkText": "GitHub",
+      "source": "https://github.com/TursiThePanda/bamboo-files",
+      "download": "https://github.com/TursiThePanda/bamboo-files/releases/latest",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "PolyForm Noncommercial 1.0.0",
+      "maker": "TursiThePanda",
+      "icon": "🎋",
+      "longDescription": "Bamboo Files gives the Mac two panes with tabs, F5 to copy and F6 to move as in Total Commander, an address bar you can type paths into, and Windows keys like Return to open and Backspace to go up. Servers stay in the sidebar and mount again on their own after sleep or a network change, and it browses SMB, NFS, WebDAV, SFTP, FTP and S3 like any folder, sending a file back up when you save it.\n\nAn inspector shows and changes permissions, checksums, folder sizes, EXIF data and Time Machine versions. It makes 7z and tar archives as well as ZIP, encrypts them with AES-256, opens RAR, and shows an Android phone plugged in over USB like a USB stick, with no macFUSE to install. It is free under the PolyForm Noncommercial licence.",
+      "builtWithAI": "The maker says he designs, decides and tests it, and \"the code is written by an AI (Claude)\"; all 146 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "file manager",
+        "finder alternative",
+        "explorer for mac",
+        "sftp",
+        "smb",
+        "s3",
+        "total commander",
+        "dual pane"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/bamboo-files/1.webp",
+          "alt": "Two panes with their own tabs",
+          "caption": "Two panes"
+        },
+        {
+          "src": "/assets/apps/bamboo-files/2.webp",
+          "alt": "A picture with the inspector beside it",
+          "caption": "Inspector"
+        },
+        {
+          "src": "/assets/apps/bamboo-files/3.webp",
+          "alt": "Renaming six files with find and replace",
+          "caption": "Batch rename"
+        },
+        {
+          "src": "/assets/apps/bamboo-files/4.webp",
+          "alt": "Connecting to a server",
+          "caption": "Connect to server"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "headstart",
+      "slug": "headstart",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Learn to draw with guides you can turn and tilt",
+      "description": "Interactive drawing lessons for heads, hands, bodies, perspective and more, with forms you can rotate in the browser.",
+      "category": "Graphics",
+      "url": "https://tech-dex.github.io/headstart/",
+      "linkText": "Open app",
+      "source": "https://github.com/Tech-Dex/headstart",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Tech-Dex",
+      "icon": "✏️",
+      "longDescription": "headstart teaches drawing by letting you turn things around instead of watching videos. Each guide shows a form you can rotate and tilt, with construction lines you can switch on and off, and a step-by-step mode that names the lines and shows the proportions. There are guides for perspective, organic forms, clothing folds, hair, the head, nose, eyes, ears, mouth, torso, body, hands, feet, light and shadow, colour and composition, plus a learning path with ticks.\n\nIt is plain HTML with nothing to install, and it works offline from a download. The maker is a drawing beginner and asks artists and teachers to report mistakes.",
+      "builtWithAI": "The maker says it \"was built by a beginner in drawing, with a lot of AI help (Claude)\"; all 29 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "learn to draw",
+        "drawing lessons",
+        "figure drawing",
+        "perspective",
+        "anatomy",
+        "art practice",
+        "drawabox",
+        "proko"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/headstart/1.webp",
+          "alt": "The head guide with angle and light sliders",
+          "caption": "Head guide"
+        },
+        {
+          "src": "/assets/apps/headstart/2.webp",
+          "alt": "The list of guides on the home page",
+          "caption": "Guides"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "Sayglyph",
+      "slug": "sayglyph",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Wispr Flow and Superwhisper",
+      "description": "Free dictation that stays on your computer: hold a key, speak, and clean text appears wherever your cursor is.",
+      "category": "Audio",
+      "url": "https://github.com/DamienDrash/sayglyph",
+      "linkText": "GitHub",
+      "source": "https://github.com/DamienDrash/sayglyph",
+      "download": "https://github.com/DamienDrash/sayglyph/releases/latest",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "license": "Apache-2.0",
+      "maker": "DamienDrash",
+      "icon": "🎙️",
+      "longDescription": "Hold fn (right Ctrl on Windows and Linux), speak and let go: whisper.cpp transcribes on your device, a local language model (Qwen3 4B) removes fillers, adds punctuation and matches the tone of the app you are in, and the text is typed at your cursor, typically two to three seconds later on an M-series Mac. Your clipboard is restored afterwards. Tap fn twice for hands-free, and pick another key if you like.\n\nThere is no cloud, account or tracking. It is stable on macOS (signed and notarized, with signed updates), while the Windows and Linux builds have seen less real-world use. A command line and an MCP mode are included.",
+      "builtWithAI": "163 of its 187 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "dictation",
+        "speech to text",
+        "voice typing",
+        "whisper",
+        "wispr flow",
+        "superwhisper",
+        "offline",
+        "local ai"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/sayglyph/1.webp",
+          "alt": "The home screen with words dictated today",
+          "caption": "Home"
+        },
+        {
+          "src": "/assets/apps/sayglyph/2.webp",
+          "alt": "A writing style for each kind of app",
+          "caption": "Styles"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "Rusty6022",
+      "slug": "rusty6022",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to OpenHantek6022",
+      "description": "Oscilloscope software for the Hantek DSO-6022BE/BL and Voltcraft DSO-2020 USB scopes, for Windows, Mac and Linux.",
+      "category": "Science and space",
+      "url": "https://github.com/anarsoul/rusty6022",
+      "linkText": "GitHub",
+      "source": "https://github.com/anarsoul/rusty6022",
+      "download": "https://github.com/anarsoul/rusty6022/releases/latest",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "maker": "anarsoul",
+      "icon": "📈",
+      "longDescription": "Rusty6022 turns the cheap Hantek DSO-6022BE and DSO-6022BL (and the Voltcraft DSO-2020) USB oscilloscopes into a full scope on your computer, using Ho-Ro's open firmware, which it uploads after every plug-in. It has cursors, zoom, smoothing, persistence, measurements and a histogram, and it remembers its settings and window size.\n\nIt is written in Rust with egui, needs no system USB library, and ships ready-made builds for Linux, Windows and macOS (Apple silicon and Intel). Linux needs a udev rule, which the README gives.",
+      "builtWithAI": "148 of its 149 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "oscilloscope",
+        "hantek",
+        "dso-6022",
+        "usb scope",
+        "electronics",
+        "openhantek",
+        "test equipment"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/rusty6022/1.webp",
+          "alt": "A 1 kHz square wave from the calibration output, with cursors",
+          "caption": "Scope"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "Desktop Widgets for Windows",
+      "slug": "desktop-widgets-for-windows",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Mac-style widgets for the Windows desktop",
+      "description": "Sixteen Mac-style widgets that sit on your Windows wallpaper: weather, calendar, Spotify, notes, to-do, news and more.",
+      "category": "Utilities",
+      "url": "https://github.com/a-miras/desktop-widgets",
+      "linkText": "GitHub",
+      "source": "https://github.com/a-miras/desktop-widgets",
+      "download": "https://github.com/a-miras/desktop-widgets/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "a-miras",
+      "icon": "🧩",
+      "longDescription": "Desktop Widgets puts macOS-style widgets right on the wallpaper, behind your windows: Spotify with album art and controls, weather with a six-day forecast, battery, a photo frame, Google Calendar or any iCal feed, Claude's service status, news headlines, a world clock, a system monitor, notes (stored encrypted), a to-do list, a timer, a month view, countdowns, sunrise and air quality, currency rates and Notion tasks.\n\nThe newer widgets start switched off, and you pick yours in Settings. It is a 4 MB Tauri app with automatic updates, and it never uses an AI service.",
+      "builtWithAI": "12 of its 14 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "widgets",
+        "desktop widgets",
+        "windows widgets",
+        "macos widgets",
+        "weather",
+        "calendar",
+        "spotify",
+        "rainmeter"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/desktop-widgets-for-windows/1.webp",
+          "alt": "All sixteen widgets on a desktop",
+          "caption": "All widgets"
+        },
+        {
+          "src": "/assets/apps/desktop-widgets-for-windows/2.webp",
+          "alt": "Notes, To-Do, Timer, Month, Countdown, Sun and Air, Currency",
+          "caption": "More widgets"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "Brisa",
+      "slug": "brisa",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to the YouTube website on Mac",
+      "description": "A calm Mac app for YouTube that opens on your subscriptions, hides Shorts and gives videos a clean, edge-to-edge player.",
+      "category": "TV",
+      "url": "https://github.com/pinhoco/Brisa",
+      "linkText": "GitHub",
+      "source": "https://github.com/pinhoco/Brisa",
+      "download": "https://github.com/pinhoco/Brisa/releases/latest",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "pinhoco",
+      "icon": "📺",
+      "longDescription": "Brisa (Portuguese for \"breeze\") opens YouTube in its own window in the style of Apple's apps. The home page is your Subscriptions feed, newest first, Shorts disappear from lists, search and channels, and a Short link opens as a normal video. Tabs along the top cover Watch later, Recommendations, History, Playlists, Channels and YouTube Music, which keeps playing while you browse; you can hide the ones you don't use.\n\nThe video page has an edge-to-edge player with comments below and optional recommendations, plus a cinema mode. It follows your Mac's language (English, Portuguese or Spanish), keeps your Google login on your Mac and collects nothing. It needs macOS 13 or later and is not affiliated with YouTube.",
+      "builtWithAI": "All 12 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "youtube",
+        "youtube app",
+        "no shorts",
+        "youtube mac app",
+        "subscriptions",
+        "youtube music",
+        "distraction free"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/brisa/1.webp",
+          "alt": "Subscriptions as a grid of the newest videos",
+          "caption": "Subscriptions"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "100mail",
+      "slug": "100mail",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Apple Mail, Outlook and Foxmail",
+      "description": "An open-source, local-first email client for Mac and Windows with a unified inbox, fast sync and inbox rules.",
+      "category": "Email",
+      "url": "https://github.com/prompt2app/100mail",
+      "linkText": "GitHub",
+      "source": "https://github.com/prompt2app/100mail",
+      "download": "https://github.com/prompt2app/100mail/releases/latest",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "prompt2app",
+      "icon": "📮",
+      "longDescription": "100mail (百邮) is a small Tauri and Rust desktop mail client for IMAP and SMTP accounts such as Gmail, iCloud, Outlook, QQ Mail, NetEase 163/126 and Tencent Exmail. Every inbox merges into one unified view, it keeps a connection open and checks every 10 seconds, and it has a blocklist and inbox rules. Mail stays on your computer, with no cloud relay and no usage reporting.\n\nA command line lets AI agents such as Claude Code read, search and send mail from accounts you allow. The interface comes in Chinese, English, Japanese and Korean.",
+      "builtWithAI": "The README says it was generated with Prompt2App, an AI app builder; 18 of its 19 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "email client",
+        "mail app",
+        "imap",
+        "unified inbox",
+        "gmail",
+        "qq mail",
+        "outlook alternative",
+        "local first"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/100mail/1.webp",
+          "alt": "100mail in light mode",
+          "caption": "Light"
+        },
+        {
+          "src": "/assets/apps/100mail/2.webp",
+          "alt": "100mail in dark mode",
+          "caption": "Dark"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "BetterTabMac",
+      "slug": "bettertabmac",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to the macOS Command-Tab switcher",
+      "description": "Alt+Tab for macOS the Windows way: switch between every window and your recent browser tabs, across desktops.",
+      "category": "Utilities",
+      "url": "https://github.com/manuelkuhlin/bettertabmac",
+      "linkText": "GitHub",
+      "source": "https://github.com/manuelkuhlin/bettertabmac",
+      "download": "https://github.com/manuelkuhlin/bettertabmac/releases/latest",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "manuelkuhlin",
+      "icon": "🔀",
+      "longDescription": "The Mac's Command-Tab switches apps, not windows. BetterTabMac lists every window instead, including ones on other desktops, in fullscreen and minimized, and adds your recently used tabs from Safari, Chrome, Edge, Firefox, Arc, Brave, Vivaldi and Opera as their own entries, like Edge tabs in Windows Alt+Tab.\n\nIt only registers its shortcut and never sees what you type. It is a menu bar app of about 1,300 lines of Swift with no dependencies, in English and German, for macOS 14 or later. It is not notarized, so macOS asks you to allow it the first time.",
+      "builtWithAI": "All 7 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "alt tab",
+        "window switcher",
+        "cmd tab",
+        "alttab",
+        "mac windows",
+        "browser tabs",
+        "menu bar"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/bettertabmac/1.webp",
+          "alt": "Holding Option and pressing Tab lists every window and recent browser tabs",
+          "caption": "Switcher"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "Desk Buddy",
+      "slug": "desk-buddy",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A desktop pet for your Mac",
+      "description": "A tiny 3D friend that walks on your Mac windows, naps when you step away and keeps you company while you focus.",
+      "category": "Utilities",
+      "url": "https://github.com/Geksogod/desk-buddy",
+      "linkText": "GitHub",
+      "source": "https://github.com/Geksogod/desk-buddy",
+      "download": "https://github.com/Geksogod/desk-buddy/releases/latest",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "Geksogod",
+      "icon": "🐾",
+      "longDescription": "Desk Buddy is a small 3D character that lives above your windows. It walks along the bottom of the screen and the tops of windows, jumps, flies to your other screen on its ear-wings, follows your pointer with its eyes, holds files you hand it and curls up for a nap when you're away. Every move is worked out live, so it never does quite the same thing twice.\n\nIt knows the time of day and the weather outside, giggles when clicked and blushes when petted, and has a focus mode where it types on a little laptop. Made with Swift, SceneKit and Blender for macOS 14 or later.",
+      "builtWithAI": "All 7 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "desktop pet",
+        "desk pet",
+        "companion",
+        "mac pet",
+        "focus",
+        "cute",
+        "shimeji"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/desk-buddy/1.webp",
+          "alt": "Desk Buddy, a tiny 3D friend that lives on your Mac",
+          "caption": "Desk Buddy"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "Pivxel",
+      "slug": "pivxel",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Aseprite",
+      "description": "A pixel-art editor where you and Claude both draw real, grid-exact sprites and animations.",
+      "category": "Graphics",
+      "url": "https://github.com/Pivxel/Pivxel",
+      "linkText": "View source",
+      "source": "https://github.com/Pivxel/Pivxel",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "Pivxel",
+      "icon": "👾",
+      "longDescription": "Pivxel is a desktop pixel-art studio with layers, frames, palettes and onion skin that you can draw in yourself, and that Claude can draw in too over MCP, live in the same window. Unlike AI image generators that only look like pixel art, every pixel sits on an integer grid, sprites use small palettes, and a lint tool finds stray pixels, doubled corners and near-duplicate colours.\n\nIt exports lossless PNGs, sprite sheets, animated GIFs and Windows .cur cursors at 1x to 8x. It is written in Rust (winit and wgpu) and uses your existing Claude app, so no API key is needed. You build it from source for now.",
+      "builtWithAI": "11 of its 12 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "pixel art",
+        "sprite editor",
+        "aseprite",
+        "pixel editor",
+        "game art",
+        "animation",
+        "mcp"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/pivxel/1.webp",
+          "alt": "The editor with a frog sprite drawn by Claude",
+          "caption": "Editor"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "OxideVault",
+      "slug": "oxidevault",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to KeePassXC",
+      "description": "An offline password manager that opens your existing KeePass (KDBX) vault, with one-time codes, notes and attachments.",
+      "category": "Passwords",
+      "url": "https://github.com/rixrix/oxidevault",
+      "linkText": "GitHub",
+      "source": "https://github.com/rixrix/oxidevault",
+      "download": "https://github.com/rixrix/oxidevault/releases/latest",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "rixrix",
+      "icon": "🔐",
+      "longDescription": "OxideVault keeps passwords, one-time codes, notes and attachments in an encrypted KDBX file, the format KeePass made, so you can keep using the same vault with KeePass, KeePassXC and other compatible apps. It works offline, needs no account or AI service and collects no analytics.\n\nIt is written in Rust with a GPUI desktop app over a separate vault core. The macOS build is the main one; Windows and Linux builds are experimental. The maker says it is early and not yet audited, so try the sample vault first and keep a backup.",
+      "builtWithAI": "The README credits AI coding assistance from Claude Code and OpenAI Codex and publishes an AI declaration; 8 of its 96 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "password manager",
+        "keepass",
+        "keepassxc",
+        "kdbx",
+        "totp",
+        "offline",
+        "1password alternative"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/oxidevault/1.webp",
+          "alt": "A demo vault with groups, entries and a selected login",
+          "caption": "Vault"
+        },
+        {
+          "src": "/assets/apps/oxidevault/2.webp",
+          "alt": "The unlock screen with a vault picker",
+          "caption": "Unlock"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "RedLnx",
+      "slug": "redlnx",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Adobe Lightroom",
+      "description": "A free photo workstation to organise, develop and edit RAW files on your own computer.",
+      "category": "Graphics",
+      "url": "https://github.com/RedLnx-dev/redlnx",
+      "linkText": "GitHub",
+      "source": "https://github.com/RedLnx-dev/redlnx",
+      "download": "https://github.com/RedLnx-dev/redlnx/releases/latest",
+      "platforms": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "RedLnx-dev",
+      "icon": "📷",
+      "longDescription": "RedLnx is a complete RAW workflow in one app: a catalog to organise your photos, a develop module with camera profiles, styles, tone, colour and detail controls, masks and geometry, scopes and a histogram, and export. Its maker is an event photographer who also wants it to learn his own editing style and do the baseline for him.\n\nIt comes for Linux, Windows and macOS. The public repository starts from a clean export; the private history of 3,816 commits from April to December 2026 is summarised in HISTORY.md.",
+      "builtWithAI": "The maker writes that it came from \"twenty years of experience as a programmer, a horde of LLM agents\" he supervised, and an event photographer's experience (README, checked 2026-12-08).",
+      "keywords": [
+        "raw editor",
+        "photo editor",
+        "lightroom",
+        "darktable",
+        "raw developer",
+        "photo catalog",
+        "photography"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/redlnx/1.webp",
+          "alt": "Developing a RAW photo of a fire show",
+          "caption": "Develop"
+        },
+        {
+          "src": "/assets/apps/redlnx/2.webp",
+          "alt": "The console",
+          "caption": "Console"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "VHS Productions",
+      "slug": "vhs-productions",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "69 analogue video filters in your browser",
+      "description": "Stack 69 analogue video filters (VHS tape, CRT tubes, video synths, film faults) on your own clips and export an MP4.",
+      "category": "Video",
+      "url": "https://www.vhs.productions",
+      "linkText": "Open app",
+      "source": "https://github.com/dmitrykurash/vhs-productions",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Dmitry Kurash",
+      "icon": "📼",
+      "longDescription": "VHS Productions is a browser video editor for analogue looks: worn VHS tape, picture tubes and aperture grilles, video-synth instruments, lens and film faults, and tape and glitch transitions. Each filter models the machine it imitates (a signal, a tube, a deck, a lens) instead of laying an overlay on top.\n\nUpload a video, stack filters, tweak their settings and export an MP4. Nothing is uploaded: the file stays in your browser. Sample footage is included to try it.",
+      "builtWithAI": "Both commits in the public repository are co-authored by Claude, and the repository is written to be handed to a coding agent (checked 2026-12-08).",
+      "keywords": [
+        "vhs effect",
+        "crt filter",
+        "retro video",
+        "glitch",
+        "analog video",
+        "video filter",
+        "lofi"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/vhs-productions/1.webp",
+          "alt": "The editor with the filter stack, the picture and the settings",
+          "caption": "Editor"
+        },
+        {
+          "src": "/assets/apps/vhs-productions/2.webp",
+          "alt": "A skull off a VHS tape, with a tracking band",
+          "caption": "VHS tape"
+        },
+        {
+          "src": "/assets/apps/vhs-productions/3.webp",
+          "alt": "Halftone dots on an amber monitor",
+          "caption": "Amber halftone"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "San Pietro 1:1",
+      "slug": "san-pietro-1-1",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Walk a whole Sardinian island at real scale",
+      "description": "Explore the Isola di San Pietro in Sardinia at 1:1 scale in your browser, built from real LiDAR terrain and photos.",
+      "category": "Games",
+      "url": "https://andreaacanfora.github.io/sanpietro/",
+      "linkText": "Play now",
+      "source": "https://github.com/AndreaAcanfora/sanpietro",
+      "genres": [
+        "Open world",
+        "Simulation"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Andrea Acanfora",
+      "icon": "🏝️",
+      "longDescription": "The whole Isola di San Pietro (Carloforte, Sardinia), 50.9 square kilometres, rebuilt in Three.js from open data: 1-metre LiDAR terrain, orthophotos and every building footprint on the island. Walk or roam with WASD and the mouse through Carloforte's streets and port, the countryside's dry-stone walls and the cliffs of Capo Sandalo, with a map (M) and a time-of-day control (Y) for sunsets and night.\n\nOn a phone, hold it sideways for a joystick. The first load fetches 30 to 60 MB and the rest streams in as you move.",
+      "builtWithAI": "109 of its 136 commits are co-authored by Claude (checked 2026-12-08).",
+      "keywords": [
+        "sardinia",
+        "carloforte",
+        "3d map",
+        "explore",
+        "threejs",
+        "lidar",
+        "open world",
+        "walking sim"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/san-pietro-1-1/1.webp",
+          "alt": "Carloforte from above",
+          "caption": "Carloforte"
+        },
+        {
+          "src": "/assets/apps/san-pietro-1-1/2.webp",
+          "alt": "Street level in Carloforte",
+          "caption": "Streets"
+        },
+        {
+          "src": "/assets/apps/san-pietro-1-1/3.webp",
+          "alt": "Sunset over the island",
+          "caption": "Sunset"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "glyph",
+      "slug": "glyph",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A 1990s-style shooter drawn in ASCII",
+      "description": "An original 90s-style first-person shooter for the browser whose whole 3D world is drawn in text characters.",
+      "category": "Games",
+      "url": "https://battle-slug.github.io/ascii-typescript-shooter/",
+      "linkText": "Play now",
+      "source": "https://github.com/battle-slug/ascii-typescript-shooter",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "battle-slug",
+      "icon": "🔣",
+      "longDescription": "glyph is a retro first-person shooter where everything, rooms, light, gunners and spitters, is drawn with ASCII characters. Creatures' letters turn uppercase when they notice you, and an inverted letter means a gunner is about to fire. You get a rifle, a launcher, your fist and a bomb, keys and doors, switches and lifts, plus a grey mono mode.\n\nThe whole game is one 188 KB HTML file. It is an early tech demo with one test level, and \"glyph\" is a working name.",
+      "builtWithAI": "514 commits are co-authored by Claude, about every commit in the repository (checked 2026-12-08).",
+      "keywords": [
+        "ascii",
+        "fps",
+        "retro shooter",
+        "doom like",
+        "text mode",
+        "browser game",
+        "boomer shooter"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/glyph/1.webp",
+          "alt": "The opening room in text characters, with a gunner and a spitter",
+          "caption": "Opening"
+        },
+        {
+          "src": "/assets/apps/glyph/2.webp",
+          "alt": "A gunner drawn in large text-character art",
+          "caption": "Fight"
+        },
+        {
+          "src": "/assets/apps/glyph/3.webp",
+          "alt": "Three key doors",
+          "caption": "Keys room"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "Neon Nightfall Pinball",
+      "slug": "neon-nightfall-pinball",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A cyberpunk pinball table for your phone",
+      "description": "A mobile-first cyberpunk pinball game set in a 1998 dive bar, with real physics, multiball and a synthwave soundtrack.",
+      "category": "Games",
+      "url": "https://usr-frank.github.io/neon-nightfall-pinball/",
+      "linkText": "Play now",
+      "source": "https://github.com/usr-frank/neon-nightfall-pinball",
+      "genres": [
+        "Arcade"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "usr-frank",
+      "icon": "🎱",
+      "longDescription": "It's autumn 1998 at the back wall of a dive bar called The Copper Relay. Pick one of two players, drop a quarter and play a neon pinball table: shoot the flashing lights, crack the CORE, lock three balls for multiball and hit the skill shot with the plunger. Physics come from Rapier2D, and there are daily goals, ranks to climb and a 19-entry exploits list.\n\nIt is made for a phone held upright and can be installed to play offline, but works with the keyboard too (arrows or A and D, Space, P to pause). The maker calls it finished and open to forks.",
+      "builtWithAI": "All 54 commits carry a Claude co-author line, and the repository ships Claude's full technical spec as CLAUDE.md (checked 2026-12-08).",
+      "keywords": [
+        "pinball",
+        "cyberpunk",
+        "synthwave",
+        "arcade",
+        "mobile game",
+        "retro",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/neon-nightfall-pinball/1.webp",
+          "alt": "The pinball table under neon light",
+          "caption": "Table"
+        },
+        {
+          "src": "/assets/apps/neon-nightfall-pinball/2.webp",
+          "alt": "Choosing a player in the dive bar",
+          "caption": "Player select"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "Life Rush",
+      "slug": "life-rush",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A race to build a life in twelve weeks",
+      "description": "A competitive life sim: twelve weeks, sixty hours a week, one coastal city and three bot rivals.",
+      "category": "Games",
+      "url": "https://playliferush.com",
+      "linkText": "Play now",
+      "source": "https://github.com/Gabriel-Silva-7/life-rush",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Gabriel Silva",
+      "icon": "🏙️",
+      "longDescription": "Each week starts with 60 hours and a random event. Every trip across town costs time, every shift adds stress and every skipped meal costs health, while you work, study, eat, sleep, buy furniture and pay the rent, which is due either way. Three bots play against you: one chases money, one protects its happiness and health, one invests in education.\n\nAfter twelve weeks the game scores money, education, happiness and health, takes off a penalty for stress and adds a bonus for a secret goal revealed in week 4. It was made for Vibe Jam Dezembro 2026, is in Portuguese, and also plays two to four people on one device.",
+      "builtWithAI": "The maker says it was built during the jam with a team of AI coding agents, each task a pull request he reviewed (README, checked 2026-12-08).",
+      "keywords": [
+        "life sim",
+        "life simulator",
+        "vibe jam",
+        "strategy",
+        "browser game",
+        "portuguese",
+        "board game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/life-rush/1.webp",
+          "alt": "The coastal city at the start of week 1",
+          "caption": "City"
+        },
+        {
+          "src": "/assets/apps/life-rush/2.webp",
+          "alt": "A weekly event to answer",
+          "caption": "Weekly event"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
+    },
+    {
+      "name": "RepoTown",
+      "slug": "repotown",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Walk around a GitHub repo as a pixel town",
+      "description": "Turns any GitHub repository or Markdown file into a 2D pixel RPG town you can walk around, enter and fight in.",
+      "category": "Games",
+      "url": "https://uwu9039.github.io/repotown/",
+      "linkText": "Play now",
+      "source": "https://github.com/uwu9039/repotown",
+      "genres": [
+        "RPG",
+        "Cozy and relaxing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "uwu9039",
+      "icon": "🏘️",
+      "longDescription": "Paste any owner/repo, like facebook/react, or drop a .md file, and RepoTown builds a pixel-art town from it: folders and files become districts and houses, committers become villagers you can talk to, and there are monsters to fight, seasons, a minimap and houses to enter. Everything is drawn and played with plain browser code, with no sprite packs.\n\nIt comes in English and Chinese and runs in the browser with nothing to install.",
+      "builtWithAI": "The maker says it was \"designed, coded, drawn in pixel art, and wired end-to-end 100% by AI\" (Gemini), with people only playtesting (README, checked 2026-12-08).",
+      "keywords": [
+        "github",
+        "pixel rpg",
+        "repository",
+        "visualization",
+        "pixel art",
+        "browser game",
+        "town"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/repotown/1.webp",
+          "alt": "Meadow Vale, with the plaza fountain and committer villagers",
+          "caption": "Meadow Vale"
+        },
+        {
+          "src": "/assets/apps/repotown/2.webp",
+          "alt": "Sakura Springs in Chinese mode",
+          "caption": "Sakura Springs"
+        }
+      ],
+      "added": "2026-12-08",
+      "whatPeopleSay": {
+        "checked": "2026-12-08",
+        "none": true
+      }
     }
   ]
 }

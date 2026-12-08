@@ -1,19 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url>
-    <loc>https://remadebyai.com/news/ai-built-software-growth-2026-12/</loc>
-    <news:news>
-      <news:publication><news:name>RemadeByAI</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-05T18:44:00-06:00</news:publication_date>
-      <news:title>AI app and game building has grown about 6% a week since June</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://remadebyai.com/news/new-this-week-2026-12-06/</loc>
-    <news:news>
-      <news:publication><news:name>RemadeByAI</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-05T16:12:00-06:00</news:publication_date>
-      <news:title>New this week: 75 AI-built apps and games, from a native VS Code rebuild to a 3D strategy game in your browser</news:title>
-    </news:news>
-  </url>
+
 </urlset>
