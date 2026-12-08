@@ -3944,6 +3944,20 @@
             "who": "thegrim33"
           }
         ]
+      },
+      "review": {
+        "date": "2026-12-08",
+        "verdict": "A neat pixel-art tower defense with a time-rewind idea; we only got through the tutorial.",
+        "body": "You fly a small ship around a space station with the arrow keys and press Space to open a ring menu of turrets. The tutorial guides you to a spot near the energy crystal and has you build a Basic Turret for 200 of your 300 energy, with friendly radio chatter that sets up the first attack. Energy and the crystal's health sit in bars at the top of the screen.\n\nThe twist is Backspace: when a wave breaks through, you rewind time and try a new plan, and rewinding costs energy as well. In our test browser the tutorial stalled at a timed step before the first wave, which may have been our setup rather than the game, so we didn't play a full wave or try the rewind. It was made for a short game jam and plays with keyboard or gamepad.",
+        "good": [
+          "A clear tutorial with some personality",
+          "Clean pixel art and easy-to-read bars",
+          "An interesting rewind idea"
+        ],
+        "bad": [
+          "We couldn't get past the tutorial, so the rewind and later waves are untested by us"
+        ],
+        "tested": "web (itch.io), desktop browser, about 8 minutes (the tutorial and first turret; we didn't reach a full wave)"
       }
     },
     {
@@ -4085,6 +4099,22 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
+      },
+      "review": {
+        "date": "2026-12-08",
+        "verdict": "A lovely-looking fishing game with real depth, once the shaders finish loading.",
+        "body": "The first visit sat on a loading screen for about 40 seconds while shaders compiled, which the game warns you about. Then you're on a tropical beach next to a pier, with a settings panel that goes unusually deep: sea state, sun, effects and a photo mode. The water and light are among the best we've seen in a browser game.\n\nPress R for the rod, hold the left mouse button to cast, and reel in while keeping the line tension in the safe band. Your catch goes into a 30 kg cooler, and Joe's stand buys it before dark. We fished from the beach and the pier for a few minutes without a bite, which fits the game's idea that fish depend on depth, water and time of day. We didn't take the boat out, so we can't say how much better deeper water is.",
+        "good": [
+          "Beautiful water, light and weather",
+          "Reeling in is a real tug of war",
+          "Deep graphics and sea settings, plus a photo mode"
+        ],
+        "bad": [
+          "About 40 seconds of loading on the first visit",
+          "Needs WebGPU and a capable graphics card",
+          "No bites from shore in our short session, so the start can feel slow"
+        ],
+        "tested": "web, desktop Chrome, about 6 minutes (beach and pier fishing, settings; we didn't take the boat out)"
       }
     },
     {
@@ -11390,7 +11420,7 @@
       "genres": [
         "Roguelike"
       ],
-      "url": "https://nooga.github.io/xsofy/",
+      "url": "https://xsofy.quest/",
       "linkText": "Play now",
       "icon": "⌘",
       "tile": "code",
@@ -11460,6 +11490,21 @@
             "points": "213 points"
           }
         ]
+      },
+      "review": {
+        "date": "2026-12-08",
+        "verdict": "A clever, funny roguelike with a hidden Lisp spell system, still rough around the edges.",
+        "body": "Each run starts with a made-up name and quest, and an old man who sends you on your way. You move with the vi keys (h, j, k, l and the diagonals) or the arrow keys, through a dungeon drawn in coloured characters in the style of Brogue. The writing is genuinely funny, from the run titles to the messages.\n\nThe map is drawn small in the middle of a big browser window, and we found the help and inventory screens hard to follow at first. The most original part, runes that stand for little Lisp programs you inscribe on your gear, isn't explained in the game yet, and the maker says plainly that it's unfinished. Use the link on this page: the game's old github.io address now forwards to an http page that doesn't start.",
+        "good": [
+          "Witty run names, quests and messages",
+          "Starts at once, no install",
+          "A one-of-a-kind spell system for players who like to dig"
+        ],
+        "bad": [
+          "Unfinished, and the rune system isn't explained in the game",
+          "Small map in a big window, and terse help screens"
+        ],
+        "tested": "web, desktop Chrome, about 5 minutes (the first level; we didn't inscribe runes)"
       }
     },
     {
@@ -16503,6 +16548,21 @@
             "points": "49 points"
           }
         ]
+      },
+      "review": {
+        "date": "2026-12-08",
+        "verdict": "A gorgeous underwater swim with nothing to do but look around, and that's the point.",
+        "body": "It opens straight into a sunlit kelp forest. Swim with W, A, S and D, rise and sink with Q and E, and look around with the mouse. The number keys 1 to 6 jump between viewpoints such as the shipwreck and the grotto, and a Low, Medium or High detail setting helps on slower computers. Fish school around you and light shafts drift across the sand. Its own stats overlay (H) showed about 60 frames a second on our PC.\n\nThere are no goals, score or story, so it's closer to a living screensaver than a game, and best for a few calm minutes. M mutes the generated soundscape, but nothing on screen shows that it's muted. It needs WebGPU, so use Chrome or Edge on a computer.",
+        "good": [
+          "Stunning light, kelp and fish from a 96 KB page",
+          "Easy viewpoints and detail settings",
+          "Ran smoothly on our PC"
+        ],
+        "bad": [
+          "No goals: it's a place to look at, not a game to win",
+          "Needs WebGPU (Chrome or Edge on a computer)"
+        ],
+        "tested": "web, desktop Chrome, about 4 minutes (the six viewpoints and the detail settings)"
       }
     },
     {
