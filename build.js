@@ -172,6 +172,14 @@ function load() {
       if (app.group === 'emukey') problems.push(`${where}: we never review EmuKey's own apps.`);
       for (const k of ['good', 'bad']) if (r[k] && (!Array.isArray(r[k]) || r[k].some(i => typeof i !== 'string'))) problems.push(`${where}: review "${k}" must be a list of short lines.`);
     }
+    // "Inside look": a tour of an EmuKey app with no verdict, shown in place of a review. Only for EmuKey's own apps.
+    if (app.insideLook) {
+      const l = app.insideLook;
+      if (app.group !== 'emukey') problems.push(`${where}: "insideLook" is only for EmuKey's own apps; other apps get a "review".`);
+      if (!l.date || !/^\d{4}-\d{2}-\d{2}$/.test(l.date) || !l.body || !l.tested) problems.push(`${where}: an inside look needs "date", "tested" and "body".`);
+      if (l.verdict || l.good || l.bad) problems.push(`${where}: an inside look has no verdict or good/bad lists.`);
+      if (l.highlights && (!Array.isArray(l.highlights) || l.highlights.some(i => typeof i !== 'string'))) problems.push(`${where}: inside look "highlights" must be a list of short lines.`);
+    }
     if (app.whatPeopleSay) {
       const w = app.whatPeopleSay;
       if (!w.checked || !/^\d{4}-\d{2}-\d{2}$/.test(w.checked)) problems.push(`${where}: whatPeopleSay needs "checked" like 2026-11-23.`);
@@ -415,6 +423,21 @@ function appPage(app, all) {
       <p class="review-meta">Reviewed ${esc(formatDate(app.review.date))}${app.review.version ? ` · version ${esc(app.review.version)}` : ''}${app.review.tested ? ` · tested: ${esc(app.review.tested)}` : ''}${app.review.author ? ` · by ${esc(app.review.author)}` : ''} · <a href="/editorial/#reviews">how we review</a></p>
     </div>` : `<p class="muted">We haven't reviewed ${esc(app.name)} yet.</p>`;
 
+  // EmuKey's own apps never get a review; they can get an "Inside look" (a tour, no verdict) with a disclosure.
+  const look = app.insideLook;
+  const reviewSection = look ? `<section class="app-section" aria-labelledby="inside-title" id="inside-look">
+    <h2 id="inside-title">Inside look</h2>
+    <div class="review">
+      <p class="review-verdict">Made by EmuKey LLC, which runs RemadeByAI. This is a tour of what ${esc(app.name)} does and what we tried, not a review: no verdict and no score.</p>
+      <div class="prose">${paragraphs(look.body)}</div>
+      ${(look.highlights || []).length ? `<div class="buzz-cols">${reviewList('What we tried', look.highlights, 'good')}</div>` : ''}
+      <p class="review-meta">Looked at ${esc(formatDate(look.date))}${look.version ? ` · version ${esc(look.version)}` : ''} · tested: ${esc(look.tested)} · <a href="/editorial/#reviews">why EmuKey apps get no review</a></p>
+    </div>
+  </section>` : `<section class="app-section" aria-labelledby="review-title">
+    <h2 id="review-title">Our review</h2>
+    ${app.group === 'emukey' ? `<p class="muted">${esc(app.name)} is made by EmuKey LLC, which runs RemadeByAI, so we don't review it.</p>` : review}
+  </section>`;
+
   const buzz = whatPeopleSay(app);
 
   // Games: more in the same main genre (topped up from the game's other genres); apps: more in the same category.
@@ -481,10 +504,7 @@ ${facts.map(([k, v]) => `      <div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n'
     <div class="prose">${built}</div>
   </section>
   ${buzz}
-  <section class="app-section" aria-labelledby="review-title">
-    <h2 id="review-title">Our review</h2>
-    ${review}
-  </section>
+  ${reviewSection}
   ${relatedHtml}
   ${badgeBox(app)}
 </div>
