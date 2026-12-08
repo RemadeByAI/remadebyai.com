@@ -1,19 +1,27 @@
 # RemadeByAI forms Worker
 
 Receives the "List your app" form on remadebyai.com and emails each request to
-`listings@remadebyai.com`, sent from `forms@enclosemail.com` through Cloudflare
-Email Routing. Cloudflare Turnstile keeps bots out, and a hidden honeypot field
+`listings@remadebyai.com`, sent from `forms@remadebyai.com` through Cloudflare
+Email Service. Cloudflare Turnstile keeps bots out, and a hidden honeypot field
 catches simple spam scripts. No dependencies.
 
 - `src/index.js`: the Worker (CORS, Turnstile check, sending).
 - `src/lib.js`: field rules and the email itself (plain text, UTF-8).
-- `wrangler.toml`: name, route (`forms.enclosemail.com`), the `send_email` binding and settings.
+- `wrangler.toml`: name, route (`forms.remadebyai.com`), the `send_email` binding and settings.
 
 The site side is `contact.js` plus the `#list-form` form in `index.html`. The form
 stays hidden, and the email button stays the only way in, until the form's
 `data-endpoint` and `data-sitekey` attributes are both filled in.
 
-## Current setup (2026-11-22)
+## Current setup (2026-12-07, RemadeByAI Cloudflare account)
+
+Moved out of the InCloseMail Cloudflare account on 2026-12-07 (one Cloudflare account per app).
+- remadebyai.com DNS is on Cloudflare in the RemadeByAI account (registration stays at Namecheap; nameservers dom/sloan.ns.cloudflare.com). All records are DNS only (grey cloud) so GitHub Pages and Microsoft 365 work as before. Email Routing (receiving) is NOT enabled on remadebyai.com and must stay off: it would replace the M365 MX.
+- Sending: remadebyai.com onboarded for Cloudflare Email Sending (its records live under `cf-bounce.remadebyai.com`). `listings@remadebyai.com` is a verified destination address (needed on the Workers Free plan).
+- Turnstile widget "RemadeByAI list your app form", hostnames remadebyai.com + www, Managed. Site key `0x4AAAAAAGlIXxkHjHzYB9Fp` (public, in `partials/list.html`).
+- Worker `remadebyai-forms` (dashboard single-file build of `src/`), `MAILER` send_email binding, the four vars from `wrangler.toml`, secret `TURNSTILE_SECRET` (set by the owner). Custom domain `forms.remadebyai.com`; also remadebyai-forms.remadebyai.workers.dev.
+
+## Old setup (2026-11-22 to 2026-12-07, InCloseMail account, to be removed)
 
 Done in the Cloudflare dashboard (account Cloudflare@inclosemail.com):
 - Email Routing was already on for enclosemail.com (it also serves the InCloseMail feedback Workers).
