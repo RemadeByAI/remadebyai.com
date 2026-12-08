@@ -1475,7 +1475,7 @@ ${foot}`);
   write('search.json', searchIndex(apps));
 
   // lastmod: the newest date we know for each page (listed, reviewed, or "What people say" checked).
-  const appDate = a => [a.added, a.review && a.review.date, a.whatPeopleSay && a.whatPeopleSay.checked].filter(Boolean).sort().pop();
+  const appDate = a => [a.added, a.review && a.review.date, a.insideLook && a.insideLook.date, a.whatPeopleSay && a.whatPeopleSay.checked].filter(Boolean).sort().pop();
   const newestOf = list => list.map(appDate).sort().pop();
   const all = newestOf(apps);
   const urls = [['/', all], ['/apps/', newestOf(software)], ['/games/', newestOf(games)], ['/categories/', all], ['/new/', newestOf(apps.map(a => ({ added: a.added })))],
