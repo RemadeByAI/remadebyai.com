@@ -25940,7 +25940,24 @@
       "whatPeopleSay": {
         "checked": "2026-12-07",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/protoflix/1.webp",
+          "alt": "A film page with poster art, details and a Play button (French interface)",
+          "caption": "Film page"
+        },
+        {
+          "src": "/assets/apps/protoflix/2.webp",
+          "alt": "The player with the audio and subtitle menu open",
+          "caption": "Player with audio and subtitles"
+        },
+        {
+          "src": "/assets/apps/protoflix/3.webp",
+          "alt": "Server overview with a first-steps checklist",
+          "caption": "Server overview"
+        }
+      ]
     },
     {
       "name": "TV Tender",
