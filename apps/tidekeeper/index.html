@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d0b">
+  <meta name="color-scheme" content="dark">
+  <meta name="darkreader-lock">
+  <title>Tidekeeper: Keep the lighthouse burning through the storm</title>
+  <meta name="description" content="Tidekeeper, keep the lighthouse burning through the storm. A 3D lighthouse game in one HTML file: guide ships through a reef field at night with your…">
+  <link rel="canonical" href="https://remadebyai.com/apps/tidekeeper/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RemadeByAI">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Tidekeeper: Keep the lighthouse burning through the storm">
+  <meta property="og:description" content="Tidekeeper, keep the lighthouse burning through the storm. A 3D lighthouse game in one HTML file: guide ships through a reef field at night with your…">
+  <meta property="og:url" content="https://remadebyai.com/apps/tidekeeper/">
+  <meta property="og:image" content="https://remadebyai.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RemadeByAI logo with the tagline Familiar software. Rebuilt with AI.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tidekeeper: Keep the lighthouse burning through the storm">
+  <meta name="twitter:description" content="Tidekeeper, keep the lighthouse burning through the storm. A 3D lighthouse game in one HTML file: guide ships through a reef field at night with your…">
+  <meta name="twitter:image" content="https://remadebyai.com/assets/og-image.png">
+  <meta name="twitter:image:alt" content="RemadeByAI logo with the tagline Familiar software. Rebuilt with AI.">
+  <script>(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';var d=document.documentElement;d.setAttribute('data-theme',t);if(t==='light'){var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content='light';m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#f5f8f3'}})();</script>
+  <link rel="stylesheet" href="/styles.css?v=82271f79ce">
+  <script src="/site.js?v=99dde2b378" defer></script>
+  <link rel="alternate" type="application/rss+xml" title="RemadeByAI: new apps and news" href="https://remadebyai.com/feed.xml">
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"0f5ef649282441df8c6138452124737d"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","@id":"https://remadebyai.com/apps/tidekeeper/#app","name":"Tidekeeper","description":"A 3D lighthouse game in one HTML file: guide ships through a reef field at night with your beam, and spend their supplies on beacons, buoys and breakwaters.","applicationCategory":"GameApplication","applicationSubCategory":"Strategy","url":"https://crazzybot.github.io/tidekeeper/","mainEntityOfPage":"https://remadebyai.com/apps/tidekeeper/","genre":["Strategy","Simulation"],"operatingSystem":"Web","license":"MIT","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Alexei Pogrebtsov"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://remadebyai.com/"},{"@type":"ListItem","position":2,"name":"Games","item":"https://remadebyai.com/games/"},{"@type":"ListItem","position":3,"name":"Strategy","item":"https://remadebyai.com/games/strategy/"},{"@type":"ListItem","position":4,"name":"Tidekeeper","item":"https://remadebyai.com/apps/tidekeeper/"}]}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="35" height="35"><span>RemadeBy<em>AI</em><small>.com</small></span></a>
+    <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/picks/">Picks</a><a href="/apps/">All apps</a><a href="/news/">News</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
+    <form class="site-search" action="/apps/" method="get" role="search" data-clicks="https://remadebyai-clicks.remadebyai.workers.dev/click">
+      <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
+      <ul class="site-search-results" id="site-search-results" role="listbox" aria-label="Matching apps" hidden></ul>
+    </form>
+    <div class="theme-switch" role="group" aria-label="Color theme">
+      <button type="button" data-theme-set="system" aria-pressed="false" aria-label="Match my system" title="Match my system"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
+      <button type="button" data-theme-set="light" aria-pressed="false" aria-label="Light" title="Light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button type="button" data-theme-set="dark" aria-pressed="false" aria-label="Dark" title="Dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="wrap app-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/games/">Games</a> / <a href="/games/strategy/">Strategy</a> / <span>Tidekeeper</span></nav>
+  <section class="app-hero" aria-labelledby="app-title">
+    <div>
+      <div class="app-title-row"><span class="tile" aria-hidden="true">🗼</span><small class="owner">Open source</small></div>
+      <h1 id="app-title">Tidekeeper</h1>
+      <p class="lede">Keep the lighthouse burning through the storm</p>
+      <p class="app-summary">A 3D lighthouse game in one HTML file: guide ships through a reef field at night with your beam, and spend their supplies on beacons, buoys and breakwaters.</p>
+      
+      <div class="app-actions"><a class="button primary" href="https://crazzybot.github.io/tidekeeper/" data-track="site" data-app="tidekeeper" target="_blank" rel="noopener">Play now</a></div>
+    </div>
+    <dl class="facts">
+      <div><dt>Genres</dt><dd><a href="/games/strategy/">Strategy</a>, <a href="/games/simulation/">Simulation</a></dd></div>
+      <div><dt>Replaces</dt><dd>Keep the lighthouse burning through the storm</dd></div>
+      <div><dt>Platforms</dt><dd>Web</dd></div>
+      <div><dt>License</dt><dd>MIT</dd></div>
+      <div><dt>Price</dt><dd>Free</dd></div>
+      <div><dt>Made by</dt><dd>Alexei Pogrebtsov</dd></div>
+      <div><dt>Source code</dt><dd><a href="https://github.com/crazzybot/tidekeeper" data-track="source" data-app="tidekeeper" target="_blank" rel="noopener">github.com/crazzybot/tidekeeper</a></dd></div>
+      <div><dt>Listed</dt><dd>December 9, 2026</dd></div>
+    </dl>
+  </section>
+  <section class="app-section" aria-labelledby="about-app-title"><h2 id="about-app-title">About Tidekeeper</h2><div class="prose"><p>You keep a lighthouse on a rocky island, at night, in a storm. Ships come in from the open sea through a field of reefs they cannot see; only where your beam falls can they pick a safe way through. A saved ship brings supplies to spend on beacons, buoys and breakwaters, and a wreck damages the harbour. Keep the harbour standing until dawn.</p>
+<p>Aim the beam with the mouse and press R to repair. It is one HTML file with Three.js, every asset generated in code and the beam and rain done in shaders, so there is nothing to install.</p></div></section>
+  
+  <section class="app-section" aria-labelledby="built-title">
+    <h2 id="built-title">How it was built with AI</h2>
+    <div class="prose"><p>The maker says the game was built spec-first: the rules were written as notes and Claude Code implemented them, with CLAUDE.md holding the agent's working rules (README, checked 2026-12-09).</p></div>
+  </section>
+  
+  <section class="app-section" aria-labelledby="buzz-title">
+    <h2 id="buzz-title">What people say</h2>
+    <p class="muted">No outside reviews of Tidekeeper yet. We last checked December 9, 2026.</p>
+  </section>
+  <section class="app-section" aria-labelledby="review-title">
+    <h2 id="review-title">Our review</h2>
+    <p class="muted">We haven't reviewed Tidekeeper yet.</p>
+  </section>
+  
+  <section class="app-section" aria-labelledby="related-title">
+    <h2 id="related-title">More strategy games</h2>
+    <div class="cards">
+<article class="card" data-group="indie" data-category="games" data-genre="strategy|puzzle" data-platform="Web" data-price="Free" data-licence="Closed source" data-search="i would have gotten away with it play the villain of a cartoon haunted-house mystery you are the villain of grimsby manor: dress up as a monster and scare off every visitor before the meddling kids unmask you. games strategy puzzle independent ethan mollick web free haunted house villain parody mystery ethan mollick browser game">
+  <div class="card-top"><span class="tile" aria-hidden="true">👻</span><span class="card-tags"><small>Independent</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/i-would-have-gotten-away-with-it/">I Would Have Gotten Away With It</a></h3>
+  <p class="alternative">Play the villain of a cartoon haunted-house mystery</p>
+  <p>You are the villain of Grimsby Manor: dress up as a monster and scare off every visitor before the meddling kids unmask you.</p>
+  <div class="card-bottom"><a class="card-category" href="/games/strategy/">Strategy</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card" data-group="indie" data-category="games" data-genre="strategy" data-platform="Web" data-price="Free" data-licence="Closed source" data-search="pathcraft two-player road-building board game roll the dice and build the road as you go, laying rewards and traps for your rival on a hex board you both invent. games strategy independent etyen0220 web free board game dice hex two player hot seat lovable">
+  <div class="card-top"><span class="tile" aria-hidden="true">🎲</span><span class="card-tags"><small>Independent</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/pathcraft/">PathCraft</a></h3>
+  <p class="alternative">Two-player road-building board game</p>
+  <p>Roll the dice and build the road as you go, laying rewards and traps for your rival on a hex board you both invent.</p>
+  <div class="card-bottom"><a class="card-category" href="/games/strategy/">Strategy</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card" data-group="indie" data-category="games" data-genre="strategy|simulation|tower-defense" data-platform="Web" data-price="Free" data-licence="Closed source" data-search="carry the light post-apocalyptic colony builder drive a semi truck across a dark america and build camps of light the creatures in the dark won't cross. games strategy simulation tower defense independent kay kovalčík (atlas house) web free colony sim survival base building post-apocalyptic truck pixel art godot game jam">
+  <div class="card-top"><span class="tile" aria-hidden="true">🚚</span><span class="card-tags"><small>Independent</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/carry-the-light/">Carry the Light</a></h3>
+  <p class="alternative">Post-apocalyptic colony builder</p>
+  <p>Drive a semi truck across a dark America and build camps of light the creatures in the dark won't cross.</p>
+  <div class="card-bottom"><a class="card-category" href="/games/strategy/">Strategy</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+</div>
+  </section>
+  
+  <details class="badge-box">
+    <summary>Made Tidekeeper? Add a “Listed on RemadeByAI” badge to your README</summary>
+    <div class="badge-body">
+      <p class="badge-previews"><img src="/assets/badge/listed-dark.svg" alt="Listed on RemadeByAI (dark)" width="172" height="28"> <img src="/assets/badge/listed-light.svg" alt="Listed on RemadeByAI (light)" width="172" height="28"></p>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, dark badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-dark.svg)](https://remadebyai.com/apps/tidekeeper/)</code></pre></div>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, light badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-light.svg)](https://remadebyai.com/apps/tidekeeper/)</code></pre></div>
+      <p class="muted">Want it to follow the reader's light or dark mode on GitHub? See <a href="/badge/?app=tidekeeper">the badge page</a>.</p>
+    </div>
+  </details>
+</div>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/" target="_blank" rel="noopener">EmuKey LLC</a>.)</em></p></div>
+    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/picks/">Editor's picks</a><a href="/reviews/">Our reviews</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/press/">Press</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
+  </div>
+</footer>
+</body>
+</html>

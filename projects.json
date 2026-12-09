@@ -29314,6 +29314,617 @@
         "checked": "2026-12-09",
         "none": true
       }
+    },
+    {
+      "name": "Kleaner",
+      "slug": "kleaner",
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free",
+      "alternative": "Alternative to CCleaner and DaisyDisk",
+      "description": "A free disk cleaner for Windows and Mac that hunts down developer caches, old node_modules, unused AI models and Docker leftovers, with a drive health check.",
+      "category": "Utilities",
+      "url": "https://github.com/sonbeat/kleaner",
+      "linkText": "GitHub",
+      "download": "https://github.com/sonbeat/kleaner/releases/latest",
+      "source": "https://github.com/sonbeat/kleaner",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "license": "Proprietary freeware",
+      "maker": "SONBEAT",
+      "icon": "🧹",
+      "longDescription": "Kleaner looks for the space that piles up on a developer's machine without anyone noticing: node_modules folders from old projects, npm, pip, uv, Gradle and Cargo caches, HuggingFace and Ollama models you tried once, Docker, Xcode and simulator data, plus the usual temp files, recycle bin, old update installers and browser caches (history and passwords are kept). It also lists apps you have not opened in a long time and duplicate downloads, shows which folders take the most space and checks drive health.\n\nOnly things that can be downloaded or rebuilt again are ticked by default; videos and personal files are shown for you to decide, system files are never touched, and on a Mac iCloud, Dropbox and Google Drive folders are protected. Everything runs offline with no account. The interface is in Vietnamese. It is free for everyone, companies included, with a donate button; the code is published but the licence keeps all rights.",
+      "builtWithAI": "60 of the repository's 62 commits are co-authored by Claude (git history, checked 2026-12-09).",
+      "keywords": [
+        "disk cleaner",
+        "node_modules",
+        "cache cleaner",
+        "free up space",
+        "ccleaner alternative",
+        "developer tools",
+        "windows",
+        "macos"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/kleaner/1.webp",
+          "alt": "Kleaner's quick clean screen",
+          "caption": "Quick clean"
+        },
+        {
+          "src": "/assets/apps/kleaner/2.webp",
+          "alt": "Scanning the whole drive for junk",
+          "caption": "Deep clean"
+        },
+        {
+          "src": "/assets/apps/kleaner/3.webp",
+          "alt": "Drive health check",
+          "caption": "Drive health"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "RemoteNow",
+      "slug": "remotenow",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Chrome Remote Desktop and Splashtop",
+      "description": "Drive your Windows PC from an Android phone or tablet, another PC or a browser, with four touch modes and support for elevated windows, UAC and the lock screen.",
+      "category": "Networking",
+      "url": "https://kgy9948.github.io/RemoteNow/",
+      "linkText": "Website",
+      "download": "https://github.com/kgy9948/RemoteNow/releases/latest",
+      "source": "https://github.com/kgy9948/RemoteNow",
+      "platforms": [
+        "Windows",
+        "Android",
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "kgy9948 (NAMU.LABS)",
+      "icon": "📱",
+      "longDescription": "RemoteNow streams a Windows PC to an Android phone or tablet, another PC or any modern browser, straight over your Wi-Fi or Tailscale with no relay server. You choose how touch becomes input from the toolbar while connected: a touch mouse (tap to click, drag to drag, long press for a right click), real Windows multi-touch, a trackpad mode with acceleration, or a gesture mouse where quick strokes open Task View, show the desktop or go back and forward.\n\nUnlike many free remote tools it keeps working on elevated windows, UAC prompts and the lock screen. The PC side is a Windows host; the interface is in Korean and English. It comes from the same maker as ReNow, DeckNow and RealCam.",
+      "builtWithAI": "The README says \"This app was made with Claude Code (AI)\" (checked 2026-12-09).",
+      "keywords": [
+        "remote desktop",
+        "android",
+        "touch",
+        "trackpad",
+        "tailscale",
+        "uac",
+        "windows",
+        "chrome remote desktop alternative"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/remotenow/1.webp",
+          "alt": "Connecting to a PC in RemoteNow's Windows host",
+          "caption": "Connect"
+        },
+        {
+          "src": "/assets/apps/remotenow/2.webp",
+          "alt": "The list of paired devices",
+          "caption": "Devices"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Read Aloud",
+      "slug": "read-aloud-pari",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Speechify and NaturalReader",
+      "description": "A Chrome extension that reads the main text of any page aloud, highlighting each sentence and word and scrolling along with it.",
+      "category": "Reading",
+      "url": "https://github.com/pari/ReadAloud",
+      "linkText": "GitHub",
+      "source": "https://github.com/pari/ReadAloud",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "pari",
+      "icon": "🔊",
+      "longDescription": "Read Aloud finds the article on a page and skips menus, sidebars, comments, tables and code, then reads it with the voices built into Chrome and your operating system. The current sentence and word are highlighted without changing the page, and it scrolls to follow the reading position until you scroll away yourself.\n\nA floating player has play and pause, previous and next sentence, pace and voice. You can start from a text selection or jump to any paragraph by clicking it, and Alt+Shift+R starts and stops it. Optional cloud voices use ElevenLabs models through OpenRouter with your own API key. It is not on the Chrome Web Store yet: load it unpacked in developer mode. It is not related to the store extension with the same name.",
+      "builtWithAI": "The repository's commit is co-authored by Claude (git history, checked 2026-12-09).",
+      "keywords": [
+        "text to speech",
+        "read aloud",
+        "chrome extension",
+        "tts",
+        "accessibility",
+        "speechify alternative",
+        "highlight"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/read-aloud-pari/1.webp",
+          "alt": "An article being read with the current sentence highlighted and the floating player",
+          "caption": "Reading a page"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "moon-note",
+      "slug": "moon-note",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "A period calendar that saves nothing",
+      "description": "A tiny period calendar web app: enter the start date and length, and it adds this period and the next estimate to your Google Calendar with one tap.",
+      "category": "Health and fitness",
+      "url": "https://jjss-c.github.io/moon-note/",
+      "linkText": "Open app",
+      "source": "https://github.com/jjss-c/moon-note",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "maker": "jjss-c",
+      "icon": "🌙",
+      "longDescription": "Pick the first day (today by default), check the period length and cycle length, and moon-note works out the end date and a guess for the next start. Each button opens Google Calendar's new event screen with the dates filled in, so your records live in your own calendar.\n\nThe page itself stores nothing: no account, no server and nothing in the browser. Your numbers are kept only in the link, so you can copy your own link and add it to your home screen like an app. It is one HTML file with a hand-drawn SVG moon. The interface is in Traditional Chinese, with an English README. The next date is an estimate, not birth control. The repository has no licence file.",
+      "builtWithAI": "All three commits are co-authored by Claude, and the repository keeps its CLAUDE.md working notes (git history, checked 2026-12-09).",
+      "keywords": [
+        "period tracker",
+        "menstrual calendar",
+        "google calendar",
+        "privacy",
+        "pwa",
+        "no account"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/moon-note/1.webp",
+          "alt": "moon-note on a phone with the dates filled in",
+          "caption": "Main screen"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Cimélune",
+      "slug": "cimelune",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "Alternative to PhotoPills and PeakFinder",
+      "description": "An Android app that shows where the sun and moon are for any place and time, with real terrain: when the sun clears the ridge, or the full moon rises behind a summit.",
+      "category": "Science and space",
+      "url": "https://github.com/chaminaud/cimelune",
+      "linkText": "GitHub",
+      "download": "https://github.com/chaminaud/cimelune/releases/latest",
+      "source": "https://github.com/chaminaud/cimelune",
+      "platforms": [
+        "Android"
+      ],
+      "maker": "chaminaud",
+      "icon": "🏔️",
+      "longDescription": "Cimélune works out the sun's and moon's paths for any place, date and time and draws them against the real horizon, mountains included. It answers questions like what time the sun will actually clear the ridge this morning, when the terrace falls into shade, or which evening the full moon will rise right behind a given summit.\n\nIt has 2D and 3D relief maps, a horizon view with summit alignments, rise and set times and a lunar calendar, with a user guide in English, French, Spanish and German. A ready-to-install APK is attached to each release (Android 8.0 or later). It is a personal project tested on a few devices, with no Play Store plans. The repository has no licence file.",
+      "builtWithAI": "The maker says it is \"entirely vibe coded\": all of the code was written by Claude Code from plain-language requests (README, checked 2026-12-09); every commit is co-authored by Claude.",
+      "keywords": [
+        "sun position",
+        "moon rise",
+        "terrain",
+        "mountains",
+        "photography planner",
+        "peakfinder alternative",
+        "android",
+        "astronomy"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/cimelune/1.webp",
+          "alt": "The 3D relief map with the sun's path",
+          "caption": "3D map"
+        },
+        {
+          "src": "/assets/apps/cimelune/2.webp",
+          "alt": "A summit alignment on the horizon view",
+          "caption": "Horizon alignment"
+        },
+        {
+          "src": "/assets/apps/cimelune/3.webp",
+          "alt": "Sun and moon times for the day",
+          "caption": "Times"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Science Notes",
+      "slug": "science-notes",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "Alternative to Samsung Notes and GoodNotes for science",
+      "description": "A handwriting notes app for Samsung S Pen tablets made for science: graphs, LaTeX from handwriting, textbooks beside your notes, and a PDF of every note in your Obsidian vault.",
+      "category": "Productivity",
+      "url": "https://sau22rane.github.io/Science-Notes/",
+      "linkText": "Visit site",
+      "source": "https://github.com/sau22rane/Science-Notes",
+      "platforms": [
+        "Android",
+        "macOS"
+      ],
+      "maker": "sau22rane",
+      "icon": "✍️",
+      "longDescription": "Science Notes is a pen-first notes app for a Samsung tablet. Pages fill the screen, a book (PDF) can sit beside your notes and turns like a real book, and you can drop in graphs of functions, polar plots and complex planes with grid and π ticks. Handwriting can be turned into text and LaTeX, and a long press selects just one figure or title.\n\nEvery note is also saved as a PDF in your Obsidian vault, which Syncthing keeps the same on your Mac; a small Mac app and receiver round it out, and a book can be shown in a laptop's browser over Wi-Fi. A ready-built APK sits in the repository's android-app folder. The website has an interactive feature tour. The repository has no licence file.",
+      "builtWithAI": "The maker says Claude was the main coder: nearly all of the Android app, the Mac app and the training tools were written by Claude in Claude Code from their ideas and testing (README, checked 2026-12-09); all 33 commits are co-authored by Claude.",
+      "keywords": [
+        "handwriting",
+        "s pen",
+        "notes",
+        "latex",
+        "obsidian",
+        "science",
+        "graphs",
+        "samsung tablet"
+      ],
+      "tile": "",
+      "screenshots": [],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "ergo-autopair",
+      "slug": "ergo-autopair",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Re-pair a forgetful Bluetooth mouse in one keystroke",
+      "description": "A small Linux tool that re-pairs a Bluetooth mouse such as the ERGO M575S with one keyboard shortcut, after it forgets its pairing.",
+      "category": "Utilities",
+      "url": "https://github.com/antarest47/ergo-autopair",
+      "linkText": "GitHub",
+      "source": "https://github.com/antarest47/ergo-autopair",
+      "platforms": [
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "maker": "antarest47",
+      "icon": "🖱️",
+      "longDescription": "Some mice, like the ERGO M575S, lose their Bluetooth pairing every time you switch them to the USB receiver and back, so you have to pair them again from the settings. ergo-autopair turns that into: hold the mouse's pairing button, press Ctrl+Shift+M, done.\n\nIt finds the mouse by name rather than MAC address, removes the stale pairing first (the usual reason reconnecting fails) and pairs it again through BlueZ. The installer sets up the shortcut on KDE Plasma 5/6 and GNOME; on other desktops you bind the command yourself. Tested on Debian with KDE Plasma 6.",
+      "builtWithAI": "The maker says it was written with Claude Code: the problem, testing and decisions are theirs, most of the code was generated by Claude (README, checked 2026-12-09); every commit is co-authored by Claude.",
+      "keywords": [
+        "bluetooth",
+        "mouse",
+        "linux",
+        "bluez",
+        "kde",
+        "gnome",
+        "pairing",
+        "logitech"
+      ],
+      "tile": "",
+      "screenshots": [],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Siege 1714",
+      "slug": "siege-1714",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "Hold the breach in Barcelona, 1714",
+      "description": "A 3D hack-and-slash in the browser: Barcelona's wall has been blown open and you hold the breach against the Bourbon army for as long as you can.",
+      "category": "Games",
+      "url": "https://fcasesg.github.io/siege-1714/",
+      "linkText": "Play now",
+      "source": "https://github.com/fcasesg/siege-1714",
+      "genres": [
+        "Action"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "fcasesg",
+      "icon": "⚔️",
+      "longDescription": "It is September 1714 and the city wall has fallen. You fight in the breach with WASD to move, left click to attack, right click for a spin attack and Space to dodge, while wave after wave of Bourbon troops pours in. The aim is simply to last as long as you can.\n\nIt is made for a laptop or desktop with keyboard and mouse, and the first load takes a few seconds. The game is in English, Catalan and Spanish. The repository has no licence file.",
+      "builtWithAI": "The maker says it was built with Claude Code, with characters made in ChatGPT and Meshy (README, checked 2026-12-09); 103 of its 109 commits are co-authored by Claude.",
+      "keywords": [
+        "hack and slash",
+        "barcelona",
+        "1714",
+        "history",
+        "three.js",
+        "browser game",
+        "survival"
+      ],
+      "tile": "",
+      "screenshots": [],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Vitra",
+      "slug": "vitra",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A cozy stained glass puzzle",
+      "description": "Drag glass shards into an empty leaded window until the picture is complete, then watch it light up from behind. No timer, no stars, no penalty.",
+      "category": "Games",
+      "url": "https://sandeep-aipm.github.io/vitra/",
+      "linkText": "Play now",
+      "source": "https://github.com/Sandeep-AIPM/vitra",
+      "genres": [
+        "Puzzle",
+        "Cozy and relaxing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Sandeep Upadhyay",
+      "icon": "🪟",
+      "longDescription": "Each level is a stained glass window with a black lead outline and a few panes already in place. You drag shards from the tray at the bottom; each one grows to its true size as you pick it up and snaps in when dropped near its gap. Fill the last gap and the window lights up from behind and hangs in your gallery, saved in the browser.\n\nOne window, an autumn fox in an arch, is playable so far, with more on the way. All art is drawn in code and all sound is generated, with no framework or build step. It is best on a phone held upright.",
+      "builtWithAI": "The README has a \"Built with Claude Code\" section: designed and built with Claude Code, stage by stage (checked 2026-12-09); every commit is co-authored by Claude.",
+      "keywords": [
+        "stained glass",
+        "puzzle",
+        "cozy",
+        "jigsaw",
+        "mobile",
+        "browser game",
+        "canvas"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/vitra/1.webp",
+          "alt": "The fox window half-built with shards waiting in the tray",
+          "caption": "Playing"
+        },
+        {
+          "src": "/assets/apps/vitra/2.webp",
+          "alt": "Finished windows in the gallery",
+          "caption": "Gallery"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Tidekeeper",
+      "slug": "tidekeeper",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Keep the lighthouse burning through the storm",
+      "description": "A 3D lighthouse game in one HTML file: guide ships through a reef field at night with your beam, and spend their supplies on beacons, buoys and breakwaters.",
+      "category": "Games",
+      "url": "https://crazzybot.github.io/tidekeeper/",
+      "linkText": "Play now",
+      "source": "https://github.com/crazzybot/tidekeeper",
+      "genres": [
+        "Strategy",
+        "Simulation"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Alexei Pogrebtsov",
+      "icon": "🗼",
+      "longDescription": "You keep a lighthouse on a rocky island, at night, in a storm. Ships come in from the open sea through a field of reefs they cannot see; only where your beam falls can they pick a safe way through. A saved ship brings supplies to spend on beacons, buoys and breakwaters, and a wreck damages the harbour. Keep the harbour standing until dawn.\n\nAim the beam with the mouse and press R to repair. It is one HTML file with Three.js, every asset generated in code and the beam and rain done in shaders, so there is nothing to install.",
+      "builtWithAI": "The maker says the game was built spec-first: the rules were written as notes and Claude Code implemented them, with CLAUDE.md holding the agent's working rules (README, checked 2026-12-09).",
+      "keywords": [
+        "lighthouse",
+        "ships",
+        "storm",
+        "three.js",
+        "strategy",
+        "browser game",
+        "one html file"
+      ],
+      "tile": "",
+      "screenshots": [],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Bloomguard",
+      "slug": "bloomguard",
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free",
+      "alternative": "Merge plants to defend the crystal",
+      "description": "A mobile merge tower-defense game: summon plants onto garden beds, merge matching ones to make them bloom stronger, and hold off waves of garden pests.",
+      "category": "Games",
+      "url": "https://c4glars.github.io/bloomguard/",
+      "linkText": "Play now",
+      "source": "https://github.com/c4glars/bloomguard",
+      "genres": [
+        "Tower defense",
+        "Strategy"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Arslan Labs",
+      "icon": "🌱",
+      "longDescription": "Plants defend a magic crystal from bugs marching down the path. You summon plants onto garden beds, merge two identical plants into a stronger bloom and upgrade them along two branches, with spells, events, a level map, a reward wheel and garden upgrades between battles, through areas like the mushroom cavern.\n\nIt plays in the browser on a phone or desktop with no install (the first load is about 40 MB). It is made in Godot 4. The repository is a showcase only: the source is not published and all rights are reserved.",
+      "builtWithAI": "The maker says the game was built through vibe coding: they directed the idea, design and testing, and the code, tests and tools were written by Claude Code (README, checked 2026-12-09).",
+      "keywords": [
+        "tower defense",
+        "merge",
+        "plants",
+        "mobile game",
+        "godot",
+        "browser game",
+        "garden"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/bloomguard/1.webp",
+          "alt": "Plants defending the path in a battle",
+          "caption": "Battle"
+        },
+        {
+          "src": "/assets/apps/bloomguard/2.webp",
+          "alt": "The level map",
+          "caption": "Level map"
+        },
+        {
+          "src": "/assets/apps/bloomguard/3.webp",
+          "alt": "Garden upgrades between battles",
+          "caption": "Upgrades"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Eclipse Tokyo",
+      "slug": "eclipse-tokyo",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "3D sword action in one HTML file",
+      "description": "A 3D sword-action game with five knights and their signature moves, from spinning blades to a black dragon, in a single HTML file where everything is generated by code.",
+      "category": "Games",
+      "url": "https://claude.ai/artifact/CyjqtkvLjsEodbUcUfVP6B",
+      "linkText": "Play now",
+      "source": "https://github.com/shim0114/eclipse-tokyo",
+      "genres": [
+        "Action",
+        "Fighting"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "shim0114",
+      "icon": "🗡️",
+      "longDescription": "Eclipse Tokyo (月蝕トーキョー) is a 3D sword-action game set in a city under an eclipse. You play five knights, each with a signature move: Mikage's spinning blades, Tsubaki's crystals, Shizuru's mirror images, Nagi's change into a black dragon and Astraea's lanes.\n\nIt ships as one HTML file on three.js r128, and the characters, city, animation, sound effects and music are all generated by code when the page loads, with no model, texture or audio files. It is played as a Claude artifact, or from the repository's docs folder; on-screen text comes in five languages. The repository has no licence file.",
+      "builtWithAI": "The maker made it by vibe coding with Claude: the repository keeps CLAUDE.md and the Claude skills used to build and check it, and it is published as a Claude artifact (README, checked 2026-12-09).",
+      "keywords": [
+        "sword action",
+        "three.js",
+        "3d",
+        "knights",
+        "tokyo",
+        "browser game",
+        "procedural"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/eclipse-tokyo/1.webp",
+          "alt": "The title screen",
+          "caption": "Title"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Last Crossroads",
+      "slug": "last-crossroads",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "8-bit zombie wave survival at a small-town crossroads",
+      "description": "A top-down 8-bit-style zombie wave shooter: survive waves at a rural crossroads, beat a boss every five waves, and spend points on six weapons between rounds.",
+      "category": "Games",
+      "url": "https://github.com/FuriousMitch/Last-Crossroads",
+      "linkText": "GitHub",
+      "source": "https://github.com/FuriousMitch/Last-Crossroads",
+      "genres": [
+        "Shooter",
+        "Arcade"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "FuriousMitch",
+      "icon": "🧟",
+      "longDescription": "You fight at the corner of Main Street and Mill Road, between a farmhouse, a market, a chapel and a red barn, as ever tougher waves of walkers, brutes and bruisers close in. A boss arrives every five waves, with a red warning circle that shows exactly where and when its slam will land. Kill zombies and grab loot crates for points, then use the shop between waves to buy and upgrade a pistol, shotgun, SMG, rifle, LMG and rocket launcher, or to heal.\n\nIt works with mouse and keyboard or a gamepad. Everything is drawn and heard by the browser: download the repository and open index.html, with no install, internet or build. The repository has no licence file.",
+      "builtWithAI": "The maker describes it as \"an AI vibe-coded\" game (README, checked 2026-12-09).",
+      "keywords": [
+        "zombie",
+        "wave survival",
+        "top-down shooter",
+        "8-bit",
+        "retro",
+        "browser game",
+        "gamepad"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/last-crossroads/1.webp",
+          "alt": "A rocket blast during a wave",
+          "caption": "Wave"
+        },
+        {
+          "src": "/assets/apps/last-crossroads/2.webp",
+          "alt": "The weapon shop between waves",
+          "caption": "Shop"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
     }
   ]
 }

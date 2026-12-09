@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d0b">
+  <meta name="color-scheme" content="dark">
+  <meta name="darkreader-lock">
+  <title>Read Aloud: Alternative to Speechify and NaturalReader</title>
+  <meta name="description" content="Read Aloud, alternative to Speechify and NaturalReader. A Chrome extension that reads the main text of any page aloud, highlighting each sentence and…">
+  <link rel="canonical" href="https://remadebyai.com/apps/read-aloud-pari/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RemadeByAI">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Read Aloud: Alternative to Speechify and NaturalReader">
+  <meta property="og:description" content="Read Aloud, alternative to Speechify and NaturalReader. A Chrome extension that reads the main text of any page aloud, highlighting each sentence and…">
+  <meta property="og:url" content="https://remadebyai.com/apps/read-aloud-pari/">
+  <meta property="og:image" content="https://remadebyai.com/assets/apps/read-aloud-pari/1.webp">
+  <meta property="og:image:width" content="1580">
+  <meta property="og:image:height" content="1086">
+  <meta property="og:image:alt" content="An article being read with the current sentence highlighted and the floating player">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Read Aloud: Alternative to Speechify and NaturalReader">
+  <meta name="twitter:description" content="Read Aloud, alternative to Speechify and NaturalReader. A Chrome extension that reads the main text of any page aloud, highlighting each sentence and…">
+  <meta name="twitter:image" content="https://remadebyai.com/assets/apps/read-aloud-pari/1.webp">
+  <meta name="twitter:image:alt" content="An article being read with the current sentence highlighted and the floating player">
+  <script>(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';var d=document.documentElement;d.setAttribute('data-theme',t);if(t==='light'){var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content='light';m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#f5f8f3'}})();</script>
+  <link rel="stylesheet" href="/styles.css?v=82271f79ce">
+  <script src="/site.js?v=99dde2b378" defer></script>
+  <link rel="alternate" type="application/rss+xml" title="RemadeByAI: new apps and news" href="https://remadebyai.com/feed.xml">
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"0f5ef649282441df8c6138452124737d"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://remadebyai.com/apps/read-aloud-pari/#app","name":"Read Aloud","description":"A Chrome extension that reads the main text of any page aloud, highlighting each sentence and word and scrolling along with it.","applicationCategory":"ReferenceApplication","applicationSubCategory":"Reading","url":"https://github.com/pari/ReadAloud","mainEntityOfPage":"https://remadebyai.com/apps/read-aloud-pari/","operatingSystem":"Windows, macOS, Linux","license":"MIT","screenshot":["https://remadebyai.com/assets/apps/read-aloud-pari/1.webp"],"image":"https://remadebyai.com/assets/apps/read-aloud-pari/1.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"pari"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://remadebyai.com/"},{"@type":"ListItem","position":2,"name":"Reading","item":"https://remadebyai.com/categories/reading/"},{"@type":"ListItem","position":3,"name":"Read Aloud","item":"https://remadebyai.com/apps/read-aloud-pari/"}]}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="35" height="35"><span>RemadeBy<em>AI</em><small>.com</small></span></a>
+    <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/picks/">Picks</a><a href="/apps/">All apps</a><a href="/news/">News</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
+    <form class="site-search" action="/apps/" method="get" role="search" data-clicks="https://remadebyai-clicks.remadebyai.workers.dev/click">
+      <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
+      <ul class="site-search-results" id="site-search-results" role="listbox" aria-label="Matching apps" hidden></ul>
+    </form>
+    <div class="theme-switch" role="group" aria-label="Color theme">
+      <button type="button" data-theme-set="system" aria-pressed="false" aria-label="Match my system" title="Match my system"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
+      <button type="button" data-theme-set="light" aria-pressed="false" aria-label="Light" title="Light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button type="button" data-theme-set="dark" aria-pressed="false" aria-label="Dark" title="Dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="wrap app-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/categories/reading/">Reading</a> / <span>Read Aloud</span></nav>
+  <section class="app-hero" aria-labelledby="app-title">
+    <div>
+      <div class="app-title-row"><span class="tile" aria-hidden="true">🔊</span><small class="owner">Open source</small></div>
+      <h1 id="app-title">Read Aloud</h1>
+      <p class="lede">Alternative to Speechify and NaturalReader</p>
+      <p class="app-summary">A Chrome extension that reads the main text of any page aloud, highlighting each sentence and word and scrolling along with it.</p>
+      
+      <div class="app-actions"><a class="button primary" href="https://github.com/pari/ReadAloud" data-track="site" data-app="read-aloud-pari" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+    <dl class="facts">
+      <div><dt>Category</dt><dd><a href="/categories/reading/">Reading</a></dd></div>
+      <div><dt>Replaces</dt><dd>Speechify and NaturalReader</dd></div>
+      <div><dt>Platforms</dt><dd>Windows, macOS, Linux</dd></div>
+      <div><dt>License</dt><dd>MIT</dd></div>
+      <div><dt>Price</dt><dd>Free</dd></div>
+      <div><dt>Made by</dt><dd>pari</dd></div>
+      <div><dt>Source code</dt><dd><a href="https://github.com/pari/ReadAloud" data-track="source" data-app="read-aloud-pari" target="_blank" rel="noopener">github.com/pari/ReadAloud</a></dd></div>
+      <div><dt>Listed</dt><dd>December 9, 2026</dd></div>
+    </dl>
+  </section>
+  <section class="app-section" aria-labelledby="about-app-title"><h2 id="about-app-title">About Read Aloud</h2><div class="prose"><p>Read Aloud finds the article on a page and skips menus, sidebars, comments, tables and code, then reads it with the voices built into Chrome and your operating system. The current sentence and word are highlighted without changing the page, and it scrolls to follow the reading position until you scroll away yourself.</p>
+<p>A floating player has play and pause, previous and next sentence, pace and voice. You can start from a text selection or jump to any paragraph by clicking it, and Alt+Shift+R starts and stops it. Optional cloud voices use ElevenLabs models through OpenRouter with your own API key. It is not on the Chrome Web Store yet: load it unpacked in developer mode. It is not related to the store extension with the same name.</p></div></section>
+  
+  <section class="app-section" aria-labelledby="shots-title">
+    <h2 id="shots-title">Screenshots</h2>
+    <div class="shots"><figure><a href="/assets/apps/read-aloud-pari/1.webp"><img src="/assets/apps/read-aloud-pari/thumb/1.webp" alt="An article being read with the current sentence highlighted and the floating player" width="960" height="660" loading="lazy" decoding="async"></a><figcaption>Reading a page</figcaption></figure></div>
+  </section>
+  <section class="app-section" aria-labelledby="built-title">
+    <h2 id="built-title">How it was built with AI</h2>
+    <div class="prose"><p>The repository's commit is co-authored by Claude (git history, checked 2026-12-09).</p></div>
+  </section>
+  
+  <section class="app-section" aria-labelledby="buzz-title">
+    <h2 id="buzz-title">What people say</h2>
+    <p class="muted">No outside reviews of Read Aloud yet. We last checked December 9, 2026.</p>
+  </section>
+  <section class="app-section" aria-labelledby="review-title">
+    <h2 id="review-title">Our review</h2>
+    <p class="muted">We haven't reviewed Read Aloud yet.</p>
+  </section>
+  
+  <section class="app-section" aria-labelledby="related-title">
+    <h2 id="related-title">More in Reading</h2>
+    <div class="cards">
+<article class="card" data-group="open" data-category="reading" data-platform="Windows|macOS|Linux|Web" data-price="Free" data-licence="MIT" data-search="storytime alternative to goodreads and storygraph catalog, track and read your books on your own computer: barcode scanning, goodreads import, reading stats and a built-in reader. reading open source mechplaysgames windows macos linux web mit free books reading tracker goodreads storygraph library ebook reader calibre barcode">
+  <div class="card-top"><span class="tile" aria-hidden="true">📚</span><span class="card-tags"><small>Open source</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/storytime/">Storytime</a></h3>
+  <p class="alternative">Alternative to Goodreads and StoryGraph</p>
+  <p>Catalog, track and read your books on your own computer: barcode scanning, Goodreads import, reading stats and a built-in reader.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/reading/">Reading</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card" data-group="open" data-category="reading" data-platform="Windows|macOS|Linux" data-price="Free" data-licence="AGPL-3.0" data-search="gotero alternative to zotero a fast native reference manager in go with its own pdf reader, offline ocr, translation and journal rankings built in, and no web view. reading open source gabyran windows macos linux agpl-3.0 free reference manager zotero alternative citations pdf reader research ocr bibliography">
+  <div class="card-top"><span class="tile" aria-hidden="true">📚</span><span class="card-tags"><small>Open source</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/gotero/">Gotero</a></h3>
+  <p class="alternative">Alternative to Zotero</p>
+  <p>A fast native reference manager in Go with its own PDF reader, offline OCR, translation and journal rankings built in, and no web view.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/reading/">Reading</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card" data-group="open" data-category="reading" data-platform="Web" data-price="Free" data-licence="MIT" data-search="folio library alternative to goodreads reading challenges a 3d library you walk into in your browser: set a yearly reading goal, and every book you read becomes a spine on your shelf with its real cover. reading open source güldeniz bektaş web mit free reading goal reading challenge goodreads bookshelf book tracker 3d library open library">
+  <div class="card-top"><span class="tile" aria-hidden="true">📚</span><span class="card-tags"><small>Open source</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/folio-library/">Folio Library</a></h3>
+  <p class="alternative">Alternative to Goodreads reading challenges</p>
+  <p>A 3D library you walk into in your browser: set a yearly reading goal, and every book you read becomes a spine on your shelf with its real cover.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/reading/">Reading</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+</div>
+  </section>
+  
+  <details class="badge-box">
+    <summary>Made Read Aloud? Add a “Listed on RemadeByAI” badge to your README</summary>
+    <div class="badge-body">
+      <p class="badge-previews"><img src="/assets/badge/listed-dark.svg" alt="Listed on RemadeByAI (dark)" width="172" height="28"> <img src="/assets/badge/listed-light.svg" alt="Listed on RemadeByAI (light)" width="172" height="28"></p>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, dark badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-dark.svg)](https://remadebyai.com/apps/read-aloud-pari/)</code></pre></div>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, light badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-light.svg)](https://remadebyai.com/apps/read-aloud-pari/)</code></pre></div>
+      <p class="muted">Want it to follow the reader's light or dark mode on GitHub? See <a href="/badge/?app=read-aloud-pari">the badge page</a>.</p>
+    </div>
+  </details>
+</div>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/" target="_blank" rel="noopener">EmuKey LLC</a>.)</em></p></div>
+    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/picks/">Editor's picks</a><a href="/reviews/">Our reviews</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/press/">Press</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
+  </div>
+</footer>
+</body>
+</html>
