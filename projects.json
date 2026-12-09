@@ -335,7 +335,7 @@
       "longDescription": "Glance lets a coding agent publish a page, dashboard or app to a live URL with one command (glance deploy). You leave comments on the page in the browser, much like in a Google Doc, and the agent reads them and fixes the page.\n\nYou host it yourself on Cloudflare's free tier. It works with Claude Code, Cursor, Codex, Cline, Aider or any agent that can run a shell command, every link needs a login, and optional Slack notifications tell you about new comments.",
       "builtWithAI": "Glance's commit history shows it was built mostly with Claude: 206 of its 251 commits (checked 2026-11-21) are co-authored by Claude models.",
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       },
       "screenshots": [
@@ -1760,7 +1760,7 @@
       ],
       "builtWithAI": "Checked 2026-11-22 in the repo's commit history: 923 of 2,251 commits are co-authored by Claude, and the repo has CLAUDE.md and AGENTS.md files.",
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -1875,7 +1875,7 @@
       ],
       "builtWithAI": "Checked 2026-11-22 in the repo's commit history: 206 of 653 commits are co-authored by Claude, and the repo has CLAUDE.md and AGENTS.md files.",
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -1918,7 +1918,7 @@
       ],
       "builtWithAI": "Checked 2026-11-22 in the repo's commit history: 141 of 1,114 commits are co-authored by Claude, and the repo has CLAUDE.md and AGENTS.md files.",
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -1961,7 +1961,7 @@
       ],
       "builtWithAI": "Checked 2026-11-22 in the repo's commit history: 68 of 502 commits are co-authored by Claude, and the repo has CLAUDE.md and AGENTS.md files.",
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -3197,7 +3197,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -3235,7 +3235,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -3559,7 +3559,7 @@
         "kung fu"
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -3605,7 +3605,7 @@
         "flying car"
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -4000,7 +4000,7 @@
         "tabletop rpg"
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       },
       "screenshots": [
@@ -4058,7 +4058,7 @@
         "relaxing"
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -4104,7 +4104,7 @@
         "fishing"
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       },
       "review": {
@@ -4855,7 +4855,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -4893,7 +4893,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -4921,7 +4921,7 @@
       "longDescription": "Opensidian is a clean-room remake of Obsidian's behaviour built with Rust and Tauri: it works with the same vault folders, and has a graph view, canvas, themes and community plugins. It is not affiliated with Obsidian and contains none of its code.\n\nLinux builds come as AppImage, Flatpak, RPM and DEB, and there are Mac builds for Apple silicon and Intel. The project describes itself as under heavy development.",
       "builtWithAI": "The README says Opensidian \"was built predominantly with AI models. Nearly all of the code, the design docs, and this README were written by Claude\" under one human maintainer.",
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       },
       "screenshots": [
@@ -4965,7 +4965,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -7609,7 +7609,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -7644,7 +7644,7 @@
         "Wallpaper Engine for Mac"
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       },
       "screenshots": [
@@ -7712,7 +7712,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -7828,7 +7828,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -7876,7 +7876,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -8105,7 +8105,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -8161,7 +8161,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -8513,7 +8513,7 @@
         "yomitan"
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       },
       "screenshots": [
@@ -9073,7 +9073,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -9219,7 +9219,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -9365,7 +9365,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -9578,7 +9578,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -9627,7 +9627,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -9682,7 +9682,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -9736,7 +9736,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -9789,7 +9789,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -9887,7 +9887,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -9933,7 +9933,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -10465,7 +10465,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -10570,7 +10570,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -10627,7 +10627,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -11588,7 +11588,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -11702,7 +11702,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -11758,7 +11758,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -13013,7 +13013,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -13057,7 +13057,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -13148,7 +13148,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -13197,7 +13197,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -13248,7 +13248,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -13295,7 +13295,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -13461,7 +13461,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -13506,7 +13506,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -13598,7 +13598,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -13706,7 +13706,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -14828,7 +14828,7 @@
         "browser game"
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       },
       "screenshots": [
@@ -14935,7 +14935,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -15178,7 +15178,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -15676,7 +15676,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -18332,7 +18332,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -18381,7 +18381,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -19342,7 +19342,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -19392,7 +19392,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -19441,7 +19441,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
@@ -19667,7 +19667,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "none": true
       }
     },
