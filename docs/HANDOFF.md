@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-09 3:45 PM Central (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-09 6:30 PM Central (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -14,7 +14,8 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 
 ### Current state (2026-12-09)
 
-- **main: 511 listings, 212 games** (hunt 29 live 01b6e1ab; IphoneFix Transfer screenshots 7a7a07d2, IndexNow pinged from EX2). Shared memory repo dpb1999/claude-memory (memory/remadebyai.md) is the source of truth for rules and state; this file is the code reference.
+- **2026-12-09 evening:** hunt 30 (+13: 7 apps, 6 games) and the roundup "New this week" for Dec 7-9 went live as 288e042d (524 listings, 218 games); IndexNow pinged 21 URLs from EX2. What people say re-checked for the 60 most-starred no-coverage apps (none found). Notes: project-files/app-hunt/2026-12-09-hunt-30.md. Siege 1714/Tidekeeper raw shots on branch claude/hunt30-shots (not for main).
+- **main before that: 511 listings, 212 games** (hunt 29 live 01b6e1ab; IphoneFix Transfer screenshots 7a7a07d2, IndexNow pinged from EX2). Shared memory repo dpb1999/claude-memory (memory/remadebyai.md) is the source of truth for rules and state; this file is the code reference.
 - **Screenshots 2026-12-09:** added for Fable Flight (trailer frame), Legends of Future Past, Pic2Sheet, ProtoFlix, SHIP IT! Pinball, Tab Out (its own new tab page with sample tabs) and TheTerminal. Still none for 22 listings that are Mac/iOS/Android/Linux/Home Assistant apps with no public pictures (Locode, ROM Librarian, lipflow, family-location, game-launcher-for-macos, YAME, Jewelcase, trymesh, Wisp Player, keyform, myalien, FamLogic, SideScript, Joltux, AR Dublin Bus, Clack, rustytsc, Call Recorder, Wrist Canvas, goda-rogue.vim, emdi, VoiceCraft). trymesh, SHIP IT! and SideScript could be built locally, but auto mode refuses npm installs of listed repos in the cloud.
 - Raw captures from EX2 sit on branch claude/ex2-shots-2026-12-09 (incoming-shots/, not for main; delete from a PC).
 
