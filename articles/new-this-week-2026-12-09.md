@@ -1,7 +1,7 @@
 ---
 title: "New this week: 84 AI-built apps and games, from free file recovery to a ski mountain that never ends"
 description: From Monday, December 7 to Wednesday, December 9, RemadeByAI added 49 apps and 35 games. Here are the ones worth trying first, from OpenRecover and StellarVisor to Cold Smoke and Michi-Neko.
-published: 2026-12-09T20:00:00-06:00
+published: 2026-12-09T17:50:00-06:00
 section: Weekly roundup
 image: /assets/news/new-this-week-2026-12-09/lead.jpg
 imageAlt: Four screenshots from this week's new listings: skiing down Cold Smoke, the StellarVisor reader, a tabby cat at a shrine gate in Michi-Neko, and the San Pietro island model
