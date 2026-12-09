@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-04 7:25 PM Central (see "State on 2026-12-04" below; the 2026-12-02 snapshot under it is older). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-09 3:45 PM Central (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -11,6 +11,12 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps InCloseMail (ICM) and DesktopWiki (DW) are listed and featured, but the owner does **not** want EmuKey pushed hard: no new EmuKey filters, sections or promo copy.
+
+### Current state (2026-12-09)
+
+- **main: 511 listings, 212 games** (hunt 29 live 01b6e1ab; IphoneFix Transfer screenshots 7a7a07d2, IndexNow pinged from EX2). Shared memory repo dpb1999/claude-memory (memory/remadebyai.md) is the source of truth for rules and state; this file is the code reference.
+- **Screenshots 2026-12-09:** added for Fable Flight (trailer frame), Legends of Future Past, Pic2Sheet, ProtoFlix, SHIP IT! Pinball, Tab Out (its own new tab page with sample tabs) and TheTerminal. Still none for 22 listings that are Mac/iOS/Android/Linux/Home Assistant apps with no public pictures (Locode, ROM Librarian, lipflow, family-location, game-launcher-for-macos, YAME, Jewelcase, trymesh, Wisp Player, keyform, myalien, FamLogic, SideScript, Joltux, AR Dublin Bus, Clack, rustytsc, Call Recorder, Wrist Canvas, goda-rogue.vim, emdi, VoiceCraft). trymesh, SHIP IT! and SideScript could be built locally, but auto mode refuses npm installs of listed repos in the cloud.
+- Raw captures from EX2 sit on branch claude/ex2-shots-2026-12-09 (incoming-shots/, not for main; delete from a PC).
 
 ### Current state (2026-12-07, account switch, 4:40 AM Central)
 

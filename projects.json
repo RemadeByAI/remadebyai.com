@@ -3410,7 +3410,14 @@
             "who": "John"
           }
         ]
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/legends-of-future-past/1.webp",
+          "alt": "Legends of Future Past start page with its ASCII-art logo and sign-in buttons",
+          "caption": "Start page"
+        }
+      ]
     },
     {
       "name": "Voidstruck",
@@ -4246,7 +4253,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-01",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/fable-flight/1.webp",
+          "alt": "Fable Flight cockpit view flying over a city built from real map data",
+          "caption": "Flying over a city (frame from the maker's trailer)"
+        }
+      ]
     },
     {
       "name": "Battle Drones",
@@ -6515,7 +6529,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/pic2sheet/1.webp",
+          "alt": "Pic2Sheet's home page explaining how it turns a statement into a checked spreadsheet",
+          "caption": "Home page"
+        }
+      ]
     },
     {
       "group": "open",
@@ -6770,7 +6791,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/tab-out/1.webp",
+          "alt": "Tab Out's new tab page grouping open tabs by site, with sample tabs",
+          "caption": "Open tabs grouped by site (sample tabs)"
+        }
+      ]
     },
     {
       "group": "open",
@@ -25940,7 +25968,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-07",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/protoflix/1.webp",
+          "alt": "ProtoFlix home page showing how it decides between direct play, remux and transcoding",
+          "caption": "Home page"
+        }
+      ]
     },
     {
       "name": "TV Tender",
@@ -26510,7 +26545,14 @@
       "whatPeopleSay": {
         "checked": "2026-12-07",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/ship-it-pinball/1.webp",
+          "alt": "SHIP IT! Pinball's 3D table with the high score list and controls panel",
+          "caption": "The table"
+        }
+      ]
     },
     {
       "name": "TheTerminal",
@@ -26549,7 +26591,19 @@
       "whatPeopleSay": {
         "checked": "2026-12-07",
         "none": true
-      }
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-terminal/1.webp",
+          "alt": "TheTerminal's 3D container port with berth, yard and vessel tracking panels",
+          "caption": "Running a container terminal"
+        },
+        {
+          "src": "/assets/apps/the-terminal/2.webp",
+          "alt": "TheTerminal's Mumbai terminal dashboard in the dark theme",
+          "caption": "Dark theme"
+        }
+      ]
     },
     {
       "name": "GitHub Dungeons",
