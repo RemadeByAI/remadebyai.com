@@ -29673,7 +29673,13 @@
         "survival"
       ],
       "tile": "",
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "/assets/apps/siege-1714/1.webp",
+          "alt": "A run in progress with redcoats at the barricades",
+          "caption": "In the breach"
+        }
+      ],
       "added": "2026-12-09",
       "whatPeopleSay": {
         "checked": "2026-12-09",
@@ -29766,7 +29772,13 @@
         "one html file"
       ],
       "tile": "",
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "/assets/apps/tidekeeper/1.webp",
+          "alt": "The lighthouse beam on the stormy sea with the build bar",
+          "caption": "Night watch"
+        }
+      ],
       "added": "2026-12-09",
       "whatPeopleSay": {
         "checked": "2026-12-09",
