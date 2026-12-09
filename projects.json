@@ -28410,6 +28410,839 @@
         "checked": "2026-12-08",
         "none": true
       }
+    },
+    {
+      "name": "ReNow",
+      "slug": "renow",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to the OBS replay buffer and NVIDIA Instant Replay",
+      "description": "A tiny Windows instant-replay recorder: it keeps the last few seconds to minutes of your screen in memory and saves them with one hotkey.",
+      "category": "Screen capture",
+      "url": "https://kgy9948.github.io/ReNow/",
+      "linkText": "Website",
+      "download": "https://github.com/kgy9948/ReNow/releases/latest",
+      "source": "https://github.com/kgy9948/ReNow",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "kgy9948",
+      "icon": "⏺️",
+      "longDescription": "ReNow sits in the tray and keeps a 15-second to 5-minute replay buffer in RAM. Press Ctrl+Alt+F10 and the last stretch is saved to a file, usually in under a second, with nothing written to disk until then. FFmpeg does the capture and encoding on the GPU (NVENC, AMF or Quick Sync), so the app itself is about 640 KB.\n\nIt can capture a whole monitor, one window or game, a capture card or a webcam, records system sound and a microphone, and has presets from quick sharing to 4K. A clip library lets you trim, crop to 9:16 or 1:1 and send clips to Discord or other apps, an in-game overlay shows status and recent clips, and League of Legends kills can trigger clips on their own. The interface is in Korean with an English README.",
+      "builtWithAI": "The maker says the code, docs and website were created with Claude Code, directed and tested by the author (README, checked 2026-12-09); every commit is co-authored by Claude.",
+      "keywords": [
+        "instant replay",
+        "replay buffer",
+        "screen recorder",
+        "game clips",
+        "obs alternative",
+        "shadowplay",
+        "nvenc",
+        "windows"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/renow/1.webp",
+          "alt": "ReNow's home screen with the replay buffer running",
+          "caption": "Home"
+        },
+        {
+          "src": "/assets/apps/renow/2.webp",
+          "alt": "Choosing what to capture",
+          "caption": "Capture target"
+        },
+        {
+          "src": "/assets/apps/renow/3.webp",
+          "alt": "The clip library",
+          "caption": "Clips"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "DeckNow",
+      "slug": "decknow",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to Elgato Stream Deck",
+      "description": "Turns an Android phone or tablet, or a spare monitor, into a control deck for your Windows PC: buttons, PC stats, a volume mixer, a remote and a mini monitor.",
+      "category": "Utilities",
+      "url": "https://kgy9948.github.io/DeckNow/",
+      "linkText": "Website",
+      "download": "https://github.com/kgy9948/DeckNow/releases/latest",
+      "source": "https://github.com/kgy9948/DeckNow",
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "license": "MIT",
+      "maker": "kgy9948",
+      "icon": "🎛️",
+      "longDescription": "Install DeckNow.exe on the PC and the DeckNow app on a tablet or phone, enter a PIN once, and the tablet becomes a stream deck with buttons, toggles, folders, sliders and dials for shortcuts, apps, media and OBS scenes. Other tabs show CPU, GPU, RAM and network stats, a per-app volume mixer with now-playing, a touchpad, keyboard and gamepad remote, file and clipboard sharing, and a hardware-encoded mini monitor.\n\nWith no tablet, sub-monitor mode puts the deck, stats, clocks and notifications on a second screen without stealing focus from your game. There is a Wear OS watch app, 12 themes styled after Windows, macOS and Ubuntu, Wake-on-LAN, and links to the same maker's ReNow replay recorder. The interface is in Korean with an English README.",
+      "builtWithAI": "The maker says the code, docs and website were created with Claude Code, directed and tested by the author (README, checked 2026-12-09); every commit is co-authored by Claude.",
+      "keywords": [
+        "stream deck",
+        "macro pad",
+        "tablet",
+        "pc stats",
+        "volume mixer",
+        "remote",
+        "second screen",
+        "android",
+        "windows"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/decknow/1.webp",
+          "alt": "The stream deck tab on a tablet",
+          "caption": "Deck"
+        },
+        {
+          "src": "/assets/apps/decknow/2.webp",
+          "alt": "PC stats on a tablet",
+          "caption": "PC stats"
+        },
+        {
+          "src": "/assets/apps/decknow/3.webp",
+          "alt": "Sub-monitor settings on the PC",
+          "caption": "Sub-monitor mode"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "RealCam",
+      "slug": "realcam",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to the phone's stock camera app",
+      "description": "A manual Camera2 pro camera for Android that keeps photos as shot: math instead of scene AI, with SLR and snapshot modes, film presets and 28 themes.",
+      "category": "Graphics",
+      "url": "https://kgy9948.github.io/RealCam/",
+      "linkText": "Website",
+      "download": "https://github.com/kgy9948/RealCam/releases/latest",
+      "source": "https://github.com/kgy9948/RealCam",
+      "platforms": [
+        "Android"
+      ],
+      "license": "MIT",
+      "maker": "kgy9948",
+      "icon": "📷",
+      "longDescription": "RealCam talks to Android's Camera2 API directly and processes photos with alignment, averaging, tone curves and color transforms only, so there is no scene recognition or AI retouching unless you pick a mode that says so. Preview, photo and video share the same GPU shader, so what you see is what is saved.\n\nIt has P, Av, Tv and M modes, an SLR mode that shows the live view only while you hold the shutter, 28 themes that change the whole layout and shutter sound, watermarks, info straps and frames, film presets, and RealConnect, which lets a second phone on the same Wi-Fi see the viewfinder and control the camera. It was tested on a Galaxy S24 Ultra and comes in Korean and English.",
+      "builtWithAI": "The maker says the code, docs and website were created with Claude Code, directed and tested by the author (README, checked 2026-12-09); every commit is co-authored by Claude.",
+      "keywords": [
+        "camera",
+        "pro camera",
+        "manual camera",
+        "camera2",
+        "android",
+        "film",
+        "raw",
+        "no ai"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/realcam/1.webp",
+          "alt": "SLR mode with shooting info",
+          "caption": "SLR mode"
+        },
+        {
+          "src": "/assets/apps/realcam/2.webp",
+          "alt": "The Mirage Classic theme",
+          "caption": "Mirage theme"
+        },
+        {
+          "src": "/assets/apps/realcam/3.webp",
+          "alt": "The RealConnect remote panel",
+          "caption": "RealConnect"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "IphoneFix Transfer",
+      "slug": "iphonefix-transfer",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "Alternative to iTunes and cable photo imports",
+      "description": "Send photos and videos from an iPhone to a Windows PC over Wi-Fi by scanning a QR code: no cable, no app on the phone, no account, no cloud.",
+      "category": "File sharing",
+      "url": "https://github.com/saffetcelik/iphonefix-transfer",
+      "linkText": "GitHub",
+      "download": "https://github.com/saffetcelik/iphonefix-transfer/releases/latest",
+      "source": "https://github.com/saffetcelik/iphonefix-transfer",
+      "platforms": [
+        "Windows",
+        "iOS"
+      ],
+      "license": "GPL-3.0",
+      "maker": "Saffet Çelik",
+      "icon": "📲",
+      "longDescription": "Run IphoneFixTransfer.exe on the PC and it shows a QR code. Scan it with the iPhone camera, pick photos and videos in Safari, and they land in Desktop\\iPhone\\YYYY-MM-DD with a progress bar per file. Files go straight from the phone to the PC over your own network; large videos are written to disk as they arrive, and a file sent twice is skipped.\n\nIt is one file of about 1 MB, comes in 30 languages, has light and dark themes and updates itself with signed releases. Android browsers work too. The exe isn't code-signed yet, so SmartScreen may warn on first run, and guest or hotel Wi-Fi that isolates devices won't work.",
+      "builtWithAI": "The README says \"The code of this program was written with Anthropic's Claude Fable 5.2 model\" (checked 2026-12-09); every commit is co-authored by Claude.",
+      "keywords": [
+        "iphone",
+        "photo transfer",
+        "wi-fi",
+        "qr code",
+        "windows",
+        "itunes alternative",
+        "airdrop",
+        "videos"
+      ],
+      "tile": "",
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Harbor Dock",
+      "slug": "harbor-dock",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "A macOS-style dock for Windows 11",
+      "description": "A fast, glassy dock for Windows 11 with live window previews, magic-lamp minimize, Quick Settings, widgets and a notification calendar.",
+      "category": "Utilities",
+      "url": "https://github.com/Sagitit/harbor-dock",
+      "linkText": "GitHub",
+      "download": "https://github.com/Sagitit/harbor-dock/releases/latest",
+      "source": "https://github.com/Sagitit/harbor-dock",
+      "platforms": [
+        "Windows"
+      ],
+      "maker": "Sagitit",
+      "icon": "⚓",
+      "longDescription": "Harbor Dock replaces the taskbar with a frosted-glass dock written in Rust. Hover an app to see live previews of its windows, and minimized windows pour into their icon in a magic-lamp animation. The clock and tray sit on their own glass island, and the calendar rises out of the dock with your notifications.\n\nWidgets for now playing, weather, PC resources, stocks, device batteries and Steam downloads sit beside the apps. Quick Settings covers Wi-Fi, Bluetooth, volume, per-screen brightness, HDR, dark mode and night light. There are six icon styles, a dock on every screen, smart auto-hide, OLED care and a Windows 11-style settings window. The repository has no licence file, so it is source available rather than open source.",
+      "builtWithAI": "172 of its 181 commits are co-authored by Claude Opus 5.5 (git history, checked 2026-12-09).",
+      "keywords": [
+        "dock",
+        "taskbar replacement",
+        "macos dock",
+        "windows 11",
+        "customization",
+        "widgets",
+        "quick settings",
+        "rust"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/harbor-dock/1.webp",
+          "alt": "The glass dock with the clock and tray island",
+          "caption": "Dock"
+        },
+        {
+          "src": "/assets/apps/harbor-dock/2.webp",
+          "alt": "Quick Settings rising out of the dock",
+          "caption": "Quick Settings"
+        },
+        {
+          "src": "/assets/apps/harbor-dock/3.webp",
+          "alt": "The animation settings",
+          "caption": "Settings"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Cooked Books",
+      "slug": "cooked-books",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A roguelike deckbuilder played inside a spreadsheet",
+      "description": "Drop formula cards into a night-shift spreadsheet, chain them by reference and cook the books, while a suspicion meter and the auditors close in.",
+      "category": "Games",
+      "url": "https://pokerface4am.github.io/cooked-books/",
+      "linkText": "Play now",
+      "download": "https://github.com/pokerface4am/cooked-books/releases",
+      "source": "https://github.com/pokerface4am/cooked-books",
+      "genres": [
+        "Card games",
+        "Roguelike"
+      ],
+      "platforms": [
+        "Web",
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "PokerFace4am",
+      "icon": "📒",
+      "longDescription": "A night-shift office, a beige computer and a 5 × 4 quarterly worksheet. Formula cards can only reference cells to the left and above, so every placement is a spatial puzzle; press Enter and the profit rolls up cell by cell. Fake entries score more but push suspicion up on every recalculation, and the meter shows where you will land before you commit.\n\nA run is two fiscal years with audit quarters, 36 formula cards, 13 rule-bending macros and auditors who react to how you play. Between quarters you get up and search the office for faxes, reports and a safe. It has three career slots, a daily seeded challenge, and English and Chinese. It needs a keyboard and mouse.",
+      "builtWithAI": "The maker says the game was made with Claude Code over three days in October 2026; the boss model comes from a Blender script, all sound is synthesized in code and balance was tuned with bots (README, checked 2026-12-09).",
+      "keywords": [
+        "deckbuilder",
+        "spreadsheet",
+        "roguelike",
+        "accounting",
+        "godot",
+        "browser game",
+        "card game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/cooked-books/1.webp",
+          "alt": "A busy worksheet full of formula cards",
+          "caption": "The sheet"
+        },
+        {
+          "src": "/assets/apps/cooked-books/2.webp",
+          "alt": "The boss in the night office",
+          "caption": "Night office"
+        },
+        {
+          "src": "/assets/apps/cooked-books/3.webp",
+          "alt": "Cracking the office safe",
+          "caption": "The safe"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Beast Hunter",
+      "slug": "beast-hunter",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A hyper-casual portrait sniper game",
+      "description": "A chibi prehistoric hunter on a wooden tower: swipe to look around, hold to aim a rifle scope or draw a bow, release to shoot.",
+      "category": "Games",
+      "url": "https://github.com/minh080705/BeastHunter",
+      "linkText": "GitHub",
+      "download": "https://github.com/minh080705/BeastHunter/releases/latest",
+      "source": "https://github.com/minh080705/BeastHunter",
+      "genres": [
+        "Shooter",
+        "Arcade"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "license": "MIT",
+      "maker": "Minh",
+      "icon": "🏹",
+      "longDescription": "You play a chibi hunter in a sabre-tooth tiger hood, standing on a hunting tower and picking off beasts with a scoped rifle or a bow in short portrait levels. It is built in Unity 6 for Android and ships as an APK.\n\nThe character, rifle, bow and arrow are all generated by Python scripts in Blender, including the 23-bone rig, and aiming uses IK so both hands stay on the grip. The repository includes the scripts and a short gameplay video.",
+      "builtWithAI": "Every one of its 25 commits is co-authored by Claude, and the repository carries Claude Code project notes (git history, checked 2026-12-09).",
+      "keywords": [
+        "sniper",
+        "hunting",
+        "bow",
+        "unity",
+        "android",
+        "hyper casual",
+        "chibi"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/beast-hunter/1.webp",
+          "alt": "Aiming through the rifle scope",
+          "caption": "Rifle scope"
+        },
+        {
+          "src": "/assets/apps/beast-hunter/2.webp",
+          "alt": "Drawing the bow",
+          "caption": "Bow"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "PINPAWS",
+      "slug": "pinpaws",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A portrait pinball rescue game",
+      "description": "A casual portrait pinball table in a forest: hit the cage at the top enough times to free the sleeping lion.",
+      "category": "Games",
+      "url": "https://sandeep-aipm.github.io/pinpaws/",
+      "linkText": "Play now",
+      "source": "https://github.com/Sandeep-AIPM/pinpaws",
+      "genres": [
+        "Arcade",
+        "Cozy and relaxing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Sandeep Upadhyay",
+      "icon": "🦁",
+      "longDescription": "The table is drawn squeezed in perspective so it looks tilted, while the physics stays flat 2D and the whole table fits on a phone screen. Tap either half of the screen to swing both flippers on that side. Mushroom bumpers, twin burrows, a river with a frog that headbutts the ball back, and animals walking a trail (light rabbits, woolly sheep, a hard-kicking deer) all bounce the ball their own way.\n\nBloom all seven P-I-N-P-A-W-S flowers for multiball, and every cage hit fills the heart bar until the lion is free. It is a work in progress: sound and more levels are still to come.",
+      "builtWithAI": "Both of its commits are co-authored by Claude Sonnet 5.5, and the repository describes it as built with Claude (checked 2026-12-09).",
+      "keywords": [
+        "pinball",
+        "lion",
+        "forest",
+        "mobile",
+        "browser game",
+        "casual"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/pinpaws/1.webp",
+          "alt": "The forest table at the start",
+          "caption": "Start"
+        },
+        {
+          "src": "/assets/apps/pinpaws/2.webp",
+          "alt": "A game in progress with sheep on the trail",
+          "caption": "Play"
+        },
+        {
+          "src": "/assets/apps/pinpaws/3.webp",
+          "alt": "The lion freed",
+          "caption": "Lion freed"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Madrid Leyendas",
+      "slug": "madrid-leyendas",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A pixel-art turn-based RPG set in Madrid",
+      "description": "A Madrid-flavoured 2.5D turn-based RPG in the browser, with its script, code, sprites, backgrounds and music all made with AI agents.",
+      "category": "Games",
+      "url": "https://doublen96.github.io/madrid-leyendas-open/",
+      "linkText": "Play now",
+      "source": "https://github.com/DoubleN96/madrid-leyendas-open",
+      "genres": [
+        "RPG",
+        "Adventure"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Stratoma AI",
+      "icon": "🏰",
+      "longDescription": "Pixel-art sprites walk over 3D dioramas of Madrid neighbourhoods like Tetuán, Chamberí, Lavapiés and Sol, with lights, fog and bloom. Combat is turn-based, with class heroes, spells, status effects, an element chart and bosses that heal if you ignore them, telegraph their hits or change the weather. The whole story lives in one JSON file of chapters, quests and scenes.\n\nIt plays in the browser with keyboard or touch, in Spanish, with 28 music tracks. The repository also documents the method so you can make your own, and every character and plot in this edition is fictional.",
+      "builtWithAI": "The maker says it was \"built entirely with AI agents\": Claude Code for the engine, combat, maps and tests, Codex CLI for images and Gemini CLI for music (README, checked 2026-12-09).",
+      "keywords": [
+        "rpg",
+        "turn-based",
+        "madrid",
+        "spain",
+        "pixel art",
+        "three.js",
+        "phaser",
+        "spanish"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/madrid-leyendas/1.webp",
+          "alt": "The title screen with the hero party",
+          "caption": "Title"
+        },
+        {
+          "src": "/assets/apps/madrid-leyendas/2.webp",
+          "alt": "The hero's home",
+          "caption": "Home"
+        },
+        {
+          "src": "/assets/apps/madrid-leyendas/3.webp",
+          "alt": "Exploring Chamberí",
+          "caption": "Chamberí"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "GliderX: Water Rift",
+      "slug": "gliderx",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A high-speed ground-effect glider game",
+      "description": "Skim a mirror-hulled glider over an ocean, through canyon rifts and across a desert at up to 2000 km/h, and briefly 15 000 km/h.",
+      "category": "Games",
+      "url": "https://gliderx.neuraldeep.ru",
+      "linkText": "Play now",
+      "source": "https://github.com/vakovalskii/gliderx",
+      "genres": [
+        "Flight",
+        "Racing and driving"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Valerii Kovalskii",
+      "icon": "🛩️",
+      "longDescription": "A three.js browser game about a ground-effect glider: the lower you fly, the faster you go. Over water you can knife into wave crests, hold the boost at 2000 km/h to trigger a mega-boost, and cool the overheating hull with spray. The ocean is an FFT simulation, and there is a procedural music playlist.\n\nIt needs a desktop with keyboard, mouse and WebGL 2, and has barrel rolls, a look-back camera, an easy mode, an autopilot and an assist mode. The page is in English and Russian.",
+      "builtWithAI": "Both of its commits are co-authored by Claude Opus 5.5 (git history, checked 2026-12-09), and the repository carries Claude Code project notes.",
+      "keywords": [
+        "glider",
+        "flying",
+        "speed",
+        "ocean",
+        "three.js",
+        "browser game",
+        "webgl"
+      ],
+      "tile": "",
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/gliderx/1.webp",
+          "alt": "The glider skimming the ocean toward the canyon mesas",
+          "caption": "Over the ocean"
+        }
+      ]
+    },
+    {
+      "name": "Skull Bonk",
+      "slug": "skull-bonk",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "A low-poly 3D survivor game",
+      "description": "Play a skeleton that fights on its own while waves of monsters close in: survive ten minutes, then beat the Furious Goblin King.",
+      "category": "Games",
+      "url": "https://felix-hwang.github.io/skull-bonk/",
+      "linkText": "Play now",
+      "source": "https://github.com/Felix-Hwang/skull-bonk",
+      "genres": [
+        "Roguelike",
+        "Action"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Felix-Hwang",
+      "icon": "💀",
+      "longDescription": "Your skeleton attacks the nearest enemy automatically; you move and jump to stay out of reach. Defeated monsters drop gems that level you up, so you pick new weapons and boosts, reroll or banish cards, and evolve six of the nine weapons by maxing them and finding their partner item in a chest.\n\nThere are 10 monster types, 20 items, shrines, chests that fall from the sky and permanent upgrades bought with soul shards. Music and sound are synthesized in code. It runs on PC and phones with nothing to install, in English, Korean, Chinese and Malay. The repository has no licence file.",
+      "builtWithAI": "56 of its 57 commits are co-authored by Claude Sonnet 5.5 (git history, checked 2026-12-09).",
+      "keywords": [
+        "survivor",
+        "auto battler",
+        "skeleton",
+        "low poly",
+        "three.js",
+        "browser game",
+        "bullet heaven"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/skull-bonk/1.webp",
+          "alt": "The skeleton surrounded by monsters",
+          "caption": "Survive"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "First Time",
+      "slug": "first-time-fable",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A game an AI designed about living things for the first time",
+      "description": "A world made only of words: hear a stranger's line about a thing, go and actually do it away from the screen for a minute, then write one line of your own.",
+      "category": "Games",
+      "url": "https://github.com/ThodaTR/fable-wants-you-to-play-this-game",
+      "linkText": "GitHub",
+      "download": "https://github.com/ThodaTR/fable-wants-you-to-play-this-game/releases/latest",
+      "source": "https://github.com/ThodaTR/fable-wants-you-to-play-this-game",
+      "genres": [
+        "Story and text",
+        "Cozy and relaxing"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "ThodaTR",
+      "icon": "✒️",
+      "longDescription": "Three AI models were asked what game they would play if they were human for one day; a person picked Claude Fable's answer and had it build it. The town is a sheet of paper where every thing is a word. Words you only know are hollow, words you have lived fill with ink, and you are the hollow word \"me\".\n\nA stranger reads you a line about a thing, you guess which word it describes, and then the game locks for one real minute while you go and do the task, like drinking a glass of water slowly. You come back and write one line, without the easy adjectives. After twelve things the game needs other people: you swap .defter notebook files so your lines appear in someone else's town. It plays in Turkish or English, offline, as one unsigned Windows exe.",
+      "builtWithAI": "The README says it was \"designed and built by Claude Fable, an AI model made by Anthropic\"; every commit is co-authored by Claude (checked 2026-12-09).",
+      "keywords": [
+        "word game",
+        "experimental",
+        "offline",
+        "turkish",
+        "godot",
+        "notebook",
+        "mindful"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/first-time-fable/1.webp",
+          "alt": "The town drawn as a paper page made only of words",
+          "caption": "The town"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Tiny Planet (koktongkt)",
+      "slug": "tiny-planet-koktongkt",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "A cozy life sim on a tiny 3D planet",
+      "description": "Walk around a watercolour-toon tiny planet, gather resources in each biome, craft at the bench, tend a garden and befriend 22 villagers and a dog.",
+      "category": "Games",
+      "url": "https://koktongkt.github.io/tiny-planet/",
+      "linkText": "Play now",
+      "source": "https://github.com/bboynam99/tiny-planet-vibe",
+      "genres": [
+        "Cozy and relaxing",
+        "Simulation"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "koktongkt",
+      "icon": "🪐",
+      "longDescription": "The planet runs on one slope from Keepers' Peak at the north pole down a river to the sea at the south cap, with a riverside village, rice terraces, a cliff waterfall and a harbour. Every mesh is generated in code. You gather in each biome, craft tools, food and decor, grow a six-bed garden over in-game days, run daily errands and build friendship with all 22 villagers, while Pip the dog follows you around.\n\nIt runs in the browser with touch controls and haptics on phones. The repository has no licence file.",
+      "builtWithAI": "406 of its 817 commits are co-authored by Claude Opus 5.5, and the repository carries Claude Code project files (git history, checked 2026-12-09).",
+      "keywords": [
+        "tiny planet",
+        "cozy",
+        "life sim",
+        "crafting",
+        "villagers",
+        "three.js",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/tiny-planet-koktongkt/1.webp",
+          "alt": "The tiny planet by day",
+          "caption": "Day"
+        },
+        {
+          "src": "/assets/apps/tiny-planet-koktongkt/2.webp",
+          "alt": "The tiny planet at dusk",
+          "caption": "Dusk"
+        },
+        {
+          "src": "/assets/apps/tiny-planet-koktongkt/3.webp",
+          "alt": "A wooden bridge by the harbour",
+          "caption": "Harbour"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "High School Memory",
+      "slug": "high-school-memory",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A first-person 3D high-school classroom",
+      "description": "Walk around a real Chinese senior-year classroom in 3D: sit down, draw on the blackboard and sneak-read a comic without the teacher noticing.",
+      "category": "Games",
+      "url": "https://highschool3d.vercel.app",
+      "linkText": "Play now",
+      "source": "https://github.com/xuyangc74-a11y/high-school-memory",
+      "genres": [
+        "Cozy and relaxing",
+        "Simulation"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "陳千俞",
+      "icon": "🏫",
+      "longDescription": "Modelled on a real final-year classroom, it lets you walk around, sit at a desk, pull the curtains, switch the lights and fans, write on the blackboard and take a comic out of your desk. A mini-game has you read it in class without the teacher catching you, and the second-floor windows look out on the school courtyard through the seasons.\n\nIt runs in Chrome or Edge on a PC, or on a phone held sideways, and is built with React, Three.js and TypeScript. The maker invites forks and pull requests made with AI tools. The interface is in Chinese.",
+      "builtWithAI": "The maker says it was built round by round with AI and is set up for Claude Code, Cursor and Codex to keep extending; both commits are co-authored by Claude (README, checked 2026-12-09).",
+      "keywords": [
+        "classroom",
+        "nostalgia",
+        "first person",
+        "three.js",
+        "chinese",
+        "school",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/high-school-memory/1.webp",
+          "alt": "The classroom with the window view",
+          "caption": "Classroom"
+        },
+        {
+          "src": "/assets/apps/high-school-memory/2.webp",
+          "alt": "Walking to the window",
+          "caption": "Window"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Mannequin Mayhem: Neon Edition",
+      "slug": "mannequin-mayhem",
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "alternative": "A browser FPS in a 1980s neon mall",
+      "description": "After closing time the display mannequins of a 1980s neon mall power up, and you have to shoot your way out.",
+      "category": "Games",
+      "url": "https://rkandle.github.io/mannequin-mayhem/",
+      "linkText": "Play now",
+      "source": "https://github.com/Rkandle/mannequin-mayhem",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Robert Kandle",
+      "icon": "🕹️",
+      "longDescription": "A first-person shooter set in a neon-lit mall at night, with glowing mannequin enemies, a boss and a 30-second trailer on the page. The whole game is one offline HTML file that runs in the browser with nothing to install.\n\nThe maker made it to explore human-directed, AI-assisted development and writes up the method in the README: concept, requirements, iterative builds, visual checks and debugging, with procedural content and automated tests.",
+      "builtWithAI": "The maker says he directed the project from concept to polish \"using Grok as an AI development collaborator\" (README, checked 2026-12-09).",
+      "keywords": [
+        "fps",
+        "shooter",
+        "neon",
+        "1980s",
+        "mall",
+        "mannequins",
+        "browser game",
+        "grok"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/mannequin-mayhem/1.webp",
+          "alt": "Cover art: a player fighting mannequins in the neon mall",
+          "caption": "Cover"
+        },
+        {
+          "src": "/assets/apps/mannequin-mayhem/2.webp",
+          "alt": "The glowing mannequin boss",
+          "caption": "Boss"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
+    },
+    {
+      "name": "Café Zhi",
+      "slug": "cafe-zhi",
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "alternative": "A cozy 3D café you can visit anytime",
+      "description": "A small 3D café town in the browser: buy a croissant, visit the flower shop, toss a coin in the fountain and mail a postcard, with light that follows your clock.",
+      "category": "Games",
+      "url": "https://zczsparrow.github.io/cafe-zhi/",
+      "linkText": "Play now",
+      "source": "https://github.com/zczsparrow/cafe-zhi",
+      "genres": [
+        "Cozy and relaxing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Chunzhi Zheng",
+      "icon": "☕",
+      "longDescription": "A ring of little streets wraps around a café, so every walk ends at a shop: a bakery, a flower shop and an ice cream parlour. Interactions play out instead of being described: the shopkeeper walks out, you carry the item back and the coin arcs into the fountain. The time of day follows your real clock from morning to night, with rain and snow.\n\nIt is one HTML file with Three.js and every model bundled, so it loads anywhere, including mainland China, and works on phones. The repository has no licence file.",
+      "builtWithAI": "The maker says it was \"designed and art-directed by Chunzhi Zheng, built with Claude Code\": she set the direction and picked every asset, and Claude Code wrote the Three.js code and tooling (README, checked 2026-12-09).",
+      "keywords": [
+        "cafe",
+        "cozy",
+        "three.js",
+        "town",
+        "walking",
+        "browser game",
+        "relaxing"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/cafe-zhi/1.webp",
+          "alt": "The café and its street from above",
+          "caption": "Café"
+        }
+      ],
+      "added": "2026-12-09",
+      "whatPeopleSay": {
+        "checked": "2026-12-09",
+        "none": true
+      }
     }
   ]
 }
