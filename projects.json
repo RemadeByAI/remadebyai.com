@@ -28599,6 +28599,23 @@
       "maker": "Saffet Çelik",
       "icon": "📲",
       "longDescription": "Run IphoneFixTransfer.exe on the PC and it shows a QR code. Scan it with the iPhone camera, pick photos and videos in Safari, and they land in Desktop\\iPhone\\YYYY-MM-DD with a progress bar per file. Files go straight from the phone to the PC over your own network; large videos are written to disk as they arrive, and a file sent twice is skipped.\n\nIt is one file of about 1 MB, comes in 30 languages, has light and dark themes and updates itself with signed releases. Android browsers work too. The exe isn't code-signed yet, so SmartScreen may warn on first run, and guest or hotel Wi-Fi that isolates devices won't work.",
+      "screenshots": [
+        {
+          "src": "/assets/apps/iphonefix-transfer/1.webp",
+          "alt": "The IphoneFix Transfer window during a transfer: counters for files received and total size, a progress bar for a video still arriving and the list of received photos with Show in folder and Open buttons",
+          "caption": "Receiving photos and videos"
+        },
+        {
+          "src": "/assets/apps/iphonefix-transfer/2.webp",
+          "alt": "The start screen with a QR code to scan with the iPhone camera and three numbered steps",
+          "caption": "Scan the QR code to start"
+        },
+        {
+          "src": "/assets/apps/iphonefix-transfer/3.webp",
+          "alt": "The transfer view in the dark theme",
+          "caption": "Dark theme"
+        }
+      ],
       "builtWithAI": "The README says \"The code of this program was written with Anthropic's Claude Fable 5.2 model\" (checked 2026-12-09); every commit is co-authored by Claude.",
       "keywords": [
         "iphone",
