@@ -7281,7 +7281,7 @@
       "featured": true,
       "tagline": "A Mac-style dock and control center for Windows 11.",
       "featureText": "Swaps the taskbar for a dock with live window previews, adds a notch for the time, music, volume and notifications, and a glass control center. It is a portable zip that never changes Windows system files, so closing it puts Windows back exactly as it was. Free and open source.",
-      "featureImage": "/assets/apps/fluidwin/1.webp"
+      "featureImage": "/assets/apps/fluidwin/feature.webp"
     },
     {
       "group": "open",
