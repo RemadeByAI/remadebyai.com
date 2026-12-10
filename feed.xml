@@ -6,8 +6,127 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 10 Dec 2026 03:05:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>Frontier: An atmospheric Wild West 3D sandbox</title>
+    <link>https://remadebyai.com/apps/frontier-wild-west/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/frontier-wild-west/</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Open world</category>
+    <category>Simulation</category>
+    <description>A stylized 3D Old West sandbox with a 40 by 25 km streaming world, 20 settlements, horses and wagons, gold panning, campfires and permadeath. (Web · Free)</description>
+  </item>
+  <item>
+    <title>Bento's Box: A cozy 3D forest action game with a bento-box cat</title>
+    <link>https://remadebyai.com/apps/bentos-box/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/bentos-box/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:59:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Action</category>
+    <category>Cozy and relaxing</category>
+    <description>Play Squish, a cat with a bento box backpack and chopsticks, rescuing bento buddies from smoky Shades in a lantern-lit procedural forest. (Web · Free)</description>
+  </item>
+  <item>
+    <title>Depths of the Arcane: A short first-person dungeon shooter with magic</title>
+    <link>https://remadebyai.com/apps/depths-of-the-arcane/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/depths-of-the-arcane/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:58:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Shooter</category>
+    <category>Action</category>
+    <description>A battle-mage descends five maze levels, finding the golden key on each and fighting creatures with energy balls, to face what guards the final door. (Web · Free)</description>
+  </item>
+  <item>
+    <title>Rising Tide: Island survival where the sea rises every night</title>
+    <link>https://remadebyai.com/apps/rising-tide/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/rising-tide/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:57:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Simulation</category>
+    <category>Adventure</category>
+    <description>You wash up on a small island with 30 days before the sea takes it: gather, craft an axe and rope, build a raft and launch before the last night. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>APEX HORIZON: A 3D sunset arcade racer in the browser</title>
+    <link>https://remadebyai.com/apps/apex-horizon/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/apex-horizon/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:56:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Racing and driving</category>
+    <description>A 3D arcade racer with real tyre physics, seven AI rivals, nitro, drift, TV-camera replays and a four-round championship on seaside and mountain circuits. (Web · Free)</description>
+  </item>
+  <item>
+    <title>CiotolaRacing: Top-down pixel-art combat racing with friends</title>
+    <link>https://remadebyai.com/apps/ciotolaracing/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/ciotolaracing/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:55:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Racing and driving</category>
+    <category>Action</category>
+    <description>Three-lap pixel-art races where you shoot, drop mines and throw molotovs, then spend scrap coins on weapons, solo, split-screen, online or with phones as controllers. (Web · Free)</description>
+  </item>
+  <item>
+    <title>Super Cid Campeador: A retro 8-bit platformer starring El Cid</title>
+    <link>https://remadebyai.com/apps/super-cid-campeador/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/super-cid-campeador/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:54:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Platformer</category>
+    <category>Arcade</category>
+    <description>Run, jump and ride the horse Babieca across three lands of medieval Castile to Valencia, ending in a boss fight, in an NES-style browser platformer. (Web · Free)</description>
+  </item>
+  <item>
+    <title>Landfall: A real-time territory war in the browser</title>
+    <link>https://remadebyai.com/apps/landfall/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/landfall/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:53:00 GMT</pubDate>
+    <category>Games</category>
+    <category>RTS</category>
+    <category>Strategy</category>
+    <description>Expand across a procedurally generated world, outmaneuver AI nations and hold the most land when the eight-minute clock runs out. (Web · Free)</description>
+  </item>
+  <item>
+    <title>Material Reader: Alternative to Moon+ Reader and ReadEra</title>
+    <link>https://remadebyai.com/apps/material-reader/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/material-reader/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:52:00 GMT</pubDate>
+    <category>Reading</category>
+    <description>A lightweight Android e-book reader for EPUB, FB2, PDF and TXT with Material You themes, smart pagination and built-in text-to-speech. (Android, Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Wanderpaw: Alternative to Forest and focus-timer pet apps</title>
+    <link>https://remadebyai.com/apps/wanderpaw/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/wanderpaw/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:51:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>A gentle focus companion: a desktop pet that breaks your task into 25-minute steps, earns trips around the world while you work and nudges you to go to bed. (Web · Free)</description>
+  </item>
+  <item>
+    <title>LemonSmartNotes: Alternative to Apple Notes quick notes and menu-bar note apps</title>
+    <link>https://remadebyai.com/apps/lemonsmartnotes/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/lemonsmartnotes/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:50:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>A tiny menu-bar notes app for macOS with a global hotkey, where notes you haven't ticked off come back as a reminder the next morning. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>LemonShift: Alternative to Night Shift and f.lux</title>
+    <link>https://remadebyai.com/apps/lemonshift/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/lemonshift/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:49:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A tiny menu-bar blue light filter for macOS that warms the screen gradually in the evening and fades back out in the morning. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Aru: Alternative to Dynamic Island-style notch apps</title>
+    <link>https://remadebyai.com/apps/aru/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/aru/</guid>
+    <pubDate>Thu, 10 Dec 2026 11:48:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>A hover notch and quiet main window for Windows and Mac that keeps your next meeting, unread mail, money in and out, timers, music and AI usage limits in one place. (Windows, macOS · Free · MIT)</description>
+  </item>
   <item>
     <title>How people find AI-built apps: Google first, and ChatGPT is catching up</title>
     <link>https://remadebyai.com/news/where-visitors-come-from-2026-12/</link>
@@ -364,116 +483,6 @@
     <pubDate>Tue, 08 Dec 2026 11:53:00 GMT</pubDate>
     <category>Passwords</category>
     <description>An offline password manager that opens your existing KeePass (KDBX) vault, with one-time codes, notes and attachments. (macOS, Windows, Linux · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Pivxel: Alternative to Aseprite</title>
-    <link>https://remadebyai.com/apps/pivxel/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/pivxel/</guid>
-    <pubDate>Tue, 08 Dec 2026 11:52:00 GMT</pubDate>
-    <category>Graphics</category>
-    <description>A pixel-art editor where you and Claude both draw real, grid-exact sprites and animations. (Windows, macOS, Linux · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Desk Buddy: A desktop pet for your Mac</title>
-    <link>https://remadebyai.com/apps/desk-buddy/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/desk-buddy/</guid>
-    <pubDate>Tue, 08 Dec 2026 11:51:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>A tiny 3D friend that walks on your Mac windows, naps when you step away and keeps you company while you focus. (macOS · Free · MIT)</description>
-  </item>
-  <item>
-    <title>BetterTabMac: Alternative to the macOS Command-Tab switcher</title>
-    <link>https://remadebyai.com/apps/bettertabmac/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/bettertabmac/</guid>
-    <pubDate>Tue, 08 Dec 2026 11:50:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Alt+Tab for macOS the Windows way: switch between every window and your recent browser tabs, across desktops. (macOS · Free · MIT)</description>
-  </item>
-  <item>
-    <title>100mail: Alternative to Apple Mail, Outlook and Foxmail</title>
-    <link>https://remadebyai.com/apps/100mail/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/100mail/</guid>
-    <pubDate>Tue, 08 Dec 2026 11:49:00 GMT</pubDate>
-    <category>Email</category>
-    <description>An open-source, local-first email client for Mac and Windows with a unified inbox, fast sync and inbox rules. (macOS, Windows · Free · AGPL-3.0)</description>
-  </item>
-  <item>
-    <title>Brisa: Alternative to the YouTube website on Mac</title>
-    <link>https://remadebyai.com/apps/brisa/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/brisa/</guid>
-    <pubDate>Tue, 08 Dec 2026 11:48:00 GMT</pubDate>
-    <category>TV</category>
-    <description>A calm Mac app for YouTube that opens on your subscriptions, hides Shorts and gives videos a clean, edge-to-edge player. (macOS · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Desktop Widgets for Windows: Mac-style widgets for the Windows desktop</title>
-    <link>https://remadebyai.com/apps/desktop-widgets-for-windows/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/desktop-widgets-for-windows/</guid>
-    <pubDate>Tue, 08 Dec 2026 11:47:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Sixteen Mac-style widgets that sit on your Windows wallpaper: weather, calendar, Spotify, notes, to-do, news and more. (Windows · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Rusty6022: Alternative to OpenHantek6022</title>
-    <link>https://remadebyai.com/apps/rusty6022/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/rusty6022/</guid>
-    <pubDate>Tue, 08 Dec 2026 11:46:00 GMT</pubDate>
-    <category>Science and space</category>
-    <description>Oscilloscope software for the Hantek DSO-6022BE/BL and Voltcraft DSO-2020 USB scopes, for Windows, Mac and Linux. (Windows, macOS, Linux · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>Sayglyph: Alternative to Wispr Flow and Superwhisper</title>
-    <link>https://remadebyai.com/apps/sayglyph/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/sayglyph/</guid>
-    <pubDate>Tue, 08 Dec 2026 11:45:00 GMT</pubDate>
-    <category>Audio</category>
-    <description>Free dictation that stays on your computer: hold a key, speak, and clean text appears wherever your cursor is. (macOS, Windows, Linux · Free · Apache-2.0)</description>
-  </item>
-  <item>
-    <title>headstart: Learn to draw with guides you can turn and tilt</title>
-    <link>https://remadebyai.com/apps/headstart/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/headstart/</guid>
-    <pubDate>Tue, 08 Dec 2026 11:44:00 GMT</pubDate>
-    <category>Graphics</category>
-    <description>Interactive drawing lessons for heads, hands, bodies, perspective and more, with forms you can rotate in the browser. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Bamboo Files: Alternative to Finder (and Windows Explorer on a Mac)</title>
-    <link>https://remadebyai.com/apps/bamboo-files/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/bamboo-files/</guid>
-    <pubDate>Tue, 08 Dec 2026 11:43:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>A Mac file manager that works like a cross between Windows Explorer and Finder, with network folders that stay connected. (macOS · Free · PolyForm Noncommercial 1.0.0)</description>
-  </item>
-  <item>
-    <title>The Waking River: Sail a golden boat through sleeping worlds</title>
-    <link>https://remadebyai.com/apps/the-waking-river/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/the-waking-river/</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Adventure</category>
-    <category>Cozy and relaxing</category>
-    <description>Steer a golden boat down a river through five sleeping worlds that wake as you pass. (Web · Free)</description>
-  </item>
-  <item>
-    <title>I Would Have Gotten Away With It: Play the villain of a cartoon haunted-house mystery</title>
-    <link>https://remadebyai.com/apps/i-would-have-gotten-away-with-it/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/i-would-have-gotten-away-with-it/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:59:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Strategy</category>
-    <category>Puzzle</category>
-    <description>You are the villain of Grimsby Manor: dress up as a monster and scare off every visitor before the meddling kids unmask you. (Web · Free)</description>
-  </item>
-  <item>
-    <title>trainsworld: Build railways on a map of the whole world</title>
-    <link>https://remadebyai.com/apps/trainsworld/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/trainsworld/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:58:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Strategy</category>
-    <description>Lay track and stations on a real world map and watch who rides your trains and who takes the car. (Web · Free · AGPL-3.0)</description>
   </item>
   <item>
     <title>AI app and game building has grown about 6% a week since June</title>

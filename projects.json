@@ -29920,6 +29920,609 @@
         "checked": "2026-12-09",
         "none": true
       }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "Aru",
+      "slug": "aru",
+      "alternative": "Alternative to Dynamic Island-style notch apps",
+      "description": "A hover notch and quiet main window for Windows and Mac that keeps your next meeting, unread mail, money in and out, timers, music and AI usage limits in one place.",
+      "category": "Productivity",
+      "url": "https://tryaru.app/",
+      "linkText": "Website",
+      "download": "https://github.com/aryamthecodebreaker/aru/releases/latest",
+      "source": "https://github.com/aryamthecodebreaker/aru",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "aryamthecodebreaker",
+      "icon": "🟧",
+      "longDescription": "Aru puts a small amber notch at the top of the screen with a ticker you choose: the time, CPU and memory, your next meeting, unread mail, weather, battery, what is playing, and how much of your Claude and Codex limits are left. Hover it to open a panel with timers, clipboard history, notes and a command bar that converts units, currencies and time zones; click through to a calm main window with inbox, calendar and money views.\n\nIt is free and open source with no account and no telemetry; mail sign-in is optional and calendars are added by private link. Builds for Windows 10 and 11 and macOS 11 or later are on the releases page. The installers are not code-signed yet, so Windows and macOS may warn the first time.",
+      "builtWithAI": "Recent features were written by Claude: commits authored by Claude and merged from claude/project-thread branches (repository history, checked 2026-12-10).",
+      "keywords": [
+        "notch",
+        "dynamic island",
+        "calendar",
+        "mail",
+        "clipboard history",
+        "menu bar",
+        "timers",
+        "tauri"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/aru/1.webp",
+          "alt": "Aru notch ticker over the main window",
+          "caption": "Notch"
+        },
+        {
+          "src": "/assets/apps/aru/2.webp",
+          "alt": "The calendar view with a week of meetings",
+          "caption": "Calendar"
+        }
+      ],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "LemonShift",
+      "slug": "lemonshift",
+      "alternative": "Alternative to Night Shift and f.lux",
+      "description": "A tiny menu-bar blue light filter for macOS that warms the screen gradually in the evening and fades back out in the morning.",
+      "category": "Utilities",
+      "url": "https://github.com/notpolyglot/lemonshift",
+      "linkText": "GitHub",
+      "download": "https://github.com/notpolyglot/lemonshift/releases/latest",
+      "source": "https://github.com/notpolyglot/lemonshift",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "notpolyglot",
+      "icon": "🍋",
+      "longDescription": "LemonShift turns on at a set time, starts at a gentle warmth and ramps up over an hour, then fades out over 20 minutes in the morning. Every value is adjustable, with a live preview while you drag the sliders and the strength shown in Kelvin. Modes are Auto (schedule), Always On and Off from the menu bar.\n\nIt adjusts each display's gamma curve, so there is no overlay window and macOS restores normal colors if the app quits. It works on every connected display and re-applies itself after sleep. A small native Rust app for macOS 11 or later; the download is a DMG that is not notarized, so the first launch needs Open Anyway in Privacy & Security.",
+      "builtWithAI": "The README says the app is vibe coded, built by describing it to Claude Code; every commit is co-authored by Claude (checked 2026-12-10).",
+      "keywords": [
+        "blue light filter",
+        "night shift",
+        "f.lux",
+        "menu bar",
+        "macos",
+        "screen warmth",
+        "rust"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/lemonshift/1.webp",
+          "alt": "LemonShift settings with schedule and warmth sliders",
+          "caption": "Settings"
+        }
+      ],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "LemonSmartNotes",
+      "slug": "lemonsmartnotes",
+      "alternative": "Alternative to Apple Notes quick notes and menu-bar note apps",
+      "description": "A tiny menu-bar notes app for macOS with a global hotkey, where notes you haven't ticked off come back as a reminder the next morning.",
+      "category": "Productivity",
+      "url": "https://github.com/notpolyglot/lemonsmartnotes",
+      "linkText": "GitHub",
+      "download": "https://github.com/notpolyglot/lemonsmartnotes/releases/latest",
+      "source": "https://github.com/notpolyglot/lemonsmartnotes",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "notpolyglot",
+      "icon": "📝",
+      "longDescription": "Press Control-Option-N anywhere to jot something down. Notes are grouped by day, unfinished ones from earlier days are highlighted, and at 9:00 the ones still open show up as a notification. Tick a note off with a click or Command-D; finished notes from past days tidy themselves away.\n\nEverything autosaves as plain text, and the app is keyboard-first, with no Dock icon or windows to manage. It is a native Rust app using real AppKit controls, for macOS 12 or later. The DMG is not notarized, so the first launch needs Open Anyway in Privacy & Security.",
+      "builtWithAI": "The README says the app is vibe coded, built by describing it to Claude Code; every commit is co-authored by Claude (checked 2026-12-10).",
+      "keywords": [
+        "notes",
+        "menu bar",
+        "reminders",
+        "hotkey",
+        "macos",
+        "to-do",
+        "rust"
+      ],
+      "tile": "",
+      "screenshots": [],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free",
+      "name": "Wanderpaw",
+      "slug": "wanderpaw",
+      "alternative": "Alternative to Forest and focus-timer pet apps",
+      "description": "A gentle focus companion: a desktop pet that breaks your task into 25-minute steps, earns trips around the world while you work and nudges you to go to bed.",
+      "category": "Productivity",
+      "url": "https://github.com/SIQINHE/wanderpaw",
+      "linkText": "GitHub",
+      "source": "https://github.com/SIQINHE/wanderpaw",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Siqin He",
+      "icon": "🐾",
+      "longDescription": "Pick a hand-drawn cat, dog, bunny or hamster and write down the thing you are avoiding. Wanderpaw splits it into 25-minute steps, the first small enough to start now, which you can edit, add to or delete. Your pet reads quietly beside you while you focus; each finished step earns energy, and energy buys tickets for a bus, a train or a flight. The pet travels and sends a postcard, drawn in that country's style, with what you got done written on the back.\n\nIt is meant to be kind rather than guilt-driven: missed days cost nothing, and after 11 PM no trains run. Everything is stored in your browser, and the code is all rights reserved. It is a single index.html you can open from the repository; the GitHub Pages copy uses a built-in step template instead of Claude.",
+      "builtWithAI": "The README's \"Built with Claude\" section says the idea, game design and all of the code came from Claude chats, and it was first published as a Claude artifact (checked 2026-12-10).",
+      "keywords": [
+        "focus timer",
+        "pomodoro",
+        "desktop pet",
+        "study",
+        "procrastination",
+        "sleep",
+        "browser app"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/wanderpaw/1.webp",
+          "alt": "The planner with a goal broken into 25-minute steps",
+          "caption": "Planner"
+        },
+        {
+          "src": "/assets/apps/wanderpaw/2.webp",
+          "alt": "A postcard from Mount Fuji after a trip",
+          "caption": "Postcard"
+        }
+      ],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "Material Reader",
+      "slug": "material-reader",
+      "alternative": "Alternative to Moon+ Reader and ReadEra",
+      "description": "A lightweight Android e-book reader for EPUB, FB2, PDF and TXT with Material You themes, smart pagination and built-in text-to-speech.",
+      "category": "Reading",
+      "url": "https://v1nguard.github.io/material-reader/",
+      "linkText": "Web demo",
+      "download": "https://github.com/v1nguard/material-reader/releases/latest",
+      "source": "https://github.com/v1nguard/material-reader",
+      "platforms": [
+        "Android",
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "v1nguard",
+      "icon": "📖",
+      "longDescription": "Import single books or link a books folder with one-tap refresh and duplicate detection. Pages are measured to the screen, with Sans, Serif, Lora and Mono fonts, size, line spacing, justification and hyphenation settings, and System, Light, Dark and Sepia themes with Android 12 dynamic colors or presets.\n\nLong-press a page to bookmark it, browse chapters from a sheet, and listen hands-free with the built-in text-to-speech player. It is written in Kotlin with Jetpack Compose; there is also an interactive web demo in the browser.",
+      "builtWithAI": "The maker describes it as a \"vibe-coded android reader\" (repository description, checked 2026-12-10).",
+      "keywords": [
+        "ebook reader",
+        "epub",
+        "fb2",
+        "pdf",
+        "text to speech",
+        "material you",
+        "android"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/material-reader/1.webp",
+          "alt": "The library screen with book covers",
+          "caption": "Library"
+        },
+        {
+          "src": "/assets/apps/material-reader/2.webp",
+          "alt": "Reading a page with the settings sheet open",
+          "caption": "Reader"
+        }
+      ],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "name": "Landfall",
+      "slug": "landfall",
+      "alternative": "A real-time territory war in the browser",
+      "description": "Expand across a procedurally generated world, outmaneuver AI nations and hold the most land when the eight-minute clock runs out.",
+      "category": "Games",
+      "url": "https://niknah.github.io/landfall/index.html",
+      "linkText": "Play now",
+      "source": "https://github.com/niknah/landfall",
+      "genres": [
+        "RTS",
+        "Strategy"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "niknah",
+      "icon": "🗺️",
+      "longDescription": "Click land next to your border to send a wave of troops: neutral land is cheap, enemy land fights back. Click across the sea to launch a transport boat. Your army grows faster with more land and cities, but a long border has more places to defend. Win by holding the most land when the timer ends, or by wiping out every rival.\n\nPick a map (Isles, Continent, World, Archipelago, Pangaea or Lakes), up to several rival nations and a difficulty from Chill to Brutal. A slider sets how much of your army each attack sends. It plays with mouse, keyboard or touch, with no download or account. The repository has no licence file.",
+      "builtWithAI": "The maker describes it as a \"Vibe coded game like openfront.io, territorial.io\" (repository description, checked 2026-12-10).",
+      "keywords": [
+        "territory",
+        "io game",
+        "real-time strategy",
+        "conquest",
+        "procedural map",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/landfall/1.webp",
+          "alt": "Claiming land against five AI nations",
+          "caption": "Playing"
+        },
+        {
+          "src": "/assets/apps/landfall/2.webp",
+          "alt": "The deploy menu with map and difficulty choices",
+          "caption": "Setup"
+        }
+      ],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "name": "Super Cid Campeador",
+      "slug": "super-cid-campeador",
+      "alternative": "A retro 8-bit platformer starring El Cid",
+      "description": "Run, jump and ride the horse Babieca across three lands of medieval Castile to Valencia, ending in a boss fight, in an NES-style browser platformer.",
+      "category": "Games",
+      "url": "https://rggentil.github.io/supercidcampeabross-opus5_5/",
+      "linkText": "Play now",
+      "source": "https://github.com/rggentil/supercidcampeabross-opus5_5",
+      "genres": [
+        "Platformer",
+        "Arcade"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "rggentil",
+      "icon": "🏰",
+      "longDescription": "Exiled from Castile, Rodrigo Díaz de Vivar rides out to win back his honor across Vivar by day, the castle of Alcocer at dusk and the pine woods of Tévar at night, where Count Berenguer of Barcelona waits. Boars, crows, archers, spike traps and pits stand in the way.\n\nHit red royal chests from below for coins (100 give a life), a shield that breaks stone bricks, the sword Tizona, or the golden horseshoe that lets you gallop on Babieca. Each level has a checkpoint and a timer, and your high score is saved. Every sprite is drawn in code and the music is synthesized. Keyboard or on-screen touch controls; the repository has no licence file.",
+      "builtWithAI": "Every commit is co-authored by Claude Opus 5.5, and the repository name says it was made with Opus 5.5 (checked 2026-12-10).",
+      "keywords": [
+        "platformer",
+        "8-bit",
+        "retro",
+        "el cid",
+        "medieval",
+        "spain",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/super-cid-campeador/1.webp",
+          "alt": "The title screen with El Cid on Babieca",
+          "caption": "Title"
+        },
+        {
+          "src": "/assets/apps/super-cid-campeador/2.webp",
+          "alt": "The first level, Vivar, with royal chests",
+          "caption": "Vivar"
+        }
+      ],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "name": "CiotolaRacing",
+      "slug": "ciotolaracing",
+      "alternative": "Top-down pixel-art combat racing with friends",
+      "description": "Three-lap pixel-art races where you shoot, drop mines and throw molotovs, then spend scrap coins on weapons, solo, split-screen, online or with phones as controllers.",
+      "category": "Games",
+      "url": "https://marcoladuu.github.io/CiotolaRacing/",
+      "linkText": "Play now",
+      "source": "https://github.com/MarcoLaduu/CiotolaRacing",
+      "genres": [
+        "Racing and driving",
+        "Action"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "MarcoLaduu",
+      "icon": "🏁",
+      "longDescription": "Eleven drivers, each with a custom car and a final special move that makes no physical sense. Destroyed cars explode and leave coins on the track, which you spend in the garage on real weapons; you also get a coin bonus for your finishing place. Top speed is the same for everyone, and drivers at the back get a small boost and slipstream, so races stay open to the last corner.\n\nPlay alone against the computer (easy, normal or nasty), two players split-screen on one keyboard, online with a four-letter room code, or in TV mode with phones as controllers. The game text is in Italian. The repository has no licence file.",
+      "builtWithAI": "The README says it is vibe coded, \"written by chatting with Claude (Anthropic), one request at a time\" (checked 2026-12-10).",
+      "keywords": [
+        "combat racing",
+        "top-down",
+        "pixel art",
+        "multiplayer",
+        "split screen",
+        "party game",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "name": "APEX HORIZON",
+      "slug": "apex-horizon",
+      "alternative": "A 3D sunset arcade racer in the browser",
+      "description": "A 3D arcade racer with real tyre physics, seven AI rivals, nitro, drift, TV-camera replays and a four-round championship on seaside and mountain circuits.",
+      "category": "Games",
+      "url": "https://megnect.github.io/claude-vero/",
+      "linkText": "Play now",
+      "source": "https://github.com/megnect/claude-vero",
+      "genres": [
+        "Racing and driving"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "megnect",
+      "icon": "🏎️",
+      "longDescription": "Race at the coastal Costa Solare circuit and the mountain Cinder Ridge, at times of day from midday to midnight. The tyres have a limit you can feel, braking shifts weight forward and the handbrake lets the rear go; the seven rivals take racing lines, brake on their marks and fight for position.\n\nThere is nitro, drifting, a four-round championship and replays with TV cameras. It is built from scratch in Three.js, needs no install or account, and the game text is in Portuguese. The repository has no licence file.",
+      "builtWithAI": "Every commit is co-authored by Claude Opus 5.5 (repository history, checked 2026-12-10).",
+      "keywords": [
+        "racing",
+        "3d",
+        "arcade racer",
+        "three.js",
+        "championship",
+        "drift",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/apex-horizon/1.webp",
+          "alt": "The starting grid at sunset on Costa Solare",
+          "caption": "Start"
+        },
+        {
+          "src": "/assets/apps/apex-horizon/2.webp",
+          "alt": "Racing at Cinder Ridge at midday",
+          "caption": "Cinder Ridge"
+        }
+      ],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "Rising Tide",
+      "slug": "rising-tide",
+      "alternative": "Island survival where the sea rises every night",
+      "description": "You wash up on a small island with 30 days before the sea takes it: gather, craft an axe and rope, build a raft and launch before the last night.",
+      "category": "Games",
+      "url": "https://github.com/stefanrows/rising-tide",
+      "linkText": "GitHub",
+      "source": "https://github.com/stefanrows/rising-tide",
+      "genres": [
+        "Simulation",
+        "Adventure"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "stefanrows",
+      "icon": "🌊",
+      "longDescription": "Every night the tide rises and the island shrinks. Gather sticks, stone and fiber, craft an axe and chop trees for logs, make rope, and build a raft of any size at the marked beach. Load it with food and coconuts, then launch and roll your chance of escape, while keeping hunger, thirst and health in check through a day and night cycle.\n\nIt is top-down and built with plain Three.js and no build step: download the repository and serve the folder with any static web server (it loads Three.js from a CDN).",
+      "builtWithAI": "Every commit is co-authored by Claude (repository history, checked 2026-12-10).",
+      "keywords": [
+        "survival",
+        "crafting",
+        "island",
+        "raft",
+        "three.js",
+        "top-down",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "name": "Depths of the Arcane",
+      "slug": "depths-of-the-arcane",
+      "alternative": "A short first-person dungeon shooter with magic",
+      "description": "A battle-mage descends five maze levels, finding the golden key on each and fighting creatures with energy balls, to face what guards the final door.",
+      "category": "Games",
+      "url": "https://therealcromell.github.io/Depths-of-the-Arcane/",
+      "linkText": "Play now",
+      "source": "https://github.com/TheRealCromell/Depths-of-the-Arcane",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "TheRealCromell",
+      "icon": "🔮",
+      "longDescription": "Each level is a maze with its own creatures, starting with giant rats in the old mine tunnels. Find the golden key, reach the exit door on the far east side, and drink red potions to heal; mana fuels your energy balls. Something terrible guards the last door.\n\nMove with WASD, turn with the mouse or arrow keys, cast with a click or Space, and press M for the full map. It is a single HTML file that runs in the browser. The repository has no licence file.",
+      "builtWithAI": "The maker describes it as a \"Short first-person shooter. Made with Claude.\" (repository description, checked 2026-12-10).",
+      "keywords": [
+        "first-person",
+        "dungeon",
+        "maze",
+        "mage",
+        "fps",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/depths-of-the-arcane/1.webp",
+          "alt": "The title screen with controls",
+          "caption": "Title"
+        },
+        {
+          "src": "/assets/apps/depths-of-the-arcane/2.webp",
+          "alt": "The first level, The Old Mine Tunnels",
+          "caption": "Level 1"
+        }
+      ],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "name": "Bento's Box",
+      "slug": "bentos-box",
+      "alternative": "A cozy 3D forest action game with a bento-box cat",
+      "description": "Play Squish, a cat with a bento box backpack and chopsticks, rescuing bento buddies from smoky Shades in a lantern-lit procedural forest.",
+      "category": "Games",
+      "url": "https://tryagainfpv.github.io/bentos-box/",
+      "linkText": "Play now",
+      "source": "https://github.com/tryagainfpv/bentos-box",
+      "genres": [
+        "Action",
+        "Cozy and relaxing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "tryagainfpv",
+      "icon": "🍱",
+      "longDescription": "An opening cutscene sets things up: the bento is empty and the forest is dark. Explore a procedural woodland by lantern light, fight phantom Shades with chopstick slashes, and recruit the bento buddies you rescue, who ride in your box and lend you their skills and passives. Light is your friend: the Shades are weak in it.\n\nIt is cel-shaded 3D with a minimap, backpack skill bar and objectives, all in one HTML file. The maker made it as a cozy game for their wife. The repository has no licence file.",
+      "builtWithAI": "The maker says it was \"Coded in Claude Opus 5.5\" (repository description, checked 2026-12-10).",
+      "keywords": [
+        "cozy",
+        "cat",
+        "bento",
+        "3d",
+        "forest",
+        "action",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/bentos-box/1.webp",
+          "alt": "The title screen over a night forest",
+          "caption": "Title"
+        },
+        {
+          "src": "/assets/apps/bentos-box/2.webp",
+          "alt": "The opening scene in Squish's den",
+          "caption": "Opening"
+        }
+      ],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "name": "Frontier",
+      "slug": "frontier-wild-west",
+      "alternative": "An atmospheric Wild West 3D sandbox",
+      "description": "A stylized 3D Old West sandbox with a 40 by 25 km streaming world, 20 settlements, horses and wagons, gold panning, campfires and permadeath.",
+      "category": "Games",
+      "url": "https://lightning-driver.github.io/Frontier/",
+      "linkText": "Play now",
+      "source": "https://github.com/Lightning-Driver/Frontier",
+      "genres": [
+        "Open world",
+        "Simulation"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Lightning-Driver",
+      "icon": "🤠",
+      "longDescription": "Create a character and a horse, outfit yourself in the eastern shops, and head into a multi-biome frontier with a day and night cycle, stylized water and living NPCs. Survive with campfires and provisions, work one of 12 gold panning claims, sell at the assayer, and drive wagons. Death is permanent.\n\nIt runs in the browser with Three.js and procedural Web Audio and no external assets. It is an early prototype made for the OpenGame jam. The repository has no licence file.",
+      "builtWithAI": "The maker describes it as \"A completly AI generated game to be submitted to the OpenGame jam\" (repository description, checked 2026-12-10).",
+      "keywords": [
+        "wild west",
+        "open world",
+        "sandbox",
+        "survival",
+        "gold panning",
+        "three.js",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [],
+      "added": "2026-12-10",
+      "whatPeopleSay": {
+        "checked": "2026-12-10",
+        "none": true
+      }
     }
   ]
 }
