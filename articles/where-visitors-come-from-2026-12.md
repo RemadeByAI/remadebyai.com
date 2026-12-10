@@ -1,7 +1,7 @@
 ---
 title: "How people find AI-built apps: Google first, and ChatGPT is catching up"
 description: We looked at where the people who click through to apps on RemadeByAI come from. Google sends the most, but in the last two days ChatGPT sent about one in three of the visits we could trace. Here is what they were looking for, and the caveats.
-published: 2026-12-10T10:00:00-06:00
+published: 2026-12-09T21:05:00-06:00
 section: Analysis
 image: /assets/news/where-visitors-come-from-2026-12/sources.png
 imageAlt: Bar chart of 77 visits from December 7 to 9, 2026, by where they came from. 39 had no referrer, 22 came from Google, 12 from ChatGPT and 4 from Bing, DuckDuckGo and Brave together.
