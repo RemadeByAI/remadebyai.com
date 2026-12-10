@@ -73,9 +73,8 @@ const NEWSLETTER = { user: 'remadebyai' };
 const subscribeBand = () => NEWSLETTER.user ? `<section class="subscribe-band" aria-labelledby="subscribe-title">
     <div class="wrap subscribe">
       <div class="subscribe-text"><h2 id="subscribe-title">New apps and games, once a week</h2><p>One short email each week with everything we listed, plus new reviews and stories. Free, no ads, unsubscribe any time. Prefer a reader? Use the <a href="/feed.xml">RSS feed</a>.</p></div>
-      <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/${NEWSLETTER.user}" method="post" target="_blank">
+      <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/${NEWSLETTER.user}" method="post">
         <label><span class="visually-hidden">Your email address</span><input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
-        <input type="hidden" name="embed" value="1">
         <button class="button" type="submit">Subscribe</button>
       </form>
     </div>
@@ -705,6 +704,24 @@ function notFoundPage(newest) {
   <p class="page-intro">That address isn't on RemadeByAI. It may have moved. Try the search box above, see <a href="/apps/">all apps</a> or <a href="/categories/">browse by category</a>.</p>
   <h2 class="visually-hidden">Newest apps</h2>
   ${cardGrid(newest.slice(0, NEW_ON_HOME))}
+</div>
+${foot}`;
+}
+
+// Where Buttondown sends people after they sign up for the weekly email (Settings > Subscribing > Redirects).
+// Kept out of search results.
+function subscribedPage(confirmed, newest) {
+  const title = confirmed ? "You're subscribed" : 'Check your inbox';
+  const intro = confirmed
+    ? 'Thanks for confirming. RemadeByAI Weekly arrives every Friday morning (8 AM Central) with that week\'s new apps, games and stories. Weeks with nothing new are skipped.'
+    : 'We just sent you an email. Click the link in it to confirm your address, and RemadeByAI Weekly will start arriving on Fridays. Nothing there? Check your spam or promotions folder.';
+  return `${head({ title: `${title} | RemadeByAI`, description: 'RemadeByAI Weekly: new apps and games built with AI, once a week.', canonical: '', noindex: true })}
+<div class="wrap list-page">
+  <p class="section-label">✦ RemadeByAI Weekly</p>
+  <h1 class="page-title">${title}</h1>
+  <p class="page-intro">${intro} Until then, here's what we listed most recently. See everything on <a href="/new/">New arrivals</a>.</p>
+  <h2 class="visually-hidden">Newest apps</h2>
+  ${cardGrid(newest.slice(0, 10))}
 </div>
 ${foot}`;
 }
@@ -1594,6 +1611,10 @@ ${urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastm
   write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /docs/\nDisallow: /clicks-worker/\nDisallow: /forms-worker/\nDisallow: /partials/\nDisallow: /articles/\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/news-sitemap.xml\n`);
   write('llms.txt', llmsTxt({ apps, software, games, categories, genres, topics, platforms, articles, picks }));
   write('404.html', notFoundPage(newest));
+  if (NEWSLETTER.user) {
+    write('subscribed/index.html', subscribedPage(false, newest));
+    write('subscribed/confirmed/index.html', subscribedPage(true, newest));
+  }
 
   console.log(`Built ${apps.length} app pages (${games.length} games), ${categories.length} category pages, ${genres.length} game genre pages, ${topics.length} alternatives pages, ${platforms.length} platform pages, ${articles.length} news articles, new arrivals, RSS feed, home page, sitemap and news sitemap.`);
 }
