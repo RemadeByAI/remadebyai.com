@@ -1,0 +1,30 @@
+# Weekly email of new apps, games and stories to RemadeByAI Weekly subscribers (Buttondown).
+# Every Friday 8 AM Central (14:00 UTC; 9 AM during daylight time). Covers the 7 days ending Thursday.
+# Needs the repo secret BUTTONDOWN_API_KEY. Run it by hand from the Actions tab with "draft" to preview.
+name: Weekly email
+on:
+  schedule:
+    - cron: '0 14 * * 5'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'send or draft'
+        default: draft
+        type: choice
+        options: [draft, send]
+permissions:
+  contents: read
+concurrency:
+  group: weekly-email
+  cancel-in-progress: false
+jobs:
+  email:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/weekly-email.js --${{ github.event_name == 'schedule' && 'send' || inputs.mode }}
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
