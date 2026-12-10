@@ -1287,6 +1287,22 @@ function reviewsPage(reviewed) {
 </div>
 ${foot}`;
 }
+// "Popular this week" on the home page (owner, 2026-12-09). popular.json holds slugs only, ranked by visits that
+// clicked through to an app in the last 7 days; the twice-daily traffic task on EX2 refreshes it from our click stats.
+// Hidden when the file is missing or has fewer than 3 live listings. Never EmuKey's own apps.
+const POPULAR_ON_HOME = 6;
+function homePopular(apps) {
+  const file = path.join(ROOT, 'popular.json');
+  if (!fs.existsSync(file)) return '';
+  const bySlug = new Map(apps.map(a => [a.slug, a]));
+  const list = (JSON.parse(fs.readFileSync(file, 'utf8')).apps || [])
+    .map(slug => bySlug.get(slug)).filter(a => a && a.group !== 'emukey').slice(0, POPULAR_ON_HOME);
+  if (list.length < 3) return '';
+  return `  <section class="wrap home-block home-new home-popular" id="popular" aria-labelledby="popular-title">
+    <div class="block-head"><h2 id="popular-title">Popular this week <small>last 7 days</small></h2><a href="/news/where-visitors-come-from-2026-12/">How we count →</a></div>
+${cardGrid(list)}
+  </section>`;
+}
 // A different handful of picks on the home page each build, alternating apps and games.
 function homePicks(picks, seed) {
   const shuffle = list => list.map(a => ({ a, k: hash32(`${seed}:${a.slug}`) })).sort((x, y) => x.k - y.k).map(x => x.a);
@@ -1463,6 +1479,7 @@ ${foot}`);
   home = replaceRegion(home, 'header', header());
   home = replaceRegion(home, 'stats', `${software.length} apps in ${categories.length} categories · ${games.length} games in ${genres.length} genres`);
   home = replaceRegion(home, 'featured', featured(apps.filter(a => a.featured)));
+  home = replaceRegion(home, 'popular', homePopular(apps));
   home = replaceRegion(home, 'new', cardGrid(newest.slice(0, NEW_ON_HOME)));
   home = replaceRegion(home, 'picks', homePicks(apps.filter(isPick), new Date().toISOString().slice(0, 10)));
   home = replaceRegion(home, 'news', homeNews(articles));
