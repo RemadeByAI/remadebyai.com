@@ -13088,7 +13088,7 @@
       "added": "2026-11-25",
       "name": "CUPS Admin",
       "slug": "cups-admin",
-      "alternative": "Replaces the CUPS web interface",
+      "alternative": "Alternative to the CUPS web interface (localhost:631)",
       "description": "A native Mac app and command-line tool that brings back the printer admin pages Apple removed from macOS 27: queues, jobs and driver options.",
       "category": "Utilities",
       "url": "https://github.com/kfattic/cupsadmin",
@@ -13107,6 +13107,8 @@
         "CUPS",
         "printer admin",
         "localhost:631",
+        "CUPS web interface",
+        "macOS 27",
         "lpadmin",
         "print queue",
         "macOS printing"
@@ -13119,7 +13121,7 @@
         },
         {
           "src": "/assets/apps/cups-admin/2.webp",
-          "alt": "CUPS Admin showing a copy room printer's driver options such as media size, duplex and colour mode",
+          "alt": "CUPS Admin showing a copy room printer's driver options such as media size, duplex and color mode",
           "caption": "Driver options as a form"
         }
       ],
@@ -13229,7 +13231,7 @@
       "name": "Brushwild",
       "slug": "brushwild",
       "alternative": "Inspired by action RPGs",
-      "description": "An open-world action RPG drawn in ballpoint and coloured pencil, in your browser on desktop, phone or gamepad. Classes, skill tree, loot and dungeons.",
+      "description": "An open-world action RPG drawn in ballpoint and colored pencil, in your browser on desktop, phone or gamepad. Classes, skill tree, loot and dungeons.",
       "category": "Games",
       "genres": [
         "RPG",
@@ -16940,7 +16942,7 @@
       "name": "Kestrel Head",
       "slug": "kestrel-head",
       "alternative": "Inspired by circuit racing sims",
-      "description": "Drive a GT3 car round a three-kilometre island circuit along cliffs and through woods, with timed laps and a detailed handling model, in your browser.",
+      "description": "Drive a GT3 car around a three-kilometer island circuit along cliffs and through woods, with timed laps and a detailed handling model, in your browser.",
       "category": "Games",
       "genres": [
         "Racing and driving",
@@ -16958,7 +16960,7 @@
       ],
       "maker": "SamG-Coder",
       "icon": "🏁",
-      "longDescription": "The car has a vehicle model of its own: tyres with combined slip, sprung and damped suspension with anti-roll bars, an engine, clutch, gearbox and differential, drag and downforce, ABS and traction control. Laps are timed in sectors, and a lap that leaves the road does not count. Several cameras, a look-around and a self-driving mode are on the keys or a gamepad.\n\nIt runs on Solstice, the maker's own Nanite and Lumen style renderer in Rust and WebGPU, so play it in Chrome or Edge. The circuit, cliffs, kerbs and woods are all generated from a handful of track points.",
+      "longDescription": "The car has a vehicle model of its own: tires with combined slip, sprung and damped suspension with anti-roll bars, an engine, clutch, gearbox and differential, drag and downforce, ABS and traction control. Laps are timed in sectors, and a lap that leaves the road does not count. Several cameras, a look-around and a self-driving mode are on the keys or a gamepad.\n\nIt runs on Solstice, the maker's own Nanite and Lumen style renderer in Rust and WebGPU, so play it in Chrome or Edge. The circuit, cliffs, curbs and woods are all generated from a handful of track points.",
       "builtWithAI": "Checked 2026-11-28: 164 of the 242 commits in the game's repository are co-authored by Claude.",
       "keywords": [
         "racing",
