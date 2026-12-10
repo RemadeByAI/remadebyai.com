@@ -77,7 +77,7 @@ const body = [
 async function main() {
   if (!fresh.length && !news.length) { console.log(`Nothing new ${start} to ${end}; no email.`); return; }
   if (mode === 'print') { console.log(`Subject: ${subject}\n\n${body}`); return; }
-  const key = process.env.BUTTONDOWN_API_KEY;
+  const key = (process.env.BUTTONDOWN_API_KEY || '').trim(); // a key piped from Get-Clipboard ends with a line break
   if (!key) { console.error('BUTTONDOWN_API_KEY is not set.'); process.exit(1); }
   const headers = { Authorization: `Token ${key}`, 'Content-Type': 'application/json' };
   // Never send the same week twice (a re-run of the workflow, say).
