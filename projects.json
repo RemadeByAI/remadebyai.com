@@ -11,7 +11,6 @@
       "linkText": "Visit site",
       "icon": "✉",
       "tile": "",
-      "featured": true,
       "tagline": "An Outlook alternative built for the desktop.",
       "featureText": "Mail, calendar, people and tasks laid out like classic Outlook, plus AI agents, Clean Up My Inbox and offline mail during Microsoft 365 outages. Free for personal email, with paid plans for business accounts.",
       "featureLinkText": "Visit InCloseMail",
@@ -64,7 +63,6 @@
       "linkText": "Visit site",
       "icon": "▤",
       "tile": "wiki",
-      "featured": true,
       "tagline": "A team wiki that runs on your own PC.",
       "featureText": "Spaces, a page tree and a visual editor, plus a shared password manager, a family start page and home network monitoring, with no server or cloud account to set up. Free for one person, with paid plans for families and teams.",
       "featureLinkText": "Visit DesktopWiki",
@@ -131,7 +129,6 @@
       "linkText": "Visit site",
       "icon": "✎",
       "tile": "",
-      "featured": true,
       "tagline": "A Windows text and hex editor for big files and real work.",
       "featureText": "Pages through huge logs, finds and replaces across a whole workspace, edits files on your servers over SFTP and FTPS, and brings back your tabs and unsaved edits. Readable macros, 118 text tools, column editing, Git change marks and hex editing. Free, as a portable EXE or MSI.",
       "featureImage": "/assets/apps/desktopedit/1.webp",
@@ -7280,7 +7277,11 @@
         ],
         "tested": "Windows PC, about 7 minutes; we used the dock, notch, control center and settings but didn't try the file shelf or multi-monitor"
       },
-      "pick": "A Mac-style dock and control center for Windows that goes away cleanly when you quit."
+      "pick": "A Mac-style dock and control center for Windows that goes away cleanly when you quit.",
+      "featured": true,
+      "tagline": "A Mac-style dock and control center for Windows 11.",
+      "featureText": "Swaps the taskbar for a dock with live window previews, adds a notch for the time, music, volume and notifications, and a glass control center. It is a portable zip that never changes Windows system files, so closing it puts Windows back exactly as it was. Free and open source.",
+      "featureImage": "/assets/apps/fluidwin/1.webp"
     },
     {
       "group": "open",
@@ -20711,7 +20712,11 @@
         ],
         "tested": "Windows PC with the dashboard in a phone-sized browser window, about 6 minutes; we didn't try it on a real phone over Wi-Fi or use Lock and Sleep"
       },
-      "pick": "Turns a spare phone into a private desk dashboard and control deck for your PC."
+      "pick": "Turns a spare phone into a private desk dashboard and control deck for your PC.",
+      "featured": true,
+      "tagline": "Turn a spare phone into a desk dashboard for your PC.",
+      "featureText": "Shows the time, weather, what is playing and your system stats on an old phone or tablet, with big buttons to open apps, switch windows, change the volume or lock the PC. It runs on your own computer with no account and no cloud. Free and open source.",
+      "featureImage": "/assets/apps/dockly/1.webp"
     },
     {
       "name": "CoachBoard",

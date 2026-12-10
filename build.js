@@ -16,6 +16,7 @@ const crypto = require('crypto');
 const ROOT = __dirname;
 const SITE = 'https://remadebyai.com';
 const NEW_ON_HOME = 6;
+const FEATURE_EMUKEY_APPS = false; // EmuKey's own apps stay out of Featured until they are out of beta (owner, 2026-12-09).
 const GROUPS = { emukey: 'EmuKey app', open: 'Open source', indie: 'Independent' }; // indie = closed source, not by EmuKey
 const PLATFORMS = ['Windows', 'macOS', 'Linux', 'Web', 'iOS', 'Android'];
 const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial', 'picks', 'press', 'reviews'];
@@ -165,6 +166,9 @@ function load() {
         problems.push(`${where}: screenshot file ${shot.src} does not exist.`);
       }
     }
+    // Owner's rule (2026-12-09): no EmuKey app in Featured while they are in beta. Relaunch them later
+    // with a feature and a news story, then set FEATURE_EMUKEY_APPS to true.
+    if (app.featured && app.group === 'emukey' && !FEATURE_EMUKEY_APPS) problems.push(`${where}: EmuKey's own apps are not featured until they are out of beta (FEATURE_EMUKEY_APPS in build.js).`);
     if (app.review) {
       const r = app.review;
       if (!r.date || !/^\d{4}-\d{2}-\d{2}$/.test(r.date) || !r.body) problems.push(`${where}: a review needs "date" (like 2026-12-06) and "body".`);
@@ -710,8 +714,8 @@ const ALTERNATIVE_TOPICS = [
     intro: 'Replacements for Word, Excel, PowerPoint and Outlook, built with AI. Open your documents, spreadsheets and email without a Microsoft 365 plan.' },
   { slug: 'google-apps', name: 'Google apps', match: /Google/,
     intro: 'Alternatives to Google Docs, Calendar, Contacts, Workspace, Lens and the Google TV home screen, for people who want to rely less on Google.' },
-  // Team wikis: DesktopWiki (EmuKey's own Confluence alternative) leads; Flowplan and Tolaria are team pages and a shared knowledge base.
-  { slug: 'confluence', name: 'Confluence', match: /Confluence/, include: ['flowplan', 'tolaria'], lead: 'desktopwiki',
+  // Team wikis: Flowplan and Tolaria are team pages and a shared knowledge base. No EmuKey app leads (owner, 2026-12-09).
+  { slug: 'confluence', name: 'Confluence', match: /Confluence/, include: ['flowplan', 'tolaria'],
     intro: 'Team wikis and knowledge bases built with AI: spaces, page trees and shared docs for a family, a small team or a company, without a Confluence plan.' },
   { slug: 'obsidian-notion', name: 'Obsidian, Notion and Confluence', match: /Obsidian|Notion|Typora|Confluence/,
     intro: 'Notes, wikis and knowledge bases in the spirit of Obsidian, Notion, Confluence and Typora, for one person or a whole team. Most keep your notes as files you own.' },
