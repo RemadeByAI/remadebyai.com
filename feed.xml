@@ -6,8 +6,18 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 09 Dec 2026 23:50:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 16:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>How people find AI-built apps: Google first, and ChatGPT is catching up</title>
+    <link>https://remadebyai.com/news/where-visitors-come-from-2026-12/</link>
+    <guid isPermaLink="true">https://remadebyai.com/news/where-visitors-come-from-2026-12/</guid>
+    <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+    <dc:creator>Dennis Baker</dc:creator>
+    <category>News</category>
+    <category>Analysis</category>
+    <description>We looked at where the people who click through to apps on RemadeByAI come from. Google sends the most, but in the last two days ChatGPT sent about one in three of the visits we could trace. Here is what they were looking for, and the caveats.</description>
+  </item>
   <item>
     <title>New this week: 84 AI-built apps and games, from free file recovery to a ski mountain that never ends</title>
     <link>https://remadebyai.com/news/new-this-week-2026-12-09/</link>
