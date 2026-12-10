@@ -15840,64 +15840,6 @@
       "tile": "",
       "added": "2026-11-28",
       "linkText": "Download",
-      "name": "Taskbar Timer",
-      "slug": "taskbar-timer",
-      "alternative": "Alternative to the Windows Clock app timers",
-      "description": "Countdown timers for Windows 11 that sit right on the taskbar as small live pills, with Pomodoro, count-to-a-time and repeating alarms.",
-      "category": "Productivity",
-      "url": "https://github.com/zulfadlyy/taskbar-timer",
-      "download": "https://github.com/zulfadlyy/taskbar-timer/releases/latest",
-      "source": "https://github.com/zulfadlyy/taskbar-timer",
-      "license": "MIT",
-      "price": "Free",
-      "platforms": [
-        "Windows"
-      ],
-      "maker": "zulfadlyy",
-      "icon": "⏲️",
-      "longDescription": "Each running timer shows on the taskbar next to the tray icons, with a progress bar in its own colour, so you can see what is left without opening anything. Up to ten can run at once, each with a label. There are four modes: a plain duration, counting down to a clock time, Pomodoro focus and break cycles, and alarms that repeat on chosen days.\n\nType 2, 5, Enter for 25 minutes, or use the arrows and mouse wheel. A timer turns amber near the end and flashes red when done, with a Windows notification and a sound (four built in, or your own WAV). Global hotkeys open the panel and pause everything. It is one small .exe built with the C# compiler that ships with Windows and follows light and dark mode.",
-      "builtWithAI": "The README says the whole project, code, build script, screenshots and README, was written by Claude in Claude Code, with the owner describing features and testing. Checked 2026-11-28: all 3 commits carry Claude co-author lines.",
-      "keywords": [
-        "timer",
-        "countdown",
-        "pomodoro",
-        "alarm",
-        "taskbar",
-        "windows 11"
-      ],
-      "screenshots": [
-        {
-          "src": "/assets/apps/taskbar-timer/1.webp",
-          "alt": "Three timers counting down on the taskbar",
-          "caption": "On the taskbar"
-        },
-        {
-          "src": "/assets/apps/taskbar-timer/2.webp",
-          "alt": "The timer panel with running timers",
-          "caption": "The timer panel"
-        },
-        {
-          "src": "/assets/apps/taskbar-timer/3.webp",
-          "alt": "The Pomodoro tab",
-          "caption": "Pomodoro"
-        },
-        {
-          "src": "/assets/apps/taskbar-timer/4.webp",
-          "alt": "The settings window",
-          "caption": "Settings"
-        }
-      ],
-      "whatPeopleSay": {
-        "checked": "2026-12-06",
-        "none": true
-      }
-    },
-    {
-      "group": "open",
-      "owner": "Open source",
-      "tile": "",
-      "added": "2026-11-28",
-      "linkText": "Download",
       "name": "Jewelcase",
       "slug": "jewelcase",
       "alternative": "Alternative to iTunes-style syncing for Android gaming handhelds",
