@@ -29,7 +29,7 @@
   <meta name="twitter:image" content="https://remadebyai.com/assets/apps/vscrs/1.webp">
   <meta name="twitter:image:alt" content="Vscrs with the VS Code source open in the dark theme">
   <script>(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';var d=document.documentElement;d.setAttribute('data-theme',t);if(t==='light'){var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content='light';m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#f5f8f3'}})();</script>
-  <link rel="stylesheet" href="/styles.css?v=82271f79ce">
+  <link rel="stylesheet" href="/styles.css?v=915b787eef">
   <script src="/site.js?v=99dde2b378" defer></script>
   <link rel="alternate" type="application/rss+xml" title="RemadeByAI: new apps and news" href="https://remadebyai.com/feed.xml">
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"0f5ef649282441df8c6138452124737d"}'></script>
@@ -136,6 +136,16 @@
 </div>
 </main>
 <footer>
+  <section class="subscribe-band" aria-labelledby="subscribe-title">
+    <div class="wrap subscribe">
+      <div class="subscribe-text"><h2 id="subscribe-title">New apps and games, once a week</h2><p>One short email each week with everything we listed, plus new reviews and stories. Free, no ads, unsubscribe any time. Prefer a reader? Use the <a href="/feed.xml">RSS feed</a>.</p></div>
+      <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/remadebyai" method="post" target="_blank">
+        <label><span class="visually-hidden">Your email address</span><input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+        <input type="hidden" name="embed" value="1">
+        <button class="button" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
   <div class="wrap foot">
     <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/" target="_blank" rel="noopener">EmuKey LLC</a>.)</em></p></div>
     <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/picks/">Editor's picks</a><a href="/reviews/">Our reviews</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/press/">Press</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>

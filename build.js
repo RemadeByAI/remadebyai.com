@@ -66,6 +66,21 @@ const ANALYTICS = {
   clicksEndpoint: 'https://remadebyai-clicks.remadebyai.workers.dev/click',
 };
 
+// Weekly email of new apps and games (Buttondown). The form posts straight to Buttondown, which sends a
+// confirm-your-address email (double opt-in), so no script, cookie or tracker is added to our pages.
+// Set user to null to hide the form everywhere.
+const NEWSLETTER = { user: 'remadebyai' };
+const subscribeBand = () => NEWSLETTER.user ? `<section class="subscribe-band" aria-labelledby="subscribe-title">
+    <div class="wrap subscribe">
+      <div class="subscribe-text"><h2 id="subscribe-title">New apps and games, once a week</h2><p>One short email each week with everything we listed, plus new reviews and stories. Free, no ads, unsubscribe any time. Prefer a reader? Use the <a href="/feed.xml">RSS feed</a>.</p></div>
+      <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/${NEWSLETTER.user}" method="post" target="_blank">
+        <label><span class="visually-hidden">Your email address</span><input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+        <input type="hidden" name="embed" value="1">
+        <button class="button" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>` : '';
+
 // Filter values used by the home page filters and the search index.
 const PRICES = ['Free', 'Freemium', 'Paid'];
 const LICENCES = ['MIT', 'Apache-2.0', 'GPL-3.0', 'AGPL-3.0', 'Unlicense'];
@@ -294,6 +309,7 @@ function header() {
 </header>`;
 }
 const footer = () => `<footer>
+  ${subscribeBand()}
   <div class="wrap foot">
     <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/">EmuKey LLC</a>.)</em></p></div>
     <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/picks/">Editor's picks</a><a href="/reviews/">Our reviews</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/press/">Press</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
@@ -1023,7 +1039,7 @@ ${a.body.parts.map(p => `    <section class="article-part" id="${p.id}" aria-lab
   <footer class="article-foot">
     <div class="author-box"><p class="news-kicker">About the author</p><h2><a href="${authorUrl(a.author)}">${esc(a.author.name)}</a></h2><p>${esc(a.author.bio)}</p></div>
     <div class="author-box"><p class="news-kicker">Corrections</p><h2>Spotted a mistake?</h2><p>Write to <a href="mailto:info@remadebyai.com">info@remadebyai.com</a> and we'll fix it and say so on the page. Read our <a href="/editorial/">editorial policy</a>.</p></div>
-    <div class="author-box"><p class="news-kicker">Follow</p><h2>Get new stories</h2><p>New articles and new listings arrive in the <a href="/feed.xml">RSS feed</a>. All stories are on the <a href="/news/">News page</a>.</p></div>
+    <div class="author-box"><p class="news-kicker">Follow</p><h2>Get new stories</h2><p>${NEWSLETTER.user ? 'Sign up for the weekly email below, or follow' : 'New articles and new listings arrive in'} the <a href="/feed.xml">RSS feed</a>. All stories are on the <a href="/news/">News page</a>.</p></div>
   </footer>
   ${more.length ? `<section class="app-section" aria-labelledby="more-news-title"><h2 id="more-news-title">More from RemadeByAI News</h2><div class="news-grid">${more.map(x => newsCard(x, more.length === 1)).join('\n')}</div></section>` : ''}
 </article>
