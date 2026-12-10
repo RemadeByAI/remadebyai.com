@@ -77,7 +77,10 @@ const body = [
 async function main() {
   if (!fresh.length && !news.length) { console.log(`Nothing new ${start} to ${end}; no email.`); return; }
   if (mode === 'print') { console.log(`Subject: ${subject}\n\n${body}`); return; }
-  const key = (process.env.BUTTONDOWN_API_KEY || '').trim(); // a key piped from Get-Clipboard ends with a line break
+  // The secret was set by piping the clipboard into gh, so it may carry line breaks or a second line around the key.
+  // Buttondown keys are UUIDs: use the first one found, else the trimmed value.
+  const rawKey = process.env.BUTTONDOWN_API_KEY || '';
+  const key = (rawKey.match(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i) || [rawKey.trim()])[0];
   if (!key) { console.error('BUTTONDOWN_API_KEY is not set.'); process.exit(1); }
   const headers = { Authorization: `Token ${key}`, 'Content-Type': 'application/json' };
   // Never send the same week twice (a re-run of the workflow, say).
