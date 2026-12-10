@@ -7262,7 +7262,25 @@
       "whatPeopleSay": {
         "checked": "2026-12-06",
         "none": true
-      }
+      },
+      "review": {
+        "date": "2026-12-09",
+        "version": "1.5.1",
+        "verdict": "A convincing Mac-style makeover for the Windows taskbar that undoes itself cleanly, with a few 1.x rough edges.",
+        "body": "FluidWin comes as a 2 MB zip with nothing to install and no admin rights needed. The exe isn't signed, so Windows SmartScreen asks before the first run. Started up, it hid the normal taskbar and put a dock at the bottom of the screen, a small notch at the top with the date, time and a timer, and a glass control center.\n\nThe dock is the best part. Hovering an app shows live window previews, the right-click menu is useful, and pinning an app here also pins it to the real taskbar (unpinning removes it from both). You move the dock to another edge by holding Alt and dragging it. The control center has tiles for Wi-Fi, Bluetooth, dark theme, keep awake and silent mode, plus sliders for volume and brightness and a choice of audio output. It used about 80 to 180 MB of memory and almost no CPU while idle.\n\nSome things weren't finished. The timer's drop-down list had no background, so its text ran over the tiles behind it. Moving the mouse to the bottom edge didn't bring the auto-hidden dock back for us. The clock was 24-hour on a US-English PC, and one language listed in the README still says \"Coming soon\" in the app. To quit you press Ctrl+Alt+Shift+F12, and the normal taskbar came back exactly as it was. Its settings stay in the registry after you quit, which matters only if you want every trace gone.",
+        "good": [
+          "Dock with live previews and pins that stay in sync with the real taskbar",
+          "Portable, no admin rights, and quitting puts the normal taskbar back",
+          "Light on CPU when idle"
+        ],
+        "bad": [
+          "Unsigned, so SmartScreen warns on first run",
+          "Some rough edges: a see-through timer menu, a hidden dock that didn't always come back, 24-hour clock only",
+          "Settings left in the registry after you quit"
+        ],
+        "tested": "Windows PC, about 7 minutes; we used the dock, notch, control center and settings but didn't try the file shelf or multi-monitor"
+      },
+      "pick": "A Mac-style dock and control center for Windows that goes away cleanly when you quit."
     },
     {
       "group": "open",
@@ -20733,7 +20751,25 @@
       "whatPeopleSay": {
         "checked": "2026-12-03",
         "none": true
-      }
+      },
+      "review": {
+        "date": "2026-12-09",
+        "version": "1.1.0",
+        "verdict": "A polished, private \"Stream Deck on your phone\", as long as you're fine installing a Python app.",
+        "body": "Dockly runs a small server on your PC and shows a dashboard in your phone's browser. The README's main install is a one-line PowerShell command; we used the Python package in its own environment instead, which took under a minute and pulled in about 30 packages. The server listens only on the PC itself until you choose to open it to your network, and even then a phone has to enter a pairing code before it can connect. Pairing took under a second for us.\n\nAt phone size the default deck is dark and tidy: a big flip clock, the weather (it found our city on its own), a focus timer, what's playing, and Lock and Sleep buttons. System stats such as CPU per core, memory, network, disk and top processes are there too, but you add that card yourself because it isn't on the default deck. The server used about 65 MB of memory.\n\nTwo things to know. Changing the volume from the phone also unmutes the PC. And the README says Dockly adds a Claude Code hook to your Claude settings when it starts, so it can show your Claude Code sessions; that's handy if you use Claude Code and a surprise if you don't expect a dashboard to touch those settings. The clock was 24-hour.",
+        "good": [
+          "Pairing code required, and it stays on your PC until you open it up",
+          "Good-looking phone deck with clock, weather, music and a focus timer",
+          "Light on memory"
+        ],
+        "bad": [
+          "Needs Python 3.10 or newer, and setup is a command line",
+          "Changing the volume from the phone unmutes the PC",
+          "Adds a Claude Code hook to your Claude settings when it starts"
+        ],
+        "tested": "Windows PC with the dashboard in a phone-sized browser window, about 6 minutes; we didn't try it on a real phone over Wi-Fi or use Lock and Sleep"
+      },
+      "pick": "Turns a spare phone into a private desk dashboard and control deck for your PC."
     },
     {
       "name": "CoachBoard",
