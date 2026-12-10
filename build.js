@@ -5,7 +5,7 @@
 // It needs only Node.js (18 or newer) and no packages. It checks projects.json first and stops with a
 // clear message if an entry is wrong, then rewrites:
 //   index.html (between the <!-- build:NAME --> markers only), apps/ (incl. the All apps list), categories/, new/,
-//   about/ and list/ (from partials/), badge/, search.json, sitemap.xml
+//   about/ and list/ (from partials/), badge/, search.json, sitemap.xml, llms.txt
 // Never edit the generated folders by hand; edit projects.json and run the build again.
 
 'use strict';
@@ -19,6 +19,10 @@ const NEW_ON_HOME = 6;
 const FEATURE_EMUKEY_APPS = false; // EmuKey's own apps stay out of Featured until they are out of beta (owner, 2026-12-09).
 const GROUPS = { emukey: 'EmuKey app', open: 'Open source', indie: 'Independent' }; // indie = closed source, not by EmuKey
 const PLATFORMS = ['Windows', 'macOS', 'Linux', 'Web', 'iOS', 'Android'];
+// Listings taken down (e.g. the project disappeared): slug -> [page to send visitors to, its name].
+const REMOVED_APPS = {
+  'taskbar-timer': ['/categories/productivity/', 'Productivity apps'], // repo gone (404), removed 2026-12-09
+};
 const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial', 'picks', 'press', 'reviews'];
 
 // Games are their own section (/games/), apart from the app categories. Every entry with category "Games"
@@ -1216,11 +1220,66 @@ function genrePage(g, genres) {
 ${foot}`;
 }
 // The old /categories/games/ address sends visitors to /games/ (GitHub Pages can't redirect on its own).
-function redirectPage(to, name = 'Games') {
+// /llms.txt (llmstxt.org): a plain Markdown map of the site for AI assistants and answer engines.
+function llmsTxt({ apps, software, games, categories, genres, topics, platforms, articles, picks }) {
+  const link = (text, url, note) => `- [${text}](${SITE}${url})${note ? `: ${note}` : ''}`;
+  const count = (n, noun) => plural(n, noun);
+  return `# RemadeByAI
+
+> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: ${software.length} apps in ${categories.length} categories and ${games.length} games in ${genres.length} genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
+
+RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCloseMail, DesktopWiki and DesktopEdit); those are marked as EmuKey apps and are never editor's picks. Listing is free. Each app page has the app's platforms, price, license, maker, links to download or play, and where available "What people say" (short quotes from real coverage, with sources) and our own hands-on review. New listings appear every week.
+
+## Main pages
+
+${[
+    link('Home', '/', 'featured apps, newest listings and popular this week'),
+    link('All apps', '/apps/', `${software.length} apps, A to Z`),
+    link('Games', '/games/', `${games.length} games by genre`),
+    link('New arrivals', '/new/', 'every listing, newest first'),
+    link("Editor's picks", '/picks/', `the ${picks.length} apps and games we'd recommend first`),
+    link('Our reviews', '/reviews/', 'apps and games we tested hands-on'),
+    link('News', '/news/', 'data stories and weekly "New this week" roundups'),
+    link('List your app', '/list/', 'ask to have an AI-built app or game listed (free)'),
+    link('About', '/about/'), link('Editorial policy', '/editorial/', 'how listings are chosen and checked'), link('Press kit', '/press/'),
+  ].join('\n')}
+
+## Categories
+
+${categories.map(c => link(c.name, `/categories/${c.slug}/`, count(c.apps.length, 'app'))).join('\n')}
+
+## Game genres
+
+${genres.map(g => link(`${g.name} games`, `/games/${g.slug}/`, count(g.apps.length, 'game'))).join('\n')}
+
+## Alternatives to popular software
+
+${topics.map(t => link(`Alternatives to ${t.name}`, `/alternatives/${t.slug}/`, count(t.apps.length, 'listing'))).join('\n')}
+
+## Platforms
+
+${platforms.map(g => link(g.platform, `/platforms/${g.slug}/`, count(g.apps.length, 'listing'))).join('\n')}
+
+## Editor's picks
+
+${[...picks].sort(byName).map(a => link(a.name, `/apps/${a.slug}/`, a.description)).join('\n')}
+
+## News
+
+${articles.filter(a => !a.canonical).map(a => link(a.title, articleUrl(a), (a.published || '').slice(0, 10))).join('\n')}
+
+## Optional
+
+- [Sitemap](${SITE}/sitemap.xml): every page
+- [RSS feed](${SITE}/feed.xml): new listings and articles
+- [Search index](${SITE}/search.json): every listing as JSON (name, description, category, platforms)
+`;
+}
+function redirectPage(to, name = 'Games', heading = 'This page has moved') {
   return `${head({ title: `${name} | RemadeByAI`, description: `${name} on RemadeByAI has moved.`, canonical: to, noindex: true,
     scripts: `\n  <meta http-equiv="refresh" content="0; url=${to}">` })}
 <div class="wrap list-page">
-  <h1 class="page-title">This page has moved</h1>
+  <h1 class="page-title">${esc(heading)}</h1>
   <p class="page-intro"><a href="${to}">Go to ${esc(name)}</a>.</p>
 </div>
 ${foot}`;
@@ -1432,6 +1491,11 @@ ${foot}`);
   write('categories/games/index.html', redirectPage('/games/'));
   // Renamed genres keep their old address working.
   write('games/exploration-and-open-world/index.html', redirectPage('/games/open-world/', 'Open world games'));
+  // Removed listings: their old address forwards to the closest page instead of a 404 (links from READMEs, search results and posts).
+  for (const [slug, [to, name]] of Object.entries(REMOVED_APPS)) {
+    if (apps.some(a => a.slug === slug)) throw new Error(`${slug} is listed again: take it out of REMOVED_APPS.`);
+    write(`apps/${slug}/index.html`, redirectPage(to, name, 'This listing was removed'));
+  }
   write('games/index.html', gamesPage(games, genres));
   for (const g of genres) write(`games/${g.slug}/index.html`, genrePage(g, genres));
   write('alternatives/index.html', hubPage({
@@ -1512,6 +1576,7 @@ ${urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastm
 `);
   // The repo's notes and Worker code are served by GitHub Pages too; keep them out of search results.
   write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /docs/\nDisallow: /clicks-worker/\nDisallow: /forms-worker/\nDisallow: /partials/\nDisallow: /articles/\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/news-sitemap.xml\n`);
+  write('llms.txt', llmsTxt({ apps, software, games, categories, genres, topics, platforms, articles, picks }));
   write('404.html', notFoundPage(newest));
 
   console.log(`Built ${apps.length} app pages (${games.length} games), ${categories.length} category pages, ${genres.length} game genre pages, ${topics.length} alternatives pages, ${platforms.length} platform pages, ${articles.length} news articles, new arrivals, RSS feed, home page, sitemap and news sitemap.`);

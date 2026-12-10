@@ -1,0 +1,168 @@
+# RemadeByAI
+
+> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: 305 apps in 29 categories and 218 games in 22 genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
+
+RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCloseMail, DesktopWiki and DesktopEdit); those are marked as EmuKey apps and are never editor's picks. Listing is free. Each app page has the app's platforms, price, license, maker, links to download or play, and where available "What people say" (short quotes from real coverage, with sources) and our own hands-on review. New listings appear every week.
+
+## Main pages
+
+- [Home](https://remadebyai.com/): featured apps, newest listings and popular this week
+- [All apps](https://remadebyai.com/apps/): 305 apps, A to Z
+- [Games](https://remadebyai.com/games/): 218 games by genre
+- [New arrivals](https://remadebyai.com/new/): every listing, newest first
+- [Editor's picks](https://remadebyai.com/picks/): the 52 apps and games we'd recommend first
+- [Our reviews](https://remadebyai.com/reviews/): apps and games we tested hands-on
+- [News](https://remadebyai.com/news/): data stories and weekly "New this week" roundups
+- [List your app](https://remadebyai.com/list/): ask to have an AI-built app or game listed (free)
+- [About](https://remadebyai.com/about/)
+- [Editorial policy](https://remadebyai.com/editorial/): how listings are chosen and checked
+- [Press kit](https://remadebyai.com/press/)
+
+## Categories
+
+- [3D and CAD](https://remadebyai.com/categories/3d-and-cad/): 13 apps
+- [3D printing](https://remadebyai.com/categories/3d-printing/): 6 apps
+- [Audio](https://remadebyai.com/categories/audio/): 25 apps
+- [Backup](https://remadebyai.com/categories/backup/): 3 apps
+- [Business](https://remadebyai.com/categories/business/): 9 apps
+- [Developer tools](https://remadebyai.com/categories/developer-tools/): 14 apps
+- [Documentation](https://remadebyai.com/categories/documentation/): 1 app
+- [Email](https://remadebyai.com/categories/email/): 7 apps
+- [Family](https://remadebyai.com/categories/family/): 6 apps
+- [File sharing](https://remadebyai.com/categories/file-sharing/): 6 apps
+- [Finance](https://remadebyai.com/categories/finance/): 8 apps
+- [Gaming tools](https://remadebyai.com/categories/gaming-tools/): 8 apps
+- [Graphics](https://remadebyai.com/categories/graphics/): 20 apps
+- [Health and fitness](https://remadebyai.com/categories/health-and-fitness/): 6 apps
+- [Home](https://remadebyai.com/categories/home/): 8 apps
+- [Maps and GIS](https://remadebyai.com/categories/maps-and-gis/): 4 apps
+- [Media server](https://remadebyai.com/categories/media-server/): 7 apps
+- [Messaging](https://remadebyai.com/categories/messaging/): 2 apps
+- [Networking](https://remadebyai.com/categories/networking/): 9 apps
+- [Office](https://remadebyai.com/categories/office/): 13 apps
+- [Passwords](https://remadebyai.com/categories/passwords/): 2 apps
+- [Productivity](https://remadebyai.com/categories/productivity/): 24 apps
+- [Reading](https://remadebyai.com/categories/reading/): 11 apps
+- [Science and space](https://remadebyai.com/categories/science-and-space/): 6 apps
+- [Screen capture](https://remadebyai.com/categories/screen-capture/): 9 apps
+- [Translation](https://remadebyai.com/categories/translation/): 2 apps
+- [TV](https://remadebyai.com/categories/tv/): 12 apps
+- [Utilities](https://remadebyai.com/categories/utilities/): 60 apps
+- [Video](https://remadebyai.com/categories/video/): 4 apps
+
+## Game genres
+
+- [Action games](https://remadebyai.com/games/action/): 39 games
+- [Adventure games](https://remadebyai.com/games/adventure/): 30 games
+- [Arcade games](https://remadebyai.com/games/arcade/): 31 games
+- [Card games games](https://remadebyai.com/games/card-games/): 7 games
+- [Cozy and relaxing games](https://remadebyai.com/games/cozy-and-relaxing/): 41 games
+- [Fighting games](https://remadebyai.com/games/fighting/): 5 games
+- [Flight games](https://remadebyai.com/games/flight/): 16 games
+- [Idle games](https://remadebyai.com/games/idle/): 6 games
+- [MMO games](https://remadebyai.com/games/mmo/): 3 games
+- [Open world games](https://remadebyai.com/games/open-world/): 18 games
+- [Platformer games](https://remadebyai.com/games/platformer/): 10 games
+- [Puzzle games](https://remadebyai.com/games/puzzle/): 26 games
+- [Racing and driving games](https://remadebyai.com/games/racing-and-driving/): 12 games
+- [Roguelike games](https://remadebyai.com/games/roguelike/): 16 games
+- [RPG games](https://remadebyai.com/games/rpg/): 17 games
+- [RTS games](https://remadebyai.com/games/rts/): 12 games
+- [Shooter games](https://remadebyai.com/games/shooter/): 18 games
+- [Simulation games](https://remadebyai.com/games/simulation/): 39 games
+- [Sports games](https://remadebyai.com/games/sports/): 7 games
+- [Story and text games](https://remadebyai.com/games/story-and-text/): 15 games
+- [Strategy games](https://remadebyai.com/games/strategy/): 32 games
+- [Tower defense games](https://remadebyai.com/games/tower-defense/): 9 games
+
+## Alternatives to popular software
+
+- [Alternatives to Adobe apps](https://remadebyai.com/alternatives/adobe/): 18 listings
+- [Alternatives to Adobe Lightroom](https://remadebyai.com/alternatives/lightroom/): 4 listings
+- [Alternatives to Microsoft Office](https://remadebyai.com/alternatives/microsoft-office/): 7 listings
+- [Alternatives to Google apps](https://remadebyai.com/alternatives/google-apps/): 13 listings
+- [Alternatives to Confluence](https://remadebyai.com/alternatives/confluence/): 3 listings
+- [Alternatives to Obsidian, Notion and Confluence](https://remadebyai.com/alternatives/obsidian-notion/): 8 listings
+- [Alternatives to Figma and Illustrator](https://remadebyai.com/alternatives/figma/): 5 listings
+- [Alternatives to Wispr Flow, Otter.ai and Granola](https://remadebyai.com/alternatives/wispr-flow/): 10 listings
+- [Alternatives to Sonarr, Radarr and Overseerr](https://remadebyai.com/alternatives/sonarr-radarr/): 3 listings
+- [Alternatives to Bartender and the macOS Dock](https://remadebyai.com/alternatives/bartender/): 3 listings
+
+## Platforms
+
+- [Windows](https://remadebyai.com/platforms/windows/): 157 listings
+- [macOS](https://remadebyai.com/platforms/macos/): 174 listings
+- [Linux](https://remadebyai.com/platforms/linux/): 140 listings
+- [Web](https://remadebyai.com/platforms/web/): 298 listings
+- [iOS](https://remadebyai.com/platforms/ios/): 32 listings
+- [Android](https://remadebyai.com/platforms/android/): 46 listings
+
+## Editor's picks
+
+- [A Game About Capybaras Delivering Food](https://remadebyai.com/apps/capybaras-delivering-food/): A cozy multiplayer open world where you ride a scooter around a European-style city as a capybara delivering food orders, alone or with friends. Winner of Cursor Vibe Jam 2026.
+- [Abyssal Garden](https://remadebyai.com/apps/abyssal-garden/): Swim through a dreamy underwater world of kelp forests, sunbeams, a sunken ship and manta rays, all in one 96 KB HTML file.
+- [AI WORMS](https://remadebyai.com/apps/ai-worms/): A one-button tapping game: whack the glowing worms that possess appliances before they escape, across eleven worlds from the kitchen to outer space. Best on a phone.
+- [AppGrid for Plasma](https://remadebyai.com/apps/appgrid/): A full-screen grid app launcher for the KDE Plasma 6 desktop on Linux, with fast search, categories, favourites and KRunner results, like Launchpad on a Mac.
+- [Battle Drones](https://remadebyai.com/apps/battle-drones/): A phone-friendly real-time strategy game where two armies of flying and ground drones fight for territory and resources. Play skirmishes against the computer or duel a friend online.
+- [Bitchat](https://remadebyai.com/apps/bitchat/): Jack Dorsey's peer-to-peer messenger that works without the internet over a Bluetooth mesh, and over Nostr relays when you are online. No accounts, no phone numbers, no servers.
+- [Castling Rights](https://remadebyai.com/apps/castling-rights/): Twenty chess puzzles with a single goal: clear and protect the path so your King can castle into the tower before the siege arrives.
+- [Clean Your TV](https://remadebyai.com/apps/clean-your-tv/): Strips the ads, tracking and preloaded bloat from an Android TV or Google TV over Wi-Fi and swaps in a clean, Apple TV-style home screen. No root, nothing uninstalled, and one command undoes it all.
+- [Coalheart](https://remadebyai.com/apps/coalheart/): A short turn-based puzzle game in your browser: a little coal creature carries the last fire through a cold temple, and the order you collect and spend that fire is the puzzle.
+- [Compositor](https://remadebyai.com/apps/compositor/): A free, native Mac image editor built around a Photoshop-style workflow, with layers, masks, adjustment layers, selections, retouching tools and filters.
+- [Concat](https://remadebyai.com/apps/concat/): A free, local video editor for Windows, macOS, Linux, Android and iOS with auto-captions, voice isolation, background removal, keyframes and 4K export. No watermark, no account.
+- [Davit](https://remadebyai.com/apps/davit/): A native Mac app for running and managing Linux containers on Apple silicon, built on Apple's own container platform.
+- [Dockly](https://remadebyai.com/apps/dockly/): Turns an old phone into a desk dashboard and control deck for your PC: clock, weather, music, system stats and big buttons for apps and shortcuts.
+- [Dorso](https://remadebyai.com/apps/dorso/): A Mac menu bar app that watches your posture through the camera or AirPods and gradually blurs the screen when you slouch. Sit up straight and the blur clears.
+- [Ferrite](https://remadebyai.com/apps/ferrite/): A fast, native text editor for Markdown, JSON, YAML and TOML with a live rendered view, split view, Mermaid diagrams and PDF export, for Windows and Linux (Mac experimental).
+- [FluentTaskScheduler](https://remadebyai.com/apps/fluenttaskscheduler/): A modern, easier front end for Windows Task Scheduler built with WinUI 3, with a dashboard, run history and quick actions for creating automation tasks.
+- [FluidWin](https://remadebyai.com/apps/fluidwin/): Reshapes Windows 11 with a dock that replaces the taskbar, a notch that shows the time, volume, music and notifications, and a glass control center. Close it and Windows goes back exactly as it was.
+- [Fresh](https://remadebyai.com/apps/fresh/): A fast, easy text editor with menus, tabs, multiple cursors, block selection and themes. Runs in the terminal or as Fresh Desktop on Windows, macOS and Linux.
+- [GeoLibre](https://remadebyai.com/apps/geolibre/): A free, lightweight GIS for viewing and analyzing map data, with over 1,000 processing tools that run right in your browser. On the web, Windows, Mac, Linux, iPhone and Android.
+- [Keep Scrolling, Keep The Flame](https://remadebyai.com/apps/keep-scrolling-keep-the-flame/): Keep a tiny candle alive with a steady scrolling rhythm while an endless fake social feed throws scams, hot takes, CAPTCHAs from hell and algorithm surprises at you.
+- [Laser Dot](https://remadebyai.com/apps/laser-dot/): You are only a robot's laser pointer: lead a cat around seven rooms to knock things off tables, ride a cat taxi and set off a chain reaction, against the clock.
+- [layerling](https://remadebyai.com/apps/layerling/): Easy 3D design for people with a 3D printer: drop shapes on a plate, turn shapes into holes, round edges and export for your slicer. Runs in the browser with no account.
+- [Legatum](https://remadebyai.com/apps/legatum/): A historical 4X on a hex map where every empire plans its turn at the same time, against up to seven AI rivals or with a friend, free in your browser.
+- [Legends of Future Past](https://remadebyai.com/apps/legends-of-future-past/): An award-winning 1992 online text adventure from CompuServe, lost when it shut down in 1999 and rebuilt by its original creator from the surviving game scripts. Free to play in your browser.
+- [Lightkeeper](https://remadebyai.com/apps/lightkeeper/): Keep a lighthouse through seven stormy nights. Ships can only plot a course across water your beam has lit, so you sweep and hold the light to guide them past the rocks.
+- [macshot](https://remadebyai.com/apps/macshot/): Capture, annotate, and record your screen. Includes scrolling capture and text recognition.
+- [Meet Claude](https://remadebyai.com/apps/meet-claude/): A free one-to-two-hour satire on Steam about saying yes to an AI, with choices that lead to multiple endings.
+- [micasa](https://remadebyai.com/apps/micasa/): Track home projects, maintenance schedules, appliances and vendor quotes from the terminal on Windows, Mac or Linux.
+- [Mister Download Manager](https://remadebyai.com/apps/mister-download-manager/): A free download manager with the familiar IDM-style window, faster downloads, a browser extension, video grabbing and torrents. For Windows and Linux, with an experimental Mac version.
+- [openGym](https://remadebyai.com/apps/opengym/): A gym and body-weight tracker you host yourself: plan routines, log every set and watch your progress, synced across your phone and laptop.
+- [Pixel Plays](https://remadebyai.com/apps/pixel-plays/): Five small browser sports games shown as isometric pixel dioramas: bocce, bridge diving, laundry, tennis and skateboarding.
+- [Pyramid Wars](https://remadebyai.com/apps/pyramid-wars/): A fast top-down pixel-art strategy game in your browser: build a base, mine crystals, click enemies and cast abilities to destroy the enemy pyramid before yours falls.
+- [Quasar Saz](https://remadebyai.com/apps/quasar-saz/): A cosmic musical arcade game about an alien who fights corrupted sound with a stringed saz, over six stages and a boss. Its "designer" is a dog whose keystrokes Claude Code turned into a game.
+- [Rackula](https://remadebyai.com/apps/rackula/): A drag-and-drop rack layout designer with real device images, for planning and documenting server, network and AV racks. Runs in the browser or self-hosted.
+- [Readest](https://remadebyai.com/apps/readest/): A modern ebook reader for EPUB, PDF, MOBI, AZW3, FB2 and comics, with highlights and notes, text-to-speech, translation and sync across all your devices. On Mac, Windows, Linux, iPhone, Android and the web.
+- [Siege Wing](https://remadebyai.com/apps/siege-wing/): Fly one modern attack helicopter against a medieval warlord's castle, army, ballistae and trebuchets, with ten minutes to bring it all down.
+- [Sill](https://remadebyai.com/apps/sill/): Shows any Mac window, or the whole desktop, on your iPhone or iPad, where you use it with touch, a trackpad, keys or Apple Pencil. No account and no server in between.
+- [SolidCraft](https://remadebyai.com/apps/solidcraft/): A free parametric 3D CAD app: sketch, constrain and build solids on a feature timeline, then change a dimension and watch the model rebuild. For Windows, Mac, Linux and the web.
+- [Starfall](https://remadebyai.com/apps/starfall/): A 3D space real-time strategy game in the browser: build and command fleets from scouts to a two-kilometre mothership in full 3D, against a computer opponent.
+- [Tellyscope](https://remadebyai.com/apps/tellyscope/): A phone app that looks after your Android TV, Google TV or Fire TV over Wi-Fi: remove bloatware, install apps, send files and use it as a remote. No root and no PC.
+- [Tennis Tycoon](https://remadebyai.com/apps/tennis-tycoon/): A tennis club management game made by a retired pro player: pick coaches for young players, repair courts or hire scouts, and balance training surfaces before tournaments.
+- [Terminactory](https://remadebyai.com/apps/terminactory/): An idle factory game that runs in your terminal. Mine, process and sell, research your way up, and the factory keeps earning while you are away.
+- [Tidewater](https://remadebyai.com/apps/tidewater/): An island fishing game in your browser: cast from the pier, the beach or your own boat, fight the fish, sell your catch and buy better gear, on a real-time tropical island and ocean.
+- [Tiny Little Office](https://remadebyai.com/apps/tiny-little-office/): Ten small office apps in the browser, from a word processor and spreadsheet to slides and a calendar, where the whole document is stored in the link. No account: share the link to share the document.
+- [Tolaria](https://remadebyai.com/apps/tolaria/): A desktop app for a Markdown knowledge base kept as plain files, where every vault is a git repo and notes get types and relationships. Set up for AI agents to work in the same vault.
+- [Torched!](https://remadebyai.com/apps/torched/): A short browser cooking game set in a tiny Paris bistro: sweep a kitchen torch over desserts and fish until they turn gold, not black, while a feared food critic watches.
+- [Tower of Time](https://remadebyai.com/apps/tower-of-time/): A tower defense game where you can rewind time: build turrets, manage energy, and when the waves break through, roll the clock back and try a new plan. Free to play in your browser.
+- [Voicebox](https://remadebyai.com/apps/voicebox/): A local AI voice studio: clone a voice from a few seconds of audio, generate speech in 23 languages, and dictate into any app with a hotkey. Everything runs on your own computer.
+- [Voidstruck](https://remadebyai.com/apps/voidstruck/): A whole procedural galaxy in one 299 kB web page: fly, land on planets and walk them, mine, trade and find your way back to Earth, with a story that has three endings.
+- [WICK](https://remadebyai.com/apps/wick/): A puzzle platformer about a candle-cat whose wax is its health, height and light: drip it to build steps and bridges, but don't burn down before the next torch.
+- [Xs of Y](https://remadebyai.com/apps/xs-of-y/): An unfinished but playable terminal-style roguelike that names itself every run. Its magic is a small Lisp: runes stand for code, and you piece spells together.
+- [Zigzag](https://remadebyai.com/apps/zigzag/): A small, native Mac browser for people leaving Arc, with spaces, pinned tabs and split view. It runs on Safari's WebKit engine rather than Chromium, yet installs Chrome Web Store extensions.
+
+## News
+
+- [How people find AI-built apps: Google first, and ChatGPT is catching up](https://remadebyai.com/news/where-visitors-come-from-2026-12/): 2026-12-09
+- [New this week: 84 AI-built apps and games, from free file recovery to a ski mountain that never ends](https://remadebyai.com/news/new-this-week-2026-12-09/): 2026-12-09
+- [AI app and game building has grown about 6% a week since June](https://remadebyai.com/news/ai-built-software-growth-2026-12/): 2026-12-05
+- [New this week: 75 AI-built apps and games, from a native VS Code rebuild to a 3D strategy game in your browser](https://remadebyai.com/news/new-this-week-2026-12-06/): 2026-12-05
+- [New this week: 192 AI-built apps and games, from a free Acrobat Pro rival to a 4X with press](https://remadebyai.com/news/new-this-week-2026-11-29/): 2026-11-29
+- [I catalogued 302 apps built with AI. Here's what people are actually making.](https://remadebyai.com/news/302-apps-built-with-ai/): 2026-11-29
+
+## Optional
+
+- [Sitemap](https://remadebyai.com/sitemap.xml): every page
+- [RSS feed](https://remadebyai.com/feed.xml): new listings and articles
+- [Search index](https://remadebyai.com/search.json): every listing as JSON (name, description, category, platforms)
