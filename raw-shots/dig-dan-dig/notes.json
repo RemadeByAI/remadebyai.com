@@ -1,0 +1,51 @@
+{
+  "url": "https://dofugames.itch.io/dig-dan-dig",
+  "title": "Dig Dan Dig!",
+  "author": "Dofu Games",
+  "price": "Free",
+  "platforms": [
+    "HTML5"
+  ],
+  "genre": "Simulation",
+  "tags": [
+    "2D",
+    "Atmospheric",
+    "Casual",
+    "Incremental",
+    "Minimalist",
+    "Mining",
+    "Pixel Art",
+    "Relaxing",
+    "Singleplayer"
+  ],
+  "status": "Prototype",
+  "published": null,
+  "updated": "Not shown in the info panel; newest devlog \"Steam Announcement + v0.3 update\" dated 23 August 2026; devlog \"v0.2\" dated 30 June 2026",
+  "description": "Trapped deep underground, you strike a deal with a friendly AI to help you escape: you must mine valuable resources in exchange for powerful biological upgrades. Transform yourself beyond human limits to escape the underground!\nIf you enjoy the prototype, we'd really appreciate a wishlist on Steam!\nhttps://store.steampowered.com/widget/4934650/\nControls\nArrow keys or WASD to move.\nClick to mine rocks.\nE / Space to use.\nP to open menu.\nCredits\nMusic by illoper\nTiles and Icons from MRMOTEXT\nSocial Icons: https://pixeliconlibrary.com/\nFonts: Fusion Pixel, BitmapSmallFont2, TenFatGuys",
+  "aiText": "AI Disclosure: AI Assisted, Code",
+  "license": null,
+  "sourceCode": null,
+  "download": null,
+  "downloadPage": null,
+  "playInBrowser": true,
+  "rating": "Rated 4.8 out of 5 stars (269 total ratings)",
+  "madeWith": null,
+  "links": [
+    "http://discord.dofugames.com",
+    "https://store.steampowered.com/app/4934650/Dig_Dan_Dig/"
+  ],
+  "otherNotes": "Prototype; Steam wishlist page exists. \"AI\" in the description refers to an in-game character, not the making of the game.",
+  "screenshots": [
+    {
+      "file": "1.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNDI2ODM2OC8yODE4NzU1OS5wbmc=/original/Tp%2BPAK.png",
+      "size": "2560x1440"
+    },
+    {
+      "file": "2.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNDI2ODM2OC8yODE2OTUzMC5wbmc=/original/mwaeZw.png",
+      "size": "2560x1440"
+    }
+  ],
+  "capturedAt": "2026-12-11"
+}

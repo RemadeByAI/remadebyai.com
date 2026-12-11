@@ -1,0 +1,49 @@
+{
+  "url": "https://gregs-games.itch.io/nosferatooth",
+  "title": "NOSFER-A-TOOTH",
+  "author": "gregs-games, Robbie Fraser, Mr.Pootsley, Jana Heyns",
+  "price": "Free (name your own price; itch data.json: price $0.00, suggested $3.00)",
+  "platforms": [
+    "HTML5"
+  ],
+  "genre": "Strategy, Card Game",
+  "tags": [
+    "Auto Battler",
+    "Comedy",
+    "Deck Building",
+    "Funny",
+    "Horror",
+    "Roguelike",
+    "Singleplayer",
+    "Vampire"
+  ],
+  "status": "Prototype",
+  "published": "Not shown on the page",
+  "updated": null,
+  "description": "NOSFER-A-TOOTH is a Roguelike Autobattler, but you’re a toothless vampire and your teeth are your build. (Download for a higher quality experience) ⚠ PROTOTYPE We made this in about a week to see if it's worth turning into a full game. If you want more, leave a rating and/or a comment. Let us know how far you make it in endless. Thanks for playing! GAMEPLAY Hunt down the townsfolk and collect their blood. Spend blood on teeth, healing and upgrades. Fill your mouth with teeth like Dracula Tooth, or with junk like Rusty Nails. Finish the hunt before sunrise, or burn. Survive 16 nights, then go endless. CONTROLS Use the mouse to click or drag and drop teeth, and press buttons. TEAM Dean Bowerman (Design, Art) Greg Austin (Design, Programming) Robbie Fraser (Programming, UI, and Design) Jana Heyns (Sound & Music) HOW TO INSTALL ON YOUR PC Platform: Windows Click ...",
+  "aiText": "AI Disclosure: AI Assisted, Code",
+  "license": null,
+  "sourceCode": null,
+  "download": [
+    "nosferatooth windows.zip (112 MB)"
+  ],
+  "downloadPage": "https://gregs-games.itch.io/nosferatooth",
+  "playInBrowser": true,
+  "rating": "Rated 4.7 out of 5 stars (177 total ratings)",
+  "madeWith": "Unity",
+  "links": null,
+  "otherNotes": "Prototype made in about a week by a 4-person team (credits list design, art, programming, sound & music people). Windows download has no platform icon on the upload row.",
+  "screenshots": [
+    {
+      "file": "1.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNTE0OTM1NS8zMDg3NjAyOC5wbmc=/original/%2Bl9Vcm.png",
+      "size": "1911x1072"
+    },
+    {
+      "file": "2.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNTE0OTM1NS8zMDg3NjAyOS5wbmc=/original/5OMF4w.png",
+      "size": "1864x1060"
+    }
+  ],
+  "capturedAt": "2026-12-11"
+}

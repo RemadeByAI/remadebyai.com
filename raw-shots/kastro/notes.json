@@ -1,0 +1,42 @@
+{
+  "url": "https://yannis-sideris.itch.io/kastro-a-tower-defense-game",
+  "title": "Kastro - a tower defense game",
+  "author": "Yannis Sideris",
+  "price": "Free",
+  "platforms": [
+    "HTML5"
+  ],
+  "genre": "Strategy",
+  "tags": [
+    "Retro",
+    "Tower Defense",
+    "vibe-coded"
+  ],
+  "status": "In development",
+  "published": "Not shown on the page",
+  "updated": null,
+  "description": "Plays with mouse",
+  "aiText": "AI Disclosure: AI Assisted, Code, Graphics, Sounds — \"Made with Claude free-tier, in just 2 calls!\"",
+  "license": null,
+  "sourceCode": null,
+  "download": null,
+  "downloadPage": null,
+  "playInBrowser": true,
+  "rating": null,
+  "madeWith": null,
+  "links": null,
+  "otherNotes": "Store page has no screenshot gallery, only the cover image (1.png); 2.png is the HTML5 build loaded in headless Chrome. Description is one line only.",
+  "screenshots": [
+    {
+      "file": "1.png",
+      "source": "https://img.itch.zone/aW1nLzMxODg5NjkyLnBuZw==/original/%2BjEipg.png",
+      "size": "1448x902"
+    },
+    {
+      "file": "2.png",
+      "source": "headless Chrome screenshot of the itch HTML5 build https://html-classic.itch.zone/html/20397433/index.html",
+      "size": "1600x1000"
+    }
+  ],
+  "capturedAt": "2026-12-11"
+}

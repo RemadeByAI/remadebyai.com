@@ -1,0 +1,54 @@
+{
+  "url": "https://quantumgames-studio.itch.io/the-machinegg",
+  "title": "The MachinEGG",
+  "author": "JC - QuantumGames",
+  "price": "Free (name your own price; itch data.json: price $0.00, suggested $2.00)",
+  "platforms": [
+    "HTML5"
+  ],
+  "genre": "Simulation",
+  "tags": [
+    "Automation",
+    "Chicken",
+    "Clicker",
+    "Cozy",
+    "Farming",
+    "Idle",
+    "Incremental",
+    "Pixel Art",
+    "Short",
+    "upgrades"
+  ],
+  "status": "Released",
+  "published": null,
+  "updated": "Not shown in the info panel; newest devlog \"The MachinEGG - New mode and customization\" dated 02 November 2026; oldest devlog listed on the page 19 May 2026",
+  "description": "Demo available on Steam!\nhttps://store.steampowered.com/app/5270240/The_MachinEGG_Demo/\nWelcome to The MachinEGG, a relaxing idle clicker game where eggs are your greatest treasure. Grow your farm, automate production, and see if you can earn enough to retire.\nBuy chickens, feed them, collect their eggs, and take them to market. As your farm grows, unlock automation systems to streamline every step of the process and maximize your profits.\nThere's a normal mode and a speedrun mode to help you reach the top. Two replayable handicap challenges will change everything, and finally, there's an endless mode if you're still craving more chickens.\nAnd please… treat the chickens well.\nLegacy Chicken.\nDiscord -> https://discord.gg/2rnvbuhpJy",
+  "aiText": "AI Disclosure: AI Assisted, Code",
+  "license": null,
+  "sourceCode": null,
+  "download": null,
+  "downloadPage": null,
+  "playInBrowser": true,
+  "rating": "Rated 4.7 out of 5 stars (677 total ratings)",
+  "madeWith": "PixiJS",
+  "links": [
+    "https://www.reddit.com/r/TheMachinEGG",
+    "https://discord.gg/2rnvbuhpJy",
+    "https://store.steampowered.com/app/4563810/The_MachinEGG/",
+    "https://store.steampowered.com/app/5270240/The_MachinEGG_Demo/"
+  ],
+  "otherNotes": "Also on Steam (paid game + demo); a devlog says a Google Play version is coming.",
+  "screenshots": [
+    {
+      "file": "1.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNDM5NTY4Ni8yODUwOTEyMS5wbmc=/original/E4JMtn.png",
+      "size": "1920x1080"
+    },
+    {
+      "file": "2.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNDM5NTY4Ni8yODUwOTEyNS5wbmc=/original/uIEF8L.png",
+      "size": "1920x1080"
+    }
+  ],
+  "capturedAt": "2026-12-11"
+}

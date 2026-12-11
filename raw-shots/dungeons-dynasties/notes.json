@@ -1,0 +1,52 @@
+{
+  "url": "https://bretticus82.itch.io/dungeons-dynasties",
+  "title": "Dungeons & Dynasties",
+  "author": "Bretticus82",
+  "price": "Free (name your own price)",
+  "platforms": [
+    "HTML5",
+    "Windows",
+    "Linux"
+  ],
+  "genre": "Simulation, Role Playing, Strategy",
+  "tags": [
+    "Dungeon Crawler",
+    "Dungeons & Dragons",
+    "Fantasy",
+    "football-manager",
+    "Management",
+    "Procedural Generation",
+    "Tactical",
+    "Text based"
+  ],
+  "status": "Released",
+  "published": null,
+  "updated": "3 days ago (08 December 2026 @ 08:42 UTC)",
+  "description": "Dungeons & Dynasties Football Manager, but every match is a dungeon and your players can die in it. You run an adventuring guild in a realm with no king. Sign delvers, swear them in for a set number of years, send them into the dark, and try to build a guild that outlasts the people in it. Win enough and you take the Crucible. The realm is yours until someone takes it back. Every fixture is a dungeon There's no match engine. Each fixture is a dungeon built for the occasion, with monsters, hazards and rooms that make you choose. You don't click attacks. You pick the party, set their orders, kit them for what's down there, and watch. Conditions often matter more than stats. Flooded ground slows your melee and pitch dark ruins your archers. In the quiet rooms it's your delvers' temperament that decides how things go, not ...",
+  "aiText": "AI Disclosure: AI Assisted, Code, Text",
+  "license": null,
+  "sourceCode": null,
+  "download": [
+    "Dungeons and Dynasties_3.1.0_x64-setup.exe (12 MB)",
+    "Dungeons.and.Dynasties_3.1.0__Linux x86-64 (Intel & AMD 64-bit) — AppImage (99 MB)"
+  ],
+  "downloadPage": "https://bretticus82.itch.io/dungeons-dynasties",
+  "playInBrowser": true,
+  "rating": "Rated 4.7 out of 5 stars (220 total ratings)",
+  "madeWith": null,
+  "links": null,
+  "otherNotes": "Description also says: \"Every visual drawn in code. No stock assets, no AI images, no AI audio.\" Version 3.1.0 builds.",
+  "screenshots": [
+    {
+      "file": "1.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNDY3MzcwMi8yODQ4NDczMi5wbmc=/original/QYPUEd.png",
+      "size": "1562x1025"
+    },
+    {
+      "file": "2.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNDY3MzcwMi8yODE0Mjg4Mi5wbmc=/original/V0wlyc.png",
+      "size": "1906x1037"
+    }
+  ],
+  "capturedAt": "2026-12-11"
+}

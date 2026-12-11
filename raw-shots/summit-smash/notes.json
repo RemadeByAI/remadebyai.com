@@ -1,0 +1,42 @@
+{
+  "url": "https://games123.net/",
+  "itchUrl": "https://ensisoft.itch.io/summit-smash",
+  "playUrl": "https://games123.net/games/uploads/summit-smash/game.html",
+  "title": "Summit Smash",
+  "author": "Sami Väisänen (itch: ensisoft)",
+  "price": "Free",
+  "platforms": [
+    "HTML5 (browser)"
+  ],
+  "genre": "Strategy",
+  "tags": [
+    "artillery",
+    "Destruction",
+    "Pixel Art",
+    "satire",
+    "Turn-based"
+  ],
+  "status": "Released",
+  "published": "4 days ago (06 December 2026 @ 22:23 UTC) (itch)",
+  "updated": null,
+  "description": "A TURN BASED ARTILLERY DUEL OVER ONE VERY LARGE MOUNTAIN Pick a world leader. Load your cannons. Read the wind. Blast through the mountain and wreck the room of the enemy king before he wrecks yours – and keep your people calm while you do it. PLAY IN YOUR BROWSER ITCH.IO Free. No install. Keyboard and mouse. Best in a desktop browser. ... THE WAR IN BRIEF One mountain, two castles, three cannons each. Every turn is a puzzle of angle, charge and wind – and a small country to run.",
+  "aiText": "itch AI Disclosure: AI Assisted, Code, Graphics, Sounds, Text — \"The game uses my own home made engine. Assets and code was generated with Claude and then in some cases hand tuned in the editor. It also uses (with license) some content that was not generated, music and fonts.\"",
+  "license": "Game license not stated. Engine: Detonator 2D, open source (https://github.com/ensisoft/detonator). Trailer music CC-BY 4.0 (Alexandr Zhelanov).",
+  "sourceCode": "Engine only: https://github.com/ensisoft/detonator",
+  "download": null,
+  "playInBrowser": true,
+  "otherNotes": "games123.net home page IS the Summit Smash page. Screenshots are the itch gallery originals (the site has the same shots as JPGs under /summit/). Five fictional leaders parody real ones (Uncle Slam, Tsar Medved, Chairman Panda...).",
+  "screenshots": [
+    {
+      "file": "1.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNTUzODExNS8zMzQyODc5NS5wbmc=/original/Jk4ogB.png",
+      "size": "1024x768"
+    },
+    {
+      "file": "2.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNTUzODExNS8zMzQyODc4NS5wbmc=/original/7w5W%2Fe.png",
+      "size": "1024x768"
+    }
+  ],
+  "capturedAt": "2026-12-11"
+}

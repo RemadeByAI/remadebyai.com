@@ -1,0 +1,39 @@
+{
+  "url": "https://gravityfinder.com",
+  "title": "gravityfinder: explore 6,476 exoplanets and their gravity",
+  "author": "137 Finder LLC (Massachusetts)",
+  "price": "Free",
+  "platforms": [
+    "Web (browser)"
+  ],
+  "genre": "Reference / science explorer (web app, not a game)",
+  "tags": [
+    "exoplanets",
+    "astronomy",
+    "gravity",
+    "galaxies",
+    "black holes"
+  ],
+  "published": null,
+  "updated": "Footer: \"Data as of Dec 2026\"",
+  "description": "See what you would weigh on 6,476 known exoplanets, how big and how far away each one is, and whether it could be habitable. gravityfinder is a searchable, deeply cross-linked explorer of the universe. Look up any of the thousands of confirmed exoplanets and you’ll see its host star, its sibling worlds, the nearest systems, what you would weigh standing on it, and how long the trip would take. Open any galaxy to find the black hole at its heart and the famous stars within it.",
+  "aiText": "About page: \"Every landscape and globe on this site that is not a photograph is drawn by gravityfinder's own renderer, a program we wrote, from each world's measured data ... None of them is made by an AI image generator, and the same data always gives the same picture.\" No statement about AI use in building the site.",
+  "license": "Data from NASA Exoplanet Archive, OpenNGC, GWOSC, Wikidata (sources listed on /data); site code license not stated",
+  "sourceCode": null,
+  "download": null,
+  "playInBrowser": true,
+  "otherNotes": "Next.js site; has /legal (privacy, terms, DMCA). No maker AI-use statement found, so AI-made status is unconfirmed.",
+  "screenshots": [
+    {
+      "file": "1.png",
+      "source": "headless Chrome screenshot of https://gravityfinder.com/",
+      "size": "1600x1000"
+    },
+    {
+      "file": "2.png",
+      "source": "headless Chrome screenshot of https://gravityfinder.com/planets/kepler-16-b",
+      "size": "1600x1000"
+    }
+  ],
+  "capturedAt": "2026-12-11"
+}

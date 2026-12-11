@@ -1,0 +1,45 @@
+{
+  "url": "https://growblocks.itch.io/starcrop-troopers",
+  "title": "STARCROP TROOPERS",
+  "author": "GrowBlocks Labs",
+  "price": "Free",
+  "platforms": [
+    "HTML5"
+  ],
+  "genre": "Simulation",
+  "tags": [
+    "Cute",
+    "Farming",
+    "Singleplayer",
+    "Space",
+    "Tower Defense",
+    "vibe-coded"
+  ],
+  "status": "Released",
+  "published": "25 days ago (15 November 2026 @ 10:32 UTC)",
+  "updated": null,
+  "description": "STARCROP TROOPERS is a farm and defence game on a tiny round planet, free in your browser. Grow. Sell. Defend. Jump.\nBy day you plant, water and harvest strange crops, sell them and finish contracts for bonus credits.\nBy night the gloops come for your fields. Hold them off with your blaster, and watch out for the Queen Gloop.\nSpend your credits on sprinklers, harvest drones and a better blaster, then jump to new worlds like the LAVA WORLD and the SUGAR MOON.\nFree to play. No download, no sign up: press PLAY FREE and the game opens in a new tab.\nMade by GrowBlocks Labs with Claude Code and Three.js.",
+  "aiText": "AI Disclosure: AI Assisted, Code, Graphics, Sounds",
+  "license": null,
+  "sourceCode": null,
+  "download": null,
+  "downloadPage": null,
+  "playInBrowser": true,
+  "rating": null,
+  "madeWith": null,
+  "links": null,
+  "otherNotes": "Description says \"Made by GrowBlocks Labs with Claude Code and Three.js.\" PLAY FREE opens the game in a new tab.",
+  "screenshots": [
+    {
+      "file": "1.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNTM2ODUyMS8zMjI5ODA3Mi5qcGc=/original/6599h5.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "file": "2.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNTM2ODUyMS8zMjI5ODA2OS5qcGc=/original/9G2C%2F%2B.jpg",
+      "size": "1920x1080"
+    }
+  ],
+  "capturedAt": "2026-12-11"
+}

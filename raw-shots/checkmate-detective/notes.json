@@ -1,0 +1,28 @@
+{
+  "url": "https://checkmatedetective.com/",
+  "title": "Checkmate Detective — Daily Cases",
+  "author": null,
+  "price": "Free (no price or payment shown)",
+  "platforms": [
+    "Web (browser)"
+  ],
+  "genre": "Puzzle (chess / daily puzzle) — not stated by the site",
+  "tags": [],
+  "published": null,
+  "updated": null,
+  "description": "It's murder on the chess board. Solve the checkmate before the culprit escapes! ... The Crime: The Black King was last seen in check. We suspect it was mate, but the body is gone. It's up to you to figure out the empty square where he died and the piece that gave the fatal checkmate. ... You have 10 turns per case. Investigating an empty square or questioning a witness takes 1 turn. Mark Checkmate, Accuse!, and solving do not take a turn, but a false accusation costs 2 turns. Your score is the number of turns remaining — higher is better! Solve the murder before your turns run out!",
+  "aiText": null,
+  "license": null,
+  "sourceCode": null,
+  "download": null,
+  "playInBrowser": true,
+  "otherNotes": "Single page, no author, contact, about page, date or AI statement anywhere in the HTML. Three daily cases with a tutorial tour.",
+  "screenshots": [
+    {
+      "file": "1.png",
+      "source": "headless Chrome screenshot of https://checkmatedetective.com/ (first visit, tour prompt showing)",
+      "size": "1600x1000"
+    }
+  ],
+  "capturedAt": "2026-12-11"
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://genomeia-project.itch.io/genomeia",
+  "title": "Genomeia",
+  "author": "genomeia_project",
+  "price": "Free (name your own price)",
+  "platforms": [
+    "HTML5",
+    "Windows",
+    "Linux",
+    "Android"
+  ],
+  "genre": "Simulation, Educational",
+  "tags": [
+    "artificial-life",
+    "biology",
+    "Evolution",
+    "Life Simulation",
+    "microscope",
+    "Open Source",
+    "Sandbox",
+    "Singleplayer"
+  ],
+  "status": "In development",
+  "published": null,
+  "updated": "1 day ago (09 December 2026 @ 16:23 UTC)",
+  "description": "Build a living organism cell by cell, wire its nervous system, and watch it swim, feed and survive under a realistic microscope. Genomeia is a free, open-source biological simulation sandbox. Wiring a brain takes some logic (and a little math). What you can do Design organisms from many cell types: muscles, tails, eyes, pheromone sensors, neurons and more Wire their nervous system with delay cells, motor neurons and synapses that learn from signal timing (STDP) Watch them move with soft-body physics (XPBD), hydrodynamic drag and rigid bones Switch the view: realistic microscope, debug, neural signals Save your worlds, build your own levels, try the built-in organisms Quick start Play in your browser, or download the Windows, Linux or Android build for longer sessions. Open the Guide and finish the first levels. Then jump into the sandbox and build your own creature. Controls Mouse wheel: zoom towards the cursor 🐞 button: ...",
+  "aiText": "AI Disclosure: AI Assisted, Code — \"AI helps me with development and parts of the code, but the ideas, the game design and the decisions are mine. All visuals are real-time procedural shaders, not AI-generated images\"",
+  "license": "Open source (tagged \"Open Source\"); license not named on the itch page",
+  "sourceCode": "https://github.com/dendor0101/Genomeia",
+  "download": [
+    "Android (.apk) (22 MB)",
+    "Windows (64-bit), Java included, recommended (91 MB)",
+    "Windows, single .exe (needs Java 21) (70 MB)",
+    "Windows / Linux, .jar (needs Java 21) (70 MB)"
+  ],
+  "downloadPage": "https://genomeia-project.itch.io/genomeia",
+  "playInBrowser": true,
+  "rating": "Rated 4.9 out of 5 stars (44 total ratings)",
+  "madeWith": "libGDX",
+  "links": [
+    "https://github.com/dendor0101/Genomeia",
+    "https://discord.com/invite/HRajjtbENs",
+    "https://www.youtube.com/@Genomeia-project",
+    "https://t.me/genomeia"
+  ],
+  "screenshots": [
+    {
+      "file": "1.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNDU1MzI1My8zMzQzNzE2My5wbmc=/original/VjKcrI.png",
+      "size": "1920x1080"
+    },
+    {
+      "file": "2.png",
+      "source": "https://img.itch.zone/aW1hZ2UvNDU1MzI1My8zMzQzNzQ0Ny5wbmc=/original/f5t%2F0v.png",
+      "size": "1920x1080"
+    }
+  ],
+  "capturedAt": "2026-12-11"
+}
