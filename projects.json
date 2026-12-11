@@ -31315,6 +31315,926 @@
         "checked": "2026-12-11",
         "none": true
       }
+    },
+    {
+      "group": "open",
+      "name": "LemonFile",
+      "slug": "lemonfile",
+      "alternative": "Alternative to the macOS Finder",
+      "description": "A minimal file explorer for macOS 26 with a typeable path bar, a gallery view, a built-in text editor and RAR/7z extraction.",
+      "category": "Utilities",
+      "url": "https://github.com/notpolyglot/lemonfile",
+      "linkText": "View on GitHub",
+      "download": "https://github.com/notpolyglot/lemonfile/releases/latest",
+      "source": "https://github.com/notpolyglot/lemonfile",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "notpolyglot",
+      "icon": "🍋",
+      "longDescription": "LemonFile is a small SwiftUI file manager covered in Liquid Glass. Click the path bar to type a path like on Windows, browse in a striped details list or a gallery with image thumbnails, and right-click a text file to edit it in a pane under your files, with syntax highlighting for JSON, Markdown, Swift, Rust, Python and more.\n\nIt can open a folder in whichever terminal or code editor you have installed, send files over AirDrop from the sidebar, go back and forward with mouse side buttons, and extract RAR, 7z, zip and tar files without anything else installed. It is by the maker of LemonShift and LemonSmartNotes.",
+      "builtWithAI": "The maker says \"This app is vibe coded. It was built by describing what I wanted to an AI coding assistant (Claude Code)\"; all 36 commits are co-authored by Claude (README and git history, checked 2026-12-11).",
+      "keywords": [
+        "file manager",
+        "finder alternative",
+        "macos",
+        "text editor",
+        "rar",
+        "swiftui"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/lemonfile/1.webp",
+          "alt": "LemonFile list view with the path bar, sidebar favourites and a striped file list",
+          "caption": "File list"
+        },
+        {
+          "src": "/assets/apps/lemonfile/2.webp",
+          "alt": "LemonFile with a JSON file open in the built-in editor under the file list",
+          "caption": "Built-in editor"
+        }
+      ]
+    },
+    {
+      "group": "open",
+      "name": "LemonMusic",
+      "slug": "lemonmusic",
+      "alternative": "Alternative to Apple Music for a folder of files",
+      "description": "A light music player for macOS 26 that plays a folder of files and keeps playing from a ~22 MB background engine after you close the window.",
+      "category": "Audio",
+      "url": "https://github.com/notpolyglot/lemonmusic",
+      "linkText": "View on GitHub",
+      "download": "https://github.com/notpolyglot/lemonmusic/releases/latest",
+      "source": "https://github.com/notpolyglot/lemonmusic",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "notpolyglot",
+      "icon": "🎵",
+      "longDescription": "Pick your music folder once and every song in it, subfolders included, shows up in a sortable, searchable list. LemonMusic plays MP3, AAC/ALAC, FLAC, WAV/AIFF, Ogg, Opus, APE, WavPack, DSD, tracker modules and more, with gapless playback.\n\nIt is split in two: the window is only a remote control and quits when you close it, while playback runs in a tiny background engine with no Dock icon. The maker measured about 22 MB of memory while playing in the background, and the engine quits itself when nothing is left to play.",
+      "builtWithAI": "The maker says \"This app is vibe coded. It was built by describing what I wanted to an AI coding assistant (Claude Code)\" (README, checked 2026-12-11).",
+      "keywords": [
+        "music player",
+        "macos",
+        "flac",
+        "gapless",
+        "lightweight",
+        "folder player"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free"
+    },
+    {
+      "group": "open",
+      "name": "Tendril",
+      "slug": "tendril",
+      "alternative": "Alternative to Processing and p5.js editor for beginners",
+      "description": "A desktop app for making generative art with drag-and-drop blocks that compile to ordinary p5.js code, with knobs, seeds and video export.",
+      "category": "Graphics",
+      "url": "https://github.com/starzonmyarmz/tendril",
+      "linkText": "View on GitHub",
+      "download": "https://github.com/starzonmyarmz/tendril/releases/latest",
+      "source": "https://github.com/starzonmyarmz/tendril",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "Daryl Ginn (starzonmyarmz)",
+      "icon": "🌿",
+      "longDescription": "Tendril is made for curious beginners. You build artwork from blocks, and every sketch is plain p5.js underneath, so you can switch between blocks and code at any time and nothing is locked in the app. Sketches declare knobs (ranges, colours, palettes, switches) and Tendril builds a control panel from them.\n\nEvery image comes from a seed plus its knobs: browse seed thumbnails, compare versions and save presets. It animates and loops, turns JSON or CSV data into art, has interactive tutorials and examples, and exports PNG up to 4x, SVG for pen plotters, video through your own ffmpeg, or a standalone web page. Builds for macOS, Windows and Linux are unsigned.",
+      "builtWithAI": "159 of its 189 commits are co-authored by Claude (git history, counted 2026-12-11), and the repository ships CLAUDE.md and AGENTS.md files for its AI coding agents.",
+      "keywords": [
+        "generative art",
+        "p5.js",
+        "creative coding",
+        "blocks",
+        "pen plotter",
+        "tauri"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/tendril/1.webp",
+          "alt": "Tendril's block editor beside the generative artwork it draws",
+          "caption": "Blocks and artwork"
+        }
+      ]
+    },
+    {
+      "group": "open",
+      "name": "Cafe Menu Board",
+      "slug": "cafe-menu-board",
+      "alternative": "Alternative to paid digital menu board services",
+      "description": "A live digital menu for small shops: the menu shows on a TV and you update prices and sold-out items from your phone, with no cloud or monthly fee.",
+      "category": "Business",
+      "url": "https://github.com/Benjavalanche/cafe-menu-board",
+      "linkText": "View on GitHub",
+      "source": "https://github.com/Benjavalanche/cafe-menu-board",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "Benjavalanche",
+      "icon": "☕",
+      "longDescription": "One small Python program runs on a Windows PC or a Raspberry Pi behind the TV and serves two pages over the shop's Wi-Fi: the menu board for the TV and phone controls for staff. Tick off the day's bake in the morning, tap items as they sell out, and they come back on their own at midnight.\n\nIt has several layouts and themes (cards, bistro, classic chalkboard), section hours, \"few left\" tags, allergen symbols and a PIN for the controls. The maker built it for a small bakery that took down its printed menu signs because the menu changed too often.",
+      "builtWithAI": "All 6 commits are co-authored by Claude and the maker tags the repository built-with-claude (git history, checked 2026-12-11).",
+      "keywords": [
+        "digital signage",
+        "menu board",
+        "cafe",
+        "bakery",
+        "raspberry pi",
+        "small business"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/cafe-menu-board/1.webp",
+          "alt": "The cards layout of the menu board in the rose theme on a TV",
+          "caption": "TV menu"
+        },
+        {
+          "src": "/assets/apps/cafe-menu-board/2.webp",
+          "alt": "The menu board on a shop TV with the phone controls beside it",
+          "caption": "TV and phone"
+        }
+      ]
+    },
+    {
+      "group": "open",
+      "name": "Metro Alarm",
+      "slug": "metro-alarm",
+      "alternative": "An offline stop alarm for the Cairo Metro",
+      "description": "An Android app that plans your Cairo Metro trip across Lines 1 to 3 and alerts you before your exit station, fully offline.",
+      "category": "Maps and GIS",
+      "url": "https://github.com/Sexy-Yoda/MetroAlarm",
+      "linkText": "View on GitHub",
+      "download": "https://github.com/Sexy-Yoda/MetroAlarm/releases/latest",
+      "source": "https://github.com/Sexy-Yoda/MetroAlarm",
+      "platforms": [
+        "Android"
+      ],
+      "license": "MIT",
+      "maker": "Sexy-Yoda",
+      "icon": "🚇",
+      "longDescription": "Pick your start and exit stations and Metro Alarm works out the lines and changes, follows your trip on a live map you can correct by tapping the station you are at, and alerts you as you approach the stop before your exit, with snooze. A trip notification shows the current station and stops left.\n\nIt learns travel times from your own trips and keeps them on the phone. No account, and nothing leaves the device. The maker marks it as a work in progress.",
+      "builtWithAI": "The maker says \"This app was built entirely with AI assistance\" (README, checked 2026-12-11).",
+      "keywords": [
+        "cairo metro",
+        "egypt",
+        "transit",
+        "stop alarm",
+        "offline",
+        "android"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free"
+    },
+    {
+      "group": "open",
+      "name": "iPodKit",
+      "slug": "ipodkit",
+      "alternative": "Alternative to iTunes scrobbling for iPod nano owners",
+      "description": "A small macOS app that sends your iPod nano plays to Last.fm when you plug it in and copies your Spotify playlists into Apple Music with the songs you own.",
+      "category": "Audio",
+      "url": "https://github.com/tronarite/ipodkit",
+      "linkText": "View on GitHub",
+      "download": "https://github.com/tronarite/ipodkit/releases/latest",
+      "source": "https://github.com/tronarite/ipodkit",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "tronarite",
+      "icon": "🎧",
+      "longDescription": "For people who still use an iPod nano. When you plug it in, a background agent reads a copy of its play log (it never writes to the iPod) and scrobbles your listens to Last.fm, so nothing has to stay running. Tick Spotify playlists and iPodKit builds matching playlists in the Music app using only songs you already have, ready to sync.\n\nIt is a native Rust and AppKit app for Apple silicon Macs on macOS 13 or later, with a DMG on the releases page. The README is in Spanish with an English summary.",
+      "builtWithAI": "The maker says the code and documentation were written by Claude with Claude Code, directed and tested by the owner on his own Mac and iPod; all 6 commits are co-authored by Claude (README and git history, checked 2026-12-11).",
+      "keywords": [
+        "ipod",
+        "last.fm",
+        "scrobbler",
+        "spotify",
+        "apple music",
+        "macos"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/ipodkit/1.webp",
+          "alt": "iPodKit window in dark mode with iPod, Last.fm and Spotify connections and recent scrobbles",
+          "caption": "Main window"
+        }
+      ]
+    },
+    {
+      "group": "indie",
+      "name": "Markdown Studio",
+      "slug": "markdown-studio",
+      "alternative": "Alternative to Typora",
+      "description": "A Markdown and visual editor in your browser: write in either view and they stay in step, offline as an installable web app.",
+      "category": "Office",
+      "url": "https://markdown-studio.obulou.one",
+      "linkText": "Open app",
+      "source": "https://github.com/active-chevy2/markdown-studio",
+      "platforms": [
+        "Web"
+      ],
+      "license": "WTFPL",
+      "maker": "active-chevy2",
+      "icon": "📝",
+      "longDescription": "Switch between Visual, Markdown and Split views with a menu bar and a formatting toolbar for headings, lists, quotes, code and links. Open and save .md files, drag a file onto the page, or copy the Markdown out. Your draft is saved in the browser and nothing is sent to a server.\n\nIt has light, dark and automatic modes plus eight colour palettes such as Nord, Solarized, Gruvbox and Dracula, optional line numbers, and works offline once installed. It can also be self-hosted with Docker.",
+      "builtWithAI": "The maker labels it \"AI Generated\" with an AI honesty badge and says \"This content has been generated with the assistance of AI\" (README, checked 2026-12-11).",
+      "keywords": [
+        "markdown editor",
+        "wysiwyg",
+        "typora alternative",
+        "pwa",
+        "offline",
+        "writing"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Independent",
+      "price": "Free"
+    },
+    {
+      "group": "open",
+      "name": "Scan Station",
+      "slug": "scan-station",
+      "alternative": "Alternative to scanner software for Paperless-ngx",
+      "description": "Scans paper through any SANE scanner, lets you check and tidy the pages, and uploads each document to Paperless-ngx as one PDF.",
+      "category": "Office",
+      "url": "https://github.com/BenBoffie/scan-station",
+      "linkText": "View on GitHub",
+      "download": "https://github.com/BenBoffie/scan-station/releases/latest",
+      "source": "https://github.com/BenBoffie/scan-station",
+      "platforms": [
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Ben Boffie",
+      "icon": "🗂️",
+      "longDescription": "Run it in a container next to Paperless and use it from any browser on your network, as a Mac app with the scanner plugged into the Mac, or in the browser on a Linux computer. It scans from a feeder (one or both sides) or flatbed at 150 to 600 dpi, or turns a phone photo of a page into a clean scan.\n\nIt splits a pile into documents every few sheets, at blank separator sheets or at barcode sheets, cuts several receipts on the flatbed into a document each, straightens and trims pages, drops blank backs and paints out punched holes. Only the Canon DR-C125 has been tested so far; other SANE scanners should work. Not affiliated with Paperless-ngx.",
+      "builtWithAI": "The maker says \"Claude wrote most of the code, and I decided what it\" should do; all 52 commits are co-authored by Claude (README and git history, checked 2026-12-11).",
+      "keywords": [
+        "paperless-ngx",
+        "scanner",
+        "sane",
+        "document scanning",
+        "pdf",
+        "self-hosted"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/scan-station/1.webp",
+          "alt": "Scan Station main screen with scanned pages ready to upload",
+          "caption": "Scan and check"
+        },
+        {
+          "src": "/assets/apps/scan-station/2.webp",
+          "alt": "Editing a scanned page in Scan Station",
+          "caption": "Page tools"
+        }
+      ]
+    },
+    {
+      "group": "open",
+      "name": "Asset Librarian",
+      "slug": "asset-librarian",
+      "alternative": "Alternative to managing game asset packs by hand",
+      "description": "A free Windows app that keeps a big library of game assets in order: import packs with their licences, preview anything and send files to Unity projects.",
+      "category": "Gaming tools",
+      "url": "https://github.com/SabreCodes/asset-librarian",
+      "linkText": "View on GitHub",
+      "download": "https://github.com/SabreCodes/asset-librarian/releases/latest",
+      "source": "https://github.com/SabreCodes/asset-librarian",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "SabreCodes",
+      "icon": "📚",
+      "longDescription": "Import zips, rar and 7z archives, .blend files, .unitypackages or loose files through a review screen: see what's inside, preview it, untick what you don't want and choose where it goes. Every pack keeps its licence attached, and the app reads licence files and readmes and warns about non-commercial terms.\n\nIt tells you what you already own, previews models, textures and sounds before you open anything, and copies just the files a project needs into your Unity projects. The maker calls it young and changing fast.",
+      "builtWithAI": "The maker says \"It is AI-coded: the code was written by Claude, Anthropic's AI model. A human directs the work and tests the app\" (README, checked 2026-12-11).",
+      "keywords": [
+        "game assets",
+        "asset manager",
+        "unity",
+        "licences",
+        "game dev",
+        "windows"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/asset-librarian/1.webp",
+          "alt": "Asset Librarian library view with asset previews",
+          "caption": "Library"
+        },
+        {
+          "src": "/assets/apps/asset-librarian/2.webp",
+          "alt": "The import review screen listing a pack's files",
+          "caption": "Import review"
+        }
+      ]
+    },
+    {
+      "group": "open",
+      "name": "Projoloop",
+      "slug": "projoloop",
+      "alternative": "Alternative to Resolume and MadMapper",
+      "description": "A Windows app to compose and play music-reactive visuals on one screen or across projectors, with layers, effects, Shadertoy shaders and projection mapping.",
+      "category": "Video",
+      "url": "https://github.com/bray0u/projoloop",
+      "linkText": "View on GitHub",
+      "download": "https://github.com/bray0u/projoloop/releases/latest",
+      "source": "https://github.com/bray0u/projoloop",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "GPL-3.0",
+      "maker": "bray0u",
+      "icon": "📽️",
+      "longDescription": "Build a scene from layers: images, videos, playlists, a camera, text, gradients and GLSL shaders pasted from Shadertoy or ISF, whose constants become settings. Stack 45 effects and masks, and let the audio, the beat or a controller (keyboard, MIDI, gamepad, OSC) drive any setting.\n\nPut the scene on a screen in one click, or map it onto surfaces with several projectors using corner pins, mesh warp, masks and edge blend. For live shows there are presets, scenes arranged on a timeline over bars and beats, and an On Air mode that guards against accidental edits.",
+      "builtWithAI": "The maker says the app is built with Claude Code (Anthropic), with help from Codex (OpenAI); both commits are AI co-authored (README and git history, checked 2026-12-11).",
+      "keywords": [
+        "vj software",
+        "projection mapping",
+        "music visuals",
+        "shaders",
+        "resolume alternative",
+        "live show"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/projoloop/1.webp",
+          "alt": "Projoloop effect picker over a shader layer",
+          "caption": "Effects"
+        },
+        {
+          "src": "/assets/apps/projoloop/2.webp",
+          "alt": "Mapping a surface with a 3 by 3 mesh warp",
+          "caption": "Mapping"
+        }
+      ]
+    },
+    {
+      "group": "open",
+      "name": "Lantern & Loam",
+      "slug": "lantern-and-loam",
+      "alternative": "A cozy farming-life sim on misty mountain terraces",
+      "description": "Restore an overgrown terrace farm, grow tea and rice, befriend a lantern-lit village and relight nine stone lanterns, in your browser alone or in co-op.",
+      "category": "Games",
+      "url": "https://djjjnabba.github.io/lantern-and-loam/",
+      "linkText": "Play now",
+      "source": "https://github.com/DJJJNabba/lantern-and-loam",
+      "genres": [
+        "Cozy and relaxing",
+        "Simulation"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "DJJJNabba",
+      "icon": "🏮",
+      "longDescription": "You inherit Ninth Step Farm, the lowest of the Ninefold Terraces below the tea village of Kettlewick. Clear the fields, run water down bamboo flumes, grow tea in the mist and rice in the paddies, fish, get to know the villagers, descend the Hollow Stair and relight the Nine Lanterns one offering at a time.\n\nIt plays in the browser on a computer, tablet or phone, solo or on a co-op farm with friends. The maker says all the pixel art, music, sound effects, maps and writing are generated from the code, with no sprite sheets or audio files.",
+      "builtWithAI": "5 of its 6 commits are co-authored by Claude and the maker tags the repository ai-generated (git history, checked 2026-12-11).",
+      "keywords": [
+        "farming sim",
+        "cozy game",
+        "browser game",
+        "co-op",
+        "pixel art",
+        "tea"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/lantern-and-loam/1.webp",
+          "alt": "The farm terraces at dawn in the mist",
+          "caption": "Farm at dawn"
+        },
+        {
+          "src": "/assets/apps/lantern-and-loam/2.webp",
+          "alt": "The teahouse lit by lanterns at night",
+          "caption": "Teahouse"
+        }
+      ]
+    },
+    {
+      "group": "open",
+      "name": "IronOS",
+      "slug": "ironos",
+      "alternative": "A retro operating system to explore in your browser",
+      "description": "Power on an imaginary retro PC: POST and BIOS, a desktop with 27 programs, websites in a built-in browser, an 8-bit console, quests and a PC repair simulator.",
+      "category": "Games",
+      "url": "https://rom1ko315.github.io/zhelezo-os/en/",
+      "linkText": "Play now",
+      "source": "https://github.com/Rom1ko315/zhelezo-os",
+      "genres": [
+        "Simulation",
+        "Adventure"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "Rom1ko315",
+      "icon": "🖥️",
+      "longDescription": "IronOS (ЖелезоOS in the Russian original) starts at a power button, runs a POST and lets you into BIOS Setup before booting to a desktop with windows. Inside are 27 programs, five websites in a built-in browser, an 8-bit console with games, music and drawing tools, mail and a diary, four quests and a Repair Bench where you fix PCs, all hosted by the mascot Server-tan.\n\nIt began as a real website on its own Linux server and was later reworked into this static showcase, in English and Russian.",
+      "builtWithAI": "The maker says the project \"was also an experiment: a way to find out what Claude Code and the current models, Claude Opus 5.5 and Claude Fable 5.2, can actually do\"; 4 of 5 commits are co-authored by Claude (README and git history, checked 2026-12-11).",
+      "keywords": [
+        "retro os",
+        "desktop simulator",
+        "browser game",
+        "bios",
+        "pc repair",
+        "russian"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/ironos/1.webp",
+          "alt": "The IronOS desktop with Server-tan's window and a terminal",
+          "caption": "Desktop"
+        },
+        {
+          "src": "/assets/apps/ironos/2.webp",
+          "alt": "The Repair Bench, a PC repair simulator",
+          "caption": "Repair Bench"
+        }
+      ]
+    },
+    {
+      "group": "open",
+      "name": "Sophie's Adventures",
+      "slug": "sophies-adventures",
+      "alternative": "A cozy pixel-art cat platformer",
+      "description": "Help Sophie, a real golden Scottish Fold, sneak, bounce and sled through six worlds to find a quiet sunny spot, with five hidden heart charms.",
+      "category": "Games",
+      "url": "https://sophies-adventures.vercel.app/",
+      "linkText": "Play now",
+      "source": "https://github.com/lizb-droid/sophies-adventures",
+      "genres": [
+        "Platformer",
+        "Cozy and relaxing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "lizb-droid",
+      "icon": "🐈",
+      "longDescription": "Sophie just wants to be left alone in the sun, but the chickens squawk in the garden, two Frenchies wrestle in the house, a toddler wants hugs and a baby grabs tails. Travel a floating island map through the Garden, the House, the Pond, Sled Day, a Backyard boss fight and the Dream World, plus a secret tunnel explored by headlamp.\n\nBounce on heads, swim, sled and find all five heart charms for the true ending and a place on the leaderboard. Made for laptops and desktops with a keyboard.",
+      "builtWithAI": "The maker says it was built with Claude in Claude Code, which made the code, pixel art and music; all 3 commits are co-authored by Claude (README and git history, checked 2026-12-11).",
+      "keywords": [
+        "cat game",
+        "platformer",
+        "pixel art",
+        "cozy",
+        "browser game",
+        "scottish fold"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/sophies-adventures/1.webp",
+          "alt": "Sophie tiptoeing past the hens in the Garden",
+          "caption": "The Garden"
+        },
+        {
+          "src": "/assets/apps/sophies-adventures/2.webp",
+          "alt": "Sophie in the House with the Frenchies",
+          "caption": "The House"
+        }
+      ]
+    },
+    {
+      "group": "indie",
+      "name": "The Sleepy Inn",
+      "slug": "the-sleepy-inn",
+      "alternative": "A cozy night-watch game",
+      "description": "Keep the stove warm, the hibernating animals asleep and the inn tidy until morning in a small three.js night-watch game.",
+      "category": "Games",
+      "url": "https://codebypinar.github.io/the-sleepy-inn/",
+      "linkText": "Play now",
+      "source": "https://github.com/CodeByPinar/the-sleepy-inn",
+      "genres": [
+        "Cozy and relaxing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "maker": "Pınar Topuz",
+      "icon": "🛏️",
+      "longDescription": "The animals are hibernating in the inn's garden, and you are on the night shift: keep the stove burning, keep everyone asleep and keep the inn tidy until the sun comes up. It is a short, calm 3D game that plays in the browser, with Kenney's CC0 models and sound effects.",
+      "builtWithAI": "The maker credits \"Coding help: Claude Opus 5.5 (Anthropic)\"; all 3 commits are co-authored by Claude (README and git history, checked 2026-12-11).",
+      "keywords": [
+        "cozy game",
+        "three.js",
+        "night watch",
+        "animals",
+        "browser game",
+        "short game"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Independent",
+      "price": "Free"
+    },
+    {
+      "group": "open",
+      "name": "Skyfire: Afterglow",
+      "slug": "skyfire-afterglow",
+      "alternative": "An arcade flow flight game",
+      "description": "Fly a jet down a 20 km river canyon at golden hour: thread rings for combos, skim the water and break the sound barrier.",
+      "category": "Games",
+      "url": "https://codes.innocrafted.com/play/skyfire-afterglow/",
+      "linkText": "Play now",
+      "source": "https://github.com/Augustbuilds/skyfire-afterglow",
+      "genres": [
+        "Flight",
+        "Arcade"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "innocrafted codes (Augustbuilds)",
+      "icon": "✈️",
+      "longDescription": "Race down the Serpent River through red-rock slot canyons, granite gorges, autumn forest and turquoise shallows. Golden rings build a combo up to x8, each one chiming a note higher; skim the water for a multiplier, fly lower for Danger Close and boost for a sonic boom. Crash and you are back at the next ring in three seconds.\n\nChoose from four times of day, chase, cockpit and wing cameras, a cinematic director, autopilot and slow motion. Gamepads work. The canyon, about 80,000 trees, reflective water and a procedural sky are built in three.js.",
+      "builtWithAI": "The maker says \"Built with Claude\"; 3 of 4 commits are co-authored by Claude (README and git history, checked 2026-12-11).",
+      "keywords": [
+        "flight game",
+        "arcade",
+        "canyon",
+        "three.js",
+        "browser game",
+        "jet"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/skyfire-afterglow/1.webp",
+          "alt": "A jet flying down the Serpent River canyon at golden hour",
+          "caption": "Serpent River"
+        },
+        {
+          "src": "/assets/apps/skyfire-afterglow/2.webp",
+          "alt": "Flying through a red-rock slot canyon",
+          "caption": "Slot canyon"
+        }
+      ]
+    },
+    {
+      "group": "indie",
+      "name": "LOKUM LK-8",
+      "slug": "lokum-lk8",
+      "alternative": "A fantasy 90s handheld console",
+      "description": "An imaginary 1994 handheld in one HTML file, with four built-in games, a game-making studio and cartridges saved as shareable pictures.",
+      "category": "Games",
+      "url": "https://erenciracioglu-dotcom.github.io/lokum-lk8/",
+      "linkText": "Play now",
+      "source": "https://github.com/erenciracioglu-dotcom/lokum-lk8",
+      "genres": [
+        "Arcade",
+        "Platformer"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "maker": "Eren Ciracioglu",
+      "icon": "🎮",
+      "longDescription": "LOKUM LK-8 has a 160x120 screen, a 16-colour palette and 4-channel 8-bit sound. It comes with a space shooter, a platformer, a boss-fight arena and a box-pushing puzzle. Turn the key and the back cover opens on a studio with a pixel painter, level editor, 8-bit music board and rule sliders to change a game or make your own.\n\nEvery game saves as a cartridge picture (PNG) with a cover you draw; send it to a friend and they drop it on the console to play. Cartridges carry data only, never code. Keyboard, touch and gamepad work, including on phones. The interface is in Turkish.",
+      "builtWithAI": "The maker says \"Built with Claude (Anthropic)\"; the cover art and magazine ad were generated with Qwen Image 2.1 (README, checked 2026-12-11).",
+      "keywords": [
+        "fantasy console",
+        "retro",
+        "game maker",
+        "8-bit",
+        "browser game",
+        "turkish"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Independent",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/lokum-lk8/1.webp",
+          "alt": "The LOKUM LK-8 handheld console running in the browser",
+          "caption": "The console"
+        }
+      ]
+    },
+    {
+      "group": "indie",
+      "name": "Last Tram Home",
+      "slug": "last-tram-home",
+      "alternative": "A survivor-style game set in Budapest at night",
+      "description": "You missed the last tram in Budapest: survive ten minutes of night until the first tram at 5:00 while your weapons fire on their own.",
+      "category": "Games",
+      "url": "https://koscielewskiprzemek-create.github.io/last-tram-home/",
+      "linkText": "Play now",
+      "source": "https://github.com/koscielewskiprzemek-create/last-tram-home",
+      "genres": [
+        "Action",
+        "Roguelike"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "maker": "koscielewskiprzemek-create",
+      "icon": "🚋",
+      "longDescription": "Move with WASD, the arrow keys or by dragging on a phone, and pick one of three upgrades at each level, with 8 slots for weapons and bonuses. The first weapon to reach level 10 evolves. Collect diamonds to open loot boxes with ten heroes from Kraków and Budapest, and spend gold on permanent upgrades.\n\nMade during an Erasmus week in Budapest. The game is in English and Polish.",
+      "builtWithAI": "The maker says \"built with Claude\"; all 5 commits are co-authored by Claude (README and git history, checked 2026-12-11).",
+      "keywords": [
+        "survivors-like",
+        "budapest",
+        "browser game",
+        "auto shooter",
+        "roguelite",
+        "tram"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Independent",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/last-tram-home/1.webp",
+          "alt": "A night in Budapest with the hero surrounded by street stalls and lamps",
+          "caption": "On the streets"
+        },
+        {
+          "src": "/assets/apps/last-tram-home/2.webp",
+          "alt": "The hero select screen with ten heroes to unlock",
+          "caption": "Heroes"
+        }
+      ]
+    },
+    {
+      "group": "indie",
+      "name": "The Wyrm's Barrow",
+      "slug": "wyrms-barrow",
+      "alternative": "A roguelike deckbuilder",
+      "description": "Descend through the Thornwood and the Sunken Ruins to a sleeping dragon as a Knight, Ranger or Sorceress, building your deck card by card.",
+      "category": "Games",
+      "url": "https://mmacma-ma.github.io/wyrms-barrow/",
+      "linkText": "Play now",
+      "source": "https://github.com/mmacma-ma/wyrms-barrow",
+      "genres": [
+        "Card games",
+        "Roguelike"
+      ],
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "license": "No license (source visible)",
+      "maker": "mmacma-ma",
+      "icon": "🐉",
+      "longDescription": "Each hero has their own deck, card pool and starting relic: the Knight builds Might behind Block, the Ranger fires free Arrow cards and Poison, and the Sorceress stores Mana for big spells. Card rewards and the merchant only offer cards your hero can use, on the way down to the Cinderwyrm on its hoard.\n\nAdd it to your phone's home screen and it runs full-screen like an app, works offline after the first launch and saves your current run on the device.",
+      "builtWithAI": "The maker says \"Made with Claude\"; all 3 commits are co-authored by Claude (README and git history, checked 2026-12-11).",
+      "keywords": [
+        "deckbuilder",
+        "roguelike",
+        "card game",
+        "fantasy",
+        "pwa",
+        "browser game"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Independent",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/wyrms-barrow/1.webp",
+          "alt": "Choosing between the Knight, Ranger and Sorceress",
+          "caption": "Choose your hero"
+        },
+        {
+          "src": "/assets/apps/wyrms-barrow/2.webp",
+          "alt": "The title screen with the Knight facing a boar in the Thornwood",
+          "caption": "Title"
+        }
+      ]
+    },
+    {
+      "group": "open",
+      "name": "Chipwalk",
+      "slug": "chipwalk",
+      "alternative": "Small grid puzzles for short breaks",
+      "description": "Collect every chip, then reach the exit: 100 one-minute puzzles across 10 worlds, each adding one new idea.",
+      "category": "Games",
+      "url": "https://chipwalk.com",
+      "linkText": "Play now",
+      "source": "https://github.com/stustang/chipwalk",
+      "genres": [
+        "Puzzle"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "stustang",
+      "icon": "🔌",
+      "longDescription": "Each world adds one mechanic: push blocks, fill sinkholes, slide on ice, flip doors with switches, hold gates open with counterweights, one-way arrows, floors that crack behind you, portals, two-colour logic gates and a mirrored twin. Each puzzle takes a minute or two.\n\nIt is free with no sign-up, works on phones, and has verified leaderboards and community puzzles. The maker names the Chrome dinosaur game, Circuit Dude and Chip's Challenge as inspirations.",
+      "builtWithAI": "The maker says it was \"Built with Claude as coding partner\"; all 20 commits are co-authored by Claude (README and git history, checked 2026-12-11).",
+      "keywords": [
+        "puzzle game",
+        "sokoban",
+        "grid puzzle",
+        "short breaks",
+        "browser game",
+        "mobile"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Open source",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/chipwalk/1.webp",
+          "alt": "Chipwalk title card with a grid puzzle",
+          "caption": "Chipwalk"
+        }
+      ]
+    },
+    {
+      "group": "indie",
+      "name": "Amberwick Farm",
+      "slug": "amberwick-farm",
+      "alternative": "A 3D farm game built by a local AI model",
+      "description": "Cut and sell wheat, then grow your farm with a tractor, a combine, animals and fishing, in a 3D game planned and built entirely by Qwen 4 agents.",
+      "category": "Games",
+      "url": "https://realcodebear.github.io/qwen-4-35b-swarm-amberwick-farm/",
+      "linkText": "Play now",
+      "source": "https://github.com/realcodebear/qwen-4-35b-swarm-amberwick-farm",
+      "genres": [
+        "Simulation",
+        "Cozy and relaxing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "maker": "realcodebear",
+      "icon": "🌾",
+      "longDescription": "Cut the wheat, gather it and sell it at the trailer by the barn, then upgrade: a bigger sack, a tractor, a combine, more fields, animals, fishing, a skill tree, weather and a full day and night cycle, all in the browser.\n\nThe game is an experiment: a Qwen 4 (35B-A3B) orchestrator and a team of Qwen agents planned, wrote and checked it over 21 rounds and about 17 hours, with no stronger model helping and nobody fixing its bugs. The README lists the numbers: 53,610 lines of code and 128 agent sessions.",
+      "builtWithAI": "The maker says it was \"built entirely by Qwen 4 (35B-A3B): a Qwen orchestrator and a team of Qwen agents\", each running in the Claude Code CLI pointed at a local model (README, checked 2026-12-11).",
+      "keywords": [
+        "farming game",
+        "3d",
+        "qwen",
+        "local llm",
+        "ai agents",
+        "browser game"
+      ],
+      "tile": "",
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      },
+      "owner": "Independent",
+      "price": "Free",
+      "screenshots": [
+        {
+          "src": "/assets/apps/amberwick-farm/1.webp",
+          "alt": "Amberwick Farm title menu over golden wheat fields and a red barn",
+          "caption": "Title"
+        }
+      ]
     }
   ]
 }

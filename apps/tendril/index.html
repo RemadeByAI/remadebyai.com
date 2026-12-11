@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d0b">
+  <meta name="color-scheme" content="dark">
+  <meta name="darkreader-lock">
+  <title>Tendril: Alternative to Processing</title>
+  <meta name="description" content="Tendril, alternative to Processing and p5.js editor for beginners. A desktop app for making generative art with drag-and-drop blocks that compile to…">
+  <link rel="canonical" href="https://remadebyai.com/apps/tendril/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RemadeByAI">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Tendril: Alternative to Processing">
+  <meta property="og:description" content="Tendril, alternative to Processing and p5.js editor for beginners. A desktop app for making generative art with drag-and-drop blocks that compile to…">
+  <meta property="og:url" content="https://remadebyai.com/apps/tendril/">
+  <meta property="og:image" content="https://remadebyai.com/assets/apps/tendril/1.webp">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="1073">
+  <meta property="og:image:alt" content="Tendril's block editor beside the generative artwork it draws">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tendril: Alternative to Processing">
+  <meta name="twitter:description" content="Tendril, alternative to Processing and p5.js editor for beginners. A desktop app for making generative art with drag-and-drop blocks that compile to…">
+  <meta name="twitter:image" content="https://remadebyai.com/assets/apps/tendril/1.webp">
+  <meta name="twitter:image:alt" content="Tendril's block editor beside the generative artwork it draws">
+  <script>(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';var d=document.documentElement;d.setAttribute('data-theme',t);if(t==='light'){var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content='light';m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#f5f8f3'}})();</script>
+  <link rel="stylesheet" href="/styles.css?v=ef5a3b1535">
+  <script src="/site.js?v=732a8d7c79" defer></script>
+  <link rel="alternate" type="application/rss+xml" title="RemadeByAI: new apps and news" href="https://remadebyai.com/feed.xml">
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"0f5ef649282441df8c6138452124737d"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://remadebyai.com/apps/tendril/#app","name":"Tendril","description":"A desktop app for making generative art with drag-and-drop blocks that compile to ordinary p5.js code, with knobs, seeds and video export.","applicationCategory":"DesignApplication","applicationSubCategory":"Graphics","url":"https://github.com/starzonmyarmz/tendril","mainEntityOfPage":"https://remadebyai.com/apps/tendril/","operatingSystem":"Windows, macOS, Linux","license":"MIT","downloadUrl":"https://github.com/starzonmyarmz/tendril/releases/latest","screenshot":["https://remadebyai.com/assets/apps/tendril/1.webp"],"image":"https://remadebyai.com/assets/apps/tendril/1.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Daryl Ginn (starzonmyarmz)"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://remadebyai.com/"},{"@type":"ListItem","position":2,"name":"Graphics","item":"https://remadebyai.com/categories/graphics/"},{"@type":"ListItem","position":3,"name":"Tendril","item":"https://remadebyai.com/apps/tendril/"}]}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="35" height="35"><span>RemadeBy<em>AI</em><small>.com</small></span></a>
+    <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/picks/">Picks</a><a href="/apps/">All apps</a><a href="/news/">News</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
+    <form class="site-search" action="/apps/" method="get" role="search" data-clicks="https://remadebyai-clicks.remadebyai.workers.dev/click">
+      <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" role="combobox" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
+      <ul class="site-search-results" id="site-search-results" role="listbox" aria-label="Matching apps" hidden></ul>
+    </form>
+    <div class="theme-switch" role="group" aria-label="Color theme">
+      <button type="button" data-theme-set="system" aria-pressed="false" aria-label="Match my system" title="Match my system"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
+      <button type="button" data-theme-set="light" aria-pressed="false" aria-label="Light" title="Light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button type="button" data-theme-set="dark" aria-pressed="false" aria-label="Dark" title="Dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="wrap app-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/categories/graphics/">Graphics</a> / <span>Tendril</span></nav>
+  <section class="app-hero" aria-labelledby="app-title">
+    <div>
+      <div class="app-title-row"><span class="tile" aria-hidden="true">🌿</span><small class="owner">Open source</small></div>
+      <h1 id="app-title">Tendril</h1>
+      <p class="lede">Alternative to Processing and p5.js editor for beginners</p>
+      <p class="app-summary">A desktop app for making generative art with drag-and-drop blocks that compile to ordinary p5.js code, with knobs, seeds and video export.</p>
+      
+      <div class="app-actions"><a class="button primary" href="https://github.com/starzonmyarmz/tendril/releases/latest" data-track="download" data-app="tendril" target="_blank" rel="noopener">Download</a><a class="button" href="https://github.com/starzonmyarmz/tendril" data-track="site" data-app="tendril" target="_blank" rel="noopener">View on GitHub</a></div>
+    </div>
+    <dl class="facts">
+      <div><dt>Category</dt><dd><a href="/categories/graphics/">Graphics</a></dd></div>
+      <div><dt>Replaces</dt><dd>Processing and p5.js editor for beginners</dd></div>
+      <div><dt>Platforms</dt><dd><a href="/platforms/windows/">Windows</a>, <a href="/platforms/macos/">macOS</a>, <a href="/platforms/linux/">Linux</a></dd></div>
+      <div><dt>License</dt><dd>MIT</dd></div>
+      <div><dt>Price</dt><dd>Free</dd></div>
+      <div><dt>Made by</dt><dd>Daryl Ginn (starzonmyarmz)</dd></div>
+      <div><dt>Source code</dt><dd><a href="https://github.com/starzonmyarmz/tendril" data-track="source" data-app="tendril" target="_blank" rel="noopener">github.com/starzonmyarmz/tendril</a></dd></div>
+      <div><dt>Listed</dt><dd>December 11, 2026</dd></div>
+    </dl>
+  </section>
+  <section class="app-section" aria-labelledby="about-app-title"><h2 id="about-app-title">About Tendril</h2><div class="prose"><p>Tendril is made for curious beginners. You build artwork from blocks, and every sketch is plain p5.js underneath, so you can switch between blocks and code at any time and nothing is locked in the app. Sketches declare knobs (ranges, colours, palettes, switches) and Tendril builds a control panel from them.</p>
+<p>Every image comes from a seed plus its knobs: browse seed thumbnails, compare versions and save presets. It animates and loops, turns JSON or CSV data into art, has interactive tutorials and examples, and exports PNG up to 4x, SVG for pen plotters, video through your own ffmpeg, or a standalone web page. Builds for macOS, Windows and Linux are unsigned.</p></div></section>
+  
+  <section class="app-section" aria-labelledby="shots-title">
+    <h2 id="shots-title">Screenshots</h2>
+    <div class="shots"><figure><a href="/assets/apps/tendril/1.webp"><img src="/assets/apps/tendril/thumb/1.webp" alt="Tendril's block editor beside the generative artwork it draws" width="960" height="644" loading="lazy" decoding="async"></a><figcaption>Blocks and artwork</figcaption></figure></div>
+  </section>
+  <section class="app-section" aria-labelledby="built-title">
+    <h2 id="built-title">How it was built with AI</h2>
+    <div class="prose"><p>159 of its 189 commits are co-authored by Claude (git history, counted 2026-12-11), and the repository ships CLAUDE.md and AGENTS.md files for its AI coding agents.</p></div>
+  </section>
+  
+  <section class="app-section" aria-labelledby="buzz-title">
+    <h2 id="buzz-title">What people say</h2>
+    <p class="muted">No outside reviews of Tendril yet. We last checked December 11, 2026.</p>
+  </section>
+  <section class="app-section" aria-labelledby="review-title">
+    <h2 id="review-title">Our review</h2>
+    <p class="muted">We haven't reviewed Tendril yet.</p>
+  </section>
+  
+  <section class="app-section" aria-labelledby="related-title">
+    <h2 id="related-title">More in Graphics</h2>
+    <div class="cards">
+<article class="card">
+  <div class="card-top"><span class="tile" aria-hidden="true">🖼️</span><span class="card-tags"><small>Open source</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/mosaic-screen-saver/">Mosaic</a></h3>
+  <p class="alternative">Brings back the Mac OS X Leopard Mosaic screen saver</p>
+  <p>The Mosaic screen saver Apple shipped in Mac OS X 10.5 and dropped in 10.8, rebuilt from scratch for macOS 15 and later with your own photographs.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/graphics/">Graphics</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card">
+  <div class="card-top"><span class="tile" aria-hidden="true">📷</span><span class="card-tags"><small>Open source</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/realcam/">RealCam</a></h3>
+  <p class="alternative">Alternative to the phone's stock camera app</p>
+  <p>A manual Camera2 pro camera for Android that keeps photos as shot: math instead of scene AI, with SLR and snapshot modes, film presets and 28 themes.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/graphics/">Graphics</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+<article class="card">
+  <div class="card-top"><span class="tile" aria-hidden="true">📷</span><span class="card-tags"><small>Open source</small></span></div>
+  <h3 class="card-title"><a class="card-link" href="/apps/redlnx/">RedLnx</a></h3>
+  <p class="alternative">Alternative to Adobe Lightroom</p>
+  <p>A free photo workstation to organise, develop and edit RAW files on your own computer.</p>
+  <div class="card-bottom"><a class="card-category" href="/categories/graphics/">Graphics</a><span class="card-more" aria-hidden="true">Details →</span></div>
+</article>
+</div>
+  </section>
+  <form class="subscribe-inline" action="https://buttondown.com/api/emails/embed-subscribe/remadebyai" method="post" aria-label="Weekly email sign-up">
+    <p>Get new AI-built apps in your inbox every Friday. Free, no ads.</p>
+    <label><span class="visually-hidden">Your email address</span><input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+    <button class="button" type="submit">Subscribe</button>
+  </form>
+  
+  <details class="badge-box">
+    <summary>Made Tendril? Add a “Listed on RemadeByAI” badge to your README</summary>
+    <div class="badge-body">
+      <p class="badge-previews"><img src="/assets/badge/listed-dark.svg" alt="Listed on RemadeByAI (dark)" width="172" height="28" loading="lazy"> <img src="/assets/badge/listed-light.svg" alt="Listed on RemadeByAI (light)" width="172" height="28" loading="lazy"></p>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, dark badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-dark.svg)](https://remadebyai.com/apps/tendril/)</code></pre></div>
+      <div class="snippet"><div class="snippet-head"><span>Markdown, light badge</span><button class="copy" type="button" data-copy>Copy</button></div><pre><code>[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-light.svg)](https://remadebyai.com/apps/tendril/)</code></pre></div>
+      <p class="muted">Want it to follow the reader's light or dark mode on GitHub? See <a href="/badge/?app=tendril">the badge page</a>.</p>
+    </div>
+  </details>
+</div>
+</main>
+<footer>
+  <section class="subscribe-band" aria-labelledby="subscribe-title">
+    <div class="wrap subscribe">
+      <div class="subscribe-text"><h2 id="subscribe-title">New apps and games, once a week</h2><p>One short email each week with everything we listed, plus new reviews and stories. Free, no ads, unsubscribe any time. Prefer a reader? Use the <a href="/feed.xml">RSS feed</a>.</p></div>
+      <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/remadebyai" method="post">
+        <label><span class="visually-hidden">Your email address</span><input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+        <button class="button" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+  <div class="wrap foot">
+    <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/" target="_blank" rel="noopener">EmuKey LLC</a>.)</em></p></div>
+    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/picks/">Editor's picks</a><a href="/reviews/">Our reviews</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/press/">Press</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
+  </div>
+</footer>
+</body>
+</html>
