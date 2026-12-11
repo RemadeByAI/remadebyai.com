@@ -30376,7 +30376,18 @@
         "browser game"
       ],
       "tile": "",
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "/assets/apps/rising-tide/1.webp",
+          "alt": "The title screen with how to play and controls over the island",
+          "caption": "Title"
+        },
+        {
+          "src": "/assets/apps/rising-tide/2.webp",
+          "alt": "Day 1 on the island with the crafting and raft panels",
+          "caption": "Day 1"
+        }
+      ],
       "added": "2026-12-10",
       "whatPeopleSay": {
         "checked": "2026-12-10",
