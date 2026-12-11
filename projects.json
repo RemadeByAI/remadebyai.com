@@ -31600,6 +31600,7 @@
       ],
       "tile": "",
       "added": "2026-12-11",
+      "screenshots": [{"src": "/assets/apps/markdown-studio/1.webp", "alt": "Markdown Studio with the visual editor on the left and Markdown source on the right, dark theme", "caption": "Visual and Markdown views side by side"}],
       "whatPeopleSay": {
         "checked": "2026-12-11",
         "none": true
@@ -31937,6 +31938,7 @@
       ],
       "tile": "",
       "added": "2026-12-11",
+      "screenshots": [{"src": "/assets/apps/the-sleepy-inn/1.webp", "alt": "The Sleepy Inn, a cosy two-floor inn lit up at night in a snowy valley", "caption": "The inn at night"}, {"src": "/assets/apps/the-sleepy-inn/2.webp", "alt": "Snowy pine valley under the northern lights with a bear asleep in its den", "caption": "Opening scene"}],
       "whatPeopleSay": {
         "checked": "2026-12-11",
         "none": true
