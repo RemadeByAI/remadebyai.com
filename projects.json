@@ -30441,6 +30441,431 @@
         "checked": "2026-12-10",
         "none": true
       }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "NoteCraft",
+      "slug": "notecraft",
+      "alternative": "Alternative to Microsoft OneNote",
+      "description": "A clean-room recreation of the OneNote notebook experience that keeps notebooks, sections and pages as ordinary files on your own disk.",
+      "category": "Productivity",
+      "url": "https://notecraft.cloud/",
+      "linkText": "Visit site",
+      "download": "https://github.com/AlienTechSoftware/notecraft/releases/latest",
+      "source": "https://github.com/AlienTechSoftware/notecraft",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "license": "MIT or Apache-2.0",
+      "maker": "AlienTech Software",
+      "icon": "📓",
+      "longDescription": "NoteCraft brings back the familiar OneNote layout: a ribbon, coloured notebooks and section tabs, pages and sub-pages, tags such as To Do and Important, tables, equations and pictures. Everything is stored as plain folders and files, so you can sync and back up your notes with whatever you already use, such as Syncthing, Nextcloud or a cloud drive folder.\n\nIt is written in Rust, with builds for Windows (MSI or portable) and Linux, and it can import folders of OneNote .one section files. The builds are not code-signed yet, so Windows may show a SmartScreen warning.",
+      "builtWithAI": "About 940 of its 2,265 commits are co-authored by Claude (counted 2026-12-11), and the maker tags the repository vibecoding.",
+      "keywords": [
+        "onenote",
+        "notes",
+        "notebook",
+        "note taking",
+        "local files",
+        "rust"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/notecraft/1.webp",
+          "alt": "NoteCraft with the ribbon, a notebook tree and a page with a checklist, a table and an equation",
+          "caption": "Light theme"
+        },
+        {
+          "src": "/assets/apps/notecraft/2.webp",
+          "alt": "NoteCraft in the dark theme with a page of tags",
+          "caption": "Dark theme"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "Linshot",
+      "slug": "linshot",
+      "alternative": "Alternative to Flameshot and Shutter",
+      "description": "A screenshot and annotation tool for Linux that works on both X11 and Wayland, with region, window and full-screen capture and a full editor.",
+      "category": "Screen capture",
+      "url": "https://adityatelange.github.io/linshot/",
+      "linkText": "Visit site",
+      "download": "https://github.com/adityatelange/linshot/releases/latest",
+      "source": "https://github.com/adityatelange/linshot",
+      "platforms": [
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "maker": "Aditya Telange",
+      "icon": "📸",
+      "longDescription": "Capture a region, a window, the active window, all monitors or the last region, with an optional delay. The region picker freezes the screen and shows a crosshair, a pixel magnifier with colour readout and a size label, and you can adjust the selection before capturing.\n\nThe editor has rectangles, ellipses, arrows, freehand, text, a highlighter, pixelate and blur, numbered step counters and crop, with undo and zoom. Save as PNG or JPEG, copy to the clipboard or print. It is written in Rust with GTK 4 and ships .deb and .rpm packages for x86_64 and arm64.",
+      "builtWithAI": "All 37 commits are co-authored by Claude (counted 2026-12-11), and the maker tags it made-with-ai.",
+      "keywords": [
+        "screenshot",
+        "annotation",
+        "wayland",
+        "x11",
+        "gtk",
+        "linux"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/linshot/1.webp",
+          "alt": "The Linshot editor with a red box and an arrow drawn on a screenshot",
+          "caption": "Editor"
+        },
+        {
+          "src": "/assets/apps/linshot/2.webp",
+          "alt": "Selecting a region of the screen with Linshot's frozen overlay",
+          "caption": "Region select"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "Mosaic",
+      "slug": "mosaic-screen-saver",
+      "alternative": "Brings back the Mac OS X Leopard Mosaic screen saver",
+      "description": "The Mosaic screen saver Apple shipped in Mac OS X 10.5 and dropped in 10.8, rebuilt from scratch for macOS 15 and later with your own photographs.",
+      "category": "Graphics",
+      "url": "https://vastunghia.github.io/mosaic-screensaver-revived/",
+      "linkText": "Visit site",
+      "download": "https://github.com/vastunghia/mosaic-screensaver-revived/releases/latest",
+      "source": "https://github.com/vastunghia/mosaic-screensaver-revived",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "vastunghia",
+      "icon": "🖼️",
+      "longDescription": "An endless zoom outwards: each photograph turns out to be one tile of a larger mosaic, which makes up another photograph, and so on. Nothing of Apple's original survives on today's macOS, so this is a clean-room version drawn with Metal.\n\nIt comes with Mosaic Companion, which installs the screen saver, picks and crops your photos (aesthetics-aware selection, face-aware cropping, screenshots filtered out) and keeps its settings. Your photos stay on your Mac.",
+      "builtWithAI": "The maker says \"Mosaic was written with an AI coding assistant, Claude Code\" (README, checked 2026-12-11).",
+      "keywords": [
+        "screen saver",
+        "screensaver",
+        "mosaic",
+        "photos",
+        "macos",
+        "leopard"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/mosaic-screen-saver/1.webp",
+          "alt": "A hand holding a red heart made of hundreds of small photo tiles",
+          "caption": "The mosaic zoom"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "MPRP",
+      "slug": "mprp",
+      "alternative": "Alternative to PreMiD and Discord rich presence plugins",
+      "description": "A tiny app that shows what your video or music player is playing as a Discord status, with clean titles, cover art and a live progress bar.",
+      "category": "Video",
+      "url": "https://github.com/CptPakundo/MPRP",
+      "linkText": "GitHub",
+      "download": "https://github.com/CptPakundo/MPRP/releases/latest",
+      "source": "https://github.com/CptPakundo/MPRP",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "CptPakundo",
+      "icon": "🎬",
+      "longDescription": "MPRP (Media Player Rich Presence) works with MPC-HC, MPC-BE, MPC-QT, mpv, VLC, PotPlayer, IINA, Kodi, Plex, Jellyfin and Emby. It turns messy file names into clean titles such as Show Name, S01E02, looks up cover art, episode names and ratings from free catalogs, and keeps the progress bar in step when you seek or pause. Songs show as Listening to, with artist and album.\n\nYou can hide titles, folders or songs, or turn lookups off. It is one file of about 10 MB with nothing to install, and it updates itself.",
+      "builtWithAI": "The maker says \"the code, tests and docs were written by Claude (Anthropic) from the maintainer's prompts and testing\" (README, checked 2026-12-11).",
+      "keywords": [
+        "discord",
+        "rich presence",
+        "media player",
+        "vlc",
+        "mpv",
+        "plex",
+        "status"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/mprp/1.webp",
+          "alt": "The MPRP window showing what is playing and a preview of the Discord status",
+          "caption": "Main window"
+        },
+        {
+          "src": "/assets/apps/mprp/2.webp",
+          "alt": "MPRP privacy settings listing the lookup services that can be turned off",
+          "caption": "Privacy settings"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "W-Calc",
+      "slug": "w-calc",
+      "alternative": "Alternative to classroom scientific calculators",
+      "description": "An offline scientific-calculator app for students with ten calculator models that look and work like the ones used in class, plus exact answers and graphs.",
+      "category": "Utilities",
+      "url": "https://w-calc.0xwinzer.com/",
+      "linkText": "Open app",
+      "source": "https://github.com/winzerprince/w-calc",
+      "platforms": [
+        "Android",
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Winzer",
+      "icon": "🧮",
+      "longDescription": "Pick from ten models in three display families: two-line, textbook display and multi-line. Each has its own keypad, modes and theme. It covers complex numbers, statistics and regression, base-n, equations with up to four unknowns, 4 by 4 matrices, vectors, tables, solve, integrals, derivatives and sums, 40 constants and 40 conversions. Textbook models show exact fractions, roots and pi forms.\n\nIt also draws graphs with trace, roots and intersections, and has a searchable manual. It collects no data. The Android APK is on itch.io; the web version runs in the browser. It is in beta.",
+      "builtWithAI": "137 of its 180 commits are co-authored by Claude (counted 2026-12-11), and the maker tags it vibe-coded.",
+      "keywords": [
+        "calculator",
+        "scientific calculator",
+        "graphing",
+        "students",
+        "math",
+        "offline"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/w-calc/1.webp",
+          "alt": "W-Calc promo image with a scientific calculator and a graph",
+          "caption": "W-Calc"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "DroidExtend",
+      "slug": "droidextend",
+      "alternative": "Alternative to Spacedesk and Duet Display",
+      "description": "Turns an Android phone or tablet into a real second display for Windows over one USB cable: an extended desktop, not screen mirroring.",
+      "category": "Utilities",
+      "url": "https://github.com/Blank2007/DroidExtend",
+      "linkText": "GitHub",
+      "download": "https://github.com/Blank2007/DroidExtend/releases/latest",
+      "source": "https://github.com/Blank2007/DroidExtend",
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "license": "MIT",
+      "maker": "Blank2007",
+      "icon": "📱",
+      "longDescription": "A new display shows up in Windows, so you can drag windows onto the phone and use them there, with touch, long-press right click and two-finger scrolling sent back to Windows. It runs over adb on the USB cable, with no Wi-Fi and no third-party phone app. The maker measured about 15 ms from the PC to the phone screen with NVIDIA hardware encoding; other PCs fall back to ffmpeg.\n\nThe 41 MB installer bundles ffmpeg, adb, the virtual display driver and the phone app. Stop it and the virtual display is removed at once. Windows 10 or 11 and Android 5.0 or later; some labels in the app are in Chinese.",
+      "builtWithAI": "The maker says \"Every line of source was written by an AI coding agent\" (DeepSeek Harness with deepseek-flash; README, checked 2026-12-11).",
+      "keywords": [
+        "second monitor",
+        "extended display",
+        "android",
+        "usb",
+        "tablet",
+        "windows"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/droidextend/1.webp",
+          "alt": "DroidExtend banner: turn an Android phone into a real second display for Windows over a single USB cable",
+          "caption": "DroidExtend"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "Yarn Planet",
+      "slug": "yarn-planet",
+      "alternative": "A cozy small-planet walking game",
+      "description": "Carry a giant spool across a pencil-sketch planet; the path you walk becomes a coloured thread that brings the town back to life.",
+      "category": "Games",
+      "url": "https://yarn.ynot.games/",
+      "linkText": "Play now",
+      "source": "https://github.com/makerjackie/yarn-planet",
+      "genres": [
+        "Cozy and relaxing",
+        "Adventure"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "makerjackie",
+      "icon": "🧶",
+      "longDescription": "Run power from the generator to the lighthouse, water from the hilltop spring to the waterwheel and a string of lights down the old street. When a thread connects, colour spreads from that spot like watercolour. You may meet other players and wave with preset greetings, and your finished walk stays on the planet as one coloured thread.\n\nChapter 1 has three districts and nine threads to connect; Chapter 2, the Cloud Pasture, has you lasso runaway cloud sheep. It plays on desktop and phone with no install, in Chinese, English, Japanese and Korean. Every model, animation and sound is generated in code.",
+      "builtWithAI": "The maker says \"The game was built with AI. Claude Opus 5.5 (in Claude Code) did most of the planning, coding and integration\" (README, checked 2026-12-11).",
+      "keywords": [
+        "cozy",
+        "walking",
+        "planet",
+        "yarn",
+        "three.js",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/yarn-planet/1.webp",
+          "alt": "A pencil-sketch town on a small planet before and after its threads bring back colour",
+          "caption": "Sketch to colour"
+        },
+        {
+          "src": "/assets/apps/yarn-planet/2.webp",
+          "alt": "The player carrying a spool and laying a blue thread across the sketched planet",
+          "caption": "Laying thread"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "Dérive",
+      "slug": "derive-paris",
+      "alternative": "An open-world drive through all of Paris",
+      "description": "An open-world Paris you can drive, walk and fly through, generated from OpenStreetMap data and written in Ada.",
+      "category": "Games",
+      "url": "https://github.com/UlrikHjort/derive-paris",
+      "linkText": "GitHub",
+      "download": "https://github.com/UlrikHjort/derive-paris/releases/latest",
+      "source": "https://github.com/UlrikHjort/derive-paris",
+      "genres": [
+        "Open world",
+        "Racing and driving"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "Ulrik Hjort",
+      "icon": "🗼",
+      "longDescription": "The whole city, out to La Défense, is built from OpenStreetMap: buildings, streets, parks and the Seine, with traffic and pedestrians, day and night, and rain. Drive up the Champs-Élysées, get out and walk, ride a Vélib' or the night bus, or fly past the Eiffel Tower. A racing wheel or game controller works too.\n\nIt is written in Ada with GtkAda. There is a prebuilt download for Linux x86_64; you can also build it from source, starting with a small 4 by 4 km centre of Paris and adding the rest later.",
+      "builtWithAI": "The maker says \"Every line of code, shader, script and documentation here was written by Claude\" (Claude Opus 5.5 in Claude Code; README, checked 2026-12-11).",
+      "keywords": [
+        "paris",
+        "open world",
+        "driving",
+        "openstreetmap",
+        "ada",
+        "eiffel tower"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/derive-paris/1.webp",
+          "alt": "Driving down the Champs-Élysées toward the Arc de Triomphe",
+          "caption": "Champs-Élysées"
+        },
+        {
+          "src": "/assets/apps/derive-paris/2.webp",
+          "alt": "The Eiffel Tower lit up at night",
+          "caption": "Eiffel Tower at night"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Source available",
+      "price": "Free",
+      "name": "Manhattan Free Roam",
+      "slug": "manhattan-free-roam",
+      "alternative": "Walk, drive and fly through Midtown Manhattan",
+      "description": "Midtown Manhattan you can walk, drive and fly through in the browser, built from OpenStreetMap with 45 landmark models.",
+      "category": "Games",
+      "url": "https://huangserva.github.io/manhattan-free-roam/",
+      "linkText": "Play now",
+      "source": "https://github.com/huangserva/manhattan-free-roam",
+      "genres": [
+        "Open world"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "huangserva",
+      "icon": "🏙️",
+      "longDescription": "Explore an open Midtown with the Empire State Building, the Chrysler Building, Grand Central and Times Square among 45 landmarks, with cars and pedestrians, plus a Christmas season with lights and a gingerbread balloon over Fifth Avenue. It runs in Chrome on a computer; the first visit downloads about 280 MB of models.\n\nThe same project includes the Blender and Cycles pipeline that rendered it as a 60-second 2K film. The landmark models are AI-generated (CC BY 4.0). The README is mostly in Chinese and the repository has no licence file.",
+      "builtWithAI": "The maker says \"All code was written by AI coding assistants\" (README, checked 2026-12-11).",
+      "keywords": [
+        "manhattan",
+        "new york",
+        "open world",
+        "three.js",
+        "openstreetmap",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/manhattan-free-roam/1.webp",
+          "alt": "A street in Midtown Manhattan between tall buildings, rendered live in the browser",
+          "caption": "In the browser"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
     }
   ]
 }
