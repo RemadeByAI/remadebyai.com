@@ -684,3 +684,23 @@ html[data-theme="light"] .subscribe-inline input[type="email"] { border-color: #
 .compact-list .card-category { flex: none; color: var(--muted); font-size: .84rem; }
 .compact-list .card-category:hover { color: var(--green); }
 .app-section .sub-count { margin-top: 18px; font-size: 1rem; font-weight: 650; color: var(--muted); }
+
+/* Home page (design review, 2026-12-11): stats under the trust line, one Browse section in three columns,
+   the featured label says who picks them, news cards in an even row. */
+.hero .hero-trust + .hero-stats { margin-top: 6px; }
+.feature-why { margin-left: 8px; color: var(--muted); font: .8rem var(--mono); letter-spacing: 0; text-transform: none; }
+.browse-cols { display: grid; gap: 28px; margin-top: 18px; }
+@media (min-width: 1000px) { .browse-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.browse-title { font-size: 1.05rem; margin: 0; }
+.browse-title a { color: inherit; }
+.browse-title a:hover { color: var(--green); }
+.home-browse .category-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+.home-browse .category-list a { min-height: 42px; padding: 0 12px; font-size: .92rem; }
+.browse-note { margin: 22px 0 0; color: var(--muted); padding-bottom: 50px; }
+@media (min-width: 900px) {
+  .home-news .news-grid.home-news-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .home-news .home-news-grid .news-card { display: block; }
+  .home-news .home-news-grid .news-card-img { aspect-ratio: 16 / 9; min-height: 0; border-right: 0; border-bottom: 1px solid var(--line); }
+}
+.home-news .home-news-grid .news-card-img img { object-position: left top; }
+@media (max-width: 600px) { .home-news .home-news-grid .news-card-img { display: none; } }

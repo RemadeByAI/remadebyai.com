@@ -395,7 +395,8 @@ const PICK_MARK = `<span class="pick-mark" title="Editor's pick">★ Pick</span>
 // whyPick: on /picks/ the card shows why we picked it in place of the description.
 // blurb: show this line in place of the description (the verdict on /reviews/).
 // withData: the data-* attributes for search and filters, only needed on the directory pages (/apps/, /games/).
-function card(app, level = 3, { whyPick = false, blurb = '', withData = false } = {}) {
+// home: the home page's calmer card: no "Open source" tag (nearly every listing has it; only the exceptions show) and no "Details →" (the whole card opens it).
+function card(app, level = 3, { whyPick = false, blurb = '', withData = false, home = false } = {}) {
   const search = [app.name, app.alternative, app.description, app.category, ...app.genreList.map(g => g.name), app.owner, app.maker, ...(app.platforms || []), app.license, app.price, ...(app.keywords || [])]
     .filter(Boolean).join(' ').toLowerCase();
   const list = values => esc(values.join('|'));
@@ -405,11 +406,11 @@ function card(app, level = 3, { whyPick = false, blurb = '', withData = false } 
   const quick = isGame(app) && (app.platforms || []).includes('Web') ? 'Play' : (app.platforms || []).length === 1 && app.platforms[0] === 'Web' ? 'Open' : '';
   const quickLink = quick && !/github\.com/.test(app.url) ? `<a class="card-go" href="${esc(app.url)}" data-track="site" data-app="${app.slug}" aria-label="${quick} ${esc(app.name)} (opens the ${isGame(app) ? 'game' : 'app'})">${quick} ↗</a>` : '';
   return `<article class="card${isPick(app) ? ' is-pick' : ''}"${data}>
-  <div class="card-top">${tile(app)}<span class="card-tags">${isPick(app) ? PICK_MARK : ''}<small>${esc(app.owner)}</small></span></div>
+  <div class="card-top">${tile(app)}<span class="card-tags">${isPick(app) ? PICK_MARK : ''}${home && app.owner === 'Open source' ? '' : `<small>${esc(app.owner)}</small>`}</span></div>
   <h${level} class="card-title"><a class="card-link" href="/apps/${app.slug}/">${esc(app.name)}</a></h${level}>
   <p class="alternative">${esc(app.alternative)}</p>
   <p${whyPick || blurb ? ' class="pick-why"' : ''}>${esc(blurb || (whyPick ? app.pick : app.description))}</p>
-  <div class="card-bottom"><a class="card-category" href="${label.href}">${esc(label.text)}</a>${quickLink}<span class="card-more" aria-hidden="true">Details →</span></div>
+  <div class="card-bottom"><a class="card-category" href="${label.href}">${esc(label.text)}</a>${quickLink}${home ? '' : '<span class="card-more" aria-hidden="true">Details →</span>'}</div>
 </article>`;
 }
 // level: the heading level of each card's name (2 on pages where the cards sit right under the h1).
@@ -1225,7 +1226,7 @@ function featured(apps) {
           <div class="feature-head">${tile(app)}<h2 id="featured-${app.slug}">${esc(app.name)}</h2></div>
           <p class="lede">${esc(app.tagline || app.alternative)}</p>
           <p class="feature-text">${esc(app.featureText || app.description)}</p>
-          <div class="feature-actions"><a class="button primary" href="${esc(app.url)}" data-track="featured" data-app="${app.slug}">Visit Site</a>${art ? '' : `<a class="button" href="/apps/${app.slug}/">Details</a>`}</div>
+          <div class="feature-actions"><a class="button" href="${esc(app.url)}" data-track="featured" data-app="${app.slug}">Visit Site</a>${art ? '' : `<a class="button" href="/apps/${app.slug}/">Details</a>`}</div>
         </div>
       </article>`;
   }).join('\n      ');
@@ -1234,8 +1235,9 @@ function featured(apps) {
     : '';
   // Shows 2 of the featured apps at a time, picked at random on each visit (user, 2026-12-06).
   const label = apps.length > 1 ? 'Featured projects' : 'Featured project';
+  const why = 'Chosen by our editors. Never paid for.';
   return `<section class="wrap" id="featured" aria-label="${label}">
-    <p class="section-label">✦ ${label}</p>
+    <p class="section-label">✦ ${label} <span class="feature-why">${why}</span></p>
     <div class="feature-grid${apps.length > 1 ? ' pair' : ''}">
       ${articles}
     </div>${shuffle}
@@ -1468,20 +1470,22 @@ ${foot}`;
 // clicked through to an app in the last 7 days; the twice-daily traffic task on EX2 refreshes it from our click stats.
 // Hidden when the file is missing or has fewer than 3 live listings. Never EmuKey's own apps.
 const POPULAR_ON_HOME = 6;
-function homePopular(apps) {
+function homePopular(apps, skip = new Set()) {
   const file = path.join(ROOT, 'popular.json');
   if (!fs.existsSync(file)) return '';
   const bySlug = new Map(apps.map(a => [a.slug, a]));
   const list = (JSON.parse(fs.readFileSync(file, 'utf8')).apps || [])
-    .map(slug => bySlug.get(slug)).filter(a => a && a.group !== 'emukey').slice(0, POPULAR_ON_HOME);
+    .map(slug => bySlug.get(slug)).filter(a => a && a.group !== 'emukey' && !skip.has(a.slug)).slice(0, POPULAR_ON_HOME);
+  list.forEach(a => skip.add(a.slug));
   if (list.length < 3) return '';
   return `  <section class="wrap home-block home-new home-popular" id="popular" aria-labelledby="popular-title">
     <div class="block-head"><h2 id="popular-title">Popular this week <small>last 7 days</small></h2><a href="/news/where-visitors-come-from-2026-12/">How we count →</a></div>
-${cardGrid(list)}
+${cardGrid(list, 3, { home: true })}
   </section>`;
 }
 // A different handful of picks on the home page each build, alternating apps and games.
-function homePicks(picks, seed) {
+function homePicks(picks, seed, skip = new Set()) {
+  picks = picks.filter(a => !skip.has(a.slug));
   const shuffle = list => list.map(a => ({ a, k: hash32(`${seed}:${a.slug}`) })).sort((x, y) => x.k - y.k).map(x => x.a);
   const apps = shuffle(picks.filter(a => !isGame(a)));
   const games = shuffle(picks.filter(isGame));
@@ -1490,7 +1494,7 @@ function homePicks(picks, seed) {
     if (apps[i]) out.push(apps[i]);
     if (games[i] && out.length < PICKS_ON_HOME) out.push(games[i]);
   }
-  return cardGrid(out, 3, { whyPick: true });
+  return cardGrid(out, 3, { whyPick: true, home: true });
 }
 function hash32(text) {
   let h = 2166136261;
@@ -1677,15 +1681,18 @@ ${foot}`);
   home = replaceRegion(home, 'jsonld', '  ' + jsonLdTag(siteJsonLd(apps)));
   home = replaceRegion(home, 'header', header());
   home = replaceRegion(home, 'stats', `${software.length} apps in ${categories.length} categories · ${games.length} games in ${genres.length} genres`);
+  // Each app shows once on the home page: featured, then popular, then new arrivals, then picks (design review, 2026-12-11).
+  const shownOnHome = new Set(apps.filter(a => a.featured).map(a => a.slug));
   home = replaceRegion(home, 'featured', featured(apps.filter(a => a.featured)));
-  home = replaceRegion(home, 'popular', homePopular(apps));
-  home = replaceRegion(home, 'new', cardGrid(newest.slice(0, NEW_ON_HOME)));
-  home = replaceRegion(home, 'picks', homePicks(apps.filter(isPick), new Date().toISOString().slice(0, 10)));
+  home = replaceRegion(home, 'popular', homePopular(apps, shownOnHome));
+  const newOnHome = newest.filter(a => !shownOnHome.has(a.slug)).slice(0, NEW_ON_HOME);
+  newOnHome.forEach(a => shownOnHome.add(a.slug));
+  home = replaceRegion(home, 'new', cardGrid(newOnHome, 3, { home: true }));
+  home = replaceRegion(home, 'picks', homePicks(apps.filter(isPick), new Date().toISOString().slice(0, 10), shownOnHome));
   home = replaceRegion(home, 'news', homeNews(articles));
-  home = replaceRegion(home, 'categories', categoryTiles(categories));
+  home = replaceRegion(home, 'categories', categoryChips(categories).replace('class="category-list"', 'class="category-list genre-list"'));
   home = replaceRegion(home, 'games', genreChips(genres));
-  home = replaceRegion(home, 'alternatives', topicChips(topics));
-  home = replaceRegion(home, 'count', `${software.length}`);
+  home = replaceRegion(home, 'alternatives', topicChips([...topics].sort((a, b) => a.name.localeCompare(b.name))));
   home = replaceRegion(home, 'footer', footer());
   write('index.html', home);
   write('search.json', searchIndex(apps));
