@@ -308,6 +308,33 @@ document.addEventListener('click', function (e) {
   if (!btn) return;
   var fill = btn.querySelector('.tok-fill');
   var anims = fill && fill.getAnimations ? fill.getAnimations() : [];
-  if (anims.length) { anims[0].currentTime = 400; anims[0].play(); return; } // 400 ms skips the load delay
-  if (fill) { fill.style.animation = 'none'; void fill.getBoundingClientRect(); fill.style.animation = ''; }
+  if (anims.length) { anims[0].currentTime = 400; anims[0].play(); tokTrack(btn); return; } // 400 ms skips the load delay
+  if (fill) { fill.style.animation = 'none'; void fill.getBoundingClientRect(); fill.style.animation = ''; tokTrack(btn); }
 });
+
+// Keep the ring's tooltip in step with the fill: the percent follows the ring, and the reset time
+// counts down from 5 hours to 3 hours over the animation, ending at "100% used. Resets in 3 hours."
+function tokTrack(btn) {
+  var fill = btn.querySelector('.tok-fill');
+  if (!fill || !fill.getAnimations || btn.tokTracking) return;
+  btn.tokTracking = true;
+  var last = '';
+  (function step() {
+    var a = fill.getAnimations()[0];
+    var pct = parseFloat(getComputedStyle(fill).strokeDasharray) || 0;
+    var done = !a || a.playState === 'finished';
+    if (done) pct = 100;
+    var dur = a && a.effect ? a.effect.getComputedTiming().endTime : 1;
+    var prog = done ? 1 : Math.min(1, Math.max(0, (a.currentTime || 0) / dur));
+    var hours = Math.max(3, Math.ceil(5 - 2 * prog - 1e-9));
+    var text = Math.round(pct) + '% used. Resets in ' + hours + ' hours.';
+    if (text !== last) {
+      last = text;
+      btn.title = 'Usage: ' + text + ' Click to replay.';
+      btn.setAttribute('aria-label', 'Usage meter, ' + text + ' Replay');
+    }
+    if (done) { btn.tokTracking = false; return; }
+    requestAnimationFrame(step);
+  })();
+}
+document.querySelectorAll('.tok-replay').forEach(tokTrack);
