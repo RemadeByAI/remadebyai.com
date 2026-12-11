@@ -14699,57 +14699,6 @@
       }
     },
     {
-      "group": "indie",
-      "owner": "Independent",
-      "linkText": "Play now",
-      "tile": "",
-      "added": "2026-11-27",
-      "name": "Frontier Command",
-      "slug": "frontier-command",
-      "alternative": "Inspired by base-building real-time strategy games",
-      "description": "A stylized 3D real-time strategy game: harvest, build a base, train an army and fight across river maps, on desktop, phone or tablet.",
-      "category": "Games",
-      "genres": [
-        "RTS",
-        "Strategy"
-      ],
-      "url": "https://buicongnguyen.github.io/3d_astra/",
-      "source": "https://github.com/buicongnguyen/3d_astra",
-      "license": "All rights reserved (free to play, source visible)",
-      "price": "Free",
-      "platforms": [
-        "Web"
-      ],
-      "maker": "Bui Cong Nguyen (Solluxlabs)",
-      "icon": "🏰",
-      "longDescription": "An original 3D RTS about economic base building and tactical unit combat. Harvest resources, put up buildings, train units and push the enemy back across maps like the Meridian Riverlands, with bridges, fords and varied ground. Army colours and settings are saved.\n\nNew players can start with Training, eight guided lessons on selecting, moving, harvesting, building, producing, attacking and pulling back. It plays on desktop with keyboard shortcuts, or on a phone or tablet with tap, drag and pinch controls. The maker also publishes the full prompt used to build the game.",
-      "builtWithAI": "The repo publishes the complete game-building prompt, and its name refers to GPT-6 Astra. Checked 2026-11-27: 674 of its 823 commits are co-authored by Claude. The code is not open source; the licence lets you play the official game only.",
-      "keywords": [
-        "rts",
-        "real-time strategy",
-        "base building",
-        "three.js",
-        "mobile game",
-        "browser game"
-      ],
-      "screenshots": [
-        {
-          "src": "/assets/apps/frontier-command/1.webp",
-          "alt": "A base by a river with the command core and a mission panel",
-          "caption": "Meridian Riverlands"
-        },
-        {
-          "src": "/assets/apps/frontier-command/2.webp",
-          "alt": "A command core on a plateau with its build menu open",
-          "caption": "Obsidian Highlands"
-        }
-      ],
-      "whatPeopleSay": {
-        "checked": "2026-12-10",
-        "none": true
-      }
-    },
-    {
       "group": "open",
       "owner": "Open source",
       "linkText": "Get it on GitHub",
@@ -17647,13 +17596,13 @@
       "owner": "Open source",
       "tile": "",
       "added": "2026-11-29",
-      "linkText": "Open app",
+      "linkText": "GitHub",
       "name": "Folio Library",
       "slug": "folio-library",
       "alternative": "Alternative to Goodreads reading challenges",
       "description": "A 3D library you walk into in your browser: set a yearly reading goal, and every book you read becomes a spine on your shelf with its real cover.",
       "category": "Reading",
-      "url": "https://folio-digital-library-jade.vercel.app",
+      "url": "https://github.com/GuldenizBektas/folio-digital-library",
       "source": "https://github.com/GuldenizBektas/folio-digital-library",
       "license": "MIT",
       "price": "Free",
@@ -22138,60 +22087,6 @@
       }
     },
     {
-      "name": "Bagel",
-      "slug": "bagel",
-      "group": "open",
-      "owner": "Open source",
-      "alternative": "Alternative to MusicBee and foobar2000",
-      "description": "A light music player for Windows: one portable 220 KB exe with a library, playlists, a queue and album and artist pages.",
-      "category": "Audio",
-      "url": "https://github.com/skroiv/bagel",
-      "linkText": "GitHub",
-      "source": "https://github.com/skroiv/bagel",
-      "download": "https://github.com/skroiv/bagel/releases/latest",
-      "platforms": [
-        "Windows"
-      ],
-      "license": "MIT",
-      "price": "Free",
-      "maker": "skroiv",
-      "icon": "🥯",
-      "tile": "",
-      "longDescription": "Bagel is a native Win32 music player in a single C++ file with no frameworks, so the whole app is one small exe that starts instantly. Point it at your music folders and it reads the tags and album art in the background.\n\nIt has Songs, Playlists, Albums and Artists tabs with search and sorting, a queue you can drag to reorder, a big now-playing view, loop, a sleep timer, autoplay of similar songs, media keys and a dark UI. It plays mp3, FLAC, WAV, m4a, AAC, WMA, OGG, Opus and more on Windows 10 and 11, and never changes your music files.",
-      "builtWithAI": "The README says it was \"made entirely with Claude\": every line of code, the build script and the README were written by Claude through Claude Code, directed by the maker.",
-      "keywords": [
-        "music player",
-        "mp3 player",
-        "flac",
-        "musicbee alternative",
-        "foobar2000",
-        "portable",
-        "win32"
-      ],
-      "screenshots": [
-        {
-          "src": "/assets/apps/bagel/1.webp",
-          "alt": "Bagel's song list in its dark window",
-          "caption": "Songs"
-        },
-        {
-          "src": "/assets/apps/bagel/2.webp",
-          "alt": "A grid of album covers in the Albums tab",
-          "caption": "Albums"
-        },
-        {
-          "src": "/assets/apps/bagel/3.webp",
-          "alt": "An album page with its track list",
-          "caption": "Album page"
-        }
-      ],
-      "added": "2026-12-05",
-      "whatPeopleSay": {
-        "checked": "2026-12-06",
-        "none": true
-      }
-    },
-    {
       "name": "MoreDesk",
       "slug": "moredesk",
       "group": "open",
@@ -26642,14 +26537,14 @@
       "owner": "Open source",
       "price": "Free",
       "category": "Games",
-      "linkText": "Play now",
+      "linkText": "GitHub",
       "alternative": "Browser multiplayer jet flying game",
       "genres": [
         "Flight",
         "Arcade"
       ],
       "description": "A browser-based 3D multiplayer flying game with arcade handling, made in two days of vibe coding with Gemini 2.5 Pro.",
-      "url": "https://vibejet.cedricchee.com",
+      "url": "https://github.com/cedrickchee/vibe-jet",
       "source": "https://github.com/cedrickchee/vibe-jet",
       "platforms": [
         "Web"

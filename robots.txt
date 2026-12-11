@@ -5,6 +5,10 @@ Disallow: /clicks-worker/
 Disallow: /forms-worker/
 Disallow: /partials/
 Disallow: /articles/
+Disallow: /tools/
+Disallow: /.github/
+Disallow: /README.md
+Disallow: /projects.json
 
 Sitemap: https://remadebyai.com/sitemap.xml
 Sitemap: https://remadebyai.com/news-sitemap.xml

@@ -1,14 +1,14 @@
 # RemadeByAI
 
-> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: 310 apps in 29 categories and 226 games in 22 genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
+> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: 309 apps in 29 categories and 225 games in 22 genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
 
 RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCloseMail, DesktopWiki and DesktopEdit); those are marked as EmuKey apps and are never editor's picks. Listing is free. Each app page has the app's platforms, price, license, maker, links to download or play, and where available "What people say" (short quotes from real coverage, with sources) and our own hands-on review. New listings appear every week.
 
 ## Main pages
 
 - [Home](https://remadebyai.com/): featured apps, newest listings and popular this week
-- [All apps](https://remadebyai.com/apps/): 310 apps, A to Z
-- [Games](https://remadebyai.com/games/): 226 games by genre
+- [All apps](https://remadebyai.com/apps/): 309 apps, A to Z
+- [Games](https://remadebyai.com/games/): 225 games by genre
 - [New arrivals](https://remadebyai.com/new/): every listing, newest first
 - [Editor's picks](https://remadebyai.com/picks/): the 52 apps and games we'd recommend first
 - [Our reviews](https://remadebyai.com/reviews/): apps and games we tested hands-on
@@ -22,7 +22,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 - [3D and CAD](https://remadebyai.com/categories/3d-and-cad/): 13 apps
 - [3D printing](https://remadebyai.com/categories/3d-printing/): 6 apps
-- [Audio](https://remadebyai.com/categories/audio/): 25 apps
+- [Audio](https://remadebyai.com/categories/audio/): 24 apps
 - [Backup](https://remadebyai.com/categories/backup/): 3 apps
 - [Business](https://remadebyai.com/categories/business/): 9 apps
 - [Developer tools](https://remadebyai.com/categories/developer-tools/): 14 apps
@@ -67,12 +67,12 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 - [Racing and driving games](https://remadebyai.com/games/racing-and-driving/): 14 games
 - [Roguelike games](https://remadebyai.com/games/roguelike/): 16 games
 - [RPG games](https://remadebyai.com/games/rpg/): 17 games
-- [RTS games](https://remadebyai.com/games/rts/): 13 games
+- [RTS games](https://remadebyai.com/games/rts/): 12 games
 - [Shooter games](https://remadebyai.com/games/shooter/): 19 games
 - [Simulation games](https://remadebyai.com/games/simulation/): 41 games
 - [Sports games](https://remadebyai.com/games/sports/): 7 games
 - [Story and text games](https://remadebyai.com/games/story-and-text/): 15 games
-- [Strategy games](https://remadebyai.com/games/strategy/): 33 games
+- [Strategy games](https://remadebyai.com/games/strategy/): 32 games
 - [Tower defense games](https://remadebyai.com/games/tower-defense/): 9 games
 
 ## Alternatives to popular software
@@ -90,10 +90,10 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 ## Platforms
 
-- [Windows](https://remadebyai.com/platforms/windows/): 158 listings
+- [Windows](https://remadebyai.com/platforms/windows/): 157 listings
 - [macOS](https://remadebyai.com/platforms/macos/): 177 listings
 - [Linux](https://remadebyai.com/platforms/linux/): 140 listings
-- [Web](https://remadebyai.com/platforms/web/): 308 listings
+- [Web](https://remadebyai.com/platforms/web/): 307 listings
 - [iOS](https://remadebyai.com/platforms/ios/): 32 listings
 - [Android](https://remadebyai.com/platforms/android/): 47 listings
 

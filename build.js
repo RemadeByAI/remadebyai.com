@@ -16,12 +16,15 @@ const crypto = require('crypto');
 const ROOT = __dirname;
 const SITE = 'https://remadebyai.com';
 const NEW_ON_HOME = 6;
+const NEW_PAGE_ITEMS = 60; // /new/ shows only the newest listings, so the page stays light
 const FEATURE_EMUKEY_APPS = false; // EmuKey's own apps stay out of Featured until they are out of beta (owner, 2026-12-09).
 const GROUPS = { emukey: 'EmuKey app', open: 'Open source', indie: 'Independent' }; // indie = closed source, not by EmuKey
 const PLATFORMS = ['Windows', 'macOS', 'Linux', 'Web', 'iOS', 'Android'];
 // Listings taken down (e.g. the project disappeared): slug -> [page to send visitors to, its name].
 const REMOVED_APPS = {
   'taskbar-timer': ['/categories/productivity/', 'Productivity apps'], // repo gone (404), removed 2026-12-09
+  'frontier-command': ['/games/rts/', 'Real-time strategy games'], // site and repo gone (404), removed 2026-12-11
+  'bagel': ['/categories/audio/', 'Audio apps'], // repo gone (404), removed 2026-12-11
 };
 const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial', 'picks', 'press', 'reviews'];
 
@@ -53,6 +56,39 @@ const GENRES = [
   { name: 'Strategy', noun: 'strategy games', intro: 'Real-time strategy, space fleets, city building and god games, against the computer or a friend.' },
   { name: 'Tower defense', noun: 'tower defense games', intro: 'Build defences and hold the line against waves, with twists like rewinding time or wiring every turret to a lighthouse.' },
 ].map(g => ({ ...g, slug: g.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') })); // same as slugify() below
+// App categories: our own one-line intro for each category page (like GENRES). Categories with fewer than
+// MIN_TOPIC_APPS apps still get a page for visitors, but it is kept out of search results and the sitemap.
+const CATEGORY_INTROS = {
+  '3D and CAD': 'CAD, 3D modelling, voxel art and texture painting, in place of AutoCAD, SolidWorks, Fusion 360 and Substance.',
+  '3D printing': 'Tools for 3D printer owners: printer touch screens, model libraries, print-farm dashboards and filament tracking.',
+  Audio: 'Music making, voice and dictation, tag editors, audio routing and sound control, alongside DAWs, ElevenLabs and Mp3tag.',
+  Backup: 'Backup and recovery: database backups, server backups and file undelete tools in place of paid backup suites.',
+  Business: 'Tools for running a small business: SEO, analytics, social scheduling, inventory and customer messaging.',
+  'Developer tools': 'Editors, Docker and Android tools, app builders and other utilities for people who write code.',
+  Documentation: 'Wikis and documentation tools for teams and families.',
+  Email: 'Email apps for desktop, terminal and web, from classic Outlook-style clients to AI inbox helpers in place of Superhuman.',
+  Family: 'Apps for families: shared calendars, location sharing, family trees, safer kids\' video and account hand-over planning.',
+  'File sharing': 'Send files between devices and people: WeTransfer and AirDrop alternatives, cloud sync and FTP clients.',
+  Finance: 'Budgeting, net worth, invoicing and banking apps, as alternatives to YNAB, Quicken and paid accounting tools.',
+  'Gaming tools': 'Utilities for gamers: launchers, controller firmware, Steam Deck helpers and ways to run Windows games elsewhere.',
+  Graphics: 'Photo editing, drawing, vector and design apps, as alternatives to Photoshop, Lightroom, Illustrator and Figma.',
+  'Health and fitness': 'Workout logs, posture reminders, break timers and health trackers that keep your data on your own device.',
+  Home: 'Smart home dashboards, home maintenance, recipes, security cameras and e-ink displays for around the house.',
+  'Maps and GIS': 'Map and GIS apps, from QGIS and ArcGIS alternatives to interactive history atlases and live transit maps.',
+  'Media server': 'Apps for your home media server: one place for the *arr tools, Plex and Jellyfin alternatives and photo libraries.',
+  Messaging: 'Chat apps built with AI, including offline mesh messaging and self-hosted group chat.',
+  Networking: 'Homelab and network tools: DNS blocking, rack and network diagrams, remote desktop and SSH clients.',
+  Office: 'Word processors, spreadsheets, slides and PDF tools, in place of Microsoft Office, Google Docs and Adobe Acrobat.',
+  Passwords: 'Password managers that keep your vault under your control.',
+  Productivity: 'Notes, to-do lists, dictation, CRMs and Markdown editors, as alternatives to Obsidian, Notion, Todoist and Typora.',
+  Reading: 'Ebook readers, audiobook players, RSS readers and library managers, in place of Kindle, Audible, Calibre and Feedly.',
+  'Science and space': 'Spacecraft trackers, radio receivers, astronomy forecasts, engineering maths and lab instrument software.',
+  'Screen capture': 'Screenshots and screen recording, as alternatives to CleanShot X, Loom, Screen Studio and OBS.',
+  TV: 'Cleaner home screens and IPTV players for Google TV, Android TV, Fire TV and LG webOS.',
+  Translation: 'Pop-up and on-screen translation tools.',
+  Utilities: 'Small tools that fix everyday annoyances: menu bar managers, launchers, download managers, schedulers and system tweaks.',
+  Video: 'Video editing, effects and retro filters, in place of Premiere Pro, After Effects and CapCut.',
+};
 const GENRE_BY_NAME = new Map(GENRES.map(g => [g.name, g]));
 const isGame = app => app.category === GAMES;
 
@@ -79,6 +115,27 @@ const subscribeBand = () => NEWSLETTER.user ? `<section class="subscribe-band" a
       </form>
     </div>
   </section>` : '';
+
+// A one-line sign-up for inside a page (the full band is in the footer).
+const subscribeInline = text => NEWSLETTER.user ? `<form class="subscribe-inline" action="https://buttondown.com/api/emails/embed-subscribe/${NEWSLETTER.user}" method="post" aria-label="Weekly email sign-up">
+    <p>${esc(text)} Free, no ads.</p>
+    <label><span class="visually-hidden">Your email address</span><input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+    <button class="button" type="submit">Subscribe</button>
+  </form>` : '';
+// App page title: "Name: Alternative to X | RemadeByAI". When that is too long for search results, drop the site
+// name, then cut the alternative at a list break or word so the whole title stays within about 60 characters.
+function appTitle(app) {
+  const full = `${app.name}: ${app.alternative} | RemadeByAI`;
+  if (full.length <= 65) return full;
+  const short = `${app.name}: ${app.alternative}`;
+  if (short.length <= 62) return short;
+  const room = 60 - app.name.length - 2;
+  let alt = app.alternative;
+  const cuts = [...alt.matchAll(/,| and | or | \(/g)].map(m => m.index).filter(i => i <= room && i > 12);
+  if (cuts.length) alt = alt.slice(0, cuts[cuts.length - 1]);
+  else if (alt.length > room) alt = alt.slice(0, alt.lastIndexOf(' ', room)).replace(/[\s,.;:–—-]+(the|for|of|and|a|an|to|with)?$/i, '');
+  return `${app.name}: ${alt.trim()}`;
+}
 
 // Filter values used by the home page filters and the search index.
 const PRICES = ['Free', 'Freemium', 'Paid'];
@@ -296,7 +353,7 @@ function header() {
     <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="35" height="35"><span>RemadeBy<em>AI</em><small>.com</small></span></a>
     <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/picks/">Picks</a><a href="/apps/">All apps</a><a href="/news/">News</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
     <form class="site-search" action="/apps/" method="get" role="search"${ANALYTICS.clicksEndpoint ? ` data-clicks="${esc(ANALYTICS.clicksEndpoint)}"` : ''}>
-      <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
+      <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" role="combobox" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
       <ul class="site-search-results" id="site-search-results" role="listbox" aria-label="Matching apps" hidden></ul>
     </form>
     <div class="theme-switch" role="group" aria-label="Color theme">
@@ -337,17 +394,22 @@ const isPick = app => Boolean(app.pick) && app.group !== 'emukey';
 const PICK_MARK = `<span class="pick-mark" title="Editor's pick">★ Pick</span>`;
 // whyPick: on /picks/ the card shows why we picked it in place of the description.
 // blurb: show this line in place of the description (the verdict on /reviews/).
-function card(app, level = 3, { whyPick = false, blurb = '' } = {}) {
+// withData: the data-* attributes for search and filters, only needed on the directory pages (/apps/, /games/).
+function card(app, level = 3, { whyPick = false, blurb = '', withData = false } = {}) {
   const search = [app.name, app.alternative, app.description, app.category, ...app.genreList.map(g => g.name), app.owner, app.maker, ...(app.platforms || []), app.license, app.price, ...(app.keywords || [])]
     .filter(Boolean).join(' ').toLowerCase();
   const list = values => esc(values.join('|'));
   const label = sectionLink(app);
-  return `<article class="card${isPick(app) ? ' is-pick' : ''}" data-group="${esc(app.group)}" data-category="${esc(app.categorySlug)}"${isGame(app) ? ` data-genre="${list(app.genreList.map(g => g.slug))}"` : ''} data-platform="${list(app.platforms || [])}" data-price="${list(priceTags(app))}" data-licence="${list(licenceTags(app))}" data-search="${esc(search)}">
+  const data = withData ? ` data-group="${esc(app.group)}" data-category="${esc(app.categorySlug)}"${isGame(app) ? ` data-genre="${list(app.genreList.map(g => g.slug))}"` : ''} data-platform="${list(app.platforms || [])}" data-price="${list(priceTags(app))}" data-licence="${list(licenceTags(app))}" data-search="${esc(search)}"` : '';
+  // Games and web apps get a direct tracked "Play" / "Open" link on the card, so visitors don't need the details page first.
+  const quick = isGame(app) && (app.platforms || []).includes('Web') ? 'Play' : (app.platforms || []).length === 1 && app.platforms[0] === 'Web' ? 'Open' : '';
+  const quickLink = quick && !/github\.com/.test(app.url) ? `<a class="card-go" href="${esc(app.url)}" data-track="site" data-app="${app.slug}" aria-label="${quick} ${esc(app.name)} (opens the ${isGame(app) ? 'game' : 'app'})">${quick} ↗</a>` : '';
+  return `<article class="card${isPick(app) ? ' is-pick' : ''}"${data}>
   <div class="card-top">${tile(app)}<span class="card-tags">${isPick(app) ? PICK_MARK : ''}<small>${esc(app.owner)}</small></span></div>
   <h${level} class="card-title"><a class="card-link" href="/apps/${app.slug}/">${esc(app.name)}</a></h${level}>
   <p class="alternative">${esc(app.alternative)}</p>
   <p${whyPick || blurb ? ' class="pick-why"' : ''}>${esc(blurb || (whyPick ? app.pick : app.description))}</p>
-  <div class="card-bottom"><a class="card-category" href="${label.href}">${esc(label.text)}</a><span class="card-more" aria-hidden="true">Details →</span></div>
+  <div class="card-bottom"><a class="card-category" href="${label.href}">${esc(label.text)}</a>${quickLink}<span class="card-more" aria-hidden="true">Details →</span></div>
 </article>`;
 }
 // level: the heading level of each card's name (2 on pages where the cards sit right under the h1).
@@ -414,7 +476,7 @@ function appPage(app, all) {
       : ['Category', `<a href="/categories/${app.categorySlug}/">${esc(app.category)}</a>`],
     // Games say "Inspired by X" instead of "Alternative to X"; the facts row follows suit.
     [/^Inspired by\s/i.test(app.alternative) ? 'Inspired by' : 'Replaces', esc(app.alternative.replace(/^(Alternative to|Inspired by)\s*/i, ''))],
-    ['Platforms', esc((app.platforms || []).join(', '))],
+    ['Platforms', (app.platforms || []).map(p => PLATFORM_PAGES[p] ? `<a href="/platforms/${PLATFORM_PAGES[p].slug}/">${esc(p)}</a>` : esc(p)).join(', ')],
     ['License', esc(app.license)],
     ['Price', esc(app.price)],
     ['Made by', esc(app.maker || (app.group === 'emukey' ? app.owner : ''))],
@@ -476,15 +538,17 @@ function appPage(app, all) {
   </section>` : '';
 
   // Titles: "Name: Alternative to X | RemadeByAI", dropping the site name when it would get cut off in search results.
-  const fullTitle = `${app.name}: ${app.alternative} | RemadeByAI`;
-  const title = fullTitle.length <= 65 ? fullTitle : `${app.name}: ${app.alternative}`;
+  const title = appTitle(app);
   const page = `${SITE}/apps/${app.slug}/`;
   const shotsAbs = (app.screenshots || []).map(s => /^https?:/.test(s.src) ? s.src : SITE + s.src);
   const firstLocal = (app.screenshots || []).find(s => imageSize(s.src));
-  const preview = firstLocal ? { src: firstLocal.src, ...imageSize(firstLocal.src), alt: firstLocal.alt } : OG_DEFAULT;
+  // Link preview: the 1200 x 630 card from tools/make-og-cards.py, else the first screenshot, else the site image.
+  const ogCard = `/assets/og/${app.slug}.jpg`;
+  const preview = fs.existsSync(path.join(ROOT, ogCard)) ? { src: ogCard, w: 1200, h: 630, alt: `${app.name}: ${app.alternative}, on RemadeByAI` }
+    : firstLocal ? { src: firstLocal.src, ...imageSize(firstLocal.src), alt: firstLocal.alt } : OG_DEFAULT;
   const offers = appOffers(app);
   const software = {
-    '@context': 'https://schema.org', '@type': isGame(app) ? 'VideoGame' : 'SoftwareApplication', '@id': `${page}#app`, name: app.name,
+    '@context': 'https://schema.org', '@type': isGame(app) ? ['VideoGame', 'SoftwareApplication'] : 'SoftwareApplication', '@id': `${page}#app`, name: app.name,
     description: app.description, applicationCategory: APP_CATEGORY[app.category] || 'UtilitiesApplication',
     applicationSubCategory: isGame(app) ? main.name : app.category, url: app.url, mainEntityOfPage: page,
     ...(isGame(app) ? { genre: app.genreList.map(g => g.name) } : {}),
@@ -494,10 +558,8 @@ function appPage(app, all) {
     ...(shotsAbs.length ? { screenshot: shotsAbs, image: shotsAbs[0] } : {}),
     ...(offers ? { offers } : {}),
     ...(app.maker || app.group === 'emukey' ? { author: { '@type': 'Organization', name: app.maker || app.owner } } : {}),
-    // Our own editorial review, when there is one. Never for EmuKey's own apps (that would be self-review),
-    // and never built from the third-party quotes under "What people say".
-    ...(app.review && app.group !== 'emukey' ? { review: { '@type': 'Review', datePublished: app.review.date,
-      reviewBody: app.review.body, author: { '@type': 'Organization', name: app.review.author || 'RemadeByAI' } } } : {}),
+    // No Review markup: our reviews have no scores (owner's choice, 2026-12-11), and Google only accepts a Review
+    // with a reviewRating. Never build review markup from the third-party quotes under "What people say" either.
   };
   const trail = isGame(app)
     ? [['Games', '/games/'], [main.name, `/games/${main.slug}/`]]
@@ -529,6 +591,7 @@ ${facts.map(([k, v]) => `      <div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n'
   ${buzz}
   ${reviewSection}
   ${relatedHtml}
+  ${subscribeInline(isGame(app) ? 'Get new games in your inbox every Friday.' : 'Get new AI-built apps in your inbox every Friday.')}
   ${badgeBox(app)}
 </div>
 ${foot}`;
@@ -600,7 +663,7 @@ function badgeBox(app) {
   <details class="badge-box">
     <summary>Made ${esc(app.name)}? Add a “Listed on RemadeByAI” badge to your README</summary>
     <div class="badge-body">
-      <p class="badge-previews"><img src="/assets/badge/listed-dark.svg" alt="${BADGE.alt} (dark)" width="172" height="28"> <img src="/assets/badge/listed-light.svg" alt="${BADGE.alt} (light)" width="172" height="28"></p>
+      <p class="badge-previews"><img src="/assets/badge/listed-dark.svg" alt="${BADGE.alt} (dark)" width="172" height="28" loading="lazy"> <img src="/assets/badge/listed-light.svg" alt="${BADGE.alt} (light)" width="172" height="28" loading="lazy"></p>
       ${snippetBox('Markdown, dark badge', s.dark)}
       ${snippetBox('Markdown, light badge', s.light)}
       <p class="muted">Want it to follow the reader's light or dark mode on GitHub? See <a href="/badge/?app=${app.slug}">the badge page</a>.</p>
@@ -689,10 +752,9 @@ const itemList = (name, apps) => ({
 // Home page: who runs the site, and the site search (Google can use it for a search box).
 function siteJsonLd() {
   return { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'EmuKey LLC', url: 'https://emukey.com/', logo: `${SITE}/assets/icon-512.png` },
-    { '@type': 'WebSite', '@id': `${SITE}/#site`, name: 'RemadeByAI', url: `${SITE}/`, publisher: { '@id': `${SITE}/#org` },
-      description: 'A directory of practical software built with AI: familiar tools rebuilt around how people actually work.',
-      potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE}/apps/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } },
+    { ...PUBLISHER, '@context': undefined },
+    { '@type': 'WebSite', '@id': `${SITE}/#site`, name: 'RemadeByAI', url: `${SITE}/`, publisher: { '@id': PUBLISHER['@id'] },
+      description: 'A hand-checked directory of apps and games built with AI: familiar software rebuilt around how people actually work.' },
   ] };
 }
 // GitHub Pages serves 404.html for any missing address. Kept out of search results; links use the site root.
@@ -726,14 +788,15 @@ function subscribedPage(confirmed, newest) {
 ${foot}`;
 }
 
-function listPage({ canonical, title, description, label, heading, intro, apps, extra = '', jsonLd = [] }) {
-  return `${head({ title, description, canonical, jsonLd })}
+function listPage({ canonical, title, description, label, heading, intro, apps, extra = '', after = '', jsonLd = [], noindex = false }) {
+  return `${head({ title, description, canonical, jsonLd, noindex })}
 <div class="wrap list-page">
   <p class="section-label">✦ ${esc(label)}</p>
   <h1 class="page-title">${heading}</h1>
   <p class="page-intro">${intro}</p>
   ${extra}
   ${cardGrid(apps, 2)}
+  ${after}
 </div>
 ${foot}`;
 }
@@ -812,11 +875,20 @@ function platformPage(g) {
   const counts = games.length ? `${plural(apps.length, 'app')} and ${plural(games.length, 'game')}` : plural(n, 'app');
   const where = g.platform === 'Web' ? 'for the web' : `for ${g.platform}`;
   const sample = andList([...apps].sort(byNewest).slice(0, 3).map(a => a.name));
-  const block = (id, title, list, more) => list.length ? `
+  // The first PLATFORM_CARDS (newest) as cards, then every listing A to Z as a short row: keeps the page light.
+  const block = (id, title, list, more) => {
+    if (!list.length) return '';
+    const top = [...list].sort(byNewest).slice(0, PLATFORM_CARDS);
+    const rest = list.filter(a => !top.includes(a));
+    return `
   <section class="app-section" aria-labelledby="${id}">
     <div class="block-head"><h2 id="${id}">${title} <small class="muted">${list.length}</small></h2>${more}</div>
-    ${cardGrid(list)}
-  </section>` : '';
+    ${rest.length ? `<h3 class="sub-count">Newest ${top.length}</h3>` : ''}
+    ${cardGrid(top)}
+    ${rest.length ? `<h3 class="sub-count">The other ${rest.length}, A to Z</h3>\n    ${compactList(rest)}` : ''}
+  </section>`;
+  };
+  const cats = categoriesOf(apps).sort((a, b) => b.apps.length - a.apps.length).slice(0, 12);
   return `${head({ title: `${g.heading} | RemadeByAI`, canonical: `/platforms/${g.slug}/`,
     description: `${counts} ${where} built with AI, including ${sample}. Alternatives to familiar software, listed on RemadeByAI.`,
     jsonLd: [itemList(g.heading, [...apps, ...games]), breadcrumbs([['Home', '/'], ['Platforms', '/platforms/'], [g.platform, `/platforms/${g.slug}/`]])] })}
@@ -826,9 +898,16 @@ function platformPage(g) {
   <p class="page-intro">${counts} that run ${g.platform === 'Web' ? 'in a web browser' : `on ${esc(g.platform)}`}.${g.note ? ' ' + esc(g.note) : ''} See <a href="/platforms/">other platforms</a>.</p>
   ${block('platform-apps', 'Apps', apps, `<a href="/apps/?platform=${encodeURIComponent(g.platform)}">Filter these apps →</a>`)}
   ${block('platform-games', 'Games', games, `<a href="/games/?platform=${encodeURIComponent(g.platform)}">Filter these games →</a>`)}
+  ${cats.length ? `<h2 class="sub-title">${esc(g.platform)} apps by category</h2>\n  ${categoryChips(cats)}` : ''}
 </div>
 ${foot}`;
 }
+const PLATFORM_CARDS = 24;
+// Short rows (name, what it replaces, section) for long lists.
+const compactList = apps => `<ul class="compact-list">\n${[...apps].sort(byName).map(a => {
+  const label = sectionLink(a);
+  return `  <li><a href="/apps/${a.slug}/">${esc(a.name)}</a><span>${esc(a.alternative)}</span><a class="card-category" href="${label.href}">${esc(label.text)}</a></li>`;
+}).join('\n')}\n</ul>`;
 // Chip lists for the hubs, the categories page and the home page.
 const topicChips = topics => `<ul class="category-list">\n${topics.map(t =>
   `  <li><a href="/alternatives/${t.slug}/"><span>${esc(t.name)}</span><small>${t.apps.length}</small></a></li>`).join('\n')}\n</ul>`;
@@ -1044,7 +1123,7 @@ function articlePage(a, all) {
       ${byline(a)}
       ${a.disclosure ? `<p class="article-disclosure"><strong>Disclosure:</strong> ${inlineMd(a.disclosure)}</p>` : ''}
     </div>
-    ${a.heroImage ? `<figure class="article-hero-img"><img src="${esc(a.image)}" alt="${esc(a.imageAlt)}"${size ? ` width="${size.w}" height="${size.h}"` : ''} decoding="async"></figure>` : ''}
+    ${a.heroImage ? `<figure class="article-hero-img"><img src="${esc(a.image)}" alt="${esc(a.imageAlt)}"${size ? ` width="${size.w}" height="${size.h}"` : ''} fetchpriority="high" decoding="async"></figure>` : ''}
   </header>
   <div class="article-intro-row">
     <div class="article-intro prose">${a.body.intro}</div>
@@ -1063,7 +1142,7 @@ ${a.body.parts.map(p => `    <section class="article-part" id="${p.id}" aria-lab
 ${foot}`;
 }
 function newsIndexPage(articles) {
-  return `${head({ title: 'News | RemadeByAI', canonical: '/news/',
+  return `${head({ title: 'News: apps and games built with AI | RemadeByAI', canonical: '/news/',
     description: 'News, analysis and weekly roundups about apps and games built with AI, from the editors of the RemadeByAI directory.',
     jsonLd: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'RemadeByAI News', url: `${SITE}/news/`, publisher: PUBLISHER,
       mainEntity: { '@type': 'ItemList', itemListElement: articles.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + articleUrl(a), name: a.title })) } },
@@ -1071,6 +1150,7 @@ function newsIndexPage(articles) {
 <div class="wrap list-page news-page">
   <p class="section-label">✦ News</p>
   <div class="news-top"><h1 class="page-title">RemadeByAI News</h1><p class="page-intro">Analysis, data and weekly roundups about the software people are building with AI, from the team that checks every listing in the directory. Read how we work in our <a href="/editorial/">editorial policy</a>, or follow along with the <a href="/feed.xml">RSS feed</a>.</p></div>
+  ${subscribeInline('Get every story and new listing in one email each Friday.')}
   <div class="news-grid">
 ${articles.map((a, i) => newsCard(a, i === 0)).join('\n')}
   </div>
@@ -1197,7 +1277,7 @@ function directoryPage({ canonical, title, description, label, heading, intro, i
   </div>
   <p class="also" hidden><a href="${also.href}" data-also="${also.href}">${esc(also.text)}</a></p>
   <div class="cards" id="all-apps">
-${az.map(a => card(a, 2)).join('\n')}
+${az.map(a => card(a, 2, { withData: true })).join('\n')}
   </div>
   <div class="empty" hidden><strong>No matching ${noun}s</strong><p>Try a different search or reset the filters.</p><button class="button" type="button" id="reset">Reset filters</button></div>
 </section>
@@ -1206,8 +1286,9 @@ ${foot}`;
 // All apps (/apps/): every app (not games), A to Z with search and filters. Kept off the home page.
 function allAppsPage(apps, categories) {
   return directoryPage({
-    canonical: '/apps/', title: 'All apps | RemadeByAI', label: 'All apps', heading: 'All apps', noun: 'app',
-    description: 'Every AI-built app and alternative to familiar software on RemadeByAI, A to Z, with search and filters.',
+    canonical: '/apps/', title: siteTitle(`${apps.length} AI-built apps: alternatives to familiar software`), label: 'All apps', heading: 'All apps', noun: 'app',
+    description: `All ${apps.length} AI-built apps on RemadeByAI, A to Z, with search and filters: free and open-source alternatives to Photoshop, Office, Notion and more.`,
+    jsonLd: [itemList('AI-built apps', [...apps].sort(byName)), breadcrumbs([['Home', '/'], ['All apps', '/apps/']])],
     intro: `Every app in the directory, A to Z. <a href="/categories/">Browse by category</a> or see what's <a href="/new/">new</a>. Games have <a href="/games/">their own section</a>.`,
     items: apps, groups: [['all', 'All apps'], ['open', 'Open source']],
     filters: filterOptions(categories, apps), also: { href: '/games/', text: 'Looking for a game? Search the games' },
@@ -1427,7 +1508,7 @@ function pressPage({ apps, software, games, categories, genres, picks, articles 
     ['$0', 'to be listed; we sell no listings, rankings or reviews'],
   ];
   const boiler = `RemadeByAI (remadebyai.com) is a free directory of software built mostly with AI: ${software.length} apps and ${games.length} games so far, each checked by hand to make sure it works today and that it really was built with AI. It also publishes data stories on AI-built software. RemadeByAI is run by EmuKey LLC.`;
-  return `${head({ title: 'Press kit | RemadeByAI', canonical: '/press/',
+  return `${head({ title: 'Press kit: facts, data and logos | RemadeByAI', canonical: '/press/',
     description: `Facts, data, logos and contacts for writing about RemadeByAI, a hand-checked directory of ${software.length} apps and ${games.length} games built with AI.` })}
 <section class="wrap list-page editorial-page press-page" aria-labelledby="press-title">
   <p class="section-label">✦ Press</p>
@@ -1496,7 +1577,7 @@ function main() {
 
   for (const app of apps) write(`apps/${app.slug}/index.html`, appPage(app, apps));
 
-  write('categories/index.html', `${head({ title: 'Categories | RemadeByAI', description: 'Browse AI-built apps and alternatives to familiar software by category.', canonical: '/categories/' })}
+  write('categories/index.html', `${head({ title: 'AI-built apps and games by category | RemadeByAI', description: `Browse ${software.length} AI-built apps in ${categories.length} categories and ${games.length} games in ${genres.length} genres: alternatives to familiar software, by what they do.`, canonical: '/categories/' })}
 <div class="wrap list-page">
   <p class="section-label">✦ Categories</p>
   <h1 class="page-title">Browse apps and games</h1>
@@ -1513,12 +1594,24 @@ function main() {
 </div>
 ${foot}`);
   for (const c of categories) {
+    const intro = CATEGORY_INTROS[c.name];
+    if (!intro) throw new Error(`Category "${c.name}" has no intro: add one to CATEGORY_INTROS in build.js.`);
+    const title = categoryTitle(c);
+    // Related: the alternatives pages and platforms that share apps with this category.
+    const relTopics = topics.filter(t => t.apps.some(a => a.categorySlug === c.slug));
+    const relPlatforms = platforms.filter(g => g.apps.some(a => a.categorySlug === c.slug));
+    const related = relTopics.length || relPlatforms.length ? `<h2 class="sub-title">Related</h2>
+  ${relTopics.length ? topicChips(relTopics) : ''}
+  ${relPlatforms.length ? platformChips(relPlatforms) : ''}` : '';
+    const noun = /tools$/i.test(c.name) ? 'tool' : 'app';
     write(`categories/${c.slug}/index.html`, listPage({
-      canonical: `/categories/${c.slug}/`, title: `${categoryTitle(c)} | RemadeByAI`,
-      description: categoryDescription(c),
+      canonical: `/categories/${c.slug}/`, title: siteTitle(title.replace(/^AI-built/, `${c.apps.length} AI-built`)),
+      description: categoryDescription(c), noindex: c.apps.length < MIN_TOPIC_APPS,
       jsonLd: [itemList(`${c.name} apps`, [...c.apps].sort(byName)), breadcrumbs([['Home', '/'], ['Categories', '/categories/'], [c.name, `/categories/${c.slug}/`]])],
-      label: 'Category', heading: esc(c.name), intro: `${c.apps.length} ${c.apps.length === 1 ? 'app' : 'apps'}. <a href="/categories/">All categories</a>`,
-      apps: [...c.apps].sort(byName),
+      label: 'Category', heading: esc(title.charAt(0).toUpperCase() + title.slice(1)),
+      intro: `${esc(intro)} ${plural(c.apps.length, noun)}. <a href="/categories/">All categories</a>`,
+      extra: `<p class="maker-cta">Built a ${esc(c.name.split(' ').map(w => w === w.toUpperCase() ? w : w.toLowerCase()).join(' '))} ${noun} with AI? <a href="/list/">List it free →</a></p>`,
+      apps: [...c.apps].sort(byName), after: related,
     }));
   }
   write('categories/games/index.html', redirectPage('/games/'));
@@ -1555,14 +1648,19 @@ ${foot}`);
   write('editorial/index.html', partialPage({ canonical: '/editorial/', title: 'Editorial policy | RemadeByAI', partial: 'editorial.html',
     description: 'Who owns RemadeByAI, how we choose and check listings, how we write news, how we handle corrections and how to reach the editors.' }));
 
+  const latest = newest.slice(0, NEW_PAGE_ITEMS);
   write('new/index.html', listPage({
-    canonical: '/new/', title: 'New arrivals | RemadeByAI', description: 'The latest AI-built apps added to RemadeByAI.',
-    label: 'New arrivals', heading: 'Newest apps and games', intro: 'Every app and game on RemadeByAI, most recently listed first. Follow new listings with the <a href="/feed.xml">RSS feed</a>.',
-    apps: newest,
+    canonical: '/new/', title: siteTitle('New arrivals: the newest AI-built apps and games'),
+    description: `The ${latest.length} newest of ${apps.length} AI-built apps and games on RemadeByAI, most recent first. New listings go up several times a week, each checked by hand.`,
+    jsonLd: [itemList('Newest apps and games', latest), breadcrumbs([['Home', '/'], ['New arrivals', '/new/']])],
+    label: 'New arrivals', heading: 'Newest apps and games',
+    intro: `The ${latest.length} most recent of our ${apps.length} listings, newest first. For everything, see <a href="/apps/">all apps</a> and <a href="/games/">all games</a>, or follow new listings with the <a href="/feed.xml">RSS feed</a>.`,
+    extra: subscribeInline('Get new listings in one email each Friday.'),
+    apps: latest,
   }));
 
   write('apps/index.html', allAppsPage(software, categories));
-  write('about/index.html', partialPage({ canonical: '/about/', title: 'About | RemadeByAI', partial: 'about.html',
+  write('about/index.html', partialPage({ canonical: '/about/', title: 'About RemadeByAI: who checks the listings', partial: 'about.html',
     description: 'RemadeByAI is a directory from EmuKey LLC of practical software that rebuilds familiar tools with AI.' }));
   write('badge/index.html', badgePage(apps));
   const picks = apps.filter(isPick);
@@ -1601,14 +1699,14 @@ ${foot}`);
     ...articles.filter(a => !a.canonical).map(a => [`/news/${a.slug}/`, (a.updated || a.published).slice(0, 10)]),
     ...Object.values(AUTHORS).map(au => [`/news/authors/${au.slug}/`]), ['/alternatives/', newestOf(topics.flatMap(t => t.apps))], ['/platforms/', all],
     ...topics.map(t => [`/alternatives/${t.slug}/`, newestOf(t.apps)]), ...platforms.map(g => [`/platforms/${g.slug}/`, newestOf(g.apps)]),
-    ...genres.map(g => [`/games/${g.slug}/`, newestOf(g.apps)]), ...categories.map(c => [`/categories/${c.slug}/`, newestOf(c.apps)]), ...apps.map(a => [`/apps/${a.slug}/`, appDate(a)])];
+    ...genres.map(g => [`/games/${g.slug}/`, newestOf(g.apps)]), ...categories.filter(c => c.apps.length >= MIN_TOPIC_APPS).map(c => [`/categories/${c.slug}/`, newestOf(c.apps)]), ...apps.map(a => [`/apps/${a.slug}/`, appDate(a)])];
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n')}
 </urlset>
 `);
   // The repo's notes and Worker code are served by GitHub Pages too; keep them out of search results.
-  write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /docs/\nDisallow: /clicks-worker/\nDisallow: /forms-worker/\nDisallow: /partials/\nDisallow: /articles/\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/news-sitemap.xml\n`);
+  write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /docs/\nDisallow: /clicks-worker/\nDisallow: /forms-worker/\nDisallow: /partials/\nDisallow: /articles/\nDisallow: /tools/\nDisallow: /.github/\nDisallow: /README.md\nDisallow: /projects.json\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/news-sitemap.xml\n`);
   write('llms.txt', llmsTxt({ apps, software, games, categories, genres, topics, platforms, articles, picks }));
   write('404.html', notFoundPage(newest));
   if (NEWSLETTER.user) {

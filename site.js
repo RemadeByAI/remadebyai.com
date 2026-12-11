@@ -116,11 +116,14 @@
   document.addEventListener('click', event => { if (!form.contains(event.target)) close(); });
   form.addEventListener('focusout', () => setTimeout(() => { if (!form.contains(document.activeElement)) close(); }, 150));
 
-  // Put the text cursor in the box when a page opens, so visitors can just start typing. Only on
+  // Put the text cursor in the box when /apps/ or /games/ opens, so visitors can just start typing. Only on
   // computers with a mouse (on phones and tablets it would pop up the on-screen keyboard), never when
   // the address has a #section to jump to or the visitor has already clicked or tabbed somewhere,
   // and without scrolling the page. The suggestions list stays closed until they type.
   const autofocus = () => {
+    // Only on the two directory pages, where searching is the point; elsewhere it would skip keyboard
+    // and screen reader users past the skip link and the main navigation.
+    if (!/^\/(apps|games)\/$/.test(location.pathname)) return;
     if (location.hash || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     if (document.activeElement && document.activeElement !== document.body) return;
     quietFocus = true;

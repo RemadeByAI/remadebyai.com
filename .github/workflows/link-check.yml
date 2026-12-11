@@ -1,0 +1,28 @@
+# Weekly check of every listing's outbound links (site, download, source). When some fail, it opens an
+# issue "Broken listing links" (or comments on the open one) with the list. Run it by hand from the
+# Actions tab too.
+name: Weekly link check
+on:
+  schedule:
+    - cron: '0 15 * * 1' # Mondays 15:00 UTC (9 AM Central)
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/check-links.js broken.md
+      - name: Open or update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s broken.md ]; then echo "All links work."; exit 0; fi
+          num=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "Broken listing links"' --json number --jq '.[0].number')
+          if [ -n "$num" ]; then gh issue comment "$num" --repo "$GITHUB_REPOSITORY" --body-file broken.md
+          else gh issue create --repo "$GITHUB_REPOSITORY" --title "Broken listing links" --body-file broken.md; fi

@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#090d0b">
   <meta name="color-scheme" content="dark">
   <meta name="darkreader-lock">
-  <meta name="description" content="Discover AI-built apps and independent alternatives to familiar software. A project from EmuKey LLC.">
-  <title>RemadeByAI — Familiar software. Rebuilt with AI.</title>
+  <meta name="description" content="A hand-checked directory of 500+ apps and games built with AI: free and open-source alternatives to Photoshop, Office, Notion and more. No paid rankings.">
+  <title>RemadeByAI: 500+ AI-built apps, games and software alternatives</title>
   <link rel="canonical" href="https://remadebyai.com/">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="RemadeByAI">
   <meta property="og:title" content="RemadeByAI: Familiar software. Rebuilt with AI.">
-  <meta property="og:description" content="Discover AI-built apps and independent alternatives to familiar software. A project from EmuKey LLC.">
+  <meta property="og:description" content="A hand-checked directory of 500+ apps and games built with AI: free and open-source alternatives to Photoshop, Office, Notion and more. No paid rankings.">
   <meta property="og:url" content="https://remadebyai.com/">
   <meta property="og:image" content="https://remadebyai.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -36,13 +36,13 @@
   </script>
 <!-- build:assets -->
   <script>(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';var d=document.documentElement;d.setAttribute('data-theme',t);if(t==='light'){var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content='light';m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#f5f8f3'}})();</script>
-  <link rel="stylesheet" href="/styles.css?v=915b787eef">
-  <script src="/site.js?v=99dde2b378" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=06c641bb7a">
+  <script src="/site.js?v=ce71f70a21" defer></script>
   <link rel="alternate" type="application/rss+xml" title="RemadeByAI: new apps and news" href="https://remadebyai.com/feed.xml">
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"0f5ef649282441df8c6138452124737d"}'></script>
 <!-- /build:assets -->
 <!-- build:jsonld -->
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://remadebyai.com/#org","name":"EmuKey LLC","url":"https://emukey.com/","logo":"https://remadebyai.com/assets/icon-512.png"},{"@type":"WebSite","@id":"https://remadebyai.com/#site","name":"RemadeByAI","url":"https://remadebyai.com/","publisher":{"@id":"https://remadebyai.com/#org"},"description":"A directory of practical software built with AI: familiar tools rebuilt around how people actually work.","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://remadebyai.com/apps/?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NewsMediaOrganization","@id":"https://remadebyai.com/#publisher","name":"RemadeByAI","url":"https://remadebyai.com/","logo":{"@type":"ImageObject","url":"https://remadebyai.com/assets/icon-512.png","width":512,"height":512},"email":"info@remadebyai.com","parentOrganization":{"@type":"Organization","name":"EmuKey LLC","url":"https://emukey.com/"},"publishingPrinciples":"https://remadebyai.com/editorial/","correctionsPolicy":"https://remadebyai.com/editorial/#corrections","ethicsPolicy":"https://remadebyai.com/editorial/#independence","ownershipFundingInfo":"https://remadebyai.com/editorial/#ownership"},{"@type":"WebSite","@id":"https://remadebyai.com/#site","name":"RemadeByAI","url":"https://remadebyai.com/","publisher":{"@id":"https://remadebyai.com/#publisher"},"description":"A hand-checked directory of apps and games built with AI: familiar software rebuilt around how people actually work."}]}</script>
 <!-- /build:jsonld -->
 </head>
 <body id="top">
@@ -53,7 +53,7 @@
     <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="35" height="35"><span>RemadeBy<em>AI</em><small>.com</small></span></a>
     <nav aria-label="Main navigation"><a href="/categories/">Categories</a><a href="/games/">Games</a><a href="/new/">New</a><a href="/picks/">Picks</a><a href="/apps/">All apps</a><a href="/news/">News</a><a href="/about/">About</a><a href="/list/">List your app</a></nav>
     <form class="site-search" action="/apps/" method="get" role="search" data-clicks="https://remadebyai-clicks.remadebyai.workers.dev/click">
-      <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
+      <label><span class="visually-hidden">Search all apps and games</span><input type="search" name="q" role="combobox" placeholder="Search apps, e.g. Photoshop" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false"></label>
       <ul class="site-search-results" id="site-search-results" role="listbox" aria-label="Matching apps" hidden></ul>
     </form>
     <div class="theme-switch" role="group" aria-label="Color theme">
@@ -68,12 +68,13 @@
   <section class="wrap hero" aria-labelledby="hero-title">
     <div class="hero-copy">
       <h1 id="hero-title">Familiar software. <em>Rebuilt with AI.</em></h1>
+      <p class="hero-lede">Discover AI-built apps and games, and independent alternatives to the software you use every day.</p>
+      <p class="hero-trust">Every listing checked by hand · Free to list · No paid rankings</p>
       <p class="hero-tokens"><button type="button" class="tok-replay" aria-label="Usage meter, 97% used. Replay" title="Usage: 97% used. Resets in 4 hours. Click to replay."><svg class="tok-ring" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle class="tok-track" cx="10" cy="10" r="7.5"/><circle class="tok-fill" cx="10" cy="10" r="7.5" pathLength="100"/></svg></button>Not everybody has the tokens to remake an app.<span>So we find the ones AI already built, and list them here.</span></p>
-      <p>Discover AI-built apps and independent alternatives to the software you use every day.</p>
       <div class="hero-actions"><a class="button primary" href="/apps/">Browse all apps</a><a class="button" href="/games/">Games</a><a class="button" href="/categories/">Categories</a>
       <p class="hero-stats">
 <!-- build:stats -->
-310 apps in 29 categories · 226 games in 22 genres
+309 apps in 29 categories · 225 games in 22 genres
 <!-- /build:stats -->
       </p>
       </div>
@@ -109,47 +110,47 @@
   <section class="wrap home-block home-new home-popular" id="popular" aria-labelledby="popular-title">
     <div class="block-head"><h2 id="popular-title">Popular this week <small>last 7 days</small></h2><a href="/news/where-visitors-come-from-2026-12/">How we count →</a></div>
 <div class="cards">
-<article class="card" data-group="open" data-category="tv" data-platform="Android" data-price="Free" data-licence="MIT" data-search="layby alternative to carstream and aa mirror your web players, live tv and a screensaver on the android auto screen for when you are parked; the picture hides as soon as the car moves. tv open source macchinina android mit free android auto car screen live tv iptv parked video in car spotify lyrics">
+<article class="card">
   <div class="card-top"><span class="tile" aria-hidden="true">🚗</span><span class="card-tags"><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/layby/">Layby</a></h3>
   <p class="alternative">Alternative to CarStream and AA Mirror</p>
   <p>Your web players, live TV and a screensaver on the Android Auto screen for when you are parked; the picture hides as soon as the car moves.</p>
   <div class="card-bottom"><a class="card-category" href="/categories/tv/">TV</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card is-pick" data-group="open" data-category="utilities" data-platform="Windows" data-price="Free" data-licence="MIT" data-search="fluidwin alternative to the windows 11 taskbar reshapes windows 11 with a dock that replaces the taskbar, a notch that shows the time, volume, music and notifications, and a glass control center. close it and windows goes back exactly as it was. utilities open source clooudfn windows mit free dock taskbar notch windows 11 macos look">
+<article class="card is-pick">
   <div class="card-top"><span class="tile capture" aria-hidden="true">◒</span><span class="card-tags"><span class="pick-mark" title="Editor's pick">★ Pick</span><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/fluidwin/">FluidWin</a></h3>
   <p class="alternative">Alternative to the Windows 11 taskbar</p>
   <p>Reshapes Windows 11 with a dock that replaces the taskbar, a notch that shows the time, volume, music and notifications, and a glass control center. Close it and Windows goes back exactly as it was.</p>
   <div class="card-bottom"><a class="card-category" href="/categories/utilities/">Utilities</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card is-pick" data-group="open" data-category="utilities" data-platform="Windows|macOS|Linux" data-price="Free" data-licence="MIT" data-search="dockly alternative to stream deck turns an old phone into a desk dashboard and control deck for your pc: clock, weather, music, system stats and big buttons for apps and shortcuts. utilities open source dharmik windows macos linux mit free stream deck old phone desk dashboard control deck macro pad claude code monitor">
+<article class="card is-pick">
   <div class="card-top"><span class="tile" aria-hidden="true">📱</span><span class="card-tags"><span class="pick-mark" title="Editor's pick">★ Pick</span><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/dockly/">Dockly</a></h3>
   <p class="alternative">Alternative to Stream Deck</p>
   <p>Turns an old phone into a desk dashboard and control deck for your PC: clock, weather, music, system stats and big buttons for apps and shortcuts.</p>
   <div class="card-bottom"><a class="card-category" href="/categories/utilities/">Utilities</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card" data-group="open" data-category="tv" data-platform="Android" data-price="Free" data-licence="GPL-3.0" data-search="opentv alternative to tivimate, iptv smarters a free, open-source iptv player for android tv, fire tv, phones and tablets, with a tv guide, recording to usb or nas, catch-up and profiles. no account, no subscription. tv open source the opentv project android gpl-3.0 free iptv m3u xtream tivimate">
+<article class="card">
   <div class="card-top"><span class="tile" aria-hidden="true">▣</span><span class="card-tags"><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/opentv/">OpenTV</a></h3>
   <p class="alternative">Alternative to TiviMate, IPTV Smarters</p>
   <p>A free, open-source IPTV player for Android TV, Fire TV, phones and tablets, with a TV guide, recording to USB or NAS, catch-up and profiles. No account, no subscription.</p>
   <div class="card-bottom"><a class="card-category" href="/categories/tv/">TV</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card is-pick" data-group="open" data-category="maps-and-gis" data-platform="Web|Windows|macOS|Linux|iOS|Android" data-price="Free" data-licence="MIT" data-search="geolibre alternative to arcgis and qgis a free, lightweight gis for viewing and analyzing map data, with over 1,000 processing tools that run right in your browser. on the web, windows, mac, linux, iphone and android. maps and gis open source qiusheng wu (opengeos) and contributors web windows macos linux ios android mit free">
+<article class="card is-pick">
   <div class="card-top"><span class="tile glance" aria-hidden="true">◎</span><span class="card-tags"><span class="pick-mark" title="Editor's pick">★ Pick</span><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/geolibre/">GeoLibre</a></h3>
   <p class="alternative">Alternative to ArcGIS and QGIS</p>
   <p>A free, lightweight GIS for viewing and analyzing map data, with over 1,000 processing tools that run right in your browser. On the web, Windows, Mac, Linux, iPhone and Android.</p>
   <div class="card-bottom"><a class="card-category" href="/categories/maps-and-gis/">Maps and GIS</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card" data-group="open" data-category="games" data-genre="rpg|action" data-platform="Web" data-price="Free" data-licence="MIT" data-search="brushwild inspired by action rpgs an open-world action rpg drawn in ballpoint and coloured pencil, in your browser on desktop, phone or gamepad. classes, skill tree, loot and dungeons. games rpg action open source kevintngo web mit free action rpg diablo-like open world hand-drawn browser game loot">
+<article class="card">
   <div class="card-top"><span class="tile" aria-hidden="true">✎</span><span class="card-tags"><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/brushwild/">Brushwild</a></h3>
   <p class="alternative">Inspired by action RPGs</p>
   <p>An open-world action RPG drawn in ballpoint and coloured pencil, in your browser on desktop, phone or gamepad. Classes, skill tree, loot and dungeons.</p>
-  <div class="card-bottom"><a class="card-category" href="/games/rpg/">RPG</a><span class="card-more" aria-hidden="true">Details →</span></div>
+  <div class="card-bottom"><a class="card-category" href="/games/rpg/">RPG</a><a class="card-go" href="https://kevintngo.github.io/procedural-rpg/" data-track="site" data-app="brushwild" aria-label="Play Brushwild (opens the game)" target="_blank" rel="noopener">Play ↗</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
 </div>
   </section>
@@ -158,47 +159,47 @@
     <div class="block-head"><h2 id="new-title">New arrivals</h2><a href="/new/">See all new apps →</a></div>
 <!-- build:new -->
 <div class="cards">
-<article class="card" data-group="indie" data-category="games" data-genre="open-world|simulation" data-platform="Web" data-price="Free" data-licence="" data-search="frontier an atmospheric wild west 3d sandbox a stylized 3d old west sandbox with a 40 by 25 km streaming world, 20 settlements, horses and wagons, gold panning, campfires and permadeath. games open world simulation source available lightning-driver web free wild west open world sandbox survival gold panning three.js browser game">
+<article class="card">
   <div class="card-top"><span class="tile" aria-hidden="true">🤠</span><span class="card-tags"><small>Source available</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/frontier-wild-west/">Frontier</a></h3>
   <p class="alternative">An atmospheric Wild West 3D sandbox</p>
   <p>A stylized 3D Old West sandbox with a 40 by 25 km streaming world, 20 settlements, horses and wagons, gold panning, campfires and permadeath.</p>
-  <div class="card-bottom"><a class="card-category" href="/games/open-world/">Open world</a><span class="card-more" aria-hidden="true">Details →</span></div>
+  <div class="card-bottom"><a class="card-category" href="/games/open-world/">Open world</a><a class="card-go" href="https://lightning-driver.github.io/Frontier/" data-track="site" data-app="frontier-wild-west" aria-label="Play Frontier (opens the game)" target="_blank" rel="noopener">Play ↗</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card" data-group="indie" data-category="games" data-genre="action|cozy-and-relaxing" data-platform="Web" data-price="Free" data-licence="" data-search="bento's box a cozy 3d forest action game with a bento-box cat play squish, a cat with a bento box backpack and chopsticks, rescuing bento buddies from smoky shades in a lantern-lit procedural forest. games action cozy and relaxing source available tryagainfpv web free cozy cat bento 3d forest action browser game">
+<article class="card">
   <div class="card-top"><span class="tile" aria-hidden="true">🍱</span><span class="card-tags"><small>Source available</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/bentos-box/">Bento's Box</a></h3>
   <p class="alternative">A cozy 3D forest action game with a bento-box cat</p>
   <p>Play Squish, a cat with a bento box backpack and chopsticks, rescuing bento buddies from smoky Shades in a lantern-lit procedural forest.</p>
-  <div class="card-bottom"><a class="card-category" href="/games/action/">Action</a><span class="card-more" aria-hidden="true">Details →</span></div>
+  <div class="card-bottom"><a class="card-category" href="/games/action/">Action</a><a class="card-go" href="https://tryagainfpv.github.io/bentos-box/" data-track="site" data-app="bentos-box" aria-label="Play Bento's Box (opens the game)" target="_blank" rel="noopener">Play ↗</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card" data-group="indie" data-category="games" data-genre="shooter|action" data-platform="Web" data-price="Free" data-licence="" data-search="depths of the arcane a short first-person dungeon shooter with magic a battle-mage descends five maze levels, finding the golden key on each and fighting creatures with energy balls, to face what guards the final door. games shooter action source available therealcromell web free first-person dungeon maze mage fps browser game">
+<article class="card">
   <div class="card-top"><span class="tile" aria-hidden="true">🔮</span><span class="card-tags"><small>Source available</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/depths-of-the-arcane/">Depths of the Arcane</a></h3>
   <p class="alternative">A short first-person dungeon shooter with magic</p>
   <p>A battle-mage descends five maze levels, finding the golden key on each and fighting creatures with energy balls, to face what guards the final door.</p>
-  <div class="card-bottom"><a class="card-category" href="/games/shooter/">Shooter</a><span class="card-more" aria-hidden="true">Details →</span></div>
+  <div class="card-bottom"><a class="card-category" href="/games/shooter/">Shooter</a><a class="card-go" href="https://therealcromell.github.io/Depths-of-the-Arcane/" data-track="site" data-app="depths-of-the-arcane" aria-label="Play Depths of the Arcane (opens the game)" target="_blank" rel="noopener">Play ↗</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card" data-group="open" data-category="games" data-genre="simulation|adventure" data-platform="Web" data-price="Free" data-licence="MIT" data-search="rising tide island survival where the sea rises every night you wash up on a small island with 30 days before the sea takes it: gather, craft an axe and rope, build a raft and launch before the last night. games simulation adventure open source stefanrows web mit free survival crafting island raft three.js top-down browser game">
+<article class="card">
   <div class="card-top"><span class="tile" aria-hidden="true">🌊</span><span class="card-tags"><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/rising-tide/">Rising Tide</a></h3>
   <p class="alternative">Island survival where the sea rises every night</p>
   <p>You wash up on a small island with 30 days before the sea takes it: gather, craft an axe and rope, build a raft and launch before the last night.</p>
   <div class="card-bottom"><a class="card-category" href="/games/simulation/">Simulation</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card" data-group="indie" data-category="games" data-genre="racing-and-driving" data-platform="Web" data-price="Free" data-licence="" data-search="apex horizon a 3d sunset arcade racer in the browser a 3d arcade racer with real tyre physics, seven ai rivals, nitro, drift, tv-camera replays and a four-round championship on seaside and mountain circuits. games racing and driving source available megnect web free racing 3d arcade racer three.js championship drift browser game">
+<article class="card">
   <div class="card-top"><span class="tile" aria-hidden="true">🏎️</span><span class="card-tags"><small>Source available</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/apex-horizon/">APEX HORIZON</a></h3>
   <p class="alternative">A 3D sunset arcade racer in the browser</p>
   <p>A 3D arcade racer with real tyre physics, seven AI rivals, nitro, drift, TV-camera replays and a four-round championship on seaside and mountain circuits.</p>
-  <div class="card-bottom"><a class="card-category" href="/games/racing-and-driving/">Racing and driving</a><span class="card-more" aria-hidden="true">Details →</span></div>
+  <div class="card-bottom"><a class="card-category" href="/games/racing-and-driving/">Racing and driving</a><a class="card-go" href="https://megnect.github.io/claude-vero/" data-track="site" data-app="apex-horizon" aria-label="Play APEX HORIZON (opens the game)" target="_blank" rel="noopener">Play ↗</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card" data-group="indie" data-category="games" data-genre="racing-and-driving|action" data-platform="Web" data-price="Free" data-licence="" data-search="ciotolaracing top-down pixel-art combat racing with friends three-lap pixel-art races where you shoot, drop mines and throw molotovs, then spend scrap coins on weapons, solo, split-screen, online or with phones as controllers. games racing and driving action source available marcoladuu web free combat racing top-down pixel art multiplayer split screen party game browser game">
+<article class="card">
   <div class="card-top"><span class="tile" aria-hidden="true">🏁</span><span class="card-tags"><small>Source available</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/ciotolaracing/">CiotolaRacing</a></h3>
   <p class="alternative">Top-down pixel-art combat racing with friends</p>
   <p>Three-lap pixel-art races where you shoot, drop mines and throw molotovs, then spend scrap coins on weapons, solo, split-screen, online or with phones as controllers.</p>
-  <div class="card-bottom"><a class="card-category" href="/games/racing-and-driving/">Racing and driving</a><span class="card-more" aria-hidden="true">Details →</span></div>
+  <div class="card-bottom"><a class="card-category" href="/games/racing-and-driving/">Racing and driving</a><a class="card-go" href="https://marcoladuu.github.io/CiotolaRacing/" data-track="site" data-app="ciotolaracing" aria-label="Play CiotolaRacing (opens the game)" target="_blank" rel="noopener">Play ↗</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
 </div>
 <!-- /build:new -->
@@ -207,47 +208,47 @@
     <div class="block-head"><h2 id="picks-title">Editor's picks</h2><a href="/picks/">All picks →</a></div>
 <!-- build:picks -->
 <div class="cards">
-<article class="card is-pick" data-group="open" data-category="graphics" data-platform="macOS" data-price="Free" data-licence="MIT" data-search="compositor alternative to adobe photoshop a free, native mac image editor built around a photoshop-style workflow, with layers, masks, adjustment layers, selections, retouching tools and filters. graphics open source robbie tilton macos mit free photoshop adobe photoshop image editor photo editor layers psd mac gimp">
+<article class="card is-pick">
   <div class="card-top"><span class="tile" aria-hidden="true">◈</span><span class="card-tags"><span class="pick-mark" title="Editor's pick">★ Pick</span><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/compositor/">Compositor</a></h3>
   <p class="alternative">Alternative to Adobe Photoshop</p>
   <p class="pick-why">A 12 MB Photoshop-style editor for the Mac that readers found far easier than GIMP.</p>
   <div class="card-bottom"><a class="card-category" href="/categories/graphics/">Graphics</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card is-pick" data-group="open" data-category="games" data-genre="shooter|arcade" data-platform="Windows" data-price="Free" data-licence="MIT" data-search="quasar saz inspired by arcade action games a cosmic musical arcade game about an alien who fights corrupted sound with a stringed saz, over six stages and a boss. its &quot;designer&quot; is a dog whose keystrokes claude code turned into a game. games shooter arcade open source caleb leak (and momo the dog) windows mit free shooter bullet hell">
+<article class="card is-pick">
   <div class="card-top"><span class="tile voice" aria-hidden="true">♫</span><span class="card-tags"><span class="pick-mark" title="Editor's pick">★ Pick</span><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/quasar-saz/">Quasar Saz</a></h3>
   <p class="alternative">Inspired by arcade action games</p>
   <p class="pick-why">The game a dog designed by mashing keys and Claude Code built. Six stages and a boss.</p>
   <div class="card-bottom"><a class="card-category" href="/games/shooter/">Shooter</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card is-pick" data-group="open" data-category="maps-and-gis" data-platform="Web|Windows|macOS|Linux|iOS|Android" data-price="Free" data-licence="MIT" data-search="geolibre alternative to arcgis and qgis a free, lightweight gis for viewing and analyzing map data, with over 1,000 processing tools that run right in your browser. on the web, windows, mac, linux, iphone and android. maps and gis open source qiusheng wu (opengeos) and contributors web windows macos linux ios android mit free">
+<article class="card is-pick">
   <div class="card-top"><span class="tile glance" aria-hidden="true">◎</span><span class="card-tags"><span class="pick-mark" title="Editor's pick">★ Pick</span><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/geolibre/">GeoLibre</a></h3>
   <p class="alternative">Alternative to ArcGIS and QGIS</p>
   <p class="pick-why">A real GIS with over 1,000 tools that runs in your browser. Its 1.0 release was a popular Hacker News story.</p>
   <div class="card-bottom"><a class="card-category" href="/categories/maps-and-gis/">Maps and GIS</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card is-pick" data-group="open" data-category="games" data-genre="tower-defense" data-platform="Web" data-price="Free" data-licence="MIT" data-search="tower of time inspired by tower defense games a tower defense game where you can rewind time: build turrets, manage energy, and when the waves break through, roll the clock back and try a new plan. free to play in your browser. games tower defense open source maciej trebacz web mit free tower defense td">
+<article class="card is-pick">
   <div class="card-top"><span class="tile glance" aria-hidden="true">⧗</span><span class="card-tags"><span class="pick-mark" title="Editor's pick">★ Pick</span><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/tower-of-time/">Tower of Time</a></h3>
   <p class="alternative">Inspired by tower defense games</p>
   <p class="pick-why">Tower defense where you can rewind time and try another plan. A popular Show HN.</p>
-  <div class="card-bottom"><a class="card-category" href="/games/tower-defense/">Tower defense</a><span class="card-more" aria-hidden="true">Details →</span></div>
+  <div class="card-bottom"><a class="card-category" href="/games/tower-defense/">Tower defense</a><a class="card-go" href="https://m4v3k.itch.io/tower-of-time" data-track="site" data-app="tower-of-time" aria-label="Play Tower of Time (opens the game)" target="_blank" rel="noopener">Play ↗</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card is-pick" data-group="open" data-category="office" data-platform="Web" data-price="Free" data-licence="MIT" data-search="tiny little office alternative to google docs, microsoft office ten small office apps in the browser, from a word processor and spreadsheet to slides and a calendar, where the whole document is stored in the link. no account: share the link to share the document. office open source aboard web mit free google docs microsoft office word processor spreadsheet presentation no account link sharing">
+<article class="card is-pick">
   <div class="card-top"><span class="tile" aria-hidden="true">▧</span><span class="card-tags"><span class="pick-mark" title="Editor's pick">★ Pick</span><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/tiny-little-office/">Tiny Little Office</a></h3>
   <p class="alternative">Alternative to Google Docs, Microsoft Office</p>
   <p class="pick-why">Ten small office apps where the link is the document. More than 700 points on Hacker News.</p>
-  <div class="card-bottom"><a class="card-category" href="/categories/office/">Office</a><span class="card-more" aria-hidden="true">Details →</span></div>
+  <div class="card-bottom"><a class="card-category" href="/categories/office/">Office</a><a class="card-go" href="https://tinylittleoffice.com" data-track="site" data-app="tiny-little-office" aria-label="Open Tiny Little Office (opens the app)" target="_blank" rel="noopener">Open ↗</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
-<article class="card is-pick" data-group="open" data-category="games" data-genre="strategy" data-platform="Web" data-price="Free" data-licence="MIT" data-search="legatum inspired by turn-based 4x strategy games a historical 4x on a hex map where every empire plans its turn at the same time, against up to seven ai rivals or with a friend, free in your browser. games strategy open source sam corcos web mit free 4x turn-based strategy hex empire historical civ-like grand strategy">
+<article class="card is-pick">
   <div class="card-top"><span class="tile" aria-hidden="true">🏛️</span><span class="card-tags"><span class="pick-mark" title="Editor's pick">★ Pick</span><small>Open source</small></span></div>
   <h3 class="card-title"><a class="card-link" href="/apps/legatum/">Legatum</a></h3>
   <p class="alternative">Inspired by turn-based 4X strategy games</p>
   <p class="pick-why">A simultaneous-turn historical 4X, free in your browser. Gizmodo said it is really coming together.</p>
-  <div class="card-bottom"><a class="card-category" href="/games/strategy/">Strategy</a><span class="card-more" aria-hidden="true">Details →</span></div>
+  <div class="card-bottom"><a class="card-category" href="/games/strategy/">Strategy</a><a class="card-go" href="https://playlegatum.com" data-track="site" data-app="legatum" aria-label="Play Legatum (opens the game)" target="_blank" rel="noopener">Play ↗</a><span class="card-more" aria-hidden="true">Details →</span></div>
 </article>
 </div>
 <!-- /build:picks -->
@@ -293,7 +294,7 @@
 <ul class="category-tiles">
   <li><a href="/categories/3d-and-cad/"><span class="tile code" aria-hidden="true">⌖</span><span class="cat-name">3D and CAD</span><small>13 apps</small><span class="cat-sample">AnvilCAD, CADCraft, Chipload and more</span></a></li>
   <li><a href="/categories/3d-printing/"><span class="tile code" aria-hidden="true">⬣</span><span class="cat-name">3D printing</span><small>6 apps</small><span class="cat-sample">Bambu Bar, HelixScreen, layerling and more</span></a></li>
-  <li><a href="/categories/audio/"><span class="tile voice" aria-hidden="true">◉</span><span class="cat-name">Audio</span><small>25 apps</small><span class="cat-sample">Arctis Sound Manager, Bagel, Clack and more</span></a></li>
+  <li><a href="/categories/audio/"><span class="tile voice" aria-hidden="true">◉</span><span class="cat-name">Audio</span><small>24 apps</small><span class="cat-sample">Arctis Sound Manager, Clack, Codetta and more</span></a></li>
   <li><a href="/categories/backup/"><span class="tile code" aria-hidden="true">⭳</span><span class="cat-name">Backup</span><small>3 apps</small><span class="cat-sample">BackupZit, DBackup, OpenRecover</span></a></li>
   <li><a href="/categories/business/"><span class="tile bar" aria-hidden="true">▥</span><span class="cat-name">Business</span><small>9 apps</small><span class="cat-sample">BrightBean Studio, CoachBoard, FewChat and more</span></a></li>
   <li><a href="/categories/developer-tools/"><span class="tile" aria-hidden="true">✎</span><span class="cat-name">Developer tools</span><small>14 apps</small><span class="cat-sample">BigText, CodeVerse, Davit and more</span></a></li>
@@ -342,12 +343,12 @@
   <li><a href="/games/racing-and-driving/"><span>Racing and driving</span><small>14</small></a></li>
   <li><a href="/games/roguelike/"><span>Roguelike</span><small>16</small></a></li>
   <li><a href="/games/rpg/"><span>RPG</span><small>17</small></a></li>
-  <li><a href="/games/rts/"><span>RTS</span><small>13</small></a></li>
+  <li><a href="/games/rts/"><span>RTS</span><small>12</small></a></li>
   <li><a href="/games/shooter/"><span>Shooter</span><small>19</small></a></li>
   <li><a href="/games/simulation/"><span>Simulation</span><small>41</small></a></li>
   <li><a href="/games/sports/"><span>Sports</span><small>7</small></a></li>
   <li><a href="/games/story-and-text/"><span>Story and text</span><small>15</small></a></li>
-  <li><a href="/games/strategy/"><span>Strategy</span><small>33</small></a></li>
+  <li><a href="/games/strategy/"><span>Strategy</span><small>32</small></a></li>
   <li><a href="/games/tower-defense/"><span>Tower defense</span><small>9</small></a></li>
 </ul>
 <!-- /build:games -->
@@ -373,7 +374,7 @@
   <section class="wrap home-block home-cta" aria-label="More">
     <a class="cta-card" href="/apps/"><span class="section-label">✦ All apps</span><strong>See every app, A to Z</strong><span>Search and filter all
 <!-- build:count -->
-310
+309
 <!-- /build:count -->
       apps by category, platform, price and license.</span><span class="cta-go">Browse all apps →</span></a>
     <a class="cta-card" href="/list/"><span class="section-label">✦ List your app</span><strong>Made something that belongs here?</strong><span>Built a working alternative to familiar software, with AI as part of how it gets made? Send it our way.</span><span class="cta-go">List your app →</span></a>
