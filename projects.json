@@ -30866,6 +30866,455 @@
         "checked": "2026-12-11",
         "none": true
       }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "blaZer",
+      "slug": "blazer",
+      "alternative": "Alternative to Frotz and Gargoyle",
+      "description": "A player for Infocom-style text adventures that can play a game the way a 1980s home computer would, from a Commodore 64 to an Amiga.",
+      "category": "Gaming tools",
+      "url": "https://getblazer.neocities.org/",
+      "linkText": "Visit site",
+      "download": "https://github.com/blaZer-player/blaZer/releases/latest",
+      "source": "https://github.com/blaZer-player/blaZer",
+      "platforms": [
+        "Linux",
+        "macOS"
+      ],
+      "license": "Unlicense",
+      "maker": "blaZer-player",
+      "icon": "📟",
+      "longDescription": "blaZer has its own Z-machine, written in Free Pascal, and plays Z-code stories of versions 1 to 5, 7 and 8: every text-only Infocom game and modern games written in Inform or ZIL. Pick a machine profile, such as a Commodore 64, Apple IIe, Amiga 500 or 486, and the game behaves like it did there: on a C64 it \"thinks\" for a few seconds and types its reply at 150 characters a second, light blue on blue, 40 columns wide. On a modern PC the reply is instant.\n\nThere are builds for Linux x86-64 and Apple Silicon Macs (the Mac app is not notarized). It is public domain under The Unlicense.",
+      "builtWithAI": "The maker says it was \"Made with Claude Code, Free Pascal, and Lazarus\" (Show HN post, https://news.ycombinator.com/item?id=50836529, checked 2026-12-11).",
+      "keywords": [
+        "interactive fiction",
+        "text adventure",
+        "infocom",
+        "z-machine",
+        "retro",
+        "commodore 64"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/blazer/1.webp",
+          "alt": "A text adventure in blaZer's Commodore 64 mode, light blue text on blue",
+          "caption": "Commodore 64 mode"
+        },
+        {
+          "src": "/assets/apps/blazer/2.webp",
+          "alt": "The same game in blaZer's Amiga 500 mode",
+          "caption": "Amiga 500 mode"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free",
+      "name": "gravityfinder",
+      "slug": "gravityfinder",
+      "alternative": "Explore 6,476 exoplanets and their gravity",
+      "description": "A searchable explorer of known exoplanets, stars and galaxies that shows what you would weigh on each world and how far away it is.",
+      "category": "Science and space",
+      "url": "https://gravityfinder.com/",
+      "linkText": "Open app",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "137 Finder LLC",
+      "icon": "🪐",
+      "longDescription": "Look up any confirmed exoplanet and see its host star, its sibling worlds, the nearest systems, what you would weigh standing on it, whether it could be habitable and how long the trip would take. Open a galaxy to find the black hole at its centre and its famous stars.\n\nThe data comes from the NASA Exoplanet Archive, OpenNGC, GWOSC and Wikidata. Every landscape and globe that is not a photograph is drawn by the site's own renderer from each world's measured data.",
+      "builtWithAI": "The maker says they \"vibe coded a way to 'explore' them using NASA data\" (Show HN post, https://news.ycombinator.com/item?id=50661906, checked 2026-12-11).",
+      "keywords": [
+        "exoplanets",
+        "astronomy",
+        "gravity",
+        "space",
+        "nasa",
+        "black holes"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/gravityfinder/1.webp",
+          "alt": "gravityfinder home page asking what you would weigh on Mars",
+          "caption": "Your weight on Mars"
+        },
+        {
+          "src": "/assets/apps/gravityfinder/2.webp",
+          "alt": "The page for the exoplanet Kepler-16 b with its cloud tops",
+          "caption": "Kepler-16 b"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free",
+      "name": "Summit Smash",
+      "slug": "summit-smash",
+      "alternative": "A turn-based artillery duel over one big mountain",
+      "description": "Pick a world leader, load your cannons, read the wind and blast through a mountain to wreck the enemy king's room before he wrecks yours.",
+      "category": "Games",
+      "url": "https://games123.net/",
+      "linkText": "Play now",
+      "genres": [
+        "Strategy",
+        "Arcade"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Sami Väisänen (ensisoft)",
+      "icon": "💣",
+      "longDescription": "One mountain, two castles, three cannons each. Every turn is a puzzle of angle, charge and wind, and you also have a small country to run: keep your people calm while the shells fly. The five leaders are cartoon parodies such as Uncle Slam, Tsar Medved and Chairman Panda.\n\nIt is free in a desktop browser with keyboard and mouse, and also on itch.io. It runs on the maker's own open-source Detonator 2D engine.",
+      "builtWithAI": "The maker says \"Assets and code was generated with Claude and then in some cases hand tuned in the editor\" (itch.io AI disclosure, https://ensisoft.itch.io/summit-smash, checked 2026-12-11).",
+      "keywords": [
+        "artillery",
+        "turn-based",
+        "cannons",
+        "pixel art",
+        "satire",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/summit-smash/1.webp",
+          "alt": "Summit Smash title screen with four cartoon world leaders around a globe",
+          "caption": "Pick a leader"
+        },
+        {
+          "src": "/assets/apps/summit-smash/2.webp",
+          "alt": "Two castles on either side of a huge pixel mountain, with cannon angle and charge shown",
+          "caption": "An artillery duel"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free",
+      "name": "STARCROP TROOPERS",
+      "slug": "starcrop-troopers",
+      "alternative": "Farm by day, defend by night",
+      "description": "A farm and defence game on a tiny round planet: grow and sell strange crops by day, then fight off the gloops with your blaster by night.",
+      "category": "Games",
+      "url": "https://growblocks.itch.io/starcrop-troopers",
+      "linkText": "Play now",
+      "genres": [
+        "Simulation",
+        "Tower defense"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "GrowBlocks Labs",
+      "icon": "🌱",
+      "longDescription": "Plant, water and harvest crops, sell them and finish contracts for bonus credits. When night falls the gloops come for your fields, and you hold them off with your blaster; watch out for the Queen Gloop. Spend credits on sprinklers, harvest drones and a better blaster, then jump to new worlds such as the Lava World and the Sugar Moon.\n\nIt is free in the browser with no download or sign-up. GrowBlocks Labs has several other AI-built browser games on itch.io.",
+      "builtWithAI": "The maker says it was \"Made by GrowBlocks Labs with Claude Code and Three.js\" and ticks AI-assisted code, graphics and sounds (itch.io page, checked 2026-12-11).",
+      "keywords": [
+        "farming",
+        "tower defense",
+        "space",
+        "planet",
+        "three.js",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/starcrop-troopers/1.webp",
+          "alt": "A small round planet with crops and a trooper under a starry sky",
+          "caption": "Day on the farm"
+        },
+        {
+          "src": "/assets/apps/starcrop-troopers/2.webp",
+          "alt": "Troopers defending the fields on a red planet with a combo counter",
+          "caption": "Night defence"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "open",
+      "owner": "Open source",
+      "price": "Free",
+      "name": "Genomeia",
+      "slug": "genomeia",
+      "alternative": "Build and evolve organisms under a microscope",
+      "description": "A biology sandbox where you build an organism cell by cell, wire its nervous system and watch it swim, feed and survive under a realistic microscope.",
+      "category": "Games",
+      "url": "https://genomeia-project.itch.io/genomeia",
+      "linkText": "Play now",
+      "download": "https://genomeia-project.itch.io/genomeia",
+      "source": "https://github.com/dendor0101/Genomeia",
+      "genres": [
+        "Simulation",
+        "Puzzle"
+      ],
+      "platforms": [
+        "Web",
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "license": "GPL-3.0",
+      "maker": "genomeia_project",
+      "icon": "🦠",
+      "longDescription": "Design organisms from many cell types, including muscles, tails, eyes, pheromone sensors and neurons. Wire their nervous systems with delay cells, motor neurons and synapses that learn from signal timing, then watch them move with soft-body physics, water drag and rigid bones. Switch between a realistic microscope view, a debug view and a view of neural signals.\n\nA guide with levels teaches the basics before the open sandbox. Play in the browser or download it for Windows, Linux (Java) or Android. All visuals are real-time procedural shaders.",
+      "builtWithAI": "The maker ticks AI-assisted code and says \"AI helps me with development and parts of the code, but the ideas, the game design and the decisions are mine\" (itch.io AI disclosure, checked 2026-12-11).",
+      "keywords": [
+        "biology",
+        "evolution",
+        "artificial life",
+        "simulation",
+        "sandbox",
+        "microscope"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/genomeia/1.webp",
+          "alt": "A worm-like organism swimming under a microscope view",
+          "caption": "Microscope view"
+        },
+        {
+          "src": "/assets/apps/genomeia/2.webp",
+          "alt": "The Genome Editor with three designed creatures",
+          "caption": "Genome editor"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free (pay what you want)",
+      "name": "Dungeons & Dynasties",
+      "slug": "dungeons-and-dynasties",
+      "alternative": "Football Manager, but every match is a dungeon",
+      "description": "Run an adventuring guild like a sports club: sign delvers, set their orders and send them into dungeons where they can die.",
+      "category": "Games",
+      "url": "https://bretticus82.itch.io/dungeons-dynasties",
+      "linkText": "Play now",
+      "download": "https://bretticus82.itch.io/dungeons-dynasties",
+      "genres": [
+        "Simulation",
+        "Strategy",
+        "RPG"
+      ],
+      "platforms": [
+        "Web",
+        "Windows",
+        "Linux"
+      ],
+      "maker": "Bretticus82",
+      "icon": "🏰",
+      "longDescription": "You run a guild in a realm with no king. Sign delvers, swear them in for a set number of years and send them into the dark. There is no match engine: each fixture is a dungeon built for the occasion, with monsters, hazards and rooms that make you choose. You pick the party, set their orders and kit, and watch. Flooded ground slows your melee and darkness ruins your archers, and a delver's temperament can matter more than stats. Win enough and you take the Crucible.\n\nPlay in the browser or download version 3.1.0 for Windows or Linux. Every visual is drawn in code, with no AI images or AI audio.",
+      "builtWithAI": "The maker ticks AI-assisted code and text in its itch.io AI disclosure (checked 2026-12-11).",
+      "keywords": [
+        "management",
+        "dungeon crawler",
+        "guild",
+        "fantasy",
+        "football manager",
+        "procedural"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/dungeons-and-dynasties/1.webp",
+          "alt": "A parchment map of the realm with towns and regions",
+          "caption": "The realm"
+        },
+        {
+          "src": "/assets/apps/dungeons-and-dynasties/2.webp",
+          "alt": "The guild dashboard with fixtures, chronicle and roster",
+          "caption": "Guild dashboard"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free (pay what you want)",
+      "name": "The MachinEGG",
+      "slug": "the-machinegg",
+      "alternative": "An idle egg-farm automation game",
+      "description": "A relaxing idle clicker about eggs: buy chickens, feed them, sell their eggs and automate the whole farm until you can retire.",
+      "category": "Games",
+      "url": "https://quantumgames-studio.itch.io/the-machinegg",
+      "linkText": "Play now",
+      "genres": [
+        "Idle",
+        "Simulation"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "QuantumGames",
+      "icon": "🥚",
+      "longDescription": "Collect eggs and take them to market, then unlock automation to streamline every step and grow your profits. A run takes about 15 to 20 minutes. There is a normal mode and a speedrun mode, two replayable handicap challenges and an endless mode.\n\nIt is free in the browser on itch.io, where it has hundreds of ratings, and there is a demo and a full version on Steam.",
+      "builtWithAI": "The maker ticks AI-assisted code in its itch.io AI disclosure (checked 2026-12-11).",
+      "keywords": [
+        "idle",
+        "clicker",
+        "incremental",
+        "farming",
+        "chickens",
+        "automation"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-machinegg/1.webp",
+          "alt": "A pixel-art egg farm in its early stage with the shop panel",
+          "caption": "Starting out"
+        },
+        {
+          "src": "/assets/apps/the-machinegg/2.webp",
+          "alt": "A busy farm full of chickens with an underground egg factory",
+          "caption": "Fully automated"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free",
+      "name": "Dig Dan Dig!",
+      "slug": "dig-dan-dig",
+      "alternative": "An incremental mining game",
+      "description": "Trapped underground, you mine resources for a friendly AI in exchange for biological upgrades that take you beyond human limits.",
+      "category": "Games",
+      "url": "https://dofugames.itch.io/dig-dan-dig",
+      "linkText": "Play now",
+      "genres": [
+        "Idle",
+        "Cozy and relaxing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Dofu Games",
+      "icon": "⛏️",
+      "longDescription": "Dig through rock in a dark pixel-art cave, collect resources and spend them on an upgrade tree of gears, speed and new abilities, then dig deeper until you escape. Move with the arrow keys or WASD and click to mine.\n\nThis is a free browser prototype; a full version is planned on Steam.",
+      "builtWithAI": "The maker ticks AI-assisted code in its itch.io AI disclosure (checked 2026-12-11).",
+      "keywords": [
+        "mining",
+        "incremental",
+        "pixel art",
+        "upgrades",
+        "relaxing",
+        "browser game"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/dig-dan-dig/1.webp",
+          "alt": "A small character mining through a dark cave lit by sparkling ore",
+          "caption": "Digging"
+        },
+        {
+          "src": "/assets/apps/dig-dan-dig/2.webp",
+          "alt": "The upgrade tree with gears and speed upgrades",
+          "caption": "Upgrades"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
+    },
+    {
+      "group": "indie",
+      "owner": "Independent",
+      "price": "Free (pay what you want)",
+      "name": "NOSFER-A-TOOTH",
+      "slug": "nosfer-a-tooth",
+      "alternative": "A vampire roguelike autobattler",
+      "description": "A roguelike autobattler where you are a toothless vampire and your teeth are your build.",
+      "category": "Games",
+      "url": "https://gregs-games.itch.io/nosferatooth",
+      "linkText": "Play now",
+      "download": "https://gregs-games.itch.io/nosferatooth",
+      "genres": [
+        "Roguelike",
+        "Card games"
+      ],
+      "platforms": [
+        "Web",
+        "Windows"
+      ],
+      "maker": "gregs-games",
+      "icon": "🧛",
+      "longDescription": "Hunt the townsfolk for their blood, then spend it on teeth, healing and upgrades. Fill your mouth with fangs like the Dracula Tooth or with junk like Rusty Nails, and finish each hunt before sunrise or burn. Survive 16 nights, then go endless.\n\nIt is a prototype a four-person team made in about a week, playable in the browser or as a Windows download.",
+      "builtWithAI": "The makers tick AI-assisted code in their itch.io AI disclosure (checked 2026-12-11).",
+      "keywords": [
+        "vampire",
+        "autobattler",
+        "roguelike",
+        "teeth",
+        "horror comedy",
+        "deck building"
+      ],
+      "tile": "",
+      "screenshots": [
+        {
+          "src": "/assets/apps/nosfer-a-tooth/1.webp",
+          "alt": "A vampire biting a villager under a full moon",
+          "caption": "The hunt"
+        },
+        {
+          "src": "/assets/apps/nosfer-a-tooth/2.webp",
+          "alt": "A vampire's open mouth showing the teeth build, with Shop and Hunt buttons",
+          "caption": "Your teeth are your build"
+        }
+      ],
+      "added": "2026-12-11",
+      "whatPeopleSay": {
+        "checked": "2026-12-11",
+        "none": true
+      }
     }
   ]
 }
