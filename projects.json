@@ -30285,7 +30285,13 @@
         "browser game"
       ],
       "tile": "",
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ciotolaracing/1.webp",
+          "alt": "The title screen over a pixel-art road at sunset, with Solo, Online, TV mode and Garage buttons",
+          "caption": "Title"
+        }
+      ],
       "added": "2026-12-10",
       "whatPeopleSay": {
         "checked": "2026-12-10",
@@ -30528,7 +30534,13 @@
         "browser game"
       ],
       "tile": "",
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "/assets/apps/frontier-wild-west/1.webp",
+          "alt": "Character creation: a cowboy and his horse on an 1865 frontier street at dusk",
+          "caption": "Character creation"
+        }
+      ],
       "added": "2026-12-10",
       "whatPeopleSay": {
         "checked": "2026-12-10",
