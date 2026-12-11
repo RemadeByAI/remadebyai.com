@@ -633,7 +633,7 @@ ${sorted.map(a => `      <option value="${a.slug}"${a === first ? ' selected' : 
   <section class="app-section" aria-labelledby="badge-rules-title">
     <h2 id="badge-rules-title">A few notes</h2>
     <div class="prose">
-      <p>Link the badge to your own app's page, so readers land on your listing. The images are served from remadebyai.com at <code>/assets/badge/listed-dark.svg</code> and <code>/assets/badge/listed-light.svg</code>; please don't change their colours or wording.</p>
+      <p>Link the badge to your own app's page, so readers land on your listing. The images are served from remadebyai.com at <code>/assets/badge/listed-dark.svg</code> and <code>/assets/badge/listed-light.svg</code>; please don't change their colors or wording.</p>
       <p>The badge means your app is listed in the RemadeByAI directory. It isn't a review, a rating or an endorsement.</p>
     </div>
   </section>
