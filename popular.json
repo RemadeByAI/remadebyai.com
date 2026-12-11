@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-09T22:03",
+ "updated": "2026-12-11T12:35",
  "days": 7,
  "apps": [
   "layby",
   "fluidwin",
   "dockly",
-  "opentv",
-  "geolibre",
-  "brushwild",
-  "arcdockwin",
   "drivecraft",
-  "spool",
-  "stellarvisor",
-  "mirli",
-  "fewchat"
+  "geolibre",
+  "fewchat",
+  "brushwild",
+  "convert",
+  "tiny-little-office",
+  "wrist-canvas",
+  "arcdockwin",
+  "opentv"
  ]
 }

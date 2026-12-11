@@ -689,6 +689,7 @@ function badgePage(apps) {
     <label class="select badge-pick"><span>Your app</span><select id="badge-app" data-site="${SITE}">
 ${sorted.map(a => `      <option value="${a.slug}"${a === first ? ' selected' : ''}>${esc(a.name)}</option>`).join('\n')}
     </select></label>
+    <p class="muted"><a id="badge-listing" href="/apps/${first.slug}/">View the ${esc(first.name)} listing</a></p>
     ${snippetBox('Markdown, dark badge (for most READMEs)', s.dark, ' data-badge="dark"')}
     ${snippetBox('Markdown, light badge', s.light, ' data-badge="light"')}
     ${snippetBox('HTML that follows GitHub light/dark mode', s.auto, ' data-badge="auto"')}
@@ -697,7 +698,7 @@ ${sorted.map(a => `      <option value="${a.slug}"${a === first ? ' selected' : 
   <section class="app-section" aria-labelledby="badge-rules-title">
     <h2 id="badge-rules-title">A few notes</h2>
     <div class="prose">
-      <p>Link the badge to your own app's page, so readers land on your listing. The images are served from remadebyai.com at <code>/assets/badge/listed-dark.svg</code> and <code>/assets/badge/listed-light.svg</code>; please don't change their colours or wording.</p>
+      <p>Link the badge to your own app's page, so readers land on your listing. The images are served from remadebyai.com at <code>/assets/badge/listed-dark.svg</code> and <code>/assets/badge/listed-light.svg</code>; please don't change their colors or wording.</p>
       <p>The badge means your app is listed in the RemadeByAI directory. It isn't a review, a rating or an endorsement.</p>
     </div>
   </section>
@@ -714,6 +715,8 @@ ${sorted.map(a => `      <option value="${a.slug}"${a === first ? ' selected' : 
       c.textContent = c.textContent.split('/apps/' + (c.dataset.slug || first) + '/').join('/apps/' + pick.value + '/');
       c.dataset.slug = pick.value;
     });
+    var link = document.getElementById('badge-listing');
+    if (link) { link.href = '/apps/' + pick.value + '/'; link.textContent = 'View the ' + pick.options[pick.selectedIndex].text + ' listing'; }
   }
   pick.addEventListener('change', update); update();
 })();
