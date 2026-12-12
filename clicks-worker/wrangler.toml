@@ -11,6 +11,7 @@ id = "d879c0c85f7d440887a8bc0f24ce156a"
 [vars]
 ALLOWED_ORIGINS = "https://remadebyai.com,https://www.remadebyai.com"
 STATS_HOST = "stats.remadebyai.com"
-ACCESS_TEAM_DOMAIN = "" # <team>.cloudflareaccess.com of the RemadeByAI account's Zero Trust
-ACCESS_AUD = ""         # AUD tag of the Access app for stats.remadebyai.com
+ACCESS_TEAM_DOMAIN = "withered-sea-9ed8.cloudflareaccess.com"
+# ACCESS_AUD (AUD tag of the Access app "RemadeByAI stats") is set in the dashboard only:
+# deploy with `npx wrangler deploy --keep-vars` so it isn't wiped.
 # STATS_KEY is a secret (any long random string) for scripts' JSON reads: npx wrangler secret put STATS_KEY
