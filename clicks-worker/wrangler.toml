@@ -14,7 +14,7 @@ id = "d879c0c85f7d440887a8bc0f24ce156a"
 [[d1_databases]]
 binding = "DB"
 database_name = "remadebyai-clicks"
-database_id = "REPLACE_WITH_D1_ID"
+database_id = "96773e81-41f4-48ee-8d10-efd380d470c2"
 
 [vars]
 ALLOWED_ORIGINS = "https://remadebyai.com,https://www.remadebyai.com"
