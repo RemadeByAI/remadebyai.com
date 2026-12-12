@@ -64,4 +64,4 @@ itch.io handles this differently from Steam: its AI disclosure has a separate "c
 - "Where it's published" is each game's main link. A few itch.io games also have a GitHub page, and a couple of web games are also on mobile.
 - We didn't check every Steam game for AI code; we couldn't. The point is that Steam's form doesn't ask.
 
-Want to dig in? Every listing says how we know AI wrote it. Browse the [games](/games/), or see them [by AI tool](/built-with/).
+The data behind this story is free to reuse: [ai-coded-games.csv](/assets/news/steam-ai-label-misses-code-2026-12/ai-coded-games.csv) (one row per game). Every listing says how we know AI wrote it. Browse the [games](/games/), or see them [by AI tool](/built-with/).
