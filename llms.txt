@@ -161,7 +161,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 ## News
 
-- [Steam's AI label counts AI art, not AI code. Here are 245 games where AI wrote the code](https://remadebyai.com/news/steam-ai-label-misses-code-2026-12/): 2026-12-12
+- [Steam's AI label counts AI art, not AI code. Here are 245 games where AI wrote the code](https://remadebyai.com/news/steam-ai-label-misses-code-2026-12/): 2026-12-11
 - [How people find AI-built apps: Google first, and ChatGPT is catching up](https://remadebyai.com/news/where-visitors-come-from-2026-12/): 2026-12-09
 - [New this week: 84 AI-built apps and games, from free file recovery to a ski mountain that never ends](https://remadebyai.com/news/new-this-week-2026-12-09/): 2026-12-09
 - [AI app and game building has grown about 6% a week since June](https://remadebyai.com/news/ai-built-software-growth-2026-12/): 2026-12-05

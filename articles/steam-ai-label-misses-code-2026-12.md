@@ -1,7 +1,7 @@
 ---
 title: "Steam's AI label counts AI art, not AI code. Here are 245 games where AI wrote the code"
 description: Over half of November's new Steam games carried Steam's AI disclosure, but since January that label doesn't cover AI coding tools. We looked at the 245 games on RemadeByAI where AI wrote most of the code. Only 2 are on Steam.
-published: 2026-12-12T12:00:00-06:00
+published: 2026-12-11T21:36:00-06:00
 section: Analysis
 image: /assets/news/steam-ai-label-misses-code-2026-12/where-games-live.png
 imageAlt: Bar chart of 245 games coded with AI by where they are published. 85 on GitHub Pages, 73 on their own site, Vercel or Netlify, 62 on itch.io, 22 as downloads from GitHub, 2 on Steam and 1 in the App Store or Google Play.
