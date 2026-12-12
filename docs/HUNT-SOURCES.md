@@ -42,3 +42,7 @@ Steam AI disclosure (coding is not disclosed), Product Hunt vibe-coding topic (b
 Lobsters, VibeShips (parked), vibecodeapps.org (B2B SaaS), Base44 /apps, v0 community (templates),
 Replit gallery. Reddit (r/vibecoding, r/macapps with its AI-code flair) is untested: Claude can't
 open reddit.com, so it needs the owner or a trial another way.
+
+## Built with (2026-12-12)
+- Every new listing gets `"builtWith": [...]` in projects.json, right above `builtWithAI`: the AI tools that wrote the CODE (claude, codex, cursor, lovable, gemini, copilot, grok, deepseek, local). Not tools that only made art, music or reviews. Empty list when the maker names no tool. The build guesses from `builtWithAI` if it's missing and prints the names, so add it.
+- A tool gets a /built-with/<slug>/ page at 5 listings (MIN_TOOL_APPS) and needs an `intro` in TOOLS in build.js.
