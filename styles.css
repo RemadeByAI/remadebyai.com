@@ -704,3 +704,9 @@ html[data-theme="light"] .subscribe-inline input[type="email"] { border-color: #
 }
 .home-news .home-news-grid .news-card-img img { object-position: left top; }
 @media (max-width: 600px) { .home-news .home-news-grid .news-card-img { display: none; } }
+
+/* "Built with" pages: quick facts under the intro, and the short list of smaller tools on /built-with/. */
+.tool-facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+.tool-facts li { padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: .9rem; }
+.tool-others li > span:first-child { flex: none; font-weight: 700; color: inherit; font-size: 1rem; }
+.tool-others li > span:last-child { white-space: normal; }

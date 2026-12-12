@@ -97,6 +97,13 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 - [iOS](https://remadebyai.com/platforms/ios/): 33 listings
 - [Android](https://remadebyai.com/platforms/android/): 52 listings
 
+## Built with (by AI tool)
+
+- [Built with Claude](https://remadebyai.com/built-with/claude/): 514 listings
+- [Built with OpenAI Codex](https://remadebyai.com/built-with/codex/): 23 listings
+- [Built with Cursor](https://remadebyai.com/built-with/cursor/): 10 listings
+- [Built with Lovable](https://remadebyai.com/built-with/lovable/): 8 listings
+
 ## Editor's picks
 
 - [A Game About Capybaras Delivering Food](https://remadebyai.com/apps/capybaras-delivering-food/): A cozy multiplayer open world where you ride a scooter around a European-style city as a capybara delivering food orders, alone or with friends. Winner of Cursor Vibe Jam 2026.

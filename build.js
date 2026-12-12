@@ -20,13 +20,32 @@ const NEW_PAGE_ITEMS = 60; // /new/ shows only the newest listings, so the page 
 const FEATURE_EMUKEY_APPS = false; // EmuKey's own apps stay out of Featured until they are out of beta (owner, 2026-12-09).
 const GROUPS = { emukey: 'EmuKey app', open: 'Open source', indie: 'Independent' }; // indie = closed source, not by EmuKey
 const PLATFORMS = ['Windows', 'macOS', 'Linux', 'Web', 'iOS', 'Android'];
+// "builtWith" in projects.json: the AI tools that wrote the code (not tools that only made art, music or reviews).
+// A tool gets its own /built-with/<slug>/ page once MIN_TOOL_APPS listings use it; smaller ones are named on /built-with/.
+// "match" guesses the tools from "builtWithAI" for listings that don't have "builtWith" yet (the build says which).
+const MIN_TOOL_APPS = 5;
+const TOOLS = {
+  claude: { name: 'Claude', long: 'Claude and Claude Code', maker: 'Anthropic', match: /Claude|\bFable\b|\bSonnet\b|\bOpus\b/i,
+    intro: 'Apps and games whose code was written mostly by Anthropic\'s Claude, usually through Claude Code, the coding agent that works in a terminal or editor. Claude is by far the most common tool in the directory, so this is the biggest list.' },
+  codex: { name: 'OpenAI Codex', long: 'OpenAI Codex and ChatGPT', maker: 'OpenAI', match: /\bCodex\b/,
+    intro: 'Apps and games coded with OpenAI\'s Codex agent or ChatGPT models. Many of these makers used Codex next to another agent, for example Claude Code for the main build and Codex for reviews and fixes.' },
+  cursor: { name: 'Cursor', long: 'Cursor', maker: 'Anysphere', match: /\bCursor\b/,
+    intro: 'Apps and games built in Cursor, the AI code editor. Cursor runs models from several companies, so many of these were written by Claude or GPT models inside Cursor; the maker or the commit history says Cursor was used.' },
+  lovable: { name: 'Lovable', long: 'Lovable', maker: 'Lovable', match: /Lovable/,
+    intro: 'Web apps and browser games made with Lovable, the app builder where you describe what you want in a chat and it writes and hosts the app. Most run in the browser with nothing to install.' },
+  gemini: { name: 'Gemini', long: 'Google Gemini', maker: 'Google', match: null, intro: '' },
+  copilot: { name: 'GitHub Copilot', long: 'GitHub Copilot', maker: 'GitHub', match: null, intro: '' },
+  grok: { name: 'Grok', long: 'Grok', maker: 'xAI', match: null, intro: '' },
+  deepseek: { name: 'DeepSeek', long: 'DeepSeek', maker: 'DeepSeek', match: null, intro: '' },
+  local: { name: 'Local models', long: 'local models such as Qwen', maker: '', match: null, intro: '' },
+};
 // Listings taken down (e.g. the project disappeared): slug -> [page to send visitors to, its name].
 const REMOVED_APPS = {
   'taskbar-timer': ['/categories/productivity/', 'Productivity apps'], // repo gone (404), removed 2026-12-09
   'frontier-command': ['/games/rts/', 'Real-time strategy games'], // site and repo gone (404), removed 2026-12-11
   'bagel': ['/categories/audio/', 'Audio apps'], // repo gone (404), removed 2026-12-11
 };
-const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial', 'picks', 'press', 'reviews'];
+const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial', 'picks', 'press', 'reviews', 'built-with'];
 
 // Games are their own section (/games/), apart from the app categories. Every entry with category "Games"
 // lists one or more of these genres in "genres"; the first one is its main genre (card label, "More in").
@@ -222,6 +241,7 @@ function write(file, content) {
 
 // ---------- load and check the data ----------
 function load() {
+  const guessedTools = [];
   const data = JSON.parse(read('projects.json'));
   const problems = [];
   const slugs = new Set();
@@ -270,6 +290,9 @@ function load() {
         if (src.quote && src.quote.split(/\s+/).length > 40) problems.push(`${where}: keep whatPeopleSay quotes short (40 words max).`);
       }
     }
+    if (app.builtWith !== undefined) {
+      if (!Array.isArray(app.builtWith) || app.builtWith.some(t => !TOOLS[t])) problems.push(`${where}: "builtWith" must be a list of ${Object.keys(TOOLS).join(', ')} (or empty when the maker names no tool).`);
+    }
     if (app.category === GAMES) {
       if (!(app.genres || []).length) problems.push(`${where}: games need "genres" (one or more of ${GENRES.map(g => g.name).join(', ')}).`);
       for (const g of app.genres || []) if (!GENRE_BY_NAME.has(g)) problems.push(`${where}: genre "${g}" should be one of ${GENRES.map(x => x.name).join(', ')}.`);
@@ -278,8 +301,11 @@ function load() {
     if (slugs.has(slug)) problems.push(`${where}: slug "${slug}" is used twice. Give one of them its own "slug".`);
     slugs.add(slug);
     const genres = (app.genres || []).map(g => GENRE_BY_NAME.get(g)).filter(Boolean);
-    return { ...app, slug, order: index, categorySlug: slugify(app.category || ''), genreList: genres };
+    const tools = app.builtWith || Object.keys(TOOLS).filter(t => TOOLS[t].match && TOOLS[t].match.test(app.builtWithAI || ''));
+    if (!app.builtWith && app.builtWithAI) guessedTools.push(`${app.name} (${tools.join(', ') || 'none'})`);
+    return { ...app, slug, order: index, categorySlug: slugify(app.category || ''), genreList: genres, tools };
   });
+  if (guessedTools.length) console.log(`No "builtWith" yet, tools guessed from "builtWithAI" (add "builtWith" to these): ${guessedTools.join('; ')}`);
   if (problems.length) {
     console.error('projects.json has problems, nothing was built:\n  - ' + problems.join('\n  - '));
     process.exit(1);
@@ -368,7 +394,7 @@ const footer = () => `<footer>
   ${subscribeBand()}
   <div class="wrap foot">
     <div class="foot-about"><a class="brand" href="/">RemadeBy<em>AI</em></a><p>Familiar software, rebuilt with AI. <em class="foot-note">(A software directory from <a href="https://emukey.com/">EmuKey LLC</a>.)</em></p></div>
-    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/picks/">Editor's picks</a><a href="/reviews/">Our reviews</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/press/">Press</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
+    <nav class="foot-links" aria-label="Footer"><a href="/apps/">All apps</a><a href="/games/">Games</a><a href="/new/">New arrivals</a><a href="/picks/">Editor's picks</a><a href="/reviews/">Our reviews</a><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/platforms/">Platforms</a><a href="/built-with/">Built with</a><a href="/news/">News</a><a href="/about/">About</a><a href="/editorial/">Editorial policy</a><a href="/press/">Press</a><a href="/list/">List your app</a><a href="/feed.xml">RSS feed</a></nav>
   </div>
 </footer>`;
 const foot = `</main>
@@ -483,6 +509,7 @@ function appPage(app, all) {
     ['Made by', esc(app.maker || (app.group === 'emukey' ? app.owner : ''))],
     ['Source code', app.source ? `<a href="${esc(app.source)}" data-track="source" data-app="${app.slug}">${esc(app.source.replace(/^https?:\/\/(www\.)?/, ''))}</a>` : ''],
     ['Listed', esc(formatDate(app.added))],
+    ['Built with', (app.tools || []).map(t => app.toolPages && app.toolPages.has(t) ? `<a href="/built-with/${t}/">${esc(TOOLS[t].name)}</a>` : esc(TOOLS[t].name)).join(', ')],
     ['See also', (app.topics || []).map(t => `<a href="/alternatives/${t.slug}/">Alternatives to ${esc(t.name)}</a>`).join(', ')],
   ].filter(([, value]) => value);
 
@@ -904,6 +931,88 @@ function platformPage(g) {
 ${foot}`;
 }
 const PLATFORM_CARDS = 24;
+
+// ---------- "Built with" pages: listings grouped by the AI tool that wrote the code ----------
+function toolGroups(apps) {
+  return Object.entries(TOOLS).map(([slug, t]) => ({ slug, ...t, apps: apps.filter(a => a.tools.includes(slug)) }))
+    .filter(g => g.apps.length).sort((a, b) => b.apps.length - a.apps.length);
+}
+const hasToolPage = g => g.apps.length >= MIN_TOOL_APPS && Boolean(g.intro);
+const toolChips = groups => `<ul class="category-list">\n${groups.map(g =>
+  `  <li><a href="/built-with/${g.slug}/"><span>${esc(g.name)}</span><small>${g.apps.length}</small></a></li>`).join('\n')}\n</ul>`;
+// Newest PLATFORM_CARDS as cards, the rest A to Z as short rows (same layout as the platform pages).
+function newestThenAz(id, title, list, more = '') {
+  if (!list.length) return '';
+  const top = [...list].sort(byNewest).slice(0, PLATFORM_CARDS);
+  const rest = list.filter(a => !top.includes(a));
+  return `
+  <section class="app-section" aria-labelledby="${id}">
+    <div class="block-head"><h2 id="${id}">${title} <small class="muted">${list.length}</small></h2>${more}</div>
+    ${rest.length ? `<h3 class="sub-count">Newest ${top.length}</h3>` : ''}
+    ${cardGrid(top)}
+    ${rest.length ? `<h3 class="sub-count">The other ${rest.length}, A to Z</h3>\n    ${compactList(rest)}` : ''}
+  </section>`;
+}
+function toolPage(g, all, hubs) {
+  const apps = g.apps.filter(a => !isGame(a));
+  const games = g.apps.filter(isGame);
+  const counts = games.length && apps.length ? `${plural(apps.length, 'app')} and ${plural(games.length, 'game')}` : plural(g.apps.length, games.length ? 'game' : 'app');
+  const share = Math.round(100 * g.apps.length / all.length);
+  const withOthers = g.apps.filter(a => a.tools.length > 1).length;
+  const reviewed = g.apps.filter(a => a.review);
+  const picks = g.apps.filter(isPick);
+  const free = g.apps.filter(a => /^free/i.test(a.price || '')).length;
+  const open = g.apps.filter(a => a.group === 'open').length;
+  const topCats = categoriesOf(apps).sort((a, b) => b.apps.length - a.apps.length).slice(0, 3).map(c => c.name.toLowerCase());
+  const sample = andList([...g.apps].sort(byNewest).slice(0, 3).map(a => a.name));
+  const facts = [
+    `${share}% of the ${all.length} listings on RemadeByAI`,
+    `${plural(free, 'listing')} free to use, ${open} open source`,
+    withOthers ? `${withOthers} also used another AI tool` : '',
+    topCats.length ? `most common app categories: ${andList(topCats)}` : '',
+    picks.length ? `${plural(picks.length, "editor's pick")}` : '',
+  ].filter(Boolean);
+  const others = hubs.filter(h => h.slug !== g.slug);
+  const reviewedBlock = reviewed.length ? `
+  <section class="app-section" aria-labelledby="tool-reviewed">
+    <div class="block-head"><h2 id="tool-reviewed">We tested these <small class="muted">${reviewed.length}</small></h2><a href="/reviews/">All our reviews →</a></div>
+    ${cardGrid([...reviewed].sort(byNewest), 3, { blurb: a => a.review.verdict })}
+  </section>` : '';
+  return `${head({ title: siteTitle(`${counts} built with ${g.name}`), canonical: `/built-with/${g.slug}/`,
+    description: clip(`${counts} built with ${g.long}, including ${sample}. Each listing checked by hand, with how AI was used and links to download or play.`),
+    jsonLd: [itemList(`Apps and games built with ${g.name}`, [...g.apps].sort(byName)), breadcrumbs([['Home', '/'], ['Built with', '/built-with/'], [g.name, `/built-with/${g.slug}/`]])] })}
+<div class="wrap list-page">
+  <p class="section-label">✦ Built with</p>
+  <h1 class="page-title">Apps and games built with ${esc(g.name)}</h1>
+  <p class="page-intro">${esc(g.intro)} ${counts}. Each listing says how we know: the maker's own words, the commit history, or both.</p>
+  <ul class="tool-facts">${facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+  <p class="maker-cta">Built something with ${esc(g.name)}? <a href="/list/">List it free →</a></p>
+  ${reviewedBlock}
+  ${newestThenAz('tool-apps', 'Apps', apps, apps.length > 6 ? '<a href="/apps/">All apps →</a>' : '')}
+  ${newestThenAz('tool-games', 'Games', games, games.length > 6 ? '<a href="/games/">All games →</a>' : '')}
+  ${others.length ? `<h2 class="sub-title">Built with other AI tools</h2>\n  ${toolChips(others)}` : ''}
+</div>
+${foot}`;
+}
+function toolIndexPage(groups, hubs, all) {
+  const small = groups.filter(g => !hubs.includes(g));
+  const unnamed = all.filter(a => a.builtWithAI && !a.tools.length).length;
+  const multi = all.filter(a => a.tools.length > 1).length;
+  const smallList = small.length ? `<h2 class="sub-title">Other tools in the directory</h2>
+  <p class="sub-count">Too few listings for a page of their own yet.</p>
+  <ul class="compact-list tool-others">\n${small.map(g => `  <li><span>${esc(g.long.charAt(0).toUpperCase() + g.long.slice(1))}</span><span>${[...g.apps].sort(byName).map(a => `<a href="/apps/${a.slug}/">${esc(a.name)}</a>`).join(', ')}</span></li>`).join('\n')}\n</ul>` : '';
+  return `${head({ title: 'AI-built apps and games by AI tool | RemadeByAI', canonical: '/built-with/',
+    description: clip(`Apps and games built with ${andList(hubs.map(h => h.name))}: browse ${all.length} AI-built listings by the AI tool that wrote the code.`),
+    jsonLd: [breadcrumbs([['Home', '/'], ['Built with', '/built-with/']])] })}
+<div class="wrap list-page">
+  <p class="section-label">✦ Built with</p>
+  <h1 class="page-title">Browse by AI tool</h1>
+  <p class="page-intro">Which AI wrote the code? We note it on every listing from what the maker says and, where the code is public, the commit history. ${multi} listings used more than one tool, so they appear on more than one page. ${unnamed ? `For ${plural(unnamed, 'listing')} the maker says AI wrote the code but doesn't name the tool.` : ''} See also <a href="/categories/">categories</a> and <a href="/platforms/">platforms</a>.</p>
+  ${toolChips(hubs)}
+  ${smallList}
+</div>
+${foot}`;
+}
 // Short rows (name, what it replaces, section) for long lists.
 const compactList = apps => `<ul class="compact-list">\n${[...apps].sort(byName).map(a => {
   const label = sectionLink(a);
@@ -1337,7 +1446,7 @@ ${foot}`;
 }
 // The old /categories/games/ address sends visitors to /games/ (GitHub Pages can't redirect on its own).
 // /llms.txt (llmstxt.org): a plain Markdown map of the site for AI assistants and answer engines.
-function llmsTxt({ apps, software, games, categories, genres, topics, platforms, articles, picks }) {
+function llmsTxt({ apps, software, games, categories, genres, topics, platforms, articles, picks, toolHubs }) {
   const link = (text, url, note) => `- [${text}](${SITE}${url})${note ? `: ${note}` : ''}`;
   const count = (n, noun) => plural(n, noun);
   return `# RemadeByAI
@@ -1375,6 +1484,10 @@ ${topics.map(t => link(`Alternatives to ${t.name}`, `/alternatives/${t.slug}/`, 
 ## Platforms
 
 ${platforms.map(g => link(g.platform, `/platforms/${g.slug}/`, count(g.apps.length, 'listing'))).join('\n')}
+
+## Built with (by AI tool)
+
+${toolHubs.map(g => link(`Built with ${g.name}`, `/built-with/${g.slug}/`, count(g.apps.length, 'listing'))).join('\n')}
 
 ## Editor's picks
 
@@ -1576,6 +1689,10 @@ function main() {
   const topics = alternativeTopics(software);
   const platforms = platformGroups(apps);
   for (const app of apps) app.topics = topics.filter(t => t.apps.includes(app));
+  const toolList = toolGroups(apps);
+  const toolHubs = toolList.filter(hasToolPage);
+  const toolPageSet = new Set(toolHubs.map(g => g.slug));
+  for (const app of apps) app.toolPages = toolPageSet;
 
   for (const dir of GENERATED_DIRS) fs.rmSync(path.join(ROOT, dir), { recursive: true, force: true });
 
@@ -1595,6 +1712,8 @@ function main() {
   ${topicChips(topics)}
   <h2 class="sub-title">By platform</h2>
   ${platformChips(platforms)}
+  <h2 class="sub-title">By AI tool</h2>
+  ${toolChips(toolHubs)}
 </div>
 ${foot}`);
   for (const c of categories) {
@@ -1644,6 +1763,8 @@ ${foot}`);
     chips: platformChips(platforms),
   }));
   for (const g of platforms) write(`platforms/${g.slug}/index.html`, platformPage(g));
+  write('built-with/index.html', toolIndexPage(toolList, toolHubs, apps));
+  for (const g of toolHubs) write(`built-with/${g.slug}/index.html`, toolPage(g, apps, toolHubs));
   write('feed.xml', rssFeed(newest, articles));
   write('news/index.html', newsIndexPage(articles));
   for (const a of articles) write(`news/${a.slug}/index.html`, articlePage(a, articles));
@@ -1706,6 +1827,7 @@ ${foot}`);
     ...articles.filter(a => !a.canonical).map(a => [`/news/${a.slug}/`, (a.updated || a.published).slice(0, 10)]),
     ...Object.values(AUTHORS).map(au => [`/news/authors/${au.slug}/`]), ['/alternatives/', newestOf(topics.flatMap(t => t.apps))], ['/platforms/', all],
     ...topics.map(t => [`/alternatives/${t.slug}/`, newestOf(t.apps)]), ...platforms.map(g => [`/platforms/${g.slug}/`, newestOf(g.apps)]),
+    ['/built-with/', all], ...toolHubs.map(g => [`/built-with/${g.slug}/`, newestOf(g.apps)]),
     ...genres.map(g => [`/games/${g.slug}/`, newestOf(g.apps)]), ...categories.filter(c => c.apps.length >= MIN_TOPIC_APPS).map(c => [`/categories/${c.slug}/`, newestOf(c.apps)]), ...apps.map(a => [`/apps/${a.slug}/`, appDate(a)])];
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -1714,14 +1836,14 @@ ${urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastm
 `);
   // The repo's notes and Worker code are served by GitHub Pages too; keep them out of search results.
   write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /docs/\nDisallow: /clicks-worker/\nDisallow: /forms-worker/\nDisallow: /partials/\nDisallow: /articles/\nDisallow: /tools/\nDisallow: /.github/\nDisallow: /README.md\nDisallow: /projects.json\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/news-sitemap.xml\n`);
-  write('llms.txt', llmsTxt({ apps, software, games, categories, genres, topics, platforms, articles, picks }));
+  write('llms.txt', llmsTxt({ apps, software, games, categories, genres, topics, platforms, articles, picks, toolHubs }));
   write('404.html', notFoundPage(newest));
   if (NEWSLETTER.user) {
     write('subscribed/index.html', subscribedPage(false, newest));
     write('subscribed/confirmed/index.html', subscribedPage(true, newest));
   }
 
-  console.log(`Built ${apps.length} app pages (${games.length} games), ${categories.length} category pages, ${genres.length} game genre pages, ${topics.length} alternatives pages, ${platforms.length} platform pages, ${articles.length} news articles, new arrivals, RSS feed, home page, sitemap and news sitemap.`);
+  console.log(`Built ${apps.length} app pages (${games.length} games), ${categories.length} category pages, ${genres.length} game genre pages, ${topics.length} alternatives pages, ${platforms.length} platform pages, ${toolHubs.length} built-with pages, ${articles.length} news articles, new arrivals, RSS feed, home page, sitemap and news sitemap.`);
 }
 
 main();
