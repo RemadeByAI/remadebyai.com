@@ -11,7 +11,11 @@
 //                                metadata: app, kind, page, ref (outside page the visit came from, no query),
 //                                landing (first page of the visit), utm_source/medium/campaign
 // Each click is 3 KV writes, so the free plan's 1,000 writes a day allow about 330 clicks a day.
-// GET /stats?key=<STATS_KEY> shows a table of totals and the last 30 days; add &format=json for JSON.
+// GET /stats shows a table of totals and the last 30 days; add ?format=json for JSON. Since 2026-12-12 the page is
+// only served on STATS_HOST (stats.remadebyai.com), which sits behind Cloudflare Access (one-time code to an
+// @emukey.com address); the Worker also checks Access's signed token itself (ACCESS_TEAM_DOMAIN + ACCESS_AUD), so a
+// missing or broken Access app shows nothing. Scripts (EX2 traffic task) may still read JSON only, on any host, with
+// the secret STATS_KEY as ?key=; the old key that was shared in chat was replaced.
 // KV counters are read-then-write, so two clicks in the same instant can count once. Fine at this size.
 
 const KINDS = ['download', 'site', 'source', 'featured'];
@@ -20,7 +24,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === '/click') return click(request, env);
-    if (url.pathname === '/stats' && request.method === 'GET') return stats(url, env);
+    if (url.pathname === '/stats' && request.method === 'GET') return stats(request, url, env);
     return new Response('Not found', { status: 404 });
   },
 };
@@ -74,8 +78,12 @@ async function listAll(env, prefix, withMeta) {
   return out;
 }
 
-async function stats(url, env) {
-  if (!env.STATS_KEY || url.searchParams.get('key') !== env.STATS_KEY) return new Response('Not found', { status: 404 });
+async function stats(request, url, env) {
+  const keyOk = !!env.STATS_KEY && url.searchParams.get('key') === env.STATS_KEY;
+  const person = !keyOk && env.STATS_HOST && url.hostname === env.STATS_HOST && await accessOk(request, env);
+  if (!keyOk && !person) return new Response('Not found', { status: 404 });
+  // The URL key only ever gives JSON (for scripts); the HTML page needs an Access sign-in.
+  if (keyOk) url.searchParams.set('format', 'json');
   const since = new Date(Date.now() - 29 * 86400000).toISOString().slice(0, 10);
   const rows = {};
   const row = app => rows[app] || (rows[app] = { app, total: {}, last30: {} });
@@ -163,4 +171,37 @@ ${section('All outbound clicks', `<p class="g">Every app with a click. Same colu
 ${details()}
 <script>document.querySelector('.theme-toggle').addEventListener('click',function(){var d=document.documentElement,t=d.getAttribute('data-theme')==='light'?'dark':'light';d.setAttribute('data-theme',t);document.querySelector('meta[name="color-scheme"]').content=t;try{localStorage.setItem('theme',t)}catch(e){}})</script>`;
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
+}
+
+// Cloudflare Access check: the Cf-Access-Jwt-Assertion header must be an RS256 token signed by this account's
+// Access team (ACCESS_TEAM_DOMAIN, e.g. "<team>.cloudflareaccess.com"), for this app (ACCESS_AUD), not expired.
+let certCache = { at: 0, keys: [] };
+async function accessOk(request, env) {
+  try {
+    const token = request.headers.get('Cf-Access-Jwt-Assertion') || '';
+    if (!token || !env.ACCESS_TEAM_DOMAIN || !env.ACCESS_AUD) return false;
+    const [h, p, sig] = token.split('.');
+    const dec = part => JSON.parse(new TextDecoder().decode(b64url(part)));
+    const header = dec(h), claims = dec(p);
+    const issuer = `https://${env.ACCESS_TEAM_DOMAIN}`;
+    const aud = Array.isArray(claims.aud) ? claims.aud : [claims.aud];
+    const now = Date.now() / 1000;
+    if (header.alg !== 'RS256' || claims.iss !== issuer || !aud.includes(env.ACCESS_AUD)) return false;
+    if (!(claims.exp > now) || (claims.nbf && claims.nbf > now + 60)) return false;
+    if (Date.now() - certCache.at > 3600000 || !certCache.keys.some(k => k.kid === header.kid)) {
+      const r = await fetch(`${issuer}/cdn-cgi/access/certs`);
+      certCache = { at: Date.now(), keys: (await r.json()).keys || [] };
+    }
+    const jwk = certCache.keys.find(k => k.kid === header.kid);
+    if (!jwk) return false;
+    const key = await crypto.subtle.importKey('jwk', jwk, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
+    return await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64url(sig), new TextEncoder().encode(`${h}.${p}`));
+  } catch {
+    return false;
+  }
+}
+
+function b64url(s) {
+  const bin = atob(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4));
+  return Uint8Array.from(bin, c => c.charCodeAt(0));
 }

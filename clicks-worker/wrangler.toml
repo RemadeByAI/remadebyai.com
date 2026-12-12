@@ -10,4 +10,7 @@ id = "d879c0c85f7d440887a8bc0f24ce156a"
 
 [vars]
 ALLOWED_ORIGINS = "https://remadebyai.com,https://www.remadebyai.com"
-# STATS_KEY is a secret (any long random string): npx wrangler secret put STATS_KEY
+STATS_HOST = "stats.remadebyai.com"
+ACCESS_TEAM_DOMAIN = "" # <team>.cloudflareaccess.com of the RemadeByAI account's Zero Trust
+ACCESS_AUD = ""         # AUD tag of the Access app for stats.remadebyai.com
+# STATS_KEY is a secret (any long random string) for scripts' JSON reads: npx wrangler secret put STATS_KEY

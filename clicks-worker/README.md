@@ -15,8 +15,12 @@ page shows Top referrers, Campaigns, Landing pages and Recent clicks (Central ti
 for the last 30 days. Each click is now 3 KV writes (about 330 clicks a day on
 the free plan).
 
-See the numbers at `<worker>/stats?key=<STATS_KEY>` (add `&format=json` for JSON):
-one row per app, last 30 days and all time.
+See the numbers at **https://stats.remadebyai.com/stats** (linked from emukey.com/stats): one row per
+app, last 30 days and all time. Since 2026-12-12 that host is behind Cloudflare Access (Zero Trust in the
+RemadeByAI account; one-time code to an @emukey.com address), and the Worker checks Access's signed token itself
+(vars `STATS_HOST`, `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD`), so the page never shows without a sign-in.
+Scripts (the EX2 traffic task) read JSON only with `<worker>/stats?key=<STATS_KEY>`; the key was rotated on
+2026-12-12 because the old one had been pasted in chat, and lives only in EX2's `traffic\stats-url.txt`.
 
 ## Current setup (2026-11-22)
 
