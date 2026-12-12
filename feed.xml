@@ -6,8 +6,18 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 11 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 18:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>Steam's AI label counts AI art, not AI code. Here are 245 games where AI wrote the code</title>
+    <link>https://remadebyai.com/news/steam-ai-label-misses-code-2026-12/</link>
+    <guid isPermaLink="true">https://remadebyai.com/news/steam-ai-label-misses-code-2026-12/</guid>
+    <pubDate>Sat, 12 Dec 2026 18:00:00 GMT</pubDate>
+    <dc:creator>Dennis Baker</dc:creator>
+    <category>News</category>
+    <category>Analysis</category>
+    <description>Over half of November's new Steam games carried Steam's AI disclosure, but since January that label doesn't cover AI coding tools. We looked at the 245 games on RemadeByAI where AI wrote most of the code. Only 2 are on Steam.</description>
+  </item>
   <item>
     <title>Amberwick Farm: A 3D farm game built by a local AI model</title>
     <link>https://remadebyai.com/apps/amberwick-farm/</link>
