@@ -19,7 +19,7 @@ See the numbers at **https://stats.remadebyai.com/stats** (linked from emukey.co
 app, last 30 days and all time. Since 2026-12-12 that host is behind Cloudflare Access (Zero Trust in the
 RemadeByAI account; one-time code to an @emukey.com address), and the Worker checks Access's signed token itself
 (vars `STATS_HOST`, `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD`), so the page never shows without a sign-in.
-Scripts (the EX2 traffic task) read JSON only with `<worker>/stats?key=<STATS_KEY>`; the key was rotated on
+The EX2 traffic task reads `<worker>/stats?key=<STATS_KEY>` (it parses the HTML); the key was rotated on
 2026-12-12 because the old one had been pasted in chat, and lives only in EX2's `traffic\stats-url.txt`.
 
 ## Current setup (2026-11-22)

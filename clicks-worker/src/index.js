@@ -14,8 +14,8 @@
 // GET /stats shows a table of totals and the last 30 days; add ?format=json for JSON. Since 2026-12-12 the page is
 // only served on STATS_HOST (stats.remadebyai.com), which sits behind Cloudflare Access (one-time code to an
 // @emukey.com address); the Worker also checks Access's signed token itself (ACCESS_TEAM_DOMAIN + ACCESS_AUD), so a
-// missing or broken Access app shows nothing. Scripts (EX2 traffic task) may still read JSON only, on any host, with
-// the secret STATS_KEY as ?key=; the old key that was shared in chat was replaced.
+// missing or broken Access app shows nothing. The EX2 traffic task still reads the page with the secret STATS_KEY as
+// ?key= (it parses the HTML); that key was rotated on 2026-12-12 and lives only on EX2, never in chat or a repo.
 // KV counters are read-then-write, so two clicks in the same instant can count once. Fine at this size.
 
 const KINDS = ['download', 'site', 'source', 'featured'];
@@ -82,8 +82,6 @@ async function stats(request, url, env) {
   const keyOk = !!env.STATS_KEY && url.searchParams.get('key') === env.STATS_KEY;
   const person = !keyOk && env.STATS_HOST && url.hostname === env.STATS_HOST && await accessOk(request, env);
   if (!keyOk && !person) return new Response('Not found', { status: 404 });
-  // The URL key only ever gives JSON (for scripts); the HTML page needs an Access sign-in.
-  if (keyOk) url.searchParams.set('format', 'json');
   const since = new Date(Date.now() - 29 * 86400000).toISOString().slice(0, 10);
   const rows = {};
   const row = app => rows[app] || (rows[app] = { app, total: {}, last30: {} });
