@@ -8,10 +8,19 @@ compatibility_date = "2026-11-01"
 binding = "CLICKS"
 id = "d879c0c85f7d440887a8bc0f24ce156a"
 
+# D1 database for counts since 2026-12-12 (create it in the RemadeByAI account: npx wrangler d1 create remadebyai-clicks,
+# then put its id here). The Worker creates its tables itself. KV stays bound only so the stats page can copy the
+# old counts over once.
+[[d1_databases]]
+binding = "DB"
+database_name = "remadebyai-clicks"
+database_id = "REPLACE_WITH_D1_ID"
+
 [vars]
 ALLOWED_ORIGINS = "https://remadebyai.com,https://www.remadebyai.com"
 STATS_HOST = "stats.remadebyai.com"
 ACCESS_TEAM_DOMAIN = "withered-sea-9ed8.cloudflareaccess.com"
 # ACCESS_AUD (AUD tag of the Access app "RemadeByAI stats") is set in the dashboard only:
 # deploy with `npx wrangler deploy --keep-vars` so it isn't wiped.
-# STATS_KEY is a secret (any long random string) for scripts' JSON reads: npx wrangler secret put STATS_KEY
+# STATS_KEY is a secret (any long random string) that scripts send in the X-Stats-Key header (never ?key=):
+# npx wrangler secret put STATS_KEY

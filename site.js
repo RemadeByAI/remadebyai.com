@@ -162,7 +162,17 @@
       for (const k of ['source', 'medium', 'campaign']) if (q.get('utm_' + k)) visit['utm_' + k] = cut(q.get('utm_' + k), 60);
       try { sessionStorage.setItem('rba-visit', JSON.stringify(visit)); } catch { /* blocked */ }
     }
+    // The owner's own clicks (2026-12-12): open any page once with ?rba-owner=1 to stop counting this
+    // browser's clicks (kept in localStorage), ?rba-owner=0 to count them again.
+    let owner = false;
+    try {
+      const o = new URLSearchParams(location.search).get('rba-owner');
+      if (o === '1') localStorage.setItem('rba-owner', '1');
+      if (o === '0') localStorage.removeItem('rba-owner');
+      owner = localStorage.getItem('rba-owner') === '1';
+    } catch { /* blocked */ }
     const count = event => {
+      if (owner) return;
       if (event.type === 'auxclick' && event.button !== 1) return;
       const link = event.target.closest('a[data-track]');
       if (!link) return;
