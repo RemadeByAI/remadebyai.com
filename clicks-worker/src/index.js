@@ -228,6 +228,7 @@ async function stats(request, url, env) {
   const importBox = who === 'person' && env.CLICKS && importState?.phase !== 'done'
     ? `<p class="g"><button type="button" class="theme-toggle" id="import-kv">Copy old KV counts into D1</button> <span id="import-out">${importState ? `Started: ${importState.days} day counts, ${importState.logs} log entries so far.` : 'Clicks before the move to D1 are still in KV; this copies them over once.'}</span></p>`
     : '';
+  // The Trend section is the first one on the page (owner, 2026-12-12): new traffic shows at a glance.
   const trend = section('Trend', `<p class="g">Clicks per day (Central), last ${daily.length} days: ${last30Total} in the last 30, ${prev30Total} in the 30 before (${signed(last30Total - prev30Total)}).</p>${chart}`
     + (changes.length ? `<h3>Biggest changes vs the 30 days before</h3>${changeRows(changes.slice(0, 15))}${changes.length > 15 ? `<details class="more"><summary>Show ${changes.length - 15} more</summary>${changeRows(changes.slice(15))}</details>` : ''}` : ''));
   const cells = o => KINDS.map(k => `<td>${o[k] || ''}</td>`).join('') + `<td><b>${sum(o)}</b></td>`;
@@ -254,9 +255,9 @@ details.more>summary{display:inline-block;color:var(--green);font-size:14px;padd
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.theme-toggle{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--btn);border-radius:6px;background:transparent;color:var(--muted);cursor:pointer;font:inherit;font-size:14px}.theme-toggle:hover{border-color:var(--green);color:var(--green)}.warn{border:1px solid #d9822b;background:rgba(217,130,43,.12);padding:10px 14px;border-radius:6px}.spark rect{fill:var(--green)}.spark .base{stroke:var(--line)}.spark text{fill:var(--muted);font-size:10px}.up{color:var(--green)}.down{color:#e5735c}h3{font-size:15px;margin:18px 0 6px}[data-theme=dark] .to-dark,[data-theme=light] .to-light{display:none}</style>
 <div class="top"><h1>RemadeByAI clicks</h1><button class="theme-toggle" type="button" aria-label="Switch to light or dark mode"><span class="to-light">\u2600\uFE0E Light mode</span><span class="to-dark">\u263E Dark mode</span></button></div>
 ${warning}${importBox}
+${trend}
 ${section('Top 10 outbound clicks', `<p class="g">The apps whose buttons sent the most visitors off remadebyai.com. Last 30 days from ${since} (Central), and all time.</p>${list.length ? appTable(list.slice(0, 10)) : '<p class="g">No clicks yet.</p>'}`)}
 ${section('All outbound clicks', `<p class="g">Every app with a click. Same columns as above.</p>${outbound}`, false, `${list.length} apps, ${clicks30} clicks in 30 days, ${clicksAll} all time`)}
-${trend}
 ${details()}
 <script>(function(){var b=document.getElementById('import-kv');if(!b)return;var o=document.getElementById('import-out');b.addEventListener('click',async function(){b.disabled=true;try{for(;;){var r=await fetch('/stats/import-kv',{method:'POST',headers:{'X-RBA-Import':'1'}});if(!r.ok)throw new Error('HTTP '+r.status);var s=await r.json();o.textContent='Copied '+s.days+' day counts and '+s.logs+' log entries'+(s.phase==='done'?'. Done: reload the page.':'...');if(s.phase==='done')break}}catch(e){o.textContent='Stopped: '+e.message+'. Press again to continue.';b.disabled=false}})})()</script>
 <script>document.querySelector('.theme-toggle').addEventListener('click',function(){var d=document.documentElement,t=d.getAttribute('data-theme')==='light'?'dark':'light';d.setAttribute('data-theme',t);document.querySelector('meta[name="color-scheme"]').content=t;try{localStorage.setItem('theme',t)}catch(e){}})</script>`;
