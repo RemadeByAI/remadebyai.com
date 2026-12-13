@@ -1,13 +1,13 @@
 # RemadeByAI
 
-> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: 327 apps in 29 categories and 245 games in 22 genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
+> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: 328 apps in 29 categories and 245 games in 22 genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
 
 RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCloseMail, DesktopWiki and DesktopEdit); those are marked as EmuKey apps and are never editor's picks. Listing is free. Each app page has the app's platforms, price, license, maker, links to download or play, and where available "What people say" (short quotes from real coverage, with sources) and our own hands-on review. New listings appear every week.
 
 ## Main pages
 
 - [Home](https://remadebyai.com/): featured apps, newest listings and popular this week
-- [All apps](https://remadebyai.com/apps/): 327 apps, A to Z
+- [All apps](https://remadebyai.com/apps/): 328 apps, A to Z
 - [Games](https://remadebyai.com/games/): 245 games by genre
 - [New arrivals](https://remadebyai.com/new/): every listing, newest first
 - [Editor's picks](https://remadebyai.com/picks/): the 52 apps and games we'd recommend first
@@ -47,7 +47,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 - [Screen capture](https://remadebyai.com/categories/screen-capture/): 10 apps
 - [Translation](https://remadebyai.com/categories/translation/): 2 apps
 - [TV](https://remadebyai.com/categories/tv/): 12 apps
-- [Utilities](https://remadebyai.com/categories/utilities/): 64 apps
+- [Utilities](https://remadebyai.com/categories/utilities/): 65 apps
 - [Video](https://remadebyai.com/categories/video/): 6 apps
 
 ## Game genres
@@ -90,8 +90,8 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 ## Platforms
 
-- [Windows](https://remadebyai.com/platforms/windows/): 167 listings
-- [macOS](https://remadebyai.com/platforms/macos/): 185 listings
+- [Windows](https://remadebyai.com/platforms/windows/): 168 listings
+- [macOS](https://remadebyai.com/platforms/macos/): 186 listings
 - [Linux](https://remadebyai.com/platforms/linux/): 150 listings
 - [Web](https://remadebyai.com/platforms/web/): 330 listings
 - [iOS](https://remadebyai.com/platforms/ios/): 33 listings
@@ -100,7 +100,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 ## Built with (by AI tool)
 
 - [Built with Claude](https://remadebyai.com/built-with/claude/): 514 listings
-- [Built with OpenAI Codex](https://remadebyai.com/built-with/codex/): 23 listings
+- [Built with OpenAI Codex](https://remadebyai.com/built-with/codex/): 24 listings
 - [Built with Cursor](https://remadebyai.com/built-with/cursor/): 10 listings
 - [Built with Lovable](https://remadebyai.com/built-with/lovable/): 8 listings
 
@@ -161,6 +161,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 ## News
 
+- [New this week: 52 AI-built apps and games, from a OneNote you keep on your own disk to a Wild West you can ride across](https://remadebyai.com/news/new-this-week-2026-12-13/): 2026-12-13
 - [Steam's AI label counts AI art, not AI code. Here are 245 games where AI wrote the code](https://remadebyai.com/news/steam-ai-label-misses-code-2026-12/): 2026-12-11
 - [How people find AI-built apps: Google first, and ChatGPT is catching up](https://remadebyai.com/news/where-visitors-come-from-2026-12/): 2026-12-09
 - [New this week: 84 AI-built apps and games, from free file recovery to a ski mountain that never ends](https://remadebyai.com/news/new-this-week-2026-12-09/): 2026-12-09

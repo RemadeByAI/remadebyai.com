@@ -6,8 +6,26 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 12 Dec 2026 03:36:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 18:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>New this week: 52 AI-built apps and games, from a OneNote you keep on your own disk to a Wild West you can ride across</title>
+    <link>https://remadebyai.com/news/new-this-week-2026-12-13/</link>
+    <guid isPermaLink="true">https://remadebyai.com/news/new-this-week-2026-12-13/</guid>
+    <pubDate>Sun, 13 Dec 2026 18:00:00 GMT</pubDate>
+    <dc:creator>Dennis Baker</dc:creator>
+    <category>News</category>
+    <category>Weekly roundup</category>
+    <description>From Thursday, December 10 to Sunday, December 13, RemadeByAI added 24 apps and 28 games. Here are the ones worth trying first, from NoteCraft and DroidExtend to Frontier and Lantern &amp; Loam.</description>
+  </item>
+  <item>
+    <title>Klakk: Alternative to Klack</title>
+    <link>https://remadebyai.com/apps/klakk/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/klakk/</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Plays mechanical keyboard sounds as you type on a Mac or Windows PC, with 14 sound packs to pick from. (macOS, Windows · Paid: US$6.99 once per platform, after a 3-day free trial)</description>
+  </item>
   <item>
     <title>Steam's AI label counts AI art, not AI code. Here are 245 games where AI wrote the code</title>
     <link>https://remadebyai.com/news/steam-ai-label-misses-code-2026-12/</link>
@@ -462,14 +480,6 @@
     <pubDate>Thu, 10 Dec 2026 11:50:00 GMT</pubDate>
     <category>Productivity</category>
     <description>A tiny menu-bar notes app for macOS with a global hotkey, where notes you haven't ticked off come back as a reminder the next morning. (macOS · Free · MIT)</description>
-  </item>
-  <item>
-    <title>LemonShift: Alternative to Night Shift and f.lux</title>
-    <link>https://remadebyai.com/apps/lemonshift/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/lemonshift/</guid>
-    <pubDate>Thu, 10 Dec 2026 11:49:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>A tiny menu-bar blue light filter for macOS that warms the screen gradually in the evening and fades back out in the morning. (macOS · Free · MIT)</description>
   </item>
   <item>
     <title>How people find AI-built apps: Google first, and ChatGPT is catching up</title>
