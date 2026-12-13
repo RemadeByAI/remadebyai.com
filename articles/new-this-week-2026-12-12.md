@@ -1,14 +1,14 @@
 ---
 title: "New this week: 52 AI-built apps and games, from a OneNote you keep on your own disk to a Wild West you can ride across"
-description: From Thursday, December 10 to Sunday, December 13, RemadeByAI added 24 apps and 28 games. Here are the ones worth trying first, from NoteCraft and DroidExtend to Frontier and Lantern & Loam.
-published: 2026-12-13T12:00:00-06:00
+description: From Thursday, December 10 to Saturday, December 12, RemadeByAI added 24 apps and 28 games. Here are the ones worth trying first, from NoteCraft and DroidExtend to Frontier and Lantern & Loam.
+published: 2026-12-12T23:26:00-06:00
 section: Weekly roundup
-image: /assets/news/new-this-week-2026-12-13/lead.jpg
+image: /assets/news/new-this-week-2026-12-12/lead.jpg
 imageAlt: Four screenshots from this week's new listings: a jet over a sunlit river canyon in Skyfire Afterglow, the DroidExtend second-display app, a lantern-lit farmhouse in Lantern & Loam, and the IronOS retro desktop
 heroImage: true
 tags: weekly roundup, AI-built apps, AI-built games, new listings
 ---
-RemadeByAI added 52 listings from Thursday, December 10 to Sunday, December 13: 24 apps and 28 games. The directory now has 573 listings, 245 of them games. Each one was checked by hand: it has to work today, and there has to be visible evidence that it was built mostly with AI.
+RemadeByAI added 52 listings from Thursday, December 10 to Saturday, December 12: 24 apps and 28 games. The directory now has 573 listings, 245 of them games. Each one was checked by hand: it has to work today, and there has to be visible evidence that it was built mostly with AI.
 
 All but one are free (three ask you to pay what you want), and 29 are open source, most of them under the MIT license. Web is the biggest platform by far (33 of this week's listings), followed by Windows and macOS (12 each) and Linux (10). Claude wrote most of this week's code: 37 of the 52 list it as their main tool, and one, Amberwick Farm, was built entirely by a local model running on the maker's own computer. You can now browse every listing by the tool that built it on the new [Built with](/built-with/) pages.
 
