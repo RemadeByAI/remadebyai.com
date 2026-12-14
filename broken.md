@@ -1,4 +1,4 @@
-414 of 1120 listing links failed on 2026-12-13:
+422 of 1143 listing links failed on 2026-12-14:
 
 - ENOTFOUND https://inclosemail.com/ (InCloseMail)
 - ENOTFOUND https://inclosemail.com/download.html (InCloseMail)
@@ -414,5 +414,13 @@
 - ENOTFOUND https://mmacma-ma.github.io/wyrms-barrow/ (The Wyrm's Barrow)
 - ENOTFOUND https://chipwalk.com (Chipwalk)
 - ENOTFOUND https://realcodebear.github.io/qwen-4-35b-swarm-amberwick-farm/ (Amberwick Farm)
+- ENOTFOUND https://tryklakk.com/en/ (Klakk)
+- ENOTFOUND https://tryklakk.com/en/download/ (Klakk)
+- ENOTFOUND https://ammosu.github.io/aurelia-isle-of-light/ (Aurelia: Isle of Light)
+- ENOTFOUND https://ajayramxai.github.io/browser-games/ (Stop the Scroll and Inkland)
+- ENOTFOUND https://md-manam-khan.github.io/Orbit-Hopper/ (Orbit Hopper)
+- ENOTFOUND https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/?lang=en (Tokyo Subway Simulator)
+- ENOTFOUND https://al-nafuur.github.io/retropaint/ (RetroPaint)
+- ENOTFOUND https://ch4nd4n.github.io/ShutterBridge/ (ShutterBridge)
 
 Fix the address in projects.json, or remove the listing and add its slug to REMOVED_APPS in build.js.

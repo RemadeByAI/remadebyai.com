@@ -32158,7 +32158,13 @@
       ],
       "tile": "",
       "added": "2026-12-11",
-      "screenshots": [{"src": "/assets/apps/markdown-studio/1.webp", "alt": "Markdown Studio with the visual editor on the left and Markdown source on the right, dark theme", "caption": "Visual and Markdown views side by side"}],
+      "screenshots": [
+        {
+          "src": "/assets/apps/markdown-studio/1.webp",
+          "alt": "Markdown Studio with the visual editor on the left and Markdown source on the right, dark theme",
+          "caption": "Visual and Markdown views side by side"
+        }
+      ],
       "whatPeopleSay": {
         "checked": "2026-12-11",
         "none": true
@@ -32503,7 +32509,18 @@
       ],
       "tile": "",
       "added": "2026-12-11",
-      "screenshots": [{"src": "/assets/apps/the-sleepy-inn/1.webp", "alt": "The Sleepy Inn, a cosy two-floor inn lit up at night in a snowy valley", "caption": "The inn at night"}, {"src": "/assets/apps/the-sleepy-inn/2.webp", "alt": "Snowy pine valley under the northern lights with a bear asleep in its den", "caption": "Opening scene"}],
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-sleepy-inn/1.webp",
+          "alt": "The Sleepy Inn, a cosy two-floor inn lit up at night in a snowy valley",
+          "caption": "The inn at night"
+        },
+        {
+          "src": "/assets/apps/the-sleepy-inn/2.webp",
+          "alt": "Snowy pine valley under the northern lights with a bear asleep in its den",
+          "caption": "Opening scene"
+        }
+      ],
       "whatPeopleSay": {
         "checked": "2026-12-11",
         "none": true
@@ -32893,6 +32910,490 @@
           "src": "/assets/apps/pc-cast2tv/3.webp",
           "alt": "PC Cast2TV settings: theme colours, window look, show cursor, Roku remote button and Report a problem",
           "caption": "Settings"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-14",
+        "none": true
+      }
+    },
+    {
+      "name": "Aurelia: Isle of Light",
+      "slug": "aurelia-isle-of-light",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by cozy exploration games",
+      "description": "A free 3D browser game: explore a sunset island on foot or by glider, find seven sun shards in any order and relight the lighthouse.",
+      "category": "Games",
+      "genres": [
+        "Open world",
+        "Cozy and relaxing",
+        "Flight"
+      ],
+      "url": "https://ammosu.github.io/aurelia-isle-of-light/",
+      "linkText": "Play now",
+      "icon": "🏝",
+      "added": "2026-12-14",
+      "source": "https://github.com/ammosu/aurelia-isle-of-light",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "ammosu",
+      "longDescription": "Aurelia is a short, calm exploration game that runs in any WebGL 2 browser. You walk, sprint, swim and jump around a windswept island, and holding Space opens a sail so you can glide from cliffs and across the bay. Seven sun shards are hidden around the island; a compass and a map with pins help you find them, and you can change the time of day from sunset to moonlight.\n\nAfter the seventh shard the lighthouse lights up, and you can keep exploring or take off from the new lookout. It works with keyboard and mouse or on a touchscreen, has a performance mode for slower graphics, and the whole game builds to one file that also works offline.",
+      "builtWith": ["codex", "claude"],
+      "builtWithAI": "Checked 2026-12-14: the README says the game was written by an AI coding agent (GPT-6.3 Astra running in the Codex CLI), and a later camera fix was made with Claude Code.",
+      "keywords": [
+        "island exploration game",
+        "glider game",
+        "browser 3D game",
+        "lighthouse",
+        "cozy game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/aurelia-isle-of-light/1.webp",
+          "alt": "The traveller looking out over the island and lighthouse at sunset",
+          "caption": "Sunset over Aurelia"
+        },
+        {
+          "src": "/assets/apps/aurelia-isle-of-light/2.webp",
+          "alt": "Gliding over the bay on a sail towards a sun shard",
+          "caption": "Gliding"
+        },
+        {
+          "src": "/assets/apps/aurelia-isle-of-light/3.webp",
+          "alt": "The island at night under a full moon",
+          "caption": "Moonlight"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-14",
+        "none": true
+      }
+    },
+    {
+      "name": "Stop the Scroll and Inkland",
+      "slug": "stop-the-scroll-and-inkland",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by rhythm games and territory-capture .io games",
+      "description": "Two free single-file browser games: a 60-second video-editing rhythm game and a territory-capture arcade game against bots.",
+      "category": "Games",
+      "genres": [
+        "Arcade"
+      ],
+      "url": "https://ajayramxai.github.io/browser-games/",
+      "linkText": "Play now",
+      "icon": "🎬",
+      "added": "2026-12-14",
+      "source": "https://github.com/ajayramxai/browser-games",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "ajayramxai",
+      "longDescription": "Stop the Scroll gives you one minute of raw footage and a viewer with a thumb on the screen. Clips slide along a timeline and you hit Cut, Text, Zoom or B-roll (D, F, J, K or tap) as each one reaches the playhead; misses leave flaws in the reel, retention drops and viewers leave.\n\nInkland is an original territory-capture game: leave your land, draw a loop and get home to claim everything inside it, while 6, 9 or 12 bots with their own personalities try to cut your trail. It adds danger warnings, off-screen threat arrows, an ink dash, power-ups and three-minute ranked rounds. Both games are single HTML files with no ads or sign-up, and work with touch or keyboard and mouse.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-14: the README says the maker built both games with Claude Code.",
+      "keywords": [
+        "rhythm game",
+        "paper.io style game",
+        "territory capture",
+        "browser game",
+        "video editing game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/stop-the-scroll-and-inkland/1.webp",
+          "alt": "Inkland start screen with name, ink colour and difficulty choices",
+          "caption": "Inkland"
+        },
+        {
+          "src": "/assets/apps/stop-the-scroll-and-inkland/2.webp",
+          "alt": "Stop the Scroll title screen with the four edit keys",
+          "caption": "Stop the Scroll"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-14",
+        "none": true
+      }
+    },
+    {
+      "name": "Orbit Hopper",
+      "slug": "orbit-hopper",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by one-tap arcade games",
+      "description": "A free one-tap browser arcade game: orbit a glowing anchor, tap to let go and latch onto the next one while dodging mines.",
+      "category": "Games",
+      "genres": [
+        "Arcade"
+      ],
+      "url": "https://md-manam-khan.github.io/Orbit-Hopper/",
+      "linkText": "Play now",
+      "icon": "🪐",
+      "added": "2026-12-14",
+      "source": "https://github.com/Md-Manam-Khan/Orbit-Hopper",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Md Manam Khan",
+      "longDescription": "You circle an anchor and tap (or click, or press Space) to fly off in a straight line, then catch the next anchor before you drift off screen. The climb is endless and speeds up as your score rises; red mines end the run, orange anchors move side to side and shield orbs absorb one hit.\n\nGems you collect buy five skins in a shop, and your best score and skins are saved in the browser. It is plain HTML, CSS and JavaScript with Canvas graphics and Web Audio sound, and pauses itself when you switch tabs.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-14: the README says all of the game code and cover art were made with Claude, and that the maker did not write the code; they planned, directed and tested it.",
+      "keywords": [
+        "one tap game",
+        "orbit game",
+        "arcade",
+        "browser game",
+        "endless game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/orbit-hopper/1.webp",
+          "alt": "Orbit Hopper in play: a ball circling an anchor among glowing orbits",
+          "caption": "In play"
+        },
+        {
+          "src": "/assets/apps/orbit-hopper/2.webp",
+          "alt": "Orbit Hopper cover art: neon orbits and the title",
+          "caption": "Cover"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-14",
+        "none": true
+      }
+    },
+    {
+      "name": "Tokyo Subway Simulator",
+      "slug": "tokyo-subway-simulator",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by train driving simulators",
+      "description": "A free 3D browser simulator of 13 Tokyo subway lines: pick a train on the map, ride in the carriage or take over in the cab, in English or Japanese.",
+      "category": "Games",
+      "genres": [
+        "Simulation"
+      ],
+      "url": "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/?lang=en",
+      "linkText": "Play now",
+      "icon": "🚇",
+      "added": "2026-12-14",
+      "source": "https://github.com/oneplus7profan-jpg/tokyo-subway-simulator",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "oneplus7profan-jpg",
+      "longDescription": "Choose any of 13 lines and the Hōnanchō branch on a network map, pick a train and ride it, walk through the carriage or press C to drive: power, coast, brake and open the doors at each stop. There are cab, interior, window, exterior and front views, a route profile and a stop list, and you can search stations by English or Japanese name or by code.\n\nTrack paths follow geographic data, with real station names, fictional railway brands and approximate station interiors, trains, signals and sound. The interface is in English and Japanese. It is an unofficial personal project, so it is not for planning real journeys.",
+      "builtWith": ["codex"],
+      "builtWithAI": "Checked 2026-12-14: the README says it is a personal project built with Codex, TypeScript, Three.js and Web Audio.",
+      "keywords": [
+        "train simulator",
+        "subway simulator",
+        "Tokyo Metro",
+        "train driving game",
+        "railway"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/tokyo-subway-simulator/1.webp",
+          "alt": "Driving on the Aoyama Line near Kyobashi from the cab",
+          "caption": "Driving in the cab"
+        },
+        {
+          "src": "/assets/apps/tokyo-subway-simulator/2.webp",
+          "alt": "The English network map with the Aoyama Line selected",
+          "caption": "Network map"
+        },
+        {
+          "src": "/assets/apps/tokyo-subway-simulator/3.webp",
+          "alt": "A Fukagawa Line train crossing the river",
+          "caption": "Crossing the river"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-14",
+        "none": true
+      }
+    },
+    {
+      "name": "RetroPaint",
+      "slug": "retropaint",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Paint Shop Pro 4",
+      "description": "A 1990s-style image editor laid out like Paint Shop Pro 4.12 that runs in the browser on Linux, macOS and Windows and installs as an offline app.",
+      "category": "Graphics",
+      "url": "https://al-nafuur.github.io/retropaint/",
+      "linkText": "Open app",
+      "icon": "🎨",
+      "added": "2026-12-14",
+      "source": "https://github.com/Al-Nafuur/retropaint",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "Al-Nafuur",
+      "longDescription": "RetroPaint copies the menus, toolbars, tool palette and dialogs of Paint Shop Pro 4.12, so people who learned on it can start right away on any system. It has 16 tools, including selections, magic wand, clone brush, color replacer, retouch modes, airbrush, gradients and pattern fills, text and lines, and each toolbar can be dragged to another row or out as a floating window.\n\nIt is a web app (PWA): use it online, install it from Chrome, Edge or Brave, or run the start script on Linux to open it in its own window and save straight to files. In Firefox, saving goes to the Downloads folder. The interface is in English and German.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-14: the README says the program code, tests and guide were written by Claude in Claude Code, and all 10 commits are co-authored by Claude.",
+      "keywords": [
+        "Paint Shop Pro",
+        "PSP 4",
+        "image editor",
+        "retro paint",
+        "Linux image editor"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/retropaint/1.webp",
+          "alt": "RetroPaint with its PSP-style toolbars, a logo image open and a histogram window",
+          "caption": "The editor"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-14",
+        "none": true
+      }
+    },
+    {
+      "name": "ShutterBridge",
+      "slug": "shutterbridge",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Nikon NX Tether",
+      "description": "Controls a Nikon camera from a Mac over USB: shows whether it is connected, fires the shutter and shows each photo as soon as it lands.",
+      "category": "Graphics",
+      "url": "https://ch4nd4n.github.io/ShutterBridge/",
+      "linkText": "Website",
+      "icon": "📷",
+      "added": "2026-12-14",
+      "source": "https://github.com/ch4nd4n/ShutterBridge",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "GPL-3.0",
+      "maker": "ch4nd4n",
+      "longDescription": "ShutterBridge is a thin layer over gphoto2 for tethered shooting. It comes as a local web app (a small server plus a browser interface with status, capture, gallery, RAW+JPEG handling, shoot sessions and camera settings) and as a native Mac app that adds controls for ISO, shutter, aperture, exposure compensation, white balance and focus.\n\nIt is deliberately small and has been tested by hand with one camera, a Nikon D5000. Other Nikon bodies, other brands, Linux and Windows are untested. You build it from source and need gphoto2 installed; the maker says to read the code before trusting it.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-14: the README says almost all of the code, tests and docs were written by AI coding agents (Claude Code) steered by one person, and 26 of 35 commits are co-authored by Claude.",
+      "keywords": [
+        "camera tethering",
+        "Nikon tether",
+        "gphoto2",
+        "tethered shooting",
+        "remote shutter"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/shutterbridge/1.webp",
+          "alt": "The ShutterBridge Mac app with the Fire Shutter button and camera controls",
+          "caption": "Camera controls"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-14",
+        "none": true
+      }
+    },
+    {
+      "name": "Clipz",
+      "slug": "clipz",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Medal",
+      "description": "Lightweight, fully local game clipping for Windows and Linux: instant replay, auto-clips of kills in Counter-Strike 2 and Dota 2, and a built-in editor.",
+      "category": "Gaming tools",
+      "url": "https://github.com/dillonjohnson729-byte/Clipz",
+      "linkText": "GitHub",
+      "icon": "🎮",
+      "added": "2026-12-14",
+      "source": "https://github.com/dillonjohnson729-byte/Clipz",
+      "download": "https://github.com/dillonjohnson729-byte/Clipz/releases/latest",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "dillonjohnson729-byte",
+      "longDescription": "Clipz keeps a replay buffer running and saves the last 10 seconds to 10 minutes with one hotkey, plus continuous recording and screenshots. It captures on the graphics card (gpu-screen-recorder on Linux, an ffmpeg buffer with NVENC, AMF or Quick Sync elsewhere), so it stays light, and there is no social feed, account or telemetry.\n\nIt finds your Steam games and sets up auto-clipping for Counter-Strike 2 (multi-kills and aces as one clip per round) and Dota 2 kill streaks, and can also clip from game logs or loud audio spikes. Clips are named and sorted into per-game folders, and the Qt desktop app has a dark library, video player and editor, with a tray mode and start at login. It was built on CachyOS; Windows has an installer.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-14: 10 of the repo's 12 commits are co-authored by Claude.",
+      "keywords": [
+        "game clipping",
+        "instant replay",
+        "Medal alternative",
+        "ShadowPlay alternative",
+        "CS2 clips"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-14",
+        "none": true
+      }
+    },
+    {
+      "name": "Strata Backup",
+      "slug": "strata-backup",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Arq and Backblaze",
+      "description": "A layered Mac backup app that encrypts everything before upload and keeps incremental snapshots, full copies and a locked cold archive on Amazon S3.",
+      "category": "Backup",
+      "url": "https://github.com/momilla78/strata",
+      "linkText": "GitHub",
+      "icon": "🗄",
+      "added": "2026-12-14",
+      "source": "https://github.com/momilla78/strata",
+      "price": "Free (you pay Amazon S3 storage)",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "momilla78",
+      "longDescription": "Strata (the app is called BackupTool) protects different data in different ways: cheap incremental snapshots for files you work on, full independent copies for the few that must never depend on anything else, and a locked cold archive in S3 Deep Archive for what you rarely need but can never lose. Everything is encrypted on the Mac before it leaves, and one native window shows every backup with its status, last success and schedule.\n\nYou can find a file across backups, see what is and isn't covered, and try the interface in a demo mode without AWS. It is designed for terabytes of personal data at a few dollars a month. There is no prebuilt app, so you build it from source with the Command Line Tools; it is a personal project shared without support.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-14: the README says the code and tests were written with Claude Code under the author's control, and the commit is co-authored by Claude.",
+      "keywords": [
+        "Mac backup",
+        "S3 backup",
+        "Glacier Deep Archive",
+        "encrypted backup",
+        "Time Machine alternative"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/strata-backup/1.webp",
+          "alt": "The overview window with eight backups in Active, Critical and Archive groups (demo data)",
+          "caption": "Overview"
+        },
+        {
+          "src": "/assets/apps/strata-backup/2.webp",
+          "alt": "Finding a file across backups",
+          "caption": "Find a file"
+        },
+        {
+          "src": "/assets/apps/strata-backup/3.webp",
+          "alt": "What is covered by each backup",
+          "caption": "Coverage"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-14",
+        "none": true
+      }
+    },
+    {
+      "name": "Open Gallery",
+      "slug": "open-gallery",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by Encarta and other encyclopedia CD-ROMs",
+      "description": "A Windows app that hangs openly shared art from museums on one giant wall you can pan and zoom, with an entry for every work.",
+      "category": "Reading",
+      "url": "https://github.com/lukeinthecity/open-gallery",
+      "linkText": "GitHub",
+      "icon": "🖼",
+      "added": "2026-12-14",
+      "source": "https://github.com/lukeinthecity/open-gallery",
+      "download": "https://github.com/lukeinthecity/open-gallery/releases",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "lukeinthecity",
+      "longDescription": "Open Gallery lays out public-domain paintings and historical images in rows by period on one large wall. Open any work to read its maker, ownership history, rights and a short description with links to the source, or browse by place, maker and museum and search by title.\n\nOnly works marked CC0 or public domain by their source are included, and each record is checked against the museum, Wikidata and Wikimedia Commons, with differences shown in the entry. Images load as you look and can be kept on disk so the gallery works offline. It needs 64-bit Windows 10 or 11; the installer is unsigned, so SmartScreen warns on first run.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-14: the README says the code was written with Claude Code under a person's direction.",
+      "keywords": [
+        "public domain art",
+        "museum art viewer",
+        "art encyclopedia",
+        "Encarta",
+        "art history"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/open-gallery/1.webp",
+          "alt": "The whole wall of works in rows under headings by period",
+          "caption": "The wall"
+        },
+        {
+          "src": "/assets/apps/open-gallery/2.webp",
+          "alt": "The entry for Twilight in the Wilderness by Frederic Edwin Church",
+          "caption": "An entry"
+        },
+        {
+          "src": "/assets/apps/open-gallery/3.webp",
+          "alt": "Searching for Monet",
+          "caption": "Search"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-14",
+        "none": true
+      }
+    },
+    {
+      "name": "Circuitelier",
+      "slug": "circuitelier",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Tinkercad Circuits",
+      "description": "A Windows circuit sandbox that simulates current, logic gates and an Arduino Uno, from one LED up to your own 4-bit CPU, and lets an AI design with you.",
+      "category": "Science and space",
+      "url": "https://github.com/SezerGNDZ/circuitelier",
+      "linkText": "GitHub",
+      "icon": "🔌",
+      "added": "2026-12-14",
+      "source": "https://github.com/SezerGNDZ/circuitelier",
+      "download": "https://github.com/SezerGNDZ/circuitelier/releases/latest",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "GPL-3.0",
+      "maker": "SezerGNDZ",
+      "longDescription": "Start with a battery, a transistor and an LED and work up through gates, adders and memory to a small computer: Circuitelier simulates real current and logic, includes a breadboard, sensors, servos and motors, and LCD and OLED displays. An emulated Arduino Uno runs real sketches (examples come precompiled; install Arduino IDE 2 to compile your own), and the DA-4 is a 4-bit CPU built from gates that you can program in assembly.\n\nIt also works as an MCP server, so Claude Code or another AI tool can add parts, lay them out and upload Arduino code while you watch. Download the zip and run the exe; there is no installer and no admin rights needed. The interface is in English and Turkish.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-14: all 4 of the repo's commits are co-authored by Claude.",
+      "keywords": [
+        "circuit simulator",
+        "Arduino simulator",
+        "logic gates",
+        "breadboard",
+        "electronics learning"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/circuitelier/1.webp",
+          "alt": "The DA-4 4-bit processor built from logic gates",
+          "caption": "A CPU made of gates"
+        },
+        {
+          "src": "/assets/apps/circuitelier/2.webp",
+          "alt": "An Arduino Uno wired to a circuit",
+          "caption": "Arduino demo"
+        },
+        {
+          "src": "/assets/apps/circuitelier/3.webp",
+          "alt": "A first circuit on the breadboard wired to an Arduino",
+          "caption": "Breadboard"
         }
       ],
       "whatPeopleSay": {
