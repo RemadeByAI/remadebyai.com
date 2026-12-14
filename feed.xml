@@ -6,8 +6,16 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 13 Dec 2026 05:26:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>PC Cast2TV: Alternative to Windows screen casting (Miracast, Win+K)</title>
+    <link>https://remadebyai.com/apps/pc-cast2tv/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/pc-cast2tv/</guid>
+    <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+    <category>TV</category>
+    <description>Casts your Windows PC's screen and sound to a Roku (through its free Roku app) or a Chromecast TV over your home network, with one button. (Windows · Free (donations welcome) · GPL-3.0)</description>
+  </item>
   <item>
     <title>New this week: 52 AI-built apps and games, from a OneNote you keep on your own disk to a Wild West you can ride across</title>
     <link>https://remadebyai.com/news/new-this-week-2026-12-12/</link>
@@ -472,14 +480,6 @@
     <pubDate>Thu, 10 Dec 2026 11:51:00 GMT</pubDate>
     <category>Productivity</category>
     <description>A gentle focus companion: a desktop pet that breaks your task into 25-minute steps, earns trips around the world while you work and nudges you to go to bed. (Web · Free)</description>
-  </item>
-  <item>
-    <title>LemonSmartNotes: Alternative to Apple Notes quick notes and menu-bar note apps</title>
-    <link>https://remadebyai.com/apps/lemonsmartnotes/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/lemonsmartnotes/</guid>
-    <pubDate>Thu, 10 Dec 2026 11:50:00 GMT</pubDate>
-    <category>Productivity</category>
-    <description>A tiny menu-bar notes app for macOS with a global hotkey, where notes you haven't ticked off come back as a reminder the next morning. (macOS · Free · MIT)</description>
   </item>
   <item>
     <title>How people find AI-built apps: Google first, and ChatGPT is catching up</title>

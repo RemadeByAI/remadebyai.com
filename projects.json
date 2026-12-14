@@ -32845,6 +32845,60 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "name": "PC Cast2TV",
+      "slug": "pc-cast2tv",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Windows screen casting (Miracast, Win+K)",
+      "description": "Casts your Windows PC's screen and sound to a Roku (through its free Roku app) or a Chromecast TV over your home network, with one button.",
+      "category": "TV",
+      "url": "https://github.com/OrionAlliance/PC-Cast2TV",
+      "linkText": "GitHub",
+      "icon": "📺",
+      "tile": "glance",
+      "added": "2026-12-14",
+      "source": "https://github.com/OrionAlliance/PC-Cast2TV",
+      "price": "Free (donations welcome)",
+      "download": "https://github.com/OrionAlliance/PC-Cast2TV/releases/latest",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "GPL-3.0",
+      "maker": "OrionAlliance",
+      "longDescription": "PC Cast2TV is one small Windows app with one big button: click DETECT DEVICE(S), pick your TV and click Cast, and the TV shows what your PC shows, sound included. It encodes on your graphics card (NVIDIA, AMD or Intel) so the processor stays free, and lets you choose which monitor to send.\n\nRokus play the stream through the free PC Cast2TV for Roku app in the Roku Channel Store (the Windows app can open its page on the TV for you). TVs with Chromecast built in work with no extra app, about half a second behind; smart TVs with DLNA are listed but untested. A Roku keeps a few seconds of video buffered, so it suits video more than games. It needs Windows 10 or 11 (64-bit) with the PC and TV on the same private network. The exe is unsigned, so Windows SmartScreen warns on first run. No telemetry or accounts; Report a problem sends your note and logs to the developer only when you click Send.",
+      "builtWith": ["claude"],
+      "builtWithAI": "The developer, OrionAlliance, told us when submitting it (December 2026) that both the Windows app and the Roku app were written with Claude Code, with them making the design calls and testing each build on their own Rokus, a Chromecast TV and two PCs; AI review agents check each release for bugs and privacy problems. The README also says it was built \"with the help of Claude AI\".",
+      "keywords": [
+        "cast PC to TV",
+        "screen mirroring",
+        "Roku",
+        "Chromecast",
+        "Miracast",
+        "wireless display"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pc-cast2tv/1.webp",
+          "alt": "PC Cast2TV's main window casting to a Roku, with the monitor selection tab at the top",
+          "caption": "Casting to a Roku"
+        },
+        {
+          "src": "/assets/apps/pc-cast2tv/2.webp",
+          "alt": "The simple look of PC Cast2TV: found TVs as cards and one big Cast button",
+          "caption": "The simple look"
+        },
+        {
+          "src": "/assets/apps/pc-cast2tv/3.webp",
+          "alt": "PC Cast2TV settings: theme colours, window look, show cursor, Roku remote button and Report a problem",
+          "caption": "Settings"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-14",
+        "none": true
+      }
     }
   ]
 }
