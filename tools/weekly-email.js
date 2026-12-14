@@ -7,7 +7,8 @@
 //   --end YYYY-MM-DD                       last day to include (default: yesterday, Central time)
 //
 // The week is the 7 days ending on --end. Listings count by their "added" date in projects.json, news by
-// "published". With nothing new that week it sends nothing. --send/--draft need BUTTONDOWN_API_KEY
+// "published". With nothing new that week it sends nothing, and --send never sends if an issue went out in the
+// last 5 days. --send/--draft need BUTTONDOWN_API_KEY
 // (GitHub secret of the same name; .github/workflows/weekly-email.yml runs this every Friday morning).
 'use strict';
 const fs = require('fs');
@@ -18,6 +19,8 @@ const SITE = 'https://remadebyai.com';
 const GAMES = 'Games';
 const MAX_PER_SECTION = 30;
 const UTM = 'utm_source=newsletter&utm_medium=email';
+const RECENT_DAYS = 5; // no new issue within this many days of the last one
+const NOT_SENT = new Set(['draft', 'deleted']); // Buttondown statuses that never reached subscribers
 
 const args = process.argv.slice(2);
 const mode = args.includes('--send') ? 'send' : args.includes('--draft') ? 'draft' : 'print';
@@ -83,11 +86,24 @@ async function main() {
   const key = (rawKey.match(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i) || [rawKey.trim()])[0];
   if (!key) { console.error('BUTTONDOWN_API_KEY is not set.'); process.exit(1); }
   const headers = { Authorization: `Token ${key}`, 'Content-Type': 'application/json' };
-  // Never send the same week twice (a re-run of the workflow, say).
+  // Never send twice in one week. Checked by date, not subject: on 2026-12-12 a late scheduled run sent a second
+  // issue a few hours after a manual send because its date range (and so its subject) was different.
+  // Any email that is not a draft and went out (or was created) in the last RECENT_DAYS days blocks a send.
+  // If the check itself fails, a send stops rather than risk a duplicate.
   const list = await fetch(`https://api.buttondown.com/v1/emails?ordering=-creation_date&page_size=20`, { headers });
-  if (list.ok) {
-    const sent = ((await list.json()).results || []).find(e => e.subject === subject && e.status !== 'draft');
-    if (sent) { console.log(`Already sent: "${subject}" (${sent.status}).`); return; }
+  if (!list.ok) {
+    const msg = `Could not list earlier emails (Buttondown said ${list.status}); not sending to be safe.`;
+    if (mode === 'send') { console.error(msg); process.exit(1); }
+    console.warn(msg);
+  } else {
+    const since = Date.now() - RECENT_DAYS * 86400000;
+    const recent = ((await list.json()).results || []).find(e => !NOT_SENT.has(e.status)
+      && Date.parse(e.publish_date || e.creation_date || 0) >= since);
+    if (recent) {
+      const note = `"${recent.subject}" (${recent.status}, ${recent.publish_date || recent.creation_date}) went out in the last ${RECENT_DAYS} days.`;
+      if (mode === 'send') { console.log(`Skipped: ${note}`); return; }
+      console.warn(`Note: ${note} A send now would be skipped.`); // a draft preview is still made
+    }
   }
   if (mode === 'send') headers['X-Buttondown-Live-Dangerously'] = 'true'; // Buttondown asks for this to send from the API
   const res = await fetch('https://api.buttondown.com/v1/emails', {
