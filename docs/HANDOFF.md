@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-09 6:30 PM Central (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-14 1:55 AM Central (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -11,6 +11,15 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps InCloseMail (ICM) and DesktopWiki (DW) are listed and featured, but the owner does **not** want EmuKey pushed hard: no new EmuKey filters, sections or promo copy.
+
+### Current state (2026-12-14, handoff to another Claude Code, 1:55 AM Central)
+
+- **main is 1516f2c3 and live: 573 listings, 245 games.** No open pull requests. Rules and the latest state live in the private memory repo (memory/global-rules.md + memory/remadebyai.md, section "Current state"); read those first, they win over this file.
+- **Waiting on a Go live tap:** `promo/2026-12-13-pm` (e035589c) from the EX2 twice-daily traffic run. It is stacked, so it covers every promo branch since 2026-12-11 pm (Popular this week refresh, TrainsWorld wording and similar games, Wrist Canvas wording). The older `promo/*` branches can be skipped.
+- **Weekly email sent twice:** GitHub skipped the Friday Dec 11 schedule, the owner sent it by hand at 12:36 PM, then the late schedule run sent a second issue at 12:57 AM Sat Dec 12 because its subject (date window) was different. `tools/weekly-email.js` should skip when any issue went out in the last ~5 days. Next send: Fri Dec 18, 8 AM Central.
+- **Bluesky:** nothing posted since Dec 9. Headless EX2 traffic runs can't load Claude in Chrome, so posts and Cloudflare visitor numbers need an interactive EX2 session.
+- **EX2:** all device work runs there. Remote Control env ids change; pick the EX2 `C:\dev\remadebyaI` row from list_devices (2026-12-14: env_018QeMKPfKfhpx35Mtsc9Nrj).
+- **Rule updates since the older sections below:** hunts now ask for Go live like everything else (rule 3's exception is retired); the browser for RBA is EX2's Chrome or the built-in browser on EX2, never PC Dennis (rule 10 is outdated).
 
 ### Current state (2026-12-09)
 
