@@ -554,11 +554,18 @@ function appPage(app, all) {
   const buzz = whatPeopleSay(app);
 
   // Games: more in the same main genre (topped up from the game's other genres); apps: more in the same category.
+  // An optional "similar" list of slugs (hand-picked close matches) goes first.
   const main = app.genreList[0];
-  const related = isGame(app)
+  const picked = (app.similar || []).map(s => {
+    const hit = all.find(a => a.slug === s);
+    if (!hit || s === app.slug) throw new Error(`${app.slug}: "similar" names an unknown listing: ${s}`);
+    return hit;
+  });
+  const auto = isGame(app)
     ? [...all.filter(a => a.slug !== app.slug && a.genreList[0] === main).sort(byNewest),
-       ...all.filter(a => a.slug !== app.slug && a.genreList[0] !== main && a.genreList.some(g => app.genreList.includes(g))).sort(byNewest)].slice(0, 3)
-    : all.filter(a => a.categorySlug === app.categorySlug && a.slug !== app.slug).sort(byNewest).slice(0, 3);
+       ...all.filter(a => a.slug !== app.slug && a.genreList[0] !== main && a.genreList.some(g => app.genreList.includes(g))).sort(byNewest)]
+    : all.filter(a => a.categorySlug === app.categorySlug && a.slug !== app.slug).sort(byNewest);
+  const related = [...picked, ...auto.filter(a => !picked.includes(a))].slice(0, Math.max(3, picked.length));
   const relatedHtml = related.length ? `
   <section class="app-section" aria-labelledby="related-title">
     <h2 id="related-title">${isGame(app) ? `More ${esc(main.noun)}` : `More in ${esc(app.category)}`}</h2>
@@ -716,6 +723,7 @@ function badgePage(apps) {
     <label class="select badge-pick"><span>Your app</span><select id="badge-app" data-site="${SITE}">
 ${sorted.map(a => `      <option value="${a.slug}"${a === first ? ' selected' : ''}>${esc(a.name)}</option>`).join('\n')}
     </select></label>
+    <p class="muted"><a id="badge-listing" href="/apps/${first.slug}/">View the ${esc(first.name)} listing</a></p>
     ${snippetBox('Markdown, dark badge (for most READMEs)', s.dark, ' data-badge="dark"')}
     ${snippetBox('Markdown, light badge', s.light, ' data-badge="light"')}
     ${snippetBox('HTML that follows GitHub light/dark mode', s.auto, ' data-badge="auto"')}
@@ -724,7 +732,7 @@ ${sorted.map(a => `      <option value="${a.slug}"${a === first ? ' selected' : 
   <section class="app-section" aria-labelledby="badge-rules-title">
     <h2 id="badge-rules-title">A few notes</h2>
     <div class="prose">
-      <p>Link the badge to your own app's page, so readers land on your listing. The images are served from remadebyai.com at <code>/assets/badge/listed-dark.svg</code> and <code>/assets/badge/listed-light.svg</code>; please don't change their colours or wording.</p>
+      <p>Link the badge to your own app's page, so readers land on your listing. The images are served from remadebyai.com at <code>/assets/badge/listed-dark.svg</code> and <code>/assets/badge/listed-light.svg</code>; please don't change their colors or wording.</p>
       <p>The badge means your app is listed in the RemadeByAI directory. It isn't a review, a rating or an endorsement.</p>
     </div>
   </section>
@@ -741,6 +749,8 @@ ${sorted.map(a => `      <option value="${a.slug}"${a === first ? ' selected' : 
       c.textContent = c.textContent.split('/apps/' + (c.dataset.slug || first) + '/').join('/apps/' + pick.value + '/');
       c.dataset.slug = pick.value;
     });
+    var link = document.getElementById('badge-listing');
+    if (link) { link.href = '/apps/' + pick.value + '/'; link.textContent = 'View the ' + pick.options[pick.selectedIndex].text + ' listing'; }
   }
   pick.addEventListener('change', update); update();
 })();
