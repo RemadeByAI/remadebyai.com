@@ -21581,17 +21581,17 @@
       }
     },
     {
-      "name": "Call Recorder",
+      "name": "Myna Call Recorder",
       "slug": "call-recorder",
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to Cube ACR",
       "description": "Records Android phone calls automatically without root, with no internet permission so recordings never leave the phone.",
       "category": "Utilities",
-      "url": "https://github.com/joroizin/call-recorder",
+      "url": "https://github.com/joroizin/myna-call-recorder",
       "linkText": "GitHub",
-      "source": "https://github.com/joroizin/call-recorder",
-      "download": "https://github.com/joroizin/call-recorder/releases/latest",
+      "source": "https://github.com/joroizin/myna-call-recorder",
+      "download": "https://github.com/joroizin/myna-call-recorder/releases/latest",
       "platforms": [
         "Android"
       ],
@@ -21601,9 +21601,16 @@
       "icon": "📞",
       "tile": "",
       "added": "2026-12-04",
-      "longDescription": "Call Recorder starts when a call connects and stops when it ends, labeling each recording with the number, contact name and direction. It can also record internet calls from WhatsApp, Signal, Telegram and similar apps, levels the volume so the quieter side is audible, and deletes old recordings after 90 days unless you change that. A built-in player, search and share are included.\n\nWith the free Shizuku app it can record from the call audio itself for clearer sound on both sides. It needs Android 12 or later and is not on Google Play, since Play does not allow its recording method; get the APK from Releases. Recording laws differ by place, and the app does not announce the recording for you.",
+      "longDescription": "Myna (formerly Call Recorder) starts when a call connects and stops when it ends, labeling each recording with the number, contact name and direction. It can also record internet calls from WhatsApp, Signal, Telegram and similar apps, levels the volume so the quieter side is audible, and deletes old recordings after 90 days unless you change that. A built-in player, search and share are included.\n\nWith the free Shizuku app it can record from the call audio itself for clearer sound on both sides. It needs Android 12 or later and is not on Google Play, since Play does not allow its recording method; get the APK from Releases. Recording laws differ by place, and the app does not announce the recording for you.",
+      "screenshots": [
+        {
+          "src": "/assets/apps/call-recorder/1.webp",
+          "alt": "Four Myna screens: the call list, a call being recorded, a recording playing with share and delete buttons, and settings for automatic recording, volume boost and audio quality",
+          "caption": "Call list, recording, playback and settings"
+        }
+      ],
       "builtWith": ["claude"],
-      "builtWithAI": "The README says the project was vibe-coded: \"All of the code was written by an AI coding assistant\", and every commit is co-authored by Claude.",
+      "builtWithAI": "The README says \"The code in this project was written by an AI coding assistant\", and that the maker tests every release by hand. 44 of its 125 commits are co-authored by Claude (counted 2026-12-15).",
       "keywords": [
         "call recorder",
         "android",
@@ -21611,7 +21618,8 @@
         "whatsapp call recording",
         "shizuku",
         "privacy",
-        "offline"
+        "offline",
+        "myna"
       ],
       "whatPeopleSay": {
         "checked": "2026-12-04",
