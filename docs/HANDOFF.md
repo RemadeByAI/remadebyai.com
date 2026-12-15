@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-14 1:55 AM Central (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-15 12:30 AM Central (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -10,7 +10,15 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 
 - remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
-- EmuKey's own apps InCloseMail (ICM) and DesktopWiki (DW) are listed and featured, but the owner does **not** want EmuKey pushed hard: no new EmuKey filters, sections or promo copy.
+- EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
+
+### Current state (2026-12-15, sync review, 12:30 AM Central)
+
+- **main is 7d2353d5 and live: 584 listings, 249 games** (promo/2026-12-14-pm: Popular this week refresh, ArcDockWin/FluidWin similar rows, US spelling for Dimble, Shanhe, Harbor Dock). Pages build ok; IndexNow pinged. No open pull requests. The promo and weekly-email items in the 2026-12-14 section below are done (the weekly email now skips when any issue went out in the last 5 days).
+- **Old branches:** 55 superseded `claude/*` branches plus the merged `promo/2026-12-14-pm` are approved for deletion; keep `claude/de-inside-look-aside`. Cloud sessions can't delete branches, so run it from EX2.
+- **EX2 checkouts:** `traffic\work\remadebyai.com` is the active clone used by the traffic runs. `C:\dev\remadebyaI\remadebyai-website` is an old side checkout (branch stats-trend-top, Dec 11): `git checkout main && git pull` before using it.
+- **GitHub schedules are unreliable:** the Monday link check (`link-check.yml`) has never run on schedule, and the Friday email was skipped once. Check the Fri Dec 18, 8 AM Central email run.
+- **Still open:** Bluesky backlog since Dec 9 (needs an interactive EX2 session), about 150 British spellings left in projects.json descriptions (not in quotes or app names), 22 listings without screenshots, story "What ChatGPT recommends" (earliest Dec 18), awesome-vibecoded-apps from Dec 21.
 
 ### Current state (2026-12-14, handoff to another Claude Code, 1:55 AM Central)
 
