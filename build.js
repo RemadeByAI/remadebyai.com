@@ -502,7 +502,10 @@ function appPage(app, all) {
       ? [app.genreList.length > 1 ? 'Genres' : 'Genre', app.genreList.map(g => `<a href="/games/${g.slug}/">${esc(g.name)}</a>`).join(', ')]
       : ['Category', `<a href="/categories/${app.categorySlug}/">${esc(app.category)}</a>`],
     // Games say "Inspired by X" instead of "Alternative to X"; the facts row follows suit.
-    [/^Inspired by\s/i.test(app.alternative) ? 'Inspired by' : 'Replaces', esc(app.alternative.replace(/^(Alternative to|Inspired by)\s*/i, ''))],
+    // A plain description (no "Alternative to"/"Inspired by") is already the lede, so no row.
+    /^Inspired by\s/i.test(app.alternative) ? ['Inspired by', esc(app.alternative.replace(/^Inspired by\s*/i, ''))]
+      : /^Alternative to\s/i.test(app.alternative) ? ['Replaces', esc(app.alternative.replace(/^Alternative to\s*/i, ''))]
+      : ['', ''],
     ['Platforms', (app.platforms || []).map(p => PLATFORM_PAGES[p] ? `<a href="/platforms/${PLATFORM_PAGES[p].slug}/">${esc(p)}</a>` : esc(p)).join(', ')],
     ['License', esc(app.license)],
     ['Price', esc(app.price)],
@@ -774,7 +777,7 @@ function categoryDescription(c) {
   const noun = games ? 'games' : /tools$/i.test(c.name) ? lower : `${lower} ${n === 1 ? 'app' : 'apps'}`;
   const base = `${n} ${noun} built with AI, listed on RemadeByAI${n > 1 ? `, including ${list}` : `: ${list}`}.`;
   // Add what they replace, as many as fit in a search result.
-  const replaces = [...new Set(sorted.map(a => a.alternative.replace(/^(Alternative to|Inspired by)\s*/i, '').split(/,| and | or /)[0].trim()))];
+  const replaces = [...new Set(sorted.filter(a => /^(Alternative to|Inspired by)\s/i.test(a.alternative)).map(a => a.alternative.replace(/^(Alternative to|Inspired by)\s*/i, '').split(/,| and | or /)[0].trim()))];
   for (let k = Math.min(3, replaces.length); k > 0; k--) {
     const some = replaces.slice(0, k);
     const named = replaces.length > k ? `${some.join(', ')} and more` : some.length > 1 ? `${some.slice(0, -1).join(', ')} and ${some[k - 1]}` : some[0];
@@ -1535,7 +1538,7 @@ function searchIndex(apps) {
   return JSON.stringify({
     apps: [...apps].sort(byName).map(a => ({
       n: a.name, u: `/apps/${a.slug}/`, r: a.alternative.replace(/^(Alternative to|Inspired by)\s*/i, ''),
-      ...(/^Inspired by\s/i.test(a.alternative) ? { i: 1 } : {}),
+      ...(/^Inspired by\s/i.test(a.alternative) ? { i: 1 } : /^Alternative to\s/i.test(a.alternative) ? {} : { x: 1 }),
       ...(isGame(a) ? { g: 1 } : {}),
       ...(a.keywords || a.genres ? { k: [...(a.keywords || []), ...a.genreList.map(g => g.name)].join(' ') } : {}),
       c: isGame(a) ? `Game · ${a.genreList[0].name}` : a.category, m: a.maker || a.owner, p: a.platforms || [], d: a.description,

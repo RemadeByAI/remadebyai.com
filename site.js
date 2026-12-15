@@ -57,7 +57,7 @@
     if (!query) return close();
     const found = search(query);
     const shown = found.slice(0, 7);
-    items = shown.map(app => ({ url: app.u, html: `<strong>${escape(app.n)}</strong><span>${app.i ? 'Inspired by' : 'Replaces'} ${escape(app.r)} · ${escape(app.c)}</span>` }));
+    items = shown.map(app => ({ url: app.u, html: `<strong>${escape(app.n)}</strong><span>${app.i ? 'Inspired by ' : app.x ? '' : 'Replaces '}${escape(app.r)} · ${escape(app.c)}</span>` }));
     const games = found.filter(app => app.g).length;
     const apps = found.length - games;
     const here = location.pathname === '/games/' ? '/games/' : '/apps/';
