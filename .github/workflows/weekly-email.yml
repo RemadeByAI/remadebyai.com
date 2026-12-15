@@ -4,7 +4,7 @@
 name: Weekly email
 on:
   schedule:
-    - cron: '0 14 * * 5'
+    - cron: '17 14 * * 5' # Fridays 14:17 UTC (8:17 AM Central); off the hour because GitHub drops top-of-hour schedule runs under load
   workflow_dispatch:
     inputs:
       mode:

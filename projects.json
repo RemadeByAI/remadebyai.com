@@ -22,7 +22,7 @@
       ],
       "price": "Freemium",
       "maker": "EmuKey LLC",
-      "longDescription": "InCloseMail works like classic Outlook, screen by screen: the ribbon, folder pane, reading pane and To-Do Bar, Outlook's keyboard shortcuts and right-click menus, .pst import and export, Focused Inbox, server-side rules and Quick Steps, S/MIME signed and encrypted mail, and a calendar with the Scheduling Assistant, Room Finder and Teams meetings. People, Microsoft To Do tasks, shared mailboxes with Send As, aliases, Microsoft 365 Groups and profiles are all there, and settings and signatures follow you to other PCs.\n\nIt adds things Outlook doesn't have. AI agents such as Claude (Claude Code connects in one click) can read, translate and draft mail in the mailboxes you choose, and anything they propose changes nothing until you click Apply. Clean Up My Inbox groups likely junk, newsletters, people you never answer and big old messages so you can act on thousands at once, with one Undo. You can remap any keyboard shortcut, run rules on folders of any size, blacklist a sender on every device in one click, see why a message looks suspicious, and get a second look before sending to outside recipients or forgetting an attachment.\n\nThere is also Analytics about your own mail (kept on your PC), Lock InCloseMail with Windows Hello, read-only accounts, Dark Mode that darkens emailed charts, themes and a Theme Editor, sticky Notes shared across your PCs, RSS feeds and a Demo Mode with a sample mailbox. It keeps working offline during a Microsoft 365 outage, and comes in ten languages. IT gets a signed MSI with Group Policy and Intune templates.\n\nIt is free forever for Outlook.com, Hotmail, Live and other personal Microsoft accounts. Microsoft 365 work accounts will cost $3 per user per month ($36 a year) after the beta, and are free during it; one licence covers one person on up to three PCs. The first public beta, version 26.11.2608, came out on November 26, 2026. It runs on 64-bit Windows 10 (version 1809 or later) and Windows 11.",
+      "longDescription": "InCloseMail works like classic Outlook, screen by screen: the ribbon, folder pane, reading pane and To-Do Bar, Outlook's keyboard shortcuts and right-click menus, .pst import and export, Focused Inbox, server-side rules and Quick Steps, S/MIME signed and encrypted mail, and a calendar with the Scheduling Assistant, Room Finder and Teams meetings. People, Microsoft To Do tasks, shared mailboxes with Send As, aliases, Microsoft 365 Groups and profiles are all there, and settings and signatures follow you to other PCs.\n\nIt adds things Outlook doesn't have. AI agents such as Claude (Claude Code connects in one click) can read, translate and draft mail in the mailboxes you choose, and anything they propose changes nothing until you click Apply. Clean Up My Inbox groups likely junk, newsletters, people you never answer and big old messages so you can act on thousands at once, with one Undo. You can remap any keyboard shortcut, run rules on folders of any size, blacklist a sender on every device in one click, see why a message looks suspicious, and get a second look before sending to outside recipients or forgetting an attachment.\n\nThere is also Analytics about your own mail (kept on your PC), Lock InCloseMail with Windows Hello, read-only accounts, Dark Mode that darkens emailed charts, themes and a Theme Editor, sticky Notes shared across your PCs, RSS feeds and a Demo Mode with a sample mailbox. It keeps working offline during a Microsoft 365 outage, and comes in ten languages. IT gets a signed MSI with Group Policy and Intune templates.\n\nIt is free forever for Outlook.com, Hotmail, Live and other personal Microsoft accounts. Microsoft 365 work accounts will cost $3 per user per month ($36 a year) after the beta, and are free during it; one license covers one person on up to three PCs. The first public beta, version 26.11.2608, came out on November 26, 2026. It runs on 64-bit Windows 10 (version 1809 or later) and Windows 11.",
       "screenshots": [
         {
           "src": "https://inclosemail.com/screenshot.png",
@@ -921,7 +921,7 @@
       "name": "FilmCraft",
       "slug": "filmcraft",
       "alternative": "Alternative to Adobe Premiere Pro",
-      "description": "A free non-linear video editor with colour and sound tools for Windows, Mac, Linux and the web, from the ArtCraft suite. Alpha.",
+      "description": "A free non-linear video editor with color and sound tools for Windows, Mac, Linux and the web, from the ArtCraft suite. Alpha.",
       "category": "Video",
       "icon": "▶",
       "tile": "voice",
@@ -1083,7 +1083,7 @@
         "Linux",
         "Web"
       ],
-      "longDescription": "LightCraft keeps a non-destructive photo library and develops raw files with light, tone curve, colour grading and effects panels, plus before and after views. Your photos stay on your own computer.\n\nIt also ships a CLI and an MCP server so AI agents can drive edits. The project calls itself alpha.",
+      "longDescription": "LightCraft keeps a non-destructive photo library and develops raw files with light, tone curve, color grading and effects panels, plus before and after views. Your photos stay on your own computer.\n\nIt also ships a CLI and an MCP server so AI agents can drive edits. The project calls itself alpha.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-22 in the repo's commit history: 2,088 of 5,633 commits are co-authored by Claude, and the repo has CLAUDE.md and AGENTS.md files. XDA and MakeUseOf report that ArtCraft's maker built the suite with Claude Opus 5.5.",
       "screenshots": [
@@ -1621,7 +1621,7 @@
       "license": "MIT (v1)",
       "price": "Free (v1); v2 is a one-time $19.99",
       "maker": "SuperCmd Labs (Shobhit Bhosure)",
-      "longDescription": "SuperCmd opens from one shortcut and runs existing Raycast extensions without changes, and can import a Raycast backup. It also has hold-to-speak dictation, read-aloud for selected text, AI chat with the provider of your choice, clipboard history, snippet expansion, quick links, notes, a drawing canvas, file search and 24 window-tiling commands.\n\nThe open-source v1 on GitHub is free under the MIT licence. Its website sells a newer v2 for a one-time $19.99 (covers 3 Macs, 7-day free trial).",
+      "longDescription": "SuperCmd opens from one shortcut and runs existing Raycast extensions without changes, and can import a Raycast backup. It also has hold-to-speak dictation, read-aloud for selected text, AI chat with the provider of your choice, clipboard history, snippet expansion, quick links, notes, a drawing canvas, file search and 24 window-tiling commands.\n\nThe open-source v1 on GitHub is free under the MIT license. Its website sells a newer v2 for a one-time $19.99 (covers 3 Macs, 7-day free trial).",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-22 in the repo's commit history: 55 of 763 commits in the v1 repo are co-authored by Claude, the repo has a CLAUDE.md file, and its Product Hunt page lists Claude Code among the tools it was built with.",
       "screenshots": [
@@ -1809,7 +1809,7 @@
         "Linux",
         "Web"
       ],
-      "longDescription": "DesignCraft lays out magazines, books and flyers with spreads and parent pages, threaded text frames, paragraph and character styles, tables, text wrap and a baseline grid. Its paragraph composer uses the Knuth-Plass algorithm with hyphenation and optical margin alignment, and line breaks match on screen and in PDF.\n\nIt imports and exports IDML, imports INDD files through the maker's own indd-utils library, and exports PNG, PDF (PDF/X-4, PDF/A-2b), EPUB and editable .pptx. No subscription, licence server or telemetry.",
+      "longDescription": "DesignCraft lays out magazines, books and flyers with spreads and parent pages, threaded text frames, paragraph and character styles, tables, text wrap and a baseline grid. Its paragraph composer uses the Knuth-Plass algorithm with hyphenation and optical margin alignment, and line breaks match on screen and in PDF.\n\nIt imports and exports IDML, imports INDD files through the maker's own indd-utils library, and exports PNG, PDF (PDF/X-4, PDF/A-2b), EPUB and editable .pptx. No subscription, license server or telemetry.",
       "screenshots": [
         {
           "src": "/assets/apps/designcraft/1.webp",
@@ -1970,7 +1970,7 @@
         "Linux",
         "Web"
       ],
-      "longDescription": "MaterialCraft builds procedural materials in a node graph with live thumbnails, a 3D view and a 2D view. Noises and patterns tile seamlessly at any resolution, and only the nodes downstream of an edit are re-cooked.\n\nIt saves native .sbs projects and exports base color, normal, roughness, metallic, height and ambient occlusion maps as PNG, JPEG, TGA, EXR, HDR and more. File, Send to TextureCraft puts a material on TextureCraft's shelf with its inputs still live. It is the youngest of these apps, and its README lists node behaviour and SBS save and load as the current focus.",
+      "longDescription": "MaterialCraft builds procedural materials in a node graph with live thumbnails, a 3D view and a 2D view. Noises and patterns tile seamlessly at any resolution, and only the nodes downstream of an edit are re-cooked.\n\nIt saves native .sbs projects and exports base color, normal, roughness, metallic, height and ambient occlusion maps as PNG, JPEG, TGA, EXR, HDR and more. File, Send to TextureCraft puts a material on TextureCraft's shelf with its inputs still live. It is the youngest of these apps, and its README lists node behavior and SBS save and load as the current focus.",
       "screenshots": [
         {
           "src": "/assets/apps/materialcraft/1.webp",
@@ -2271,7 +2271,7 @@
       "license": "Unlicense (iOS and Mac), GPL-3.0 (Android)",
       "price": "Free",
       "maker": "Jack Dorsey and contributors (permissionlesstech)",
-      "longDescription": "Nearby phones relay messages to each other over Bluetooth Low Energy, up to seven hops, so a group can keep chatting at a protest, a festival or after a disaster with no signal. When you are online it reaches further through Nostr relays, including location channels for your block, neighbourhood or city. Private messages are end-to-end encrypted with the Noise protocol, and a triple tap wipes everything.\n\nThe iPhone and Mac app is in the App Store, and the Android app is on Google Play and GitHub. It launched in July 2025 and has had wide press coverage; Dorsey has said it had no external security review at launch.",
+      "longDescription": "Nearby phones relay messages to each other over Bluetooth Low Energy, up to seven hops, so a group can keep chatting at a protest, a festival or after a disaster with no signal. When you are online it reaches further through Nostr relays, including location channels for your block, neighborhood or city. Private messages are end-to-end encrypted with the Noise protocol, and a triple tap wipes everything.\n\nThe iPhone and Mac app is in the App Store, and the Android app is on Google Play and GitHub. It launched in July 2025 and has had wide press coverage; Dorsey has said it had no external security review at launch.",
       "builtWith": ["claude"],
       "builtWithAI": "Business Insider (July 2025) reported that Dorsey built it as a weekend project with Block's AI coding agent Goose (\"It worked within a day\"). Checked 2026-11-22 in the commit history: 201 of 1,088 commits in the iOS and Mac repo and 53 of 986 in the Android repo are co-authored by Claude.",
       "screenshots": [
@@ -3883,7 +3883,7 @@
       "group": "open",
       "owner": "Open source",
       "alternative": "Inspired by World of Tanks",
-      "description": "Armored combat in your browser on desktop or phone: 311 real-world tanks modelled in code, 33 destructible battlefields and 14 battle modes, solo against bots or with friends in a room.",
+      "description": "Armored combat in your browser on desktop or phone: 311 real-world tanks modeled in code, 33 destructible battlefields and 14 battle modes, solo against bots or with friends in a room.",
       "category": "Games",
       "genres": [
         "Action"
@@ -4517,7 +4517,7 @@
       ],
       "price": "Freemium",
       "maker": "Loopedin Games",
-      "longDescription": "Version 0.1.0 has 15 upgrade cards and a locked seven-colour neon look. It is built in Unity and still in development.",
+      "longDescription": "Version 0.1.0 has 15 upgrade cards and a locked seven-color neon look. It is built in Unity and still in development.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker's launch devlog says Claude Code (Opus) wrote all of the roughly 29,000 lines of C#, reviewed by a human, using Unity MCP. Sprites were generated through Replicate and audio with ElevenLabs.",
       "keywords": [
@@ -4629,7 +4629,7 @@
       "group": "indie",
       "owner": "Source available",
       "alternative": "Inspired by cozy mobile action RPGs",
-      "description": "A cute action RPG for your phone's browser: fight with a sword, chop trees, mine crystal, craft armour and take on the Emberwyrm boss.",
+      "description": "A cute action RPG for your phone's browser: fight with a sword, chop trees, mine crystal, craft armor and take on the Emberwyrm boss.",
       "category": "Games",
       "genres": [
         "RPG",
@@ -4646,7 +4646,7 @@
       ],
       "price": "Free",
       "maker": "aibengineering",
-      "longDescription": "Best played on a phone held upright. Every armour piece changes how your hero looks, and axes and picks level up with you. The repo has no licence file, so the source is viewable but not openly licensed.",
+      "longDescription": "Best played on a phone held upright. Every armor piece changes how your hero looks, and axes and picks level up with you. The repo has no license file, so the source is viewable but not openly licensed.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says Sprout Quest was built entirely by Claude Opus 5.5 in Claude Code, starting on the model's release day: the code, the Blender art pipeline, every 3D model, the tests and CI. A human plays it and gives feedback; no code or art was written by hand. Checked 2026-11-22: 232 of 310 commits are co-authored by Claude.",
       "keywords": [
@@ -4906,7 +4906,7 @@
       "license": "AGPL-3.0",
       "price": "Free",
       "maker": "Egor Khindikaynen and contributors",
-      "longDescription": "Nota has a linear Arrangement timeline and a clip-launching Session grid, with material moving freely between them, plus a Modular view for patching modulation by cable. It ships with subtractive, wavetable, FM, granular and physical-modelling synths, a drum machine, and EQs, compressors, reverbs and delays.\n\nIt loads VST3 plugins everywhere and Audio Units on Mac, and popular free plugins install in one click. Your phone can act as a controller over Wi-Fi or USB by scanning a QR code. No subscription, no account, no feature tiers.",
+      "longDescription": "Nota has a linear Arrangement timeline and a clip-launching Session grid, with material moving freely between them, plus a Modular view for patching modulation by cable. It ships with subtractive, wavetable, FM, granular and physical-modeling synths, a drum machine, and EQs, compressors, reverbs and delays.\n\nIt loads VST3 plugins everywhere and Audio Units on Mac, and popular free plugins install in one click. Your phone can act as a controller over Wi-Fi or USB by scanning a QR code. No subscription, no account, no feature tiers.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says Nota started as a personal project and that \"most of the code was written with AI.\" Checked 2026-11-22: 25 of 508 commits carry a Claude co-author line.",
       "screenshots": [
@@ -4932,7 +4932,7 @@
       "added": "2026-11-22",
       "name": "Arrmada",
       "alternative": "Alternative to Sonarr, Radarr and Overseerr",
-      "description": "One self-hosted app for your media server: it finds and organises movies, TV, books and audiobooks, takes requests from your household and keeps Plex or Jellyfin tidy.",
+      "description": "One self-hosted app for your media server: it finds and organizes movies, TV, books and audiobooks, takes requests from your household and keeps Plex or Jellyfin tidy.",
       "category": "Media server",
       "url": "https://github.com/tristenlammi/Arrmada",
       "linkText": "GitHub",
@@ -4986,7 +4986,7 @@
       "license": "GPL-3.0",
       "price": "Free",
       "maker": "jpzk",
-      "longDescription": "Opensidian is a clean-room remake of Obsidian's behaviour built with Rust and Tauri: it works with the same vault folders, and has a graph view, canvas, themes and community plugins. It is not affiliated with Obsidian and contains none of its code.\n\nLinux builds come as AppImage, Flatpak, RPM and DEB, and there are Mac builds for Apple silicon and Intel. The project describes itself as under heavy development.",
+      "longDescription": "Opensidian is a clean-room remake of Obsidian's behavior built with Rust and Tauri: it works with the same vault folders, and has a graph view, canvas, themes and community plugins. It is not affiliated with Obsidian and contains none of its code.\n\nLinux builds come as AppImage, Flatpak, RPM and DEB, and there are Mac builds for Apple silicon and Intel. The project describes itself as under heavy development.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says Opensidian \"was built predominantly with AI models. Nearly all of the code, the design docs, and this README were written by Claude\" under one human maintainer.",
       "whatPeopleSay": {
@@ -5473,7 +5473,7 @@
       "license": "AGPL-3.0",
       "price": "Free",
       "maker": "Tristan Teufel",
-      "longDescription": "Haben covers the path from receipt to tax office: write invoices (including ZUGFeRD and XRechnung e-invoices), collect receipts, match bank payments, and check and send VAT returns. It does EÜR or full balance sheets with E-Bilanz, and is built for the GoBD rules with locked bookings and an audit log.\n\nYou run it on your own Linux server with Docker or Podman. It can import invoices, receipts and contacts from Lexware Office or sevDesk and recalculates past years so you can compare before cancelling. AI features are optional and can use a model on your own server.",
+      "longDescription": "Haben covers the path from receipt to tax office: write invoices (including ZUGFeRD and XRechnung e-invoices), collect receipts, match bank payments, and check and send VAT returns. It does EÜR or full balance sheets with E-Bilanz, and is built for the GoBD rules with locked bookings and an audit log.\n\nYou run it on your own Linux server with Docker or Podman. It can import invoices, receipts and contacts from Lexware Office or sevDesk and recalculates past years so you can compare before canceling. AI features are optional and can use a model on your own server.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-22 in the repo's commit history: 1,023 of 1,199 commits are co-authored by Claude.",
       "screenshots": [
@@ -6739,7 +6739,7 @@
       "license": "GPL-3.0",
       "price": "Free",
       "maker": "The OpenTV project",
-      "longDescription": "OpenTV plays live TV from your own provider's Xtream Codes login or M3U playlist; it does not come with any channels. It has an XMLTV guide that survives restarts, DVR recording to the box, a USB drive or a NAS with series links, catch-up where your provider offers it, reminders, movies and series with resume, favourites, picture-in-picture and a parental PIN.\n\nIt was written from scratch so that it can't vanish the way paid \"lifetime\" IPTV apps sometimes do: the source is public and anyone can keep it going. Favourites and watch history sync between your own devices with no server in the middle. One APK works on TVs, phones and tablets, and it is built for a remote.",
+      "longDescription": "OpenTV plays live TV from your own provider's Xtream Codes login or M3U playlist; it does not come with any channels. It has an XMLTV guide that survives restarts, DVR recording to the box, a USB drive or a NAS with series links, catch-up where your provider offers it, reminders, movies and series with resume, favorites, picture-in-picture and a parental PIN.\n\nIt was written from scratch so that it can't vanish the way paid \"lifetime\" IPTV apps sometimes do: the source is public and anyone can keep it going. Favorites and watch history sync between your own devices with no server in the middle. One APK works on TVs, phones and tablets, and it is built for a remote.",
       "builtWith": ["claude"],
       "builtWithAI": "The README's \"How it was built\" section says OpenTV was written with Claude, with Claude doing the bulk of the drafting, wiring and debugging under the maintainer's direction.",
       "screenshots": [
@@ -6772,7 +6772,7 @@
       "name": "AppGrid for Plasma",
       "slug": "appgrid",
       "alternative": "Alternative to KDE Kickoff, macOS Launchpad",
-      "description": "A full-screen grid app launcher for the KDE Plasma 6 desktop on Linux, with fast search, categories, favourites and KRunner results, like Launchpad on a Mac.",
+      "description": "A full-screen grid app launcher for the KDE Plasma 6 desktop on Linux, with fast search, categories, favorites and KRunner results, like Launchpad on a Mac.",
       "pick": "A Launchpad-style full-screen app grid for KDE Plasma, and Linux news sites liked the look.",
       "category": "Utilities",
       "url": "https://appgrid.xarbit.dev/",
@@ -6786,7 +6786,7 @@
       "license": "GPL-2.0",
       "price": "Free",
       "maker": "Jason Scurtu",
-      "longDescription": "AppGrid replaces Plasma's Kickoff and Kicker menus with a centered grid of your apps, or a panel popup that uses the same grid. Search finds apps and KRunner results as you type, and you can sort by category, pin favourites and change the look in its settings.\n\nIt is packaged by its maker for Arch (AUR), Ubuntu 25.10+ (PPA) and Fedora (Copr), with a universal package for immutable distros such as Bazzite and SteamOS and a Nix flake. After installing, right-click the panel launcher and pick Show Alternatives.",
+      "longDescription": "AppGrid replaces Plasma's Kickoff and Kicker menus with a centered grid of your apps, or a panel popup that uses the same grid. Search finds apps and KRunner results as you type, and you can sort by category, pin favorites and change the look in its settings.\n\nIt is packaged by its maker for Arch (AUR), Ubuntu 25.10+ (PPA) and Fedora (Copr), with a universal package for immutable distros such as Bazzite and SteamOS and a Nix flake. After installing, right-click the panel launcher and pick Show Alternatives.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says: \"This project is developed with Claude Code as an AI pair programmer.\" The maker adds that it is context-engineered and reviewed, not vibe-coded.",
       "screenshots": [
@@ -7261,7 +7261,7 @@
       "license": "PolyForm Noncommercial 1.0.0",
       "price": "Free",
       "maker": "Ilies Allali",
-      "longDescription": "Each person in the tree can hold photos, videos, audio recordings, documents and GPS tracks, and you can draw, add stickers or place photos anywhere on the tree. Relatives who get the link and password look around without an account and can suggest additions, which the owner can apply straight away or review first. GEDCOM import and export lets you move from or to other genealogy programs.\n\nThere is a hosted version at app.parenthese.io (with a demo that needs no account) and a Docker setup for running your own copy on a server or NAS. The interface is in English, French and German. The code is source-available under a non-commercial licence, not an OSI open source licence.",
+      "longDescription": "Each person in the tree can hold photos, videos, audio recordings, documents and GPS tracks, and you can draw, add stickers or place photos anywhere on the tree. Relatives who get the link and password look around without an account and can suggest additions, which the owner can apply straight away or review first. GEDCOM import and export lets you move from or to other genealogy programs.\n\nThere is a hosted version at app.parenthese.io (with a demo that needs no account) and a Docker setup for running your own copy on a server or NAS. The interface is in English, French and German. The code is source-available under a non-commercial license, not an OSI open source license.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says it was designed and directed by Ilies Allali and \"most of the code was written with Claude Code (Anthropic), then reviewed and tested\". 416 of its 651 commits are co-authored by Claude (counted 2026-11-23).",
       "screenshots": [
@@ -7519,7 +7519,7 @@
       "license": "MIT",
       "price": "Free",
       "maker": "Bill Chan",
-      "longDescription": "Everything is drawn live with three.js and WebGL2: an FFT ocean that breaks on the reef, a 330 m peak built from real lidar, 43,000 scanned plants and 370,000 coral colonies, whales, dolphins, turtles and schools of fish, and a 36-minute day whose weather changes by itself before the lagoon lights up with bioluminescence.\n\nIt is a calm place to explore rather than a game with goals, made to the standard of a game's hero shot and kept at 60 fps on a laptop. It is from the maker of Neon Zenith and Sakura Fantasy. The code is MIT; models, textures and fonts keep their own licences.",
+      "longDescription": "Everything is drawn live with three.js and WebGL2: an FFT ocean that breaks on the reef, a 330 m peak built from real lidar, 43,000 scanned plants and 370,000 coral colonies, whales, dolphins, turtles and schools of fish, and a 36-minute day whose weather changes by itself before the lagoon lights up with bioluminescence.\n\nIt is a calm place to explore rather than a game with goals, made to the standard of a game's hero shot and kept at 60 fps on a laptop. It is from the maker of Neon Zenith and Sakura Fantasy. The code is MIT; models, textures and fonts keep their own licenses.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says it was built with Claude Code running Claude Opus 5.5: the maker set the direction and reviewed every pass, and the model wrote the code.",
       "screenshots": [
@@ -8137,7 +8137,7 @@
       "icon": "◐",
       "tile": "",
       "added": "2026-11-23",
-      "longDescription": "Rembrandt develops RAW files from over 1,000 cameras and covers the everyday Lightroom work: tone and colour sliders, curves and grading, masks (brush, gradients, AI subject, sky, depth and people), healing and removal, lens corrections, presets and film looks, HDR, panorama and focus-stack merges, AI denoise and super resolution, and a photo library with albums and search. You can type or say edits like \"warmer and a bit brighter\" and watch the sliders move, using a small language model that runs on your computer.\n\nEdits are saved as standard XMP sidecars next to your photos, so your originals are never changed and other editors can read the edits. There are installers for macOS (Apple silicon and Intel), Windows and Linux, or you can run it as a small server on the computer that holds your photos and edit in any browser. AI features can be switched off entirely. The builds are not code-signed yet, and the project warns that its editing engine is still changing between versions.",
+      "longDescription": "Rembrandt develops RAW files from over 1,000 cameras and covers the everyday Lightroom work: tone and color sliders, curves and grading, masks (brush, gradients, AI subject, sky, depth and people), healing and removal, lens corrections, presets and film looks, HDR, panorama and focus-stack merges, AI denoise and super resolution, and a photo library with albums and search. You can type or say edits like \"warmer and a bit brighter\" and watch the sliders move, using a small language model that runs on your computer.\n\nEdits are saved as standard XMP sidecars next to your photos, so your originals are never changed and other editors can read the edits. There are installers for macOS (Apple silicon and Intel), Windows and Linux, or you can run it as a small server on the computer that holds your photos and edit in any browser. AI features can be switched off entirely. The builds are not code-signed yet, and the project warns that its editing engine is still changing between versions.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-23: 168 of 240 commits in the Rembrandt repo are co-authored by Claude.",
       "keywords": [
@@ -9707,7 +9707,7 @@
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to SteelSeries GG and Sonar",
-      "description": "A Linux app for SteelSeries Arctis headsets, with a Sonar-style equalizer, a Game, Chat and Media mixer, ChatMix and headset settings like battery, sidetone and noise cancelling.",
+      "description": "A Linux app for SteelSeries Arctis headsets, with a Sonar-style equalizer, a Game, Chat and Media mixer, ChatMix and headset settings like battery, sidetone and noise canceling.",
       "category": "Audio",
       "url": "https://loteran.github.io/Arctis-Sound-Manager/",
       "linkText": "Visit site",
@@ -9922,7 +9922,7 @@
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to Adobe Lightroom",
-      "description": "A non-destructive photo editor for the photos on your Immich server or your phone, with light, colour, curves, masks and reusable recipes.",
+      "description": "A non-destructive photo editor for the photos on your Immich server or your phone, with light, color, curves, masks and reusable recipes.",
       "category": "Graphics",
       "url": "https://imago.742studio.eu",
       "linkText": "Visit site",
@@ -9937,7 +9937,7 @@
       "icon": "◐",
       "tile": "",
       "added": "2026-11-23",
-      "longDescription": "IMAGO opens the photos on your own Immich server (version 2.6.0 or later, connected with an API key) or in your phone's gallery and edits them without touching the original: exposure, contrast, highlights and shadows, colour, a tone curve, an eight-band colour mixer, colour grading wheels, linear and radial masks, crop and straighten. Every edit is kept as a recipe you can change later, and exports go back to Immich at full resolution, stacked on the original.\n\nIt needs Android 12 or later and runs its adjustments on the device's GPU at 16 bits per channel. A composer turns photos into stories, posts and carousels. An optional account syncs recipes and presets between devices, but photos never sync and there are no ads or analytics. A Windows desktop app is in the same repo, but it has to be built from source; the site only links to Google Play. An optional supporter plan costs EUR 1 a month.",
+      "longDescription": "IMAGO opens the photos on your own Immich server (version 2.6.0 or later, connected with an API key) or in your phone's gallery and edits them without touching the original: exposure, contrast, highlights and shadows, color, a tone curve, an eight-band color mixer, color grading wheels, linear and radial masks, crop and straighten. Every edit is kept as a recipe you can change later, and exports go back to Immich at full resolution, stacked on the original.\n\nIt needs Android 12 or later and runs its adjustments on the device's GPU at 16 bits per channel. A composer turns photos into stories, posts and carousels. An optional account syncs recipes and presets between devices, but photos never sync and there are no ads or analytics. A Windows desktop app is in the same repo, but it has to be built from source; the site only links to Google Play. An optional supporter plan costs EUR 1 a month.",
       "builtWith": ["claude"],
       "builtWithAI": "The repo has an AGENTS.md guide for coding agents. Checked 2026-11-23: 164 of 180 commits are co-authored by Claude.",
       "keywords": [
@@ -10025,7 +10025,7 @@
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to Mp3tag and MusicBrainz Picard",
-      "description": "A self-hosted music library manager you use from a browser: fix tags and cover art, match albums on MusicBrainz, rename and organise files, and file new downloads.",
+      "description": "A self-hosted music library manager you use from a browser: fix tags and cover art, match albums on MusicBrainz, rename and organize files, and file new downloads.",
       "category": "Audio",
       "url": "https://gavndev.github.io/codetta/",
       "linkText": "Visit site",
@@ -10041,7 +10041,7 @@
       "icon": "♪",
       "tile": "",
       "added": "2026-11-23",
-      "longDescription": "Codetta runs next to your music and opens in any browser, including your phone. Edit tags for one track or a whole album with a preview before anything is written, match albums on MusicBrainz (with Discogs, Deezer and iTunes as fallbacks), rename and move files with a folder pattern, and point it at a downloads folder so new music is matched and filed. A library health check finds split albums, missing covers and duplicates, and every change can be undone from the activity log.\n\nIt handles FLAC, MP3, M4A, OGG, WAV, AIFF, WMA and more, and tells Navidrome, Jellyfin, Emby, Plex and Lidarr to rescan after changes. It runs as a small Docker container (Intel/AMD or ARM, Raspberry Pi 4 and up), or on a Linux or Mac computer via pipx (Python 3.14) or snap. It is still labelled beta, so keep a backup of your music.",
+      "longDescription": "Codetta runs next to your music and opens in any browser, including your phone. Edit tags for one track or a whole album with a preview before anything is written, match albums on MusicBrainz (with Discogs, Deezer and iTunes as fallbacks), rename and move files with a folder pattern, and point it at a downloads folder so new music is matched and filed. A library health check finds split albums, missing covers and duplicates, and every change can be undone from the activity log.\n\nIt handles FLAC, MP3, M4A, OGG, WAV, AIFF, WMA and more, and tells Navidrome, Jellyfin, Emby, Plex and Lidarr to rescan after changes. It runs as a small Docker container (Intel/AMD or ARM, Raspberry Pi 4 and up), or on a Linux or Mac computer via pipx (Python 3.14) or snap. It is still labeled beta, so keep a backup of your music.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says: \"Codetta is AI-Assisted. ... This project is assisted by Claude Opus 5.5.\" Checked 2026-11-23: 94 of 236 commits are co-authored by Claude.",
       "keywords": [
@@ -10678,7 +10678,7 @@
       "icon": "▤",
       "tile": "bar",
       "added": "2026-11-24",
-      "longDescription": "Bambu Bar shows percent done and time left in the menu bar, and a click opens a panel with the job, its stage, nozzle, bed and chamber temperatures, AMS spools with grams left and printer errors in plain words. You can pause, resume or stop a print, change its speed, switch the chamber light and watch the printer's camera. It watches several printers at once, adds desktop widgets and sends notifications when a print finishes, fails or pauses.\n\nIt talks to the printers directly over your local network, with no account or cloud, and reads access codes from Bambu Studio or OrcaSlicer during setup. Print controls need the printer in LAN Only mode with Developer Mode on. The Mac app needs macOS 26 or later and the Windows app Windows 10 (1903) or 11. The GitHub build is free; a one-time $9.99 supporter licence adds automatic updates.",
+      "longDescription": "Bambu Bar shows percent done and time left in the menu bar, and a click opens a panel with the job, its stage, nozzle, bed and chamber temperatures, AMS spools with grams left and printer errors in plain words. You can pause, resume or stop a print, change its speed, switch the chamber light and watch the printer's camera. It watches several printers at once, adds desktop widgets and sends notifications when a print finishes, fails or pauses.\n\nIt talks to the printers directly over your local network, with no account or cloud, and reads access codes from Bambu Studio or OrcaSlicer during setup. Print controls need the printer in LAN Only mode with Developer Mode on. The Mac app needs macOS 26 or later and the Windows app Windows 10 (1903) or 11. The GitHub build is free; a one-time $9.99 supporter license adds automatic updates.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-24: 163 of 183 commits are co-authored by Claude.",
       "keywords": [
@@ -10944,7 +10944,7 @@
       "icon": "▦",
       "tile": "",
       "added": "2026-11-24",
-      "longDescription": "BrightBean Studio plans, schedules and publishes posts to Facebook, Instagram, LinkedIn, TikTok, YouTube, Pinterest, Threads, Bluesky, Mastodon, Google Business Profile and DEV.to (X is not supported). It is built for people running many client accounts: unlimited organisations, workspaces and team members with roles, approval stages with comments, a no-account magic link so clients can approve posts, a unified inbox for comments, mentions, DMs and reviews, per-post analytics, a media library, a Kanban idea board and recurring posting slots on a calendar.\n\nEvery feature is free, with no paid tier. You can use the free hosted version at brightbean.xyz, deploy it with one click to Heroku, Render or Railway, or run it on your own server with Docker Compose (Django and PostgreSQL). Self-hosting means creating your own developer credentials with each social network.",
+      "longDescription": "BrightBean Studio plans, schedules and publishes posts to Facebook, Instagram, LinkedIn, TikTok, YouTube, Pinterest, Threads, Bluesky, Mastodon, Google Business Profile and DEV.to (X is not supported). It is built for people running many client accounts: unlimited organizations, workspaces and team members with roles, approval stages with comments, a no-account magic link so clients can approve posts, a unified inbox for comments, mentions, DMs and reviews, per-post analytics, a media library, a Kanban idea board and recurring posting slots on a calendar.\n\nEvery feature is free, with no paid tier. You can use the free hosted version at brightbean.xyz, deploy it with one click to Heroku, Render or Railway, or run it on your own server with Docker Compose (Django and PostgreSQL). Self-hosting means creating your own developer credentials with each social network.",
       "builtWith": ["claude", "codex"],
       "builtWithAI": "Checked 2026-11-24: 196 of 656 commits are co-authored by Claude. The Show HN was titled \"I built a social media management tool in 3 weeks with Claude and Codex\", and the maker wrote: \"I used Opus 4.6 (Claude Code) for planning and building the first pass of backend and UI.\"",
       "keywords": [
@@ -11144,7 +11144,7 @@
       "icon": "◔",
       "tile": "voice",
       "added": "2026-11-24",
-      "longDescription": "Minute records your microphone and, if you allow it, the other people on the call, with no bot joining the meeting. It can spot when Zoom, Teams, Slack, FaceTime, Webex, Discord or a browser call starts and offer to record, then stop by itself when the call goes quiet or ends. Whisper writes the transcript as people talk, and when you stop, a local language model writes a summary, the decisions and action items you can tick off. You can ask questions about one meeting, label speakers by voice and have them recognised next time, search every transcript, and save each note to an Obsidian vault as Markdown.\n\nEverything runs inside the app: there is no account, no analytics and no cloud AI service to plug in, and it only goes online to download models or check for updates. It is a quiet note-taker rather than a live call coach. Notes are plain files on your disk, and audio is deleted after 30 days by default. It needs macOS 11 or later (13 or later to record system audio), at least 8 GB of memory and about 3 GB of disk for the default models. Apple silicon is the tested target; an Intel build exists but is untested.",
+      "longDescription": "Minute records your microphone and, if you allow it, the other people on the call, with no bot joining the meeting. It can spot when Zoom, Teams, Slack, FaceTime, Webex, Discord or a browser call starts and offer to record, then stop by itself when the call goes quiet or ends. Whisper writes the transcript as people talk, and when you stop, a local language model writes a summary, the decisions and action items you can tick off. You can ask questions about one meeting, label speakers by voice and have them recognized next time, search every transcript, and save each note to an Obsidian vault as Markdown.\n\nEverything runs inside the app: there is no account, no analytics and no cloud AI service to plug in, and it only goes online to download models or check for updates. It is a quiet note-taker rather than a live call coach. Notes are plain files on your disk, and audio is deleted after 30 days by default. It needs macOS 11 or later (13 or later to record system audio), at least 8 GB of memory and about 3 GB of disk for the default models. Apple silicon is the tested target; an Intel build exists but is untested.",
       "builtWith": ["codex"],
       "builtWithAI": "The maker wrote on Show HN (2026-07-28): \"I built the project end-to-end with Codex as a design and engineering partner\", adding that this covered the UX, accessibility work, reliability tests, CI and release automation. No commits carry AI co-author lines (checked 2026-11-24: 0 of 351).",
       "keywords": [
@@ -11334,7 +11334,7 @@
       "maker": "egobiian",
       "longDescription": "A cult has put out every fire of Kara's tribe except the Primal Torch. You run and jump through the fallen camp, the Ancestral Sands and the Sleeping Volcano, holding fire to let the torch hunt the nearest enemy. Firing drains the flame and shrinks its light, so you fight in the dark if you burn too long. Bonfires act as checkpoints, three guardian bosses wait at the ends of the stages, and secret chambers hide nine captives to free for the true ending.\n\nThere is an Arcade mode with chained kills for score and a Time Attack mode. It plays with keyboard, gamepad or touch (landscape on phones). It was made in Godot for the AI Browser Game Jam 5, and its status on itch.io is On hold.",
       "builtWith": ["claude"],
-      "builtWithAI": "The maker says on itch.io: \"Almost everything in the game was generated with AI, directed and curated by Egobiian\", with \"Code, stages and the design document: Claude Code by Anthropic, working as a small team of specialised agents\". Graphics came from PixelLab, music from ACE-Step and sound from MOSS-SoundEffect (https://egobiian.itch.io/kara-and-the-primal-torch).",
+      "builtWithAI": "The maker says on itch.io: \"Almost everything in the game was generated with AI, directed and curated by Egobiian\", with \"Code, stages and the design document: Claude Code by Anthropic, working as a small team of specialized agents\". Graphics came from PixelLab, music from ACE-Step and sound from MOSS-SoundEffect (https://egobiian.itch.io/kara-and-the-primal-torch).",
       "keywords": [
         "platformer",
         "side scroller",
@@ -11660,7 +11660,7 @@
       ],
       "price": "Free",
       "maker": "nooga",
-      "longDescription": "Every run gets a new title (such as Voids of Deferred Maintenance), a new quest and a new mapping of runes, which secretly stand for Lisp expressions you inscribe on weapons and armour. The dungeon fights back in more ordinary ways too: spiders web you, slimes split, trolls regenerate, fire spreads through grass, and you can shove monsters into lava or chasms. The maker names Brogue as the main inspiration for its look.\n\nThe maker says plainly that it is not finished: it is playable, but expect bugs and crashes, and the rune system has no documentation yet. It runs in the browser, or in a terminal on macOS and Linux via Homebrew (brew install nooga/tap/xsofy). It is written in let-go, the maker's own Clojure-like language.",
+      "longDescription": "Every run gets a new title (such as Voids of Deferred Maintenance), a new quest and a new mapping of runes, which secretly stand for Lisp expressions you inscribe on weapons and armor. The dungeon fights back in more ordinary ways too: spiders web you, slimes split, trolls regenerate, fire spreads through grass, and you can shove monsters into lava or chasms. The maker names Brogue as the main inspiration for its look.\n\nThe maker says plainly that it is not finished: it is playable, but expect bugs and crashes, and the rune system has no documentation yet. It runs in the browser, or in a terminal on macOS and Linux via Homebrew (brew install nooga/tap/xsofy). It is written in let-go, the maker's own Clojure-like language.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-24: 72 of the repo's 194 commits are co-authored by Claude.",
       "keywords": [
@@ -11930,7 +11930,7 @@
       "icon": "▦",
       "tile": "",
       "added": "2026-11-24",
-      "longDescription": "Calino is a calendar app that runs in the browser and talks directly to the calendar server you already use: Nextcloud, Baikal, Radicale, Fastmail, iCloud or any other CalDAV server, and JMAP servers such as Stalwart. It has month, week, 3-day, day, agenda and year views, drag-and-drop editing, a command palette where you can type something like \"coffee on wednesday at 12\" to create an event, tasks with priorities and recurrence, journal entries in Markdown, contacts from CardDAV, colour-coded categories and light and dark themes.\n\nThere is no Calino account and no backend: your calendar data and settings stay in the browser, and it can be installed as a web app. Use the free hosted version at calino.io or run your own copy with Docker. Your server has to allow browser requests (CORS), or you can go through a proxy, including one the project hosts. An Android app is available as an APK from GitHub Releases, not from Google Play.",
+      "longDescription": "Calino is a calendar app that runs in the browser and talks directly to the calendar server you already use: Nextcloud, Baikal, Radicale, Fastmail, iCloud or any other CalDAV server, and JMAP servers such as Stalwart. It has month, week, 3-day, day, agenda and year views, drag-and-drop editing, a command palette where you can type something like \"coffee on wednesday at 12\" to create an event, tasks with priorities and recurrence, journal entries in Markdown, contacts from CardDAV, color-coded categories and light and dark themes.\n\nThere is no Calino account and no backend: your calendar data and settings stay in the browser, and it can be installed as a web app. Use the free hosted version at calino.io or run your own copy with Docker. Your server has to allow browser requests (CORS), or you can go through a proxy, including one the project hosts. An Android app is available as an APK from GitHub Releases, not from Google Play.",
       "builtWith": ["claude", "codex"],
       "builtWithAI": "Checked 2026-11-24: 437 of 1,897 commits are co-authored by Claude. The README's \"Vibecoding disclaimer\" says: \"Calino is largely vibecoded by Claude Opus 4.8, Opus 5 and ChatGPT 5.6 Sol and Luna.\"",
       "keywords": [
@@ -12243,7 +12243,7 @@
       "icon": "◎",
       "tile": "",
       "added": "2026-11-24",
-      "longDescription": "Podium turns your phone into a pocket music player with a wheel: turn it to move through menus, press the centre to choose, and press Menu to go back, with a click under your thumb on every step. It plays your local library by album and artist, flips through albums in Cover Flow, shows time-synced lyrics word by word, and keeps playing in the background with lock-screen and Bluetooth controls. It can also search and stream music online through an unofficial YouTube Music client (NewPipeExtractor).\n\nMuch of the fun is in making it yours: six body finishes or any colour, display themes, 17 typefaces, glitter in the case, and stickers cut out of your own photos. There are no ads and no analytics. It needs Android 10 or later and is installed as an APK from GitHub, not from Google Play.",
+      "longDescription": "Podium turns your phone into a pocket music player with a wheel: turn it to move through menus, press the center to choose, and press Menu to go back, with a click under your thumb on every step. It plays your local library by album and artist, flips through albums in Cover Flow, shows time-synced lyrics word by word, and keeps playing in the background with lock-screen and Bluetooth controls. It can also search and stream music online through an unofficial YouTube Music client (NewPipeExtractor).\n\nMuch of the fun is in making it yours: six body finishes or any color, display themes, 17 typefaces, glitter in the case, and stickers cut out of your own photos. There are no ads and no analytics. It needs Android 10 or later and is installed as an APK from GitHub, not from Google Play.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-24: 76 of 83 commits in the Podium repo are co-authored by Claude, and the repo includes a CLAUDE.md file for the coding agent.",
       "keywords": [
@@ -12393,7 +12393,7 @@
       "icon": "▭",
       "tile": "bar",
       "added": "2026-11-24",
-      "longDescription": "Instead of one icon per app like the Dock, Tungsten Edge shows a card for each window, so getting back to one particular Finder or browser window takes a single click. Windows that are minimized or hidden show a greyed title, single-window apps stay as compact icons, and rarely used apps can be stashed in a drawer at the right end. It also has pinned folders like Dock stacks, unread badges for messaging apps, edge auto-hide and a taskbar on every display.\n\nIt is a native Swift app for macOS 12 or later (Apple silicon and Intel) and needs Accessibility permission to manage windows. Ready-made builds are on the official website. The maker says it is free until version 1.0, after which it becomes a one-time purchase (the site gives US$24 outside China, with a 21-day free trial), and people who join the founding-user list before then keep it free.",
+      "longDescription": "Instead of one icon per app like the Dock, Tungsten Edge shows a card for each window, so getting back to one particular Finder or browser window takes a single click. Windows that are minimized or hidden show a grayed title, single-window apps stay as compact icons, and rarely used apps can be stashed in a drawer at the right end. It also has pinned folders like Dock stacks, unread badges for messaging apps, edge auto-hide and a taskbar on every display.\n\nIt is a native Swift app for macOS 12 or later (Apple silicon and Intel) and needs Accessibility permission to manage windows. Ready-made builds are on the official website. The maker says it is free until version 1.0, after which it becomes a one-time purchase (the site gives US$24 outside China, with a 21-day free trial), and people who join the founding-user list before then keep it free.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-24: 622 of the repo's 759 commits are co-authored by Claude (Opus 5, Opus 5.5 and Fable 5.1).",
       "keywords": [
@@ -12588,7 +12588,7 @@
       "icon": "☎",
       "tile": "",
       "added": "2026-11-24",
-      "longDescription": "If you keep your address book on a CardDAV server so it syncs to your phones and computers, Natel gives you a clean place to search, fix and organise those contacts in a browser, on a computer or a phone. It does contacts only: no calendars, tasks or mail, and it does not host address books itself.\n\nIt runs as one small Docker container that you point at your server (or without Docker), and you sign in with your CardDAV account. It keeps fields it does not show, warns you instead of overwriting a contact someone changed on another device, and keeps your password in memory only. There is a public demo with made-up contacts that reset on reload.",
+      "longDescription": "If you keep your address book on a CardDAV server so it syncs to your phones and computers, Natel gives you a clean place to search, fix and organize those contacts in a browser, on a computer or a phone. It does contacts only: no calendars, tasks or mail, and it does not host address books itself.\n\nIt runs as one small Docker container that you point at your server (or without Docker), and you sign in with your CardDAV account. It keeps fields it does not show, warns you instead of overwriting a contact someone changed on another device, and keeps your password in memory only. There is a public demo with made-up contacts that reset on reload.",
       "builtWith": ["claude", "codex"],
       "builtWithAI": "The README says: \"Natel's code is mostly written by AI agents\", with the maintainer setting the backlog, deciding the design and approving each release. Checked 2026-11-24: 301 of 402 commits are co-authored by Claude and 48 by Codex.",
       "keywords": [
@@ -12641,7 +12641,7 @@
       "icon": "❧",
       "tile": "wiki",
       "added": "2026-11-24",
-      "longDescription": "Dalibre is a lighter front end for the book library Calibre already keeps: point it at a Calibre library folder (or let it find the one Calibre uses) and browse, search and organise your books, with the same files and database underneath so you can keep using Calibre alongside it. Libraries on network shares work too.\n\nIt is written in Go with a native UI, ships as one binary for macOS, Windows and Linux, and updates itself from signed GitHub releases. Your own AI agents (Claude Code, Claude Desktop, Cursor) can work with the library through its open tools. It is a young project, started in November 2026.",
+      "longDescription": "Dalibre is a lighter front end for the book library Calibre already keeps: point it at a Calibre library folder (or let it find the one Calibre uses) and browse, search and organize your books, with the same files and database underneath so you can keep using Calibre alongside it. Libraries on network shares work too.\n\nIt is written in Go with a native UI, ships as one binary for macOS, Windows and Linux, and updates itself from signed GitHub releases. Your own AI agents (Claude Code, Claude Desktop, Cursor) can work with the library through its open tools. It is a young project, started in November 2026.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-24: 67 of the repo's 104 commits are co-authored by Claude (Opus 5.5), and the repo has an AGENTS.md file for coding agents.",
       "keywords": [
@@ -12889,7 +12889,7 @@
       "icon": "▦",
       "tile": "code",
       "added": "2026-11-24",
-      "longDescription": "yami turns the niri compositor into a finished desktop with one look: dark graphite, one accent colour and crisp pixel fonts. Its shell draws the bar, app launcher with clipboard history, dock, notifications, lock screen, system tray, desktop widgets and settings itself, with no toolkit, and idles at about 15 MB of RAM. A file manager, image viewer, player, screenshot tool and login screen come as separate modules, so you can take the whole desktop or only some pieces.\n\nOne command installs it on eight distributions (including Arch, Fedora, Debian, openSUSE and Alpine), and NixOS users get a flake. Updates arrive signed. It is for people already comfortable with a tiling Wayland setup.",
+      "longDescription": "yami turns the niri compositor into a finished desktop with one look: dark graphite, one accent color and crisp pixel fonts. Its shell draws the bar, app launcher with clipboard history, dock, notifications, lock screen, system tray, desktop widgets and settings itself, with no toolkit, and idles at about 15 MB of RAM. A file manager, image viewer, player, screenshot tool and login screen come as separate modules, so you can take the whole desktop or only some pieces.\n\nOne command installs it on eight distributions (including Arch, Fedora, Debian, openSUSE and Alpine), and NixOS users get a flake. Updates arrive signed. It is for people already comfortable with a tiling Wayland setup.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-24: 299 of the repo's 325 commits are co-authored by Claude.",
       "keywords": [
@@ -12994,7 +12994,7 @@
       ],
       "maker": "Forward Future (Matthew Berman)",
       "icon": "▤",
-      "longDescription": "Folio opens PDFs in tabs and remembers where you left each one. You can highlight in colours with notes, draw, add text boxes, sign with a drawn signature, print booklets, and read in dark mode. It also opens PDF links straight from the web, turns a web page into a selectable PDF, and converts Word files to PDF when you open them.\n\nAsk AI is optional: ask about the whole document or a passage and get answers with page links, using your ChatGPT plan, your Claude subscription through Claude Code, an OpenRouter key or a local model. Builds are not code-signed yet, so Windows and macOS warn on first launch.",
+      "longDescription": "Folio opens PDFs in tabs and remembers where you left each one. You can highlight in colors with notes, draw, add text boxes, sign with a drawn signature, print booklets, and read in dark mode. It also opens PDF links straight from the web, turns a web page into a selectable PDF, and converts Word files to PDF when you open them.\n\nAsk AI is optional: ask about the whole document or a passage and get answers with page links, using your ChatGPT plan, your Claude subscription through Claude Code, an OpenRouter key or a local model. Builds are not code-signed yet, so Windows and macOS warn on first launch.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-25: 87 of the repo's 148 commits are co-authored by Claude.",
       "keywords": [
@@ -13089,7 +13089,7 @@
       ],
       "maker": "Torsten (Mastershort)",
       "icon": "⌂",
-      "longDescription": "NeonPlan 3D adds a floor plan editor to Home Assistant: draw floors, rooms, doors, windows and roofs, or import Sweet Home 3D, iPhone LiDAR scans or CAD files. The house then shows live in 3D on a wall tablet or dashboard, with lights in their real colours, moving blinds, cameras, energy flows and single-room cards. Styles range from glowing neon to homely wood floors and an architect's white model.\n\nIt installs through HACS and runs fully locally. The core is free and MIT licensed; a free optional account unlocks fun packs, and paid Pro add-ons cover energy, cars, household and heat pumps. A free community fork, NextFloor, also exists.",
+      "longDescription": "NeonPlan 3D adds a floor plan editor to Home Assistant: draw floors, rooms, doors, windows and roofs, or import Sweet Home 3D, iPhone LiDAR scans or CAD files. The house then shows live in 3D on a wall tablet or dashboard, with lights in their real colors, moving blinds, cameras, energy flows and single-room cards. Styles range from glowing neon to homely wood floors and an architect's white model.\n\nIt installs through HACS and runs fully locally. The core is free and MIT licensed; a free optional account unlocks fun packs, and paid Pro add-ons cover energy, cars, household and heat pumps. A free community fork, NextFloor, also exists.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-25: 1,261 of the repo's 1,324 commits are co-authored by Claude.",
       "keywords": [
@@ -13360,7 +13360,7 @@
       ],
       "maker": "pengchujin",
       "icon": "☁",
-      "longDescription": "Aerial replaces the advert-heavy home screens on Xiaomi, TCL, Skyworth, Sony and other TVs sold in China, and runs on boxes and projectors too. Your favourite apps sit on a glass shelf with everything else below, you can arrange tiles from your phone by scanning a code, and a Control Center gathers inputs, network, volume and brightness. Screensavers play Apple TV's aerial films, your photos or a clock.\n\nIt installs with ADB (no root, nothing removed, and it can be undone), and starts at boot. The main README is in Chinese, with an English version.",
+      "longDescription": "Aerial replaces the advert-heavy home screens on Xiaomi, TCL, Skyworth, Sony and other TVs sold in China, and runs on boxes and projectors too. Your favorite apps sit on a glass shelf with everything else below, you can arrange tiles from your phone by scanning a code, and a Control Center gathers inputs, network, volume and brightness. Screensavers play Apple TV's aerial films, your photos or a clock.\n\nIt installs with ADB (no root, nothing removed, and it can be undone), and starts at boot. The main README is in Chinese, with an English version.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-25: 920 of the repo's 1,068 commits are co-authored by Claude.",
       "keywords": [
@@ -13670,7 +13670,7 @@
       "icon": "◫",
       "longDescription": "HomeRoll is an independent client for a self-hosted Immich server, built to feel like Photos on iOS 26: the grid with its zoom levels, the viewer, the editor, memories, search, people and background backup of new shots. The maker uses it every day against a library of about 85,000 photos and videos.\n\nIt isn't on the App Store. You install it with SideStore or AltStore (a free Apple ID works, with a refresh every 7 days), or build it with Xcode. English and German. A macOS sibling, HomeRoll Desktop, shares the same edits. Not affiliated with Apple or Immich.",
       "builtWith": ["claude"],
-      "builtWithAI": "The README says: \"Built with help from Claude Code: I did the research (Apple's Photos frameworks analysed with rea), the design decisions and daily testing on my own iPhone, a lot of the Swift was written together with it.\" The commits carry no AI trailers (checked 2026-11-26).",
+      "builtWithAI": "The README says: \"Built with help from Claude Code: I did the research (Apple's Photos frameworks analyzed with rea), the design decisions and daily testing on my own iPhone, a lot of the Swift was written together with it.\" The commits carry no AI trailers (checked 2026-11-26).",
       "keywords": [
         "immich",
         "photos",
@@ -13774,7 +13774,7 @@
       ],
       "maker": "Ctuna89",
       "icon": "📍",
-      "longDescription": "Positions come from the Home Assistant Companion app on each phone, and everything else is worked out in your own Home Assistant: no accounts, no subscription. Add places by typing an address, then choose who gets told when someone arrives or leaves, and for whom (only the kids at school, say). A trip only ends after five minutes without moving, so traffic lights don't cause false arrivals, and people travelling together don't get alerts about each other.\n\nIt also shows who is still, moving or driving, logs trips with distance and top speed, warns about speeding and low batteries, and has check-in and SOS buttons, with a map card for the dashboard. Install it through HACS as a custom repository. English and Spanish.",
+      "longDescription": "Positions come from the Home Assistant Companion app on each phone, and everything else is worked out in your own Home Assistant: no accounts, no subscription. Add places by typing an address, then choose who gets told when someone arrives or leaves, and for whom (only the kids at school, say). A trip only ends after five minutes without moving, so traffic lights don't cause false arrivals, and people traveling together don't get alerts about each other.\n\nIt also shows who is still, moving or driving, logs trips with distance and top speed, warns about speeding and low batteries, and has check-in and SOS buttons, with a map card for the dashboard. Install it through HACS as a custom repository. English and Spanish.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-26: 31 of 34 commits are co-authored by Claude.",
       "keywords": [
@@ -13874,7 +13874,7 @@
       "icon": "🏮",
       "longDescription": "Fights run on their own while you pick the party (a warden, a reaver, a fletcher and a lamplighter among them), spend loot and relics to level and re-equip them, and fire a flare at the right moment to light the field and boost the heroes when a wave or a boss gets hard. Game speed goes up to 4x.\n\nThe whole game, models, animation and music included, is one self-contained HTML page built on three.js.",
       "builtWith": ["claude"],
-      "builtWithAI": "The maker's post, as quoted by the awesome-fable-5.2 list: \"The whole game — animations, models, everything — generated by Fable\" (Claude Fable 5.2). The repo has no licence file and its 2 commits carry no AI trailers (checked 2026-11-26).",
+      "builtWithAI": "The maker's post, as quoted by the awesome-fable-5.2 list: \"The whole game — animations, models, everything — generated by Fable\" (Claude Fable 5.2). The repo has no license file and its 2 commits carry no AI trailers (checked 2026-11-26).",
       "keywords": [
         "idle game",
         "auto battler",
@@ -13925,9 +13925,9 @@
       ],
       "maker": "Shikhar (xikhar)",
       "icon": "✂",
-      "longDescription": "A calm walking game made of card and paper. As the traveller walks on, the world folds up out of the ground like a pop-up book: autumn forests, villages, desert, snow, and day turning into night, when the village windows light up.\n\nThere's no goal to chase. It runs in the browser on three.js.",
+      "longDescription": "A calm walking game made of card and paper. As the traveler walks on, the world folds up out of the ground like a pop-up book: autumn forests, villages, desert, snow, and day turning into night, when the village windows light up.\n\nThere's no goal to chase. It runs in the browser on three.js.",
       "builtWith": ["claude"],
-      "builtWithAI": "The maker's post, as summarised by the awesome-fable-5.2 list, says it was built with Claude Fable 5.2, Opus 5.5 and three.js. The repo's 3 commits carry no AI trailers (checked 2026-11-26).",
+      "builtWithAI": "The maker's post, as summarized by the awesome-fable-5.2 list, says it was built with Claude Fable 5.2, Opus 5.5 and three.js. The repo's 3 commits carry no AI trailers (checked 2026-11-26).",
       "keywords": [
         "walking game",
         "pop-up book",
@@ -13983,7 +13983,7 @@
       ],
       "maker": "Leonxlnx",
       "icon": "♫",
-      "longDescription": "You play the Cantor, a masked wanderer-knight crossing the Vale at golden hour. Break the constructs that guard each spire and wake it, and colour, sound and people return to that part of the valley. The first three spires stand in the inner valley; the other five sit on mesas around the lake, reached by riding strings of light. A full journey with side quests and trials takes about two hours.\n\nEverything you see, terrain, trees, buildings and enemies, is generated by code, with no imported models or textures. Needs a recent Chrome or Edge with WebGL 2.",
+      "longDescription": "You play the Cantor, a masked wanderer-knight crossing the Vale at golden hour. Break the constructs that guard each spire and wake it, and color, sound and people return to that part of the valley. The first three spires stand in the inner valley; the other five sit on mesas around the lake, reached by riding strings of light. A full journey with side quests and trials takes about two hours.\n\nEverything you see, terrain, trees, buildings and enemies, is generated by code, with no imported models or textures. Needs a recent Chrome or Edge with WebGL 2.",
       "builtWith": ["claude"],
       "builtWithAI": "Listed in the awesome-fable-5.2 collection of works built with Claude Fable 5.2. Checked 2026-11-26: 190 of 191 commits are co-authored by Claude.",
       "keywords": [
@@ -14091,7 +14091,7 @@
       ],
       "maker": "StarKnightt",
       "icon": "✈",
-      "longDescription": "Glide a white paper plane over ink-hatched mountains fading into blue haze, a teal river, a pen-drawn town with terracotta roofs, a bridge, a windmill and a lighthouse on the cliffs, all in ink and light watercolour on old yellowed paper.\n\nPlay with keyboard and mouse. It's also on Wavedash.",
+      "longDescription": "Glide a white paper plane over ink-hatched mountains fading into blue haze, a teal river, a pen-drawn town with terracotta roofs, a bridge, a windmill and a lighthouse on the cliffs, all in ink and light watercolor on old yellowed paper.\n\nPlay with keyboard and mouse. It's also on Wavedash.",
       "builtWith": ["claude"],
       "builtWithAI": "Listed in the awesome-fable-5.2 collection of works built with Claude Fable 5.2. Checked 2026-11-26: all 5 commits are co-authored by Claude.",
       "keywords": [
@@ -14396,7 +14396,7 @@
       ],
       "maker": "たぬ (tanuu5)",
       "icon": "🦖",
-      "longDescription": "Play as Dokagon and knock down 40% of the city in four minutes. Buildings are made of floor-by-floor blocks, so only the part you hit breaks; take out the base and a tower topples into its neighbours. Keep smashing to build a combo of up to x5, fill your energy for a magma breath, and fight off the tanks and attack helicopters that come after you.\n\nThe graphics, sound and music are all generated in code. Play with mouse and keyboard, a gamepad or touch. The game text is in Japanese.",
+      "longDescription": "Play as Dokagon and knock down 40% of the city in four minutes. Buildings are made of floor-by-floor blocks, so only the part you hit breaks; take out the base and a tower topples into its neighbors. Keep smashing to build a combo of up to x5, fill your energy for a magma breath, and fight off the tanks and attack helicopters that come after you.\n\nThe graphics, sound and music are all generated in code. Play with mouse and keyboard, a gamepad or touch. The game text is in Japanese.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says it was built with Claude Code (Claude Opus 5.5, max effort). Checked 2026-11-27: all 11 commits are co-authored by Claude.",
       "keywords": [
@@ -14695,7 +14695,7 @@
       "icon": "🪂",
       "longDescription": "Fly over snowy peaks, pine valleys, deserts, island chains and flower meadows that are generated as you go, under a sky that lingers at golden hour and fills with aurora at night. There is no way to lose: no fuel and no enemies. Version 2 adds six aircraft, from the glider to a jet and a helicopter, plus storms, discoveries, a world map, photo mode and shareable world seeds.\n\nWREN, the AI copilot, can set waypoints, fly for you, change the time of day or set up a ring course when you talk or type to it. The original single-prompt version 1 is still one click away in the launcher.",
       "builtWith": ["claude"],
-      "builtWithAI": "The README says version 1 was built from a single prompt to Claude Opus 5.5 with no human code edits, and version 2 is being built with the same model in phases. Checked 2026-11-27: 740 of its 750 commits are co-authored by Claude. The repo has no licence file.",
+      "builtWithAI": "The README says version 1 was built from a single prompt to Claude Opus 5.5 with no human code edits, and version 2 is being built with the same model in phases. Checked 2026-11-27: 740 of its 750 commits are co-authored by Claude. The repo has no license file.",
       "keywords": [
         "flight game",
         "glider",
@@ -14968,7 +14968,7 @@
       ],
       "maker": "Alan Daitch",
       "icon": "🏭",
-      "longDescription": "Build a village and advance it through five ages, each opening new buildings and units: the Steam age (1800-1870) with settlers, militia and palisades, the Electric age with foundries, markets and artillery, the Atomic age with armour and concrete, and on to 2100.\n\nThere are no image, model, sound or font files at all: every PBR texture, mesh, shot and bar of music is generated in code from a seed, so the first start takes about 40 seconds while it builds the textures. There is no hosted version: you run it yourself with Node.js (npm run dev). The game is in Spanish.",
+      "longDescription": "Build a village and advance it through five ages, each opening new buildings and units: the Steam age (1800-1870) with settlers, militia and palisades, the Electric age with foundries, markets and artillery, the Atomic age with armor and concrete, and on to 2100.\n\nThere are no image, model, sound or font files at all: every PBR texture, mesh, shot and bar of music is generated in code from a seed, so the first start takes about 40 seconds while it builds the textures. There is no hosted version: you run it yourself with Node.js (npm run dev). The game is in Spanish.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-27: all 3 commits are co-authored by Claude, and the repo includes Claude Code project settings. The README documents the rounds of agent review used to tune the look.",
       "keywords": [
@@ -15274,7 +15274,7 @@
       ],
       "maker": "splashxmoon",
       "icon": "🎨",
-      "longDescription": "Every layer in Kiln is a DOM element: frames are real flexbox, text is real fonts and effects are real CSS, so there is nothing to redraw in code afterwards. Copy any frame as HTML and CSS, React with CSS Modules, React with Tailwind, or Vue, or paste HTML from anywhere and it turns into editable layers.\n\nIt has colour tokens with a consistency check, comments on the canvas and seven GPU shader layers you can export. Coding agents such as Claude Code, Codex and Gemini CLI can connect over MCP and design on the canvas with you. Builds for Mac, Windows and Linux; the web version runs from source. It is an early 0.1 release.",
+      "longDescription": "Every layer in Kiln is a DOM element: frames are real flexbox, text is real fonts and effects are real CSS, so there is nothing to redraw in code afterwards. Copy any frame as HTML and CSS, React with CSS Modules, React with Tailwind, or Vue, or paste HTML from anywhere and it turns into editable layers.\n\nIt has color tokens with a consistency check, comments on the canvas and seven GPU shader layers you can export. Coding agents such as Claude Code, Codex and Gemini CLI can connect over MCP and design on the canvas with you. Builds for Mac, Windows and Linux; the web version runs from source. It is an early 0.1 release.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-27: 7 of its 11 commits are co-authored by Claude.",
       "keywords": [
@@ -15318,9 +15318,9 @@
       ],
       "maker": "szmichalczyk",
       "icon": "⏱",
-      "longDescription": "Focus shows two streams side by side: the time you log (projects, entries, billable hours) and the time you spent, meaning which apps, windows, browser tabs and Claude Code or Codex sessions were in front of you. Drag a block of real activity onto the calendar to log it.\n\nThere is a one-line timer bar that also lives in the menu bar, a week calendar where you draw, move and resize entries, and reports per project. Everything stays on your Mac. The download is for Apple Silicon. The repo has no licence file, so the code is visible but not open source.",
+      "longDescription": "Focus shows two streams side by side: the time you log (projects, entries, billable hours) and the time you spent, meaning which apps, windows, browser tabs and Claude Code or Codex sessions were in front of you. Drag a block of real activity onto the calendar to log it.\n\nThere is a one-line timer bar that also lives in the menu bar, a week calendar where you draw, move and resize entries, and reports per project. Everything stays on your Mac. The download is for Apple Silicon. The repo has no license file, so the code is visible but not open source.",
       "builtWith": ["claude"],
-      "builtWithAI": "Checked 2026-11-27: all 11 of its commits are co-authored by Claude. The repo has no licence file.",
+      "builtWithAI": "Checked 2026-11-27: all 11 of its commits are co-authored by Claude. The repo has no license file.",
       "keywords": [
         "time tracker",
         "toggl",
@@ -15482,7 +15482,7 @@
       ],
       "maker": "Luiz0604",
       "icon": "🕹",
-      "longDescription": "It finds installed Steam games (on the Mac and inside CrossOver bottles) and Mac apps marked as games, and opens each one the right way: Steam starts the game, native apps open directly, and CrossOver opens the right bottle first. Your library has grid and list views, search, favourites, play status, notes, collections and covers from Steam or your own images.\n\nIt also tracks play time, takes screenshots with a key or controller button, backs up save folders, and can be driven with an Xbox, PlayStation or Switch Pro controller in a full-screen mode. Needs macOS 14 or later; it isn't notarised, so the first launch needs a right-click and Open. Brand new (first release 2026-11-27).",
+      "longDescription": "It finds installed Steam games (on the Mac and inside CrossOver bottles) and Mac apps marked as games, and opens each one the right way: Steam starts the game, native apps open directly, and CrossOver opens the right bottle first. Your library has grid and list views, search, favorites, play status, notes, collections and covers from Steam or your own images.\n\nIt also tracks play time, takes screenshots with a key or controller button, backs up save folders, and can be driven with an Xbox, PlayStation or Switch Pro controller in a full-screen mode. Needs macOS 14 or later; it isn't notarised, so the first launch needs a right-click and Open. Brand new (first release 2026-11-27).",
       "builtWith": ["claude"],
       "builtWithAI": "The README says the app was \"built with AI assistance (Claude, by Anthropic)\" and directed and tested by its maintainer. Checked 2026-11-27: all 3 commits are co-authored by Claude.",
       "keywords": [
@@ -15561,7 +15561,7 @@
       ],
       "maker": "SharpWizard",
       "icon": "⚔",
-      "longDescription": "Play the four-chapter story campaign, The Shattering of Ironvale, or a skirmish on one of five map types, from the Green Vale to the Iron Highlands and the Corsair Coast. You gather resources, build a town, advance through three ages and raise an army.\n\nIt runs in a desktop browser or as one portable Windows exe that works offline, and is made for mouse and keyboard. The 3D models are openly licensed (CC0 and CC-BY) works by other artists. The repo has no licence file, so the code is visible but not open source.",
+      "longDescription": "Play the four-chapter story campaign, The Shattering of Ironvale, or a skirmish on one of five map types, from the Green Vale to the Iron Highlands and the Corsair Coast. You gather resources, build a town, advance through three ages and raise an army.\n\nIt runs in a desktop browser or as one portable Windows exe that works offline, and is made for mouse and keyboard. The 3D models are openly licensed (CC0 and CC-BY) works by other artists. The repo has no license file, so the code is visible but not open source.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says every line was written by Claude Fable 5.2 in Claude Code from 21 short plain-language requests, with no game engine and no hand-written code; the prompts are published in PROMPTS.md. Checked 2026-11-27: all 3 commits are co-authored by Claude.",
       "keywords": [
@@ -15676,7 +15676,7 @@
       ],
       "maker": "Prasenjit (StarKnightt)",
       "icon": "🪐",
-      "longDescription": "Gravity pulls toward the centre, so you can walk all the way round, over the poles and back. The sun stays put while the planet turns, so walking toward the edge of night warms the light to orange, the cottage windows and street lamps come on, and on the night side the lighthouse beam sweeps the sea.\n\nEverything is made in code: terrain, water, grass, trees, buildings, clouds, sky and sound. It needs a keyboard and a mouse.",
+      "longDescription": "Gravity pulls toward the center, so you can walk all the way round, over the poles and back. The sun stays put while the planet turns, so walking toward the edge of night warms the light to orange, the cottage windows and street lamps come on, and on the night side the lighthouse beam sweeps the sea.\n\nEverything is made in code: terrain, water, grass, trees, buildings, clouds, sky and sound. It needs a keyboard and a mouse.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says it was built with Claude Fable 5.2, which wrote the shared core, with six Claude Opus 5.5 subagents building the terrain, forest, village and other parts in parallel. Checked 2026-11-27: all 3 commits are co-authored by Claude.",
       "keywords": [
@@ -15728,7 +15728,7 @@
       ],
       "maker": "Lionel Mora",
       "icon": "🛩",
-      "longDescription": "The flight model builds each aircraft from its published geometry, masses, engine and propeller: the wing is a lifting line of 40 strips, the tail flies in the wing's actual wake and the propeller is modelled blade by blade, so stalls, induced drag and roll damping come out of the physics rather than a lookup table. Each of the nine aircraft was flown headlessly against its own handbook, with 213 of 223 checks inside tolerance and the misses published.\n\nIt has a working cockpit, synthesised sound and live weather over real terrain anywhere on Earth. It needs WebGL 2 in Chrome, Edge, Safari or Firefox; a keyboard is enough, and a joystick or gamepad is picked up automatically.",
+      "longDescription": "The flight model builds each aircraft from its published geometry, masses, engine and propeller: the wing is a lifting line of 40 strips, the tail flies in the wing's actual wake and the propeller is modeled blade by blade, so stalls, induced drag and roll damping come out of the physics rather than a lookup table. Each of the nine aircraft was flown headlessly against its own handbook, with 213 of 223 checks inside tolerance and the misses published.\n\nIt has a working cockpit, synthesised sound and live weather over real terrain anywhere on Earth. It needs WebGL 2 in Chrome, Edge, Safari or Firefox; a keyboard is enough, and a joystick or gamepad is picked up automatically.",
       "builtWith": ["claude"],
       "builtWithAI": "The awesome-claude-fable-games list credits the maker's post saying Claude Fable 5.2 built it overnight. Checked 2026-11-27: all 5 commits are co-authored by Claude.",
       "keywords": [
@@ -16016,7 +16016,7 @@
       "name": "PDF4Free",
       "slug": "pdf4free",
       "alternative": "Alternative to Adobe Acrobat Pro",
-      "description": "A free Windows PDF viewer and editor modelled on Acrobat Pro's tool set: edit, comment, organise, convert, OCR, fill and design forms, redact and sign.",
+      "description": "A free Windows PDF viewer and editor modeled on Acrobat Pro's tool set: edit, comment, organize, convert, OCR, fill and design forms, redact and sign.",
       "category": "Office",
       "url": "https://github.com/Raed-DevJourney/PDF4Free",
       "download": "https://github.com/Raed-DevJourney/PDF4Free/releases/latest",
@@ -16099,7 +16099,7 @@
       "name": "Free Physical Modeling Synth",
       "slug": "free-physical-modeling-synth",
       "alternative": "Alternative to Pianoteq and other physical-modeling instruments",
-      "description": "Physically modelled piano, strings, winds, mallets and drums that run in the browser with no samples, and play MIDI files too.",
+      "description": "Physically modeled piano, strings, winds, mallets and drums that run in the browser with no samples, and play MIDI files too.",
       "category": "Audio",
       "url": "https://toritan123.github.io/free-physical-modeling-synth/",
       "source": "https://github.com/Toritan123/free-physical-modeling-synth",
@@ -16153,7 +16153,7 @@
       ],
       "maker": "Lukas Svoboda",
       "icon": "📐",
-      "longDescription": "Sketches made of lines, arcs, circles and splines are held by constraints and dimensions that can use named parameters, and the editor tells you when a sketch is under- or over-constrained. Sketches become solids by extrude, revolve, holes from hardware catalogues, fillets, chamfers, patterns and booleans, all recorded on a timeline you can edit anywhere and recompute.\n\nIt can measure, section, find the gap or interference between bodies, check prints and export STL, 3MF, DXF, SVG, a parts list and robot-simulator formats, and it can convert Onshape Part Studio models. Solids are triangle meshes, not B-rep. There is no hosted version: you clone it and run it with pnpm.",
+      "longDescription": "Sketches made of lines, arcs, circles and splines are held by constraints and dimensions that can use named parameters, and the editor tells you when a sketch is under- or over-constrained. Sketches become solids by extrude, revolve, holes from hardware catalogs, fillets, chamfers, patterns and booleans, all recorded on a timeline you can edit anywhere and recompute.\n\nIt can measure, section, find the gap or interference between bodies, check prints and export STL, 3MF, DXF, SVG, a parts list and robot-simulator formats, and it can convert Onshape Part Studio models. Solids are triangle meshes, not B-rep. There is no hosted version: you clone it and run it with pnpm.",
       "builtWith": ["claude"],
       "builtWithAI": "The README calls it an experiment in how far one can get with Claude Fable 5.2: Fable did the architecture and design reviews and Opus 5.5 much of the code, with the owner setting goals and approving libraries. Checked 2026-11-28: 511 of 564 commits carry Claude co-author lines.",
       "keywords": [
@@ -16393,7 +16393,7 @@
       ],
       "maker": "JohnnyFFM (Mossbell Games)",
       "icon": "🌱",
-      "longDescription": "Twenty sleepy buds march along a winding 3D path, and you hand out skills so they get past gaps, walls and drops and reach home. It has a world map, three camera views, voiced lines and a see-through outline for buds hidden behind scenery.\n\nIt plays in a phone or desktop browser and can be installed from the browser menu to run full screen and offline. The source is public so it can be hosted, but no licence is granted to reuse it.",
+      "longDescription": "Twenty sleepy buds march along a winding 3D path, and you hand out skills so they get past gaps, walls and drops and reach home. It has a world map, three camera views, voiced lines and a see-through outline for buds hidden behind scenery.\n\nIt plays in a phone or desktop browser and can be installed from the browser menu to run full screen and offline. The source is public so it can be hosted, but no license is granted to reuse it.",
       "builtWith": ["claude"],
       "builtWithAI": "The awesome-ai-games list names Claude Code and Claude Fable 5.2. Checked 2026-11-28: all 59 commits carry Claude Fable 5.2 co-author lines.",
       "keywords": [
@@ -16957,7 +16957,7 @@
       ],
       "maker": "Kevin Meneses",
       "icon": "☁️",
-      "longDescription": "The set covers a polyphonic synth with 119 presets, an MPC-style sampler, auto-tune style pitch correction, a 16-band EQ, compressor, reverb, delay, de-esser, gate, stereo width, sidechain ducking, soft clipper, saturation, transient shaper, a brickwall limiter with a LUFS meter and a master meter that compares your mix with a reference track.\n\nThey are JSFX effects, so they run inside REAPER on any system with no installers or licence keys. The maker built them for their own songs.",
+      "longDescription": "The set covers a polyphonic synth with 119 presets, an MPC-style sampler, auto-tune style pitch correction, a 16-band EQ, compressor, reverb, delay, de-esser, gate, stereo width, sidechain ducking, soft clipper, saturation, transient shaper, a brickwall limiter with a LUFS meter and a master meter that compares your mix with a reference track.\n\nThey are JSFX effects, so they run inside REAPER on any system with no installers or license keys. The maker built them for their own songs.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says the plugins were built with Claude Code. Checked 2026-11-28: 16 of the 25 commits are co-authored by Claude.",
       "keywords": [
@@ -17069,7 +17069,7 @@
       "name": "Sidescript",
       "slug": "sidescript",
       "alternative": "Alternative to Google Docs for video scripts",
-      "description": "A self-hosted, real-time collaborative editor for video scripts, split into sections and beats with production notes and colour-layer annotations.",
+      "description": "A self-hosted, real-time collaborative editor for video scripts, split into sections and beats with production notes and color-layer annotations.",
       "category": "Office",
       "url": "https://github.com/sabrina-aip/sidescript-public",
       "source": "https://github.com/sabrina-aip/sidescript-public",
@@ -17081,7 +17081,7 @@
       ],
       "maker": "sabrina-aip",
       "icon": "🎬",
-      "longDescription": "It feels like Google Docs, with two additions for video makers. A script is split into sections (Hook, Act I...) and beats, and each beat carries its own visual type (A-roll, B-roll, montage, graphics), scene and status. Passages can be highlighted on named colour layers such as Citations or Graphics, with notes, links and files attached, and layers switch on and off.\n\nThe same script shows as a flowing document or a table. Everything is stored as plain files on your own server, with no database, analytics or AI services.",
+      "longDescription": "It feels like Google Docs, with two additions for video makers. A script is split into sections (Hook, Act I...) and beats, and each beat carries its own visual type (A-roll, B-roll, montage, graphics), scene and status. Passages can be highlighted on named color layers such as Citations or Graphics, with notes, links and files attached, and layers switch on and off.\n\nThe same script shows as a flowing document or a table. Everything is stored as plain files on your own server, with no database, analytics or AI services.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says most of the code was written with Claude Code under the author's direction, and reviewed and tested by a person.",
       "keywords": [
@@ -17154,7 +17154,7 @@
       ],
       "maker": "Fabio de Albuquerque Dela Antonio",
       "icon": "🚌",
-      "longDescription": "The app recognises the bus symbol on a Transport for Ireland stop flag, reads the stop number under it and anchors a live departures board to the sign, refreshing every 15 seconds. Stops within 400 m float as labels over their real positions, a Nearby list shows stops within 600 m with their next buses, and you can search any stop by number or name. An Apple Watch app is included.\n\nIt is not on the App Store: you build it with Xcode, and live times need a free NTA API key. It is an independent hobby project, not linked to TFI or Dublin Bus.",
+      "longDescription": "The app recognizes the bus symbol on a Transport for Ireland stop flag, reads the stop number under it and anchors a live departures board to the sign, refreshing every 15 seconds. Stops within 400 m float as labels over their real positions, a Nearby list shows stops within 600 m with their next buses, and you can search any stop by number or name. An Apple Watch app is included.\n\nIt is not on the App Store: you build it with Xcode, and live times need a free NTA API key. It is an independent hobby project, not linked to TFI or Dublin Bus.",
       "builtWith": ["claude"],
       "builtWithAI": "The repository description says it was made with Claude. Checked 2026-11-28: 61 of the 73 commits are co-authored by Claude.",
       "keywords": [
@@ -17260,7 +17260,7 @@
       ],
       "maker": "webKing021",
       "icon": "🤠",
-      "longDescription": "The Sorrel Basin has a town, two ranches, a rail depot, outlaw camps and a river, with day and night, rain, storms and dust. Calm a wild mare, name her and build trust by feeding and patting her. Fights use a revolver, rifle or silent bow, with headshots, a slow-time Focus and quick-draw duels. Crimes need witnesses, bounties bring posses, and your honour changes prices and the ending.\n\nAfter six story chapters you can roam freely with repeatable bounty hunts. Progress saves in the browser. The 3D models are free CC0 assets; the repository has no licence file.",
+      "longDescription": "The Sorrel Basin has a town, two ranches, a rail depot, outlaw camps and a river, with day and night, rain, storms and dust. Calm a wild mare, name her and build trust by feeding and patting her. Fights use a revolver, rifle or silent bow, with headshots, a slow-time Focus and quick-draw duels. Crimes need witnesses, bounties bring posses, and your honor changes prices and the ending.\n\nAfter six story chapters you can roam freely with repeatable bounty hunts. Progress saves in the browser. The 3D models are free CC0 assets; the repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says the whole game, from story to shaders, was written by Claude Fable 5.2 in Claude Code from chat prompts, as a test of the model. Checked 2026-11-28: all 3 commits are co-authored by Claude.",
       "keywords": [
@@ -17369,7 +17369,7 @@
       ],
       "maker": "Simon Willison",
       "icon": "🦝",
-      "longDescription": "Sneak round houses and fences, grab coins, shiny things and leftover pizza, keep out of the guards' flashlight cones and bank your loot in your trash-can stash. A seagull swoops for anything you drop, and pizza sets off a trash panda frenzy. It has touch controls with a joystick on phones, and WASD or arrows on a computer.\n\nIt is a light, short game: the maker made it in one go as a test and calls the gameplay thin. The repository has no licence file.",
+      "longDescription": "Sneak round houses and fences, grab coins, shiny things and leftover pizza, keep out of the guards' flashlight cones and bank your loot in your trash-can stash. A seagull swoops for anything you drop, and pizza sets off a trash panda frenzy. It has touch controls with a joystick on phones, and WASD or arrows on a computer.\n\nIt is a light, short game: the maker made it in one go as a test and calls the gameplay thin. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says it was built from a single prompt with Claude Fable 5 in Claude Code for web; the prompt, notes and full transcript are published. Textures were made with OpenAI's image model. Checked 2026-11-28: 8 of the 17 commits are co-authored by Claude.",
       "keywords": [
@@ -17480,7 +17480,7 @@
       ],
       "maker": "Josh Hamilton",
       "icon": "✈️",
-      "longDescription": "Steer with the mouse, roll, light the afterburner and fire missiles at nothing in particular while pink clouds drift over the lakes and peaks. The jet pulls up by itself before terrain and skims water, so it is about the flying, not winning. Gamepads, touch controls and synthesised sound (off by default) are supported.\n\nThe whole game is one 170 KB HTML file with no libraries or images: raw WebGL2 for the world, Canvas for the cockpit and Web Audio for sound. The repository has no licence file.",
+      "longDescription": "Steer with the mouse, roll, light the afterburner and fire missiles at nothing in particular while pink clouds drift over the lakes and peaks. The jet pulls up by itself before terrain and skims water, so it is about the flying, not winning. Gamepads, touch controls and synthesised sound (off by default) are supported.\n\nThe whole game is one 170 KB HTML file with no libraries or images: raw WebGL2 for the world, Canvas for the cockpit and Web Audio for sound. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-28: 2 of the 3 commits, which hold the whole game and its controller support, are co-authored by Claude Opus 5.5.",
       "keywords": [
@@ -17537,7 +17537,7 @@
       ],
       "maker": "Robert Chaba",
       "icon": "🩺",
-      "longDescription": "It begins on 3 November 1983 in an old-fashioned institutional clinic. Patients arrive with referrals; you examine them, check their papers and stamp a certificate, while the rules, the budget and your own conscience pull in different directions. Version 1.0.12 is complete and playable in English and Polish.\n\nPlay on a computer with a keyboard and mouse; phones get a separate short telephone scene instead. The repository has no licence file.",
+      "longDescription": "It begins on 3 November 1983 in an old-fashioned institutional clinic. Patients arrive with referrals; you examine them, check their papers and stamp a certificate, while the rules, the budget and your own conscience pull in different directions. Version 1.0.12 is complete and playable in English and Polish.\n\nPlay on a computer with a keyboard and mouse; phones get a separate short telephone scene instead. The repository has no license file.",
       "builtWith": ["codex"],
       "builtWithAI": "The README says all original project code was generated with OpenAI Codex under the maker's direction, and a development log records how AI was used from the first prototype to 1.0.12.",
       "keywords": [
@@ -17589,7 +17589,7 @@
       ],
       "maker": "LancerLSY",
       "icon": "🌱",
-      "longDescription": "Your birthplace, identity and family are revealed one step at a time, in a historical, present-day or future setting. Listening, helping, apologising and breaking promises change trust and closeness, plans need real effort over years, and you can go back to an earlier decision to try another path while keeping the original. The pixel scene changes with your age, home and job.\n\nThe interface is in Chinese. It plays fully in the browser with local stories; the self-hosted version can optionally use your own DeepSeek key for richer narration. It was an AI Browser Game Jam 5 entry.",
+      "longDescription": "Your birthplace, identity and family are revealed one step at a time, in a historical, present-day or future setting. Listening, helping, apologizing and breaking promises change trust and closeness, plans need real effort over years, and you can go back to an earlier decision to try another path while keeping the original. The pixel scene changes with your age, home and job.\n\nThe interface is in Chinese. It plays fully in the browser with local stories; the self-hosted version can optionally use your own DeepSeek key for richer narration. It was an AI Browser Game Jam 5 entry.",
       "builtWith": ["codex"],
       "builtWithAI": "The repository's AI disclosure says most of the code was written and revised with Codex under the creator's direction, separate from the optional DeepSeek gameplay feature.",
       "keywords": [
@@ -17743,7 +17743,7 @@
       "name": "LIFX Lights",
       "slug": "lifx-lights",
       "alternative": "Alternative to the LIFX app on the Mac",
-      "description": "A macOS menu bar panel for your LIFX bulbs in the style of Control Center: switch lights and rooms, set brightness, warmth and colour, and launch scenes.",
+      "description": "A macOS menu bar panel for your LIFX bulbs in the style of Control Center: switch lights and rooms, set brightness, warmth and color, and launch scenes.",
       "category": "Home",
       "url": "https://github.com/Bourmi/lifx-lights",
       "download": "https://github.com/Bourmi/lifx-lights/releases/latest",
@@ -17755,7 +17755,7 @@
       ],
       "maker": "Adrien Bourmault",
       "icon": "💡",
-      "longDescription": "Each light gets a tile in its real colour with a brightness slider, grouped by room with all on and all off buttons. White bulbs get a warm-to-cool slider using each model's own kelvin range; colour bulbs get hue and saturation.\n\nLights are controlled straight over your local network with the LIFX LAN protocol, so there is no account and no cloud lag. Scenes live in your LIFX account, so they use the LIFX cloud API with a personal token kept in the Keychain. Works with VoiceOver and keyboard, on macOS 14 or later.",
+      "longDescription": "Each light gets a tile in its real color with a brightness slider, grouped by room with all on and all off buttons. White bulbs get a warm-to-cool slider using each model's own kelvin range; color bulbs get hue and saturation.\n\nLights are controlled straight over your local network with the LIFX LAN protocol, so there is no account and no cloud lag. Scenes live in your LIFX account, so they use the LIFX cloud API with a personal token kept in the Keychain. Works with VoiceOver and keyboard, on macOS 14 or later.",
       "builtWith": ["claude"],
       "builtWithAI": "The README has a \"Built with Claude\" section saying the app was designed and built with Claude Code. Checked 2026-11-29: all 4 commits carry Claude co-author lines.",
       "keywords": [
@@ -17915,7 +17915,7 @@
       ],
       "maker": "Güldeniz Bektaş",
       "icon": "📚",
-      "longDescription": "Tell Folio how many books you want to read this year and the camera flies to your section of the hall, setting out that many blank volumes. Search Open Library in any language to add a book; it gets a spine in its cover's colours and a catalogue card with dates, pages, status, rating and a line you underlined.\n\nSwitch between evening lamplight and daylight, or step back for a wide view of the hall. There is no account and no server: your shelf is saved in your browser.",
+      "longDescription": "Tell Folio how many books you want to read this year and the camera flies to your section of the hall, setting out that many blank volumes. Search Open Library in any language to add a book; it gets a spine in its cover's colors and a catalog card with dates, pages, status, rating and a line you underlined.\n\nSwitch between evening lamplight and daylight, or step back for a wide view of the hall. There is no account and no server: your shelf is saved in your browser.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says Folio was designed in Claude Design and built with Claude Code. Checked 2026-11-29: 2 of the 5 commits carry Claude co-author lines.",
       "keywords": [
@@ -17963,7 +17963,7 @@
       "name": "Thermal Map",
       "slug": "thermal-map",
       "alternative": "Alternative to a thermal camera for your MacBook",
-      "description": "Shows the heat inside a MacBook Air like a thermal camera would, reading all 205 temperature sensors and modelling how heat flows between the parts.",
+      "description": "Shows the heat inside a MacBook Air like a thermal camera would, reading all 205 temperature sensors and modeling how heat flows between the parts.",
       "category": "Utilities",
       "url": "https://github.com/Louistuis/thermal-map",
       "download": "https://github.com/Louistuis/thermal-map/releases/latest",
@@ -17975,7 +17975,7 @@
       ],
       "maker": "Louis Nordbø",
       "icon": "🌡️",
-      "longDescription": "Every sensor reading is placed on the part it measures, from CPU and GPU cores to the battery, storage and palm rests, and a two-layer heat model on a 2 mm grid fills in between them. You can look at the board from the keyboard side or at the bottom case, with isotherm lines, four colour palettes, an inset of the M3 chip's 80 on-die sensors and a live list of every sensor.\n\nThe map is built for the 13-inch MacBook Air with M3. On other Apple silicon Macs it still reads and lists every sensor, but the drawing shows that model's board. It needs no admin rights and uses about 7% of one CPU core while open.",
+      "longDescription": "Every sensor reading is placed on the part it measures, from CPU and GPU cores to the battery, storage and palm rests, and a two-layer heat model on a 2 mm grid fills in between them. You can look at the board from the keyboard side or at the bottom case, with isotherm lines, four color palettes, an inset of the M3 chip's 80 on-die sensors and a live list of every sensor.\n\nThe map is built for the 13-inch MacBook Air with M3. On other Apple silicon Macs it still reads and lists every sensor, but the drawing shows that model's board. It needs no admin rights and uses about 7% of one CPU core while open.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says Thermal Map was built with Claude Code using Claude Opus 5.5. Checked 2026-11-29: 15 of the 17 commits carry Claude co-author lines.",
       "keywords": [
@@ -18175,7 +18175,7 @@
       ],
       "maker": "Travis Fraser",
       "icon": "💻",
-      "longDescription": "A robotaxi drops you in Daly City with one request from #demo-day: make one small change before the demo. Fight Bad Prompt Blobs, Keyboard Goblins and overheating GPUs through the city, Salesforce Park and the Salesforce Tower, ending against the Context Rot Hydra, whose chat-bubble heads grow every turn and lie to you.\n\nSay a power out loud and it fires; in Chrome the speech is recognised on your own computer. Voice is never required: every power has a key, and phones get touch buttons. It is a hackathon demo with one boss and an online leaderboard.",
+      "longDescription": "A robotaxi drops you in Daly City with one request from #demo-day: make one small change before the demo. Fight Bad Prompt Blobs, Keyboard Goblins and overheating GPUs through the city, Salesforce Park and the Salesforce Tower, ending against the Context Rot Hydra, whose chat-bubble heads grow every turn and lie to you.\n\nSay a power out loud and it fires; in Chrome the speech is recognized on your own computer. Voice is never required: every power has a key, and phones get touch buttons. It is a hackathon demo with one boss and an online leaderboard.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says it was built with Claude Code (Claude Opus 5.5) as a pair programmer. Checked 2026-11-29: 144 of the 149 commits carry Claude co-author lines.",
       "keywords": [
@@ -18230,7 +18230,6 @@
         "Adventure"
       ],
       "url": "https://pixel-linux-quest.vercel.app",
-      "source": "https://github.com/Maame-codes/pixel-linux-quest",
       "license": "MIT",
       "price": "Free",
       "platforms": [
@@ -18739,7 +18738,7 @@
       "icon": "🐈",
       "tile": "",
       "added": "2026-11-30",
-      "longDescription": "Woodada puts two small cats on your taskbar (or along the Dock on a Mac): one runs with CPU use, the other with memory use. As they run you earn fish to unlock 20 colors per cat or try the Cat Gacha for special skins like a ghost cat or a glitch cat, and it tells you how far they ran today based on your monitor's real size. Clicks pass through the cats, they hide in full-screen apps, and you can keep them out of screenshots.\n\nIt runs on Windows 10 and 11 as a single .exe and on macOS 12 or later (Apple Silicon and Intel), and updates itself. It is not signed, so expect a first-launch warning. The cat sprites come from RunCat365 under Apache 2.0, and the special skin designs are not covered by the MIT licence.",
+      "longDescription": "Woodada puts two small cats on your taskbar (or along the Dock on a Mac): one runs with CPU use, the other with memory use. As they run you earn fish to unlock 20 colors per cat or try the Cat Gacha for special skins like a ghost cat or a glitch cat, and it tells you how far they ran today based on your monitor's real size. Clicks pass through the cats, they hide in full-screen apps, and you can keep them out of screenshots.\n\nIt runs on Windows 10 and 11 as a single .exe and on macOS 12 or later (Apple Silicon and Intel), and updates itself. It is not signed, so expect a first-launch warning. The cat sprites come from RunCat365 under Apache 2.0, and the special skin designs are not covered by the MIT license.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-30: 123 of 124 commits in the Woodada repo are co-authored by Claude (Claude Opus 5.5).",
       "keywords": [
@@ -19213,9 +19212,9 @@
       "icon": "✨",
       "tile": "",
       "added": "2026-11-30",
-      "longDescription": "You stand in tall grass at the edge of a small town with a jar in your hands as golden hour turns into night. Wander the meadow, past an oak with a tire swing and a farmhouse with a porch light, and catch fireflies one by one. Each catch makes the jar glow brighter and brings the night a little closer, and after dark the fireflies get shy. A music box melody grows as the jar fills, and when it holds twenty you open the lid.\n\nIt plays on desktop with mouse and keyboard and on phones with touch controls, and it adjusts its quality to the device. It uses three.js plus some third-party assets, all listed with their licences in the repo's CREDITS file: CC0 models and textures from Poly Haven, real cricket and breeze recordings from Freesound, and open hand models and fonts. The repo has no licence file, so the code is visible but not open source.",
+      "longDescription": "You stand in tall grass at the edge of a small town with a jar in your hands as golden hour turns into night. Wander the meadow, past an oak with a tire swing and a farmhouse with a porch light, and catch fireflies one by one. Each catch makes the jar glow brighter and brings the night a little closer, and after dark the fireflies get shy. A music box melody grows as the jar fills, and when it holds twenty you open the lid.\n\nIt plays on desktop with mouse and keyboard and on phones with touch controls, and it adjusts its quality to the device. It uses three.js plus some third-party assets, all listed with their licenses in the repo's CREDITS file: CC0 models and textures from Poly Haven, real cricket and breeze recordings from Freesound, and open hand models and fonts. The repo has no license file, so the code is visible but not open source.",
       "builtWith": ["claude"],
-      "builtWithAI": "The README says the game was built by Claude Code (Fable 5.2) from a single prompt, which it quotes in full, with a critic subagent reviewing screenshots each round. Checked 2026-11-30: 15 of its 20 commits are co-authored by Claude Fable 5.2. The repo has no licence file.",
+      "builtWithAI": "The README says the game was built by Claude Code (Fable 5.2) from a single prompt, which it quotes in full, with a critic subagent reviewing screenshots each round. Checked 2026-11-30: 15 of its 20 commits are co-authored by Claude Fable 5.2. The repo has no license file.",
       "keywords": [
         "fireflies",
         "cozy game",
@@ -21602,7 +21601,7 @@
       "icon": "📞",
       "tile": "",
       "added": "2026-12-04",
-      "longDescription": "Call Recorder starts when a call connects and stops when it ends, labelling each recording with the number, contact name and direction. It can also record internet calls from WhatsApp, Signal, Telegram and similar apps, levels the volume so the quieter side is audible, and deletes old recordings after 90 days unless you change that. A built-in player, search and share are included.\n\nWith the free Shizuku app it can record from the call audio itself for clearer sound on both sides. It needs Android 12 or later and is not on Google Play, since Play does not allow its recording method; get the APK from Releases. Recording laws differ by place, and the app does not announce the recording for you.",
+      "longDescription": "Call Recorder starts when a call connects and stops when it ends, labeling each recording with the number, contact name and direction. It can also record internet calls from WhatsApp, Signal, Telegram and similar apps, levels the volume so the quieter side is audible, and deletes old recordings after 90 days unless you change that. A built-in player, search and share are included.\n\nWith the free Shizuku app it can record from the call audio itself for clearer sound on both sides. It needs Android 12 or later and is not on Google Play, since Play does not allow its recording method; get the APK from Releases. Recording laws differ by place, and the app does not announce the recording for you.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says the project was vibe-coded: \"All of the code was written by an AI coding assistant\", and every commit is co-authored by Claude.",
       "keywords": [
@@ -22612,7 +22611,7 @@
       "tile": "",
       "longDescription": "Record your whole screen, a window, an area or a USB-connected iPhone or iPad, with system audio, microphone and camera on separate tracks. Glide then re-renders the cursor at high resolution, zooms into what you click with spring animations and motion blur, and adds a background, shadow, rounded corners and device frames.\n\nEvery change shows on the canvas at once, and exports to MP4 or GIF use the hardware encoder, usually several times faster than real time. It contains no Screen Studio code or assets: its wallpapers, cursors, frames and sounds are generated by its own code.",
       "builtWith": ["claude", "cursor"],
-      "builtWithAI": "67 of its 100 commits are co-authored by Claude and 18 more by Cursor's agent, and the README says Screen Studio's behaviour was studied with Claude Code.",
+      "builtWithAI": "67 of its 100 commits are co-authored by Claude and 18 more by Cursor's agent, and the README says Screen Studio's behavior was studied with Claude Code.",
       "keywords": [
         "screen recorder",
         "screen studio alternative",
@@ -23280,7 +23279,7 @@
       "price": "Free",
       "maker": "Atlas (atlas-house)",
       "icon": "🔔",
-      "longDescription": "The cat Kot Bayun sings a whole village to sleep, except Nemko, a little golem cast from a church bell. Over three nights you climb his pillar one step at a time, previewing each move before you commit. Step straight into a creature to fight it, or diagonally to offer it a gift: each one lacks something, and Bayun gives the secret away in a riddle. The right gift turns his servant against him.\n\nWhich side of the pillar you climb changes what Bayun does, fighting cracks your bell, and dreams you leave behind add cracks at dawn. Hounds, crows, a grey wolf, a rusalka and Baba Yaga stand in the way, and there are five endings. It won 15th place overall at Jamference AI Game Jam Hack 1.",
+      "longDescription": "The cat Kot Bayun sings a whole village to sleep, except Nemko, a little golem cast from a church bell. Over three nights you climb his pillar one step at a time, previewing each move before you commit. Step straight into a creature to fight it, or diagonally to offer it a gift: each one lacks something, and Bayun gives the secret away in a riddle. The right gift turns his servant against him.\n\nWhich side of the pillar you climb changes what Bayun does, fighting cracks your bell, and dreams you leave behind add cracks at dawn. Hounds, crows, a gray wolf, a rusalka and Baba Yaga stand in the way, and there are five endings. It won 15th place overall at Jamference AI Game Jam Hack 1.",
       "builtWith": ["claude"],
       "builtWithAI": "The itch.io AI disclosure lists AI-assisted code, graphics, sounds and text, for Jamference AI Game Jam Hack 1. The ZeroLu awesome-claude-games list notes that Claude Opus 5.5 wrote the Godot game and helped with the character and art pipelines (https://atlas-house.itch.io/bayun).",
       "keywords": [
@@ -23339,7 +23338,7 @@
       "icon": "🚁",
       "longDescription": "A warlord has dug in on a ridge with a castle, six field formations, archer companies, ballistae on the towers and trebuchets in the yard. You have a cannon, rockets and lock-on missiles. Phase one is breaking the knights around each banner; phase two is the castle itself.\n\nIt is a 3D Three.js game with physics-based flight: the mouse pitches and rolls, A and D yaw, W and S climb and descend, and C switches to a cockpit view. Lower the graphics quality in the settings if the frame rate drops.",
       "builtWith": ["claude"],
-      "builtWithAI": "The maker's itch.io AI disclosure says: \"I used Fable 5.2 for game design, 3D modelling and software development. Eleven labs for creating the sound.\" In the comments the maker adds that all the graphics were made by Fable 5.2 (https://bannerfall.itch.io/siege-wing).",
+      "builtWithAI": "The maker's itch.io AI disclosure says: \"I used Fable 5.2 for game design, 3D modeling and software development. Eleven labs for creating the sound.\" In the comments the maker adds that all the graphics were made by Fable 5.2 (https://bannerfall.itch.io/siege-wing).",
       "keywords": [
         "helicopter",
         "medieval",
@@ -23552,7 +23551,7 @@
       "price": "Free",
       "maker": "SLOP STUDIOS (coyne-studios)",
       "icon": "🛰️",
-      "longDescription": "You build a base on a red planet and lay out your defences freely instead of filling fixed tower slots. The campaign has 50 operations, 32 decision scenarios, four political doctrines and twelve endings, with 173 research projects and 75 turret configurations across 16 weapon families, plus doctrine-only and signature super-turrets.\n\nBosses include titan-class threats, and an Endless Swarm mode opens after Operation 50. It is a Godot game in pixel art, still in development, playable in the browser.",
+      "longDescription": "You build a base on a red planet and lay out your defenses freely instead of filling fixed tower slots. The campaign has 50 operations, 32 decision scenarios, four political doctrines and twelve endings, with 173 research projects and 75 turret configurations across 16 weapon families, plus doctrine-only and signature super-turrets.\n\nBosses include titan-class threats, and an Endless Swarm mode opens after Operation 50. It is a Godot game in pixel art, still in development, playable in the browser.",
       "builtWith": ["claude", "cursor"],
       "builtWithAI": "The ZeroLu awesome-claude-games list notes that the creator built the Godot project using Claude models through Cursor; the itch.io page tags it AI Assisted and its AI disclosure covers code, graphics, sounds and text (https://coyne-studios.itch.io/ares-outpost).",
       "keywords": [
@@ -23842,7 +23841,7 @@
       "group": "indie",
       "owner": "Independent",
       "alternative": "Voxel factory and terraforming",
-      "description": "Dig a hostile voxel planet, build a stacking factory with conveyors and pipes, terraform your land and carry the right colour of flame into each biome.",
+      "description": "Dig a hostile voxel planet, build a stacking factory with conveyors and pipes, terraform your land and carry the right color of flame into each biome.",
       "category": "Games",
       "genres": [
         "Simulation",
@@ -23856,7 +23855,7 @@
       "price": "Free",
       "maker": "jpetree331",
       "icon": "🪔",
-      "longDescription": "You are a scout racing four rivals to make the planet Halcyon fit to live on. Dig it into graded pellets, build crushers, furnaces and kilns that feed into one another, then belts, lifts, sorters, pipes, pumps and drones, powered by wind, sun and geothermal vents. As your Founding Index climbs, the land around your pod turns from haze to lichen, grass, rain and alien trees.\n\nEach biome is held back by one colour of flame, and the colours are real flame-test chemistry: rock salt burns amber, copper green, strontium crimson. Mix them for the storm cores. You never die: carry the wrong light and your suit just recalls you home. Made for AI Browser Game Jam 5.",
+      "longDescription": "You are a scout racing four rivals to make the planet Halcyon fit to live on. Dig it into graded pellets, build crushers, furnaces and kilns that feed into one another, then belts, lifts, sorters, pipes, pumps and drones, powered by wind, sun and geothermal vents. As your Founding Index climbs, the land around your pod turns from haze to lichen, grass, rain and alien trees.\n\nEach biome is held back by one color of flame, and the colors are real flame-test chemistry: rock salt burns amber, copper green, strontium crimson. Mix them for the storm cores. You never die: carry the wrong light and your suit just recalls you home. Made for AI Browser Game Jam 5.",
       "builtWith": ["claude"],
       "builtWithAI": "The itch.io AI disclosure lists AI-assisted code, graphics, sounds and text. The ZeroLu awesome-claude-games list notes the developer's AI-usage note credits Anthropic Claude in Claude Code (https://jpetree331.itch.io/wardlight-frontier).",
       "keywords": [
@@ -24429,7 +24428,7 @@
       "price": "Free",
       "maker": "Danny Limanseta",
       "icon": "🌱",
-      "longDescription": "A living ink called the blight is draining colour from the old forest and the seasons have stopped. You cross the rain-soaked fens, the lightless Rootdeep, the red maples of Emberwood and the snows of the High Stair to face five guardians turned to nightmares: the Old Stag, the Heron Queen, the Moth Mother, the Fox of Nine Embers and the Stone Ox.\n\nSeeds of light bloom into traps, lily bridges, stunning bursts, fire and roots. Combat rewards reading telegraphed attacks over twitch, with no loot or grind, and each victory brings a season back. It takes about 20 to 30 minutes and plays on keyboard and mouse, controller or touch on Wavedash.",
+      "longDescription": "A living ink called the blight is draining color from the old forest and the seasons have stopped. You cross the rain-soaked fens, the lightless Rootdeep, the red maples of Emberwood and the snows of the High Stair to face five guardians turned to nightmares: the Old Stag, the Heron Queen, the Moth Mother, the Fox of Nine Embers and the Stone Ox.\n\nSeeds of light bloom into traps, lily bridges, stunning bursts, fire and roots. Combat rewards reading telegraphed attacks over twitch, with no loot or grind, and each victory brings a season back. It takes about 20 to 30 minutes and plays on keyboard and mouse, controller or touch on Wavedash.",
       "builtWith": ["claude"],
       "builtWithAI": "Danny Limanseta wrote on X: \"I gave Sonnet 5.5 full artistic control for this game and told it to create an atmospheric action/puzzle RPG across 5 biomes, 5 guardian boss fights and it delivered, with some handholding from me.\" It is built on Three.js with procedural 2D art made by code (https://x.com/DannyLimanseta/status/2107505970809336071, Oct 6 2026).",
       "keywords": [
@@ -24528,7 +24527,7 @@
       "icon": "🛹",
       "longDescription": "Death gave Aloha, Dex, Sid and Nana one last morning, and they never stopped riding it. Race downhill on the Pass while the County throws speed cameras, roadworks and the Hearse Club at you, and a stranger from Port Sacrum wants the road closed for good. Each course is an issue of a comic, with races, roadblocks, close-call attacks and other events.\n\nThe free alpha plays in the browser with a dozen courses, rider gear and medals, and split-screen multiplayer for up to eight. A full release is planned for Steam, iOS, Android and Nintendo Switch.",
       "builtWith": ["claude"],
-      "builtWithAI": "The developer posted on Reddit's r/ClaudeAI that he built it with Claude Code and Claude, with Magnific and Tripo for art and BabylonJS as the engine, as summarised on X (https://x.com/RoundtableSpace/status/2114148685521076694, Oct 24 2026; https://reddit.com/r/ClaudeAI/comments/1xe7kwg/built_a_downhill_skateboarding_game_with_claude/).",
+      "builtWithAI": "The developer posted on Reddit's r/ClaudeAI that he built it with Claude Code and Claude, with Magnific and Tripo for art and BabylonJS as the engine, as summarized on X (https://x.com/RoundtableSpace/status/2114148685521076694, Oct 24 2026; https://reddit.com/r/ClaudeAI/comments/1xe7kwg/built_a_downhill_skateboarding_game_with_claude/).",
       "keywords": [
         "skateboard",
         "longboard",
@@ -26009,7 +26008,7 @@
       "maker": "Pavel Perina",
       "icon": "🖼️",
       "tile": "",
-      "longDescription": "Browse a folder as thumbnails with a folder tree, then open the big view and step through photos with the arrow keys, the way ACDSee and FastStone worked. Huge images are decoded in tiles, so even gigapixel TIFFs pan and zoom smoothly, and colour is handled properly with ICC profiles, 16-bit images and 10-bit displays.\n\nThe edits cover what a photo needs before you send it: crop, resize, colour adjustments, annotations, and a Straighten tool that fixes perspective as if the camera had been turned. JPEGs can be rotated without loss or repacked as JPEG XL. Nothing changes on disk until you save, and it makes no network connections. Windows installer and Linux AppImage.",
+      "longDescription": "Browse a folder as thumbnails with a folder tree, then open the big view and step through photos with the arrow keys, the way ACDSee and FastStone worked. Huge images are decoded in tiles, so even gigapixel TIFFs pan and zoom smoothly, and color is handled properly with ICC profiles, 16-bit images and 10-bit displays.\n\nThe edits cover what a photo needs before you send it: crop, resize, color adjustments, annotations, and a Straighten tool that fixes perspective as if the camera had been turned. JPEGs can be rotated without loss or repacked as JPEG XL. Nothing changes on disk until you save, and it makes no network connections. Windows installer and Linux AppImage.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says \"Much of the code is written with Claude Code\"; 309 of its 333 commits are co-authored by Claude (checked 2026-12-07).",
       "keywords": [
@@ -26288,7 +26287,7 @@
       "maker": "AVRYN (studio in Aveyron, France)",
       "icon": "🎞️",
       "tile": "",
-      "longDescription": "ProtoFlix plays your films, shows and music directly where it can, and when it has to convert something the playback plan tells you why, line by line, instead of re-encoding silently. A sleeping disk or an unplugged cable does not make titles or watch history vanish.\n\nIt has its own apps for the browser, Android TV and phones, hardware transcoding on Intel, AMD and Nvidia, signed modules for extras like live TV, and an import that brings over watch history and favourites from Jellyfin or Emby. It runs on Debian or Ubuntu as a .deb, an archive or Docker. No account, telemetry or ads.",
+      "longDescription": "ProtoFlix plays your films, shows and music directly where it can, and when it has to convert something the playback plan tells you why, line by line, instead of re-encoding silently. A sleeping disk or an unplugged cable does not make titles or watch history vanish.\n\nIt has its own apps for the browser, Android TV and phones, hardware transcoding on Intel, AMD and Nvidia, signed modules for extras like live TV, and an import that brings over watch history and favorites from Jellyfin or Emby. It runs on Debian or Ubuntu as a .deb, an archive or Docker. No account, telemetry or ads.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says \"A large part of the code is written with Claude, Anthropic's AI model\"; all 11 commits are co-authored by Claude (checked 2026-12-07).",
       "keywords": [
@@ -26334,7 +26333,7 @@
       "maker": "TV Tender",
       "icon": "📺",
       "tile": "",
-      "longDescription": "Add each person's Xtream Codes or M3U subscription once, pick the channel categories they actually watch, fix up the TV guide, and give every TV its own login for TiviMate, IPTV Smarters or any other Xtream Codes player. When something changes you change it on your server, and nobody has to touch their TV.\n\nIt was built for running the TVs of parents and grandparents who live elsewhere. Video never goes through your server: players get the list and guide from TV Tender and stream straight from the provider, so a Raspberry Pi or small VPS is enough. It hosts and sells no channels; it only organises subscriptions you already have.",
+      "longDescription": "Add each person's Xtream Codes or M3U subscription once, pick the channel categories they actually watch, fix up the TV guide, and give every TV its own login for TiviMate, IPTV Smarters or any other Xtream Codes player. When something changes you change it on your server, and nobody has to touch their TV.\n\nIt was built for running the TVs of parents and grandparents who live elsewhere. Video never goes through your server: players get the list and guide from TV Tender and stream straight from the provider, so a Raspberry Pi or small VPS is enough. It hosts and sells no channels; it only organizes subscriptions you already have.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says it \"is written by one person, with Claude Code as a coding assistant\"; 51 of its 55 commits are co-authored by Claude (checked 2026-12-07).",
       "keywords": [
@@ -26633,7 +26632,7 @@
       "maker": "mael_lczz",
       "icon": "🎙️",
       "tile": "",
-      "longDescription": "Hold the right Option key, speak and release: your words are pasted into whatever app you are in, with hesitations removed, numbers written as digits, voice commands and your own vocabulary. Start a meeting and it records your mic and the Mac's sound, writes the transcript as people talk and summarises it.\n\nSpeech recognition runs on the Apple Silicon Neural Engine, so your voice is never sent anywhere; there is no account or telemetry. AI tidy-up is optional. English and French.",
+      "longDescription": "Hold the right Option key, speak and release: your words are pasted into whatever app you are in, with hesitations removed, numbers written as digits, voice commands and your own vocabulary. Start a meeting and it records your mic and the Mac's sound, writes the transcript as people talk and summarizes it.\n\nSpeech recognition runs on the Apple Silicon Neural Engine, so your voice is never sent anywhere; there is no account or telemetry. AI tidy-up is optional. English and French.",
       "builtWith": ["claude"],
       "builtWithAI": "All 56 of its commits are co-authored by Claude (checked 2026-12-07).",
       "keywords": [
@@ -27131,7 +27130,7 @@
       "maker": "ButWAI",
       "icon": "🖍️",
       "tile": "",
-      "longDescription": "The Red Pen has crossed out a city. You are WAI, a little doodle from the margin, and you win by drawing it wrong: spray paint creatures back into colour instead of killing them, and wear the Eye, Mouth and Legs stickers yourself or lend them to lamp posts and the world around you.\n\nIt is a third-person 3D game in Chinese and English, playable in the browser, with builds for Windows, macOS, Linux and Android.",
+      "longDescription": "The Red Pen has crossed out a city. You are WAI, a little doodle from the margin, and you win by drawing it wrong: spray paint creatures back into color instead of killing them, and wear the Eye, Mouth and Legs stickers yourself or lend them to lamp posts and the world around you.\n\nIt is a third-person 3D game in Chinese and English, playable in the browser, with builds for Windows, macOS, Linux and Android.",
       "builtWith": ["claude", "codex"],
       "builtWithAI": "The README says all of the game's code was written by AI, with Claude Code and Codex, while the maker designed, directed and accepted the work (checked 2026-12-07).",
       "keywords": [
@@ -27465,7 +27464,7 @@
       "license": "MIT",
       "maker": "misal1337",
       "icon": "🧰",
-      "longDescription": "A single portable exe with no installer, drawn in the Windows 11 style with Mica and your accent colour. It gathers the jobs people usually do with a pile of scripts: disk clean-up, Windows repair (SFC, DISM and friends), manual updates, everyday tweaks, network fixes, downloading Windows ISOs, building ISOs from ESD files, installing and removing apps, and installing Microsoft 365 apps straight from Microsoft's CDN.\n\nAnything that needs admin rights asks once through UAC. The README says the only official download is the GitHub Releases page and shows how to check the SHA-256; the built-in updater checks it too.",
+      "longDescription": "A single portable exe with no installer, drawn in the Windows 11 style with Mica and your accent color. It gathers the jobs people usually do with a pile of scripts: disk clean-up, Windows repair (SFC, DISM and friends), manual updates, everyday tweaks, network fixes, downloading Windows ISOs, building ISOs from ESD files, installing and removing apps, and installing Microsoft 365 apps straight from Microsoft's CDN.\n\nAnything that needs admin rights asks once through UAC. The README says the only official download is the GitHub Releases page and shows how to check the SHA-256; the built-in updater checks it too.",
       "builtWith": ["claude"],
       "builtWithAI": "21 of its 31 commits are co-authored by Claude (checked 2026-12-07).",
       "keywords": [
@@ -27961,7 +27960,7 @@
       "license": "PolyForm Noncommercial 1.0.0",
       "maker": "TursiThePanda",
       "icon": "🎋",
-      "longDescription": "Bamboo Files gives the Mac two panes with tabs, F5 to copy and F6 to move as in Total Commander, an address bar you can type paths into, and Windows keys like Return to open and Backspace to go up. Servers stay in the sidebar and mount again on their own after sleep or a network change, and it browses SMB, NFS, WebDAV, SFTP, FTP and S3 like any folder, sending a file back up when you save it.\n\nAn inspector shows and changes permissions, checksums, folder sizes, EXIF data and Time Machine versions. It makes 7z and tar archives as well as ZIP, encrypts them with AES-256, opens RAR, and shows an Android phone plugged in over USB like a USB stick, with no macFUSE to install. It is free under the PolyForm Noncommercial licence.",
+      "longDescription": "Bamboo Files gives the Mac two panes with tabs, F5 to copy and F6 to move as in Total Commander, an address bar you can type paths into, and Windows keys like Return to open and Backspace to go up. Servers stay in the sidebar and mount again on their own after sleep or a network change, and it browses SMB, NFS, WebDAV, SFTP, FTP and S3 like any folder, sending a file back up when you save it.\n\nAn inspector shows and changes permissions, checksums, folder sizes, EXIF data and Time Machine versions. It makes 7z and tar archives as well as ZIP, encrypts them with AES-256, opens RAR, and shows an Android phone plugged in over USB like a USB stick, with no macFUSE to install. It is free under the PolyForm Noncommercial license.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says he designs, decides and tests it, and \"the code is written by an AI (Claude)\"; all 146 commits are co-authored by Claude (checked 2026-12-08).",
       "keywords": [
@@ -28021,7 +28020,7 @@
       "license": "MIT",
       "maker": "Tech-Dex",
       "icon": "✏️",
-      "longDescription": "headstart teaches drawing by letting you turn things around instead of watching videos. Each guide shows a form you can rotate and tilt, with construction lines you can switch on and off, and a step-by-step mode that names the lines and shows the proportions. There are guides for perspective, organic forms, clothing folds, hair, the head, nose, eyes, ears, mouth, torso, body, hands, feet, light and shadow, colour and composition, plus a learning path with ticks.\n\nIt is plain HTML with nothing to install, and it works offline from a download. The maker is a drawing beginner and asks artists and teachers to report mistakes.",
+      "longDescription": "headstart teaches drawing by letting you turn things around instead of watching videos. Each guide shows a form you can rotate and tilt, with construction lines you can switch on and off, and a step-by-step mode that names the lines and shows the proportions. There are guides for perspective, organic forms, clothing folds, hair, the head, nose, eyes, ears, mouth, torso, body, hands, feet, light and shadow, color and composition, plus a learning path with ticks.\n\nIt is plain HTML with nothing to install, and it works offline from a download. The maker is a drawing beginner and asks artists and teachers to report mistakes.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says it \"was built by a beginner in drawing, with a lot of AI help (Claude)\"; all 29 commits are co-authored by Claude (checked 2026-12-08).",
       "keywords": [
@@ -28411,7 +28410,7 @@
       "license": "MIT",
       "maker": "Pivxel",
       "icon": "👾",
-      "longDescription": "Pivxel is a desktop pixel-art studio with layers, frames, palettes and onion skin that you can draw in yourself, and that Claude can draw in too over MCP, live in the same window. Unlike AI image generators that only look like pixel art, every pixel sits on an integer grid, sprites use small palettes, and a lint tool finds stray pixels, doubled corners and near-duplicate colours.\n\nIt exports lossless PNGs, sprite sheets, animated GIFs and Windows .cur cursors at 1x to 8x. It is written in Rust (winit and wgpu) and uses your existing Claude app, so no API key is needed. You build it from source for now.",
+      "longDescription": "Pivxel is a desktop pixel-art studio with layers, frames, palettes and onion skin that you can draw in yourself, and that Claude can draw in too over MCP, live in the same window. Unlike AI image generators that only look like pixel art, every pixel sits on an integer grid, sprites use small palettes, and a lint tool finds stray pixels, doubled corners and near-duplicate colors.\n\nIt exports lossless PNGs, sprite sheets, animated GIFs and Windows .cur cursors at 1x to 8x. It is written in Rust (winit and wgpu) and uses your existing Claude app, so no API key is needed. You build it from source for now.",
       "builtWith": ["claude"],
       "builtWithAI": "11 of its 12 commits are co-authored by Claude (checked 2026-12-08).",
       "keywords": [
@@ -28496,7 +28495,7 @@
       "owner": "Open source",
       "price": "Free",
       "alternative": "Alternative to Adobe Lightroom",
-      "description": "A free photo workstation to organise, develop and edit RAW files on your own computer.",
+      "description": "A free photo workstation to organize, develop and edit RAW files on your own computer.",
       "category": "Graphics",
       "url": "https://github.com/RedLnx-dev/redlnx",
       "linkText": "GitHub",
@@ -28510,7 +28509,7 @@
       "license": "AGPL-3.0",
       "maker": "RedLnx-dev",
       "icon": "📷",
-      "longDescription": "RedLnx is a complete RAW workflow in one app: a catalog to organise your photos, a develop module with camera profiles, styles, tone, colour and detail controls, masks and geometry, scopes and a histogram, and export. Its maker is an event photographer who also wants it to learn his own editing style and do the baseline for him.\n\nIt comes for Linux, Windows and macOS. The public repository starts from a clean export; the private history of 3,816 commits from April to December 2026 is summarised in HISTORY.md.",
+      "longDescription": "RedLnx is a complete RAW workflow in one app: a catalog to organize your photos, a develop module with camera profiles, styles, tone, color and detail controls, masks and geometry, scopes and a histogram, and export. Its maker is an event photographer who also wants it to learn his own editing style and do the baseline for him.\n\nIt comes for Linux, Windows and macOS. The public repository starts from a clean export; the private history of 3,816 commits from April to December 2026 is summarized in HISTORY.md.",
       "builtWith": [],
       "builtWithAI": "The maker writes that it came from \"twenty years of experience as a programmer, a horde of LLM agents\" he supervised, and an event photographer's experience (README, checked 2026-12-08).",
       "keywords": [
@@ -28676,7 +28675,7 @@
       "license": "MIT",
       "maker": "battle-slug",
       "icon": "🔣",
-      "longDescription": "glyph is a retro first-person shooter where everything, rooms, light, gunners and spitters, is drawn with ASCII characters. Creatures' letters turn uppercase when they notice you, and an inverted letter means a gunner is about to fire. You get a rifle, a launcher, your fist and a bomb, keys and doors, switches and lifts, plus a grey mono mode.\n\nThe whole game is one 188 KB HTML file. It is an early tech demo with one test level, and \"glyph\" is a working name.",
+      "longDescription": "glyph is a retro first-person shooter where everything, rooms, light, gunners and spitters, is drawn with ASCII characters. Creatures' letters turn uppercase when they notice you, and an inverted letter means a gunner is about to fire. You get a rifle, a launcher, your fist and a bomb, keys and doors, switches and lifts, plus a gray mono mode.\n\nThe whole game is one 188 KB HTML file. It is an early tech demo with one test level, and \"glyph\" is a working name.",
       "builtWith": ["claude"],
       "builtWithAI": "514 commits are co-authored by Claude, about every commit in the repository (checked 2026-12-08).",
       "keywords": [
@@ -29345,7 +29344,7 @@
       "license": "MIT",
       "maker": "Stratoma AI",
       "icon": "🏰",
-      "longDescription": "Pixel-art sprites walk over 3D dioramas of Madrid neighbourhoods like Tetuán, Chamberí, Lavapiés and Sol, with lights, fog and bloom. Combat is turn-based, with class heroes, spells, status effects, an element chart and bosses that heal if you ignore them, telegraph their hits or change the weather. The whole story lives in one JSON file of chapters, quests and scenes.\n\nIt plays in the browser with keyboard or touch, in Spanish, with 28 music tracks. The repository also documents the method so you can make your own, and every character and plot in this edition is fictional.",
+      "longDescription": "Pixel-art sprites walk over 3D dioramas of Madrid neighborhoods like Tetuán, Chamberí, Lavapiés and Sol, with lights, fog and bloom. Combat is turn-based, with class heroes, spells, status effects, an element chart and bosses that heal if you ignore them, telegraph their hits or change the weather. The whole story lives in one JSON file of chapters, quests and scenes.\n\nIt plays in the browser with keyboard or touch, in Spanish, with 28 music tracks. The repository also documents the method so you can make your own, and every character and plot in this edition is fictional.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says it was \"built entirely with AI agents\": Claude Code for the engine, combat, maps and tests, Codex CLI for images and Gemini CLI for music (README, checked 2026-12-09).",
       "keywords": [
@@ -29451,7 +29450,7 @@
       ],
       "maker": "Felix-Hwang",
       "icon": "💀",
-      "longDescription": "Your skeleton attacks the nearest enemy automatically; you move and jump to stay out of reach. Defeated monsters drop gems that level you up, so you pick new weapons and boosts, reroll or banish cards, and evolve six of the nine weapons by maxing them and finding their partner item in a chest.\n\nThere are 10 monster types, 20 items, shrines, chests that fall from the sky and permanent upgrades bought with soul shards. Music and sound are synthesized in code. It runs on PC and phones with nothing to install, in English, Korean, Chinese and Malay. The repository has no licence file.",
+      "longDescription": "Your skeleton attacks the nearest enemy automatically; you move and jump to stay out of reach. Defeated monsters drop gems that level you up, so you pick new weapons and boosts, reroll or banish cards, and evolve six of the nine weapons by maxing them and finding their partner item in a chest.\n\nThere are 10 monster types, 20 items, shrines, chests that fall from the sky and permanent upgrades bought with soul shards. Music and sound are synthesized in code. It runs on PC and phones with nothing to install, in English, Korean, Chinese and Malay. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "56 of its 57 commits are co-authored by Claude Sonnet 5.5 (git history, checked 2026-12-09).",
       "keywords": [
@@ -29533,7 +29532,7 @@
       "owner": "Source available",
       "price": "Free",
       "alternative": "A cozy life sim on a tiny 3D planet",
-      "description": "Walk around a watercolour-toon tiny planet, gather resources in each biome, craft at the bench, tend a garden and befriend 22 villagers and a dog.",
+      "description": "Walk around a watercolor-toon tiny planet, gather resources in each biome, craft at the bench, tend a garden and befriend 22 villagers and a dog.",
       "category": "Games",
       "url": "https://koktongkt.github.io/tiny-planet/",
       "linkText": "Play now",
@@ -29547,7 +29546,7 @@
       ],
       "maker": "koktongkt",
       "icon": "🪐",
-      "longDescription": "The planet runs on one slope from Keepers' Peak at the north pole down a river to the sea at the south cap, with a riverside village, rice terraces, a cliff waterfall and a harbour. Every mesh is generated in code. You gather in each biome, craft tools, food and decor, grow a six-bed garden over in-game days, run daily errands and build friendship with all 22 villagers, while Pip the dog follows you around.\n\nIt runs in the browser with touch controls and haptics on phones. The repository has no licence file.",
+      "longDescription": "The planet runs on one slope from Keepers' Peak at the north pole down a river to the sea at the south cap, with a riverside village, rice terraces, a cliff waterfall and a harbour. Every mesh is generated in code. You gather in each biome, craft tools, food and decor, grow a six-bed garden over in-game days, run daily errands and build friendship with all 22 villagers, while Pip the dog follows you around.\n\nIt runs in the browser with touch controls and haptics on phones. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "406 of its 817 commits are co-authored by Claude Opus 5.5, and the repository carries Claude Code project files (git history, checked 2026-12-09).",
       "keywords": [
@@ -29605,7 +29604,7 @@
       "license": "MIT",
       "maker": "陳千俞",
       "icon": "🏫",
-      "longDescription": "Modelled on a real final-year classroom, it lets you walk around, sit at a desk, pull the curtains, switch the lights and fans, write on the blackboard and take a comic out of your desk. A mini-game has you read it in class without the teacher catching you, and the second-floor windows look out on the school courtyard through the seasons.\n\nIt runs in Chrome or Edge on a PC, or on a phone held sideways, and is built with React, Three.js and TypeScript. The maker invites forks and pull requests made with AI tools. The interface is in Chinese.",
+      "longDescription": "Modeled on a real final-year classroom, it lets you walk around, sit at a desk, pull the curtains, switch the lights and fans, write on the blackboard and take a comic out of your desk. A mini-game has you read it in class without the teacher catching you, and the second-floor windows look out on the school courtyard through the seasons.\n\nIt runs in Chrome or Edge on a PC, or on a phone held sideways, and is built with React, Three.js and TypeScript. The maker invites forks and pull requests made with AI tools. The interface is in Chinese.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says it was built round by round with AI and is set up for Claude Code, Cursor and Codex to keep extending; both commits are co-authored by Claude (README, checked 2026-12-09).",
       "keywords": [
@@ -29710,7 +29709,7 @@
       ],
       "maker": "Chunzhi Zheng",
       "icon": "☕",
-      "longDescription": "A ring of little streets wraps around a café, so every walk ends at a shop: a bakery, a flower shop and an ice cream parlour. Interactions play out instead of being described: the shopkeeper walks out, you carry the item back and the coin arcs into the fountain. The time of day follows your real clock from morning to night, with rain and snow.\n\nIt is one HTML file with Three.js and every model bundled, so it loads anywhere, including mainland China, and works on phones. The repository has no licence file.",
+      "longDescription": "A ring of little streets wraps around a café, so every walk ends at a shop: a bakery, a flower shop and an ice cream parlour. Interactions play out instead of being described: the shopkeeper walks out, you carry the item back and the coin arcs into the fountain. The time of day follows your real clock from morning to night, with rain and snow.\n\nIt is one HTML file with Three.js and every model bundled, so it loads anywhere, including mainland China, and works on phones. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says it was \"designed and art-directed by Chunzhi Zheng, built with Claude Code\": she set the direction and picked every asset, and Claude Code wrote the Three.js code and tooling (README, checked 2026-12-09).",
       "keywords": [
@@ -29756,7 +29755,7 @@
       "license": "Proprietary freeware",
       "maker": "SONBEAT",
       "icon": "🧹",
-      "longDescription": "Kleaner looks for the space that piles up on a developer's machine without anyone noticing: node_modules folders from old projects, npm, pip, uv, Gradle and Cargo caches, HuggingFace and Ollama models you tried once, Docker, Xcode and simulator data, plus the usual temp files, recycle bin, old update installers and browser caches (history and passwords are kept). It also lists apps you have not opened in a long time and duplicate downloads, shows which folders take the most space and checks drive health.\n\nOnly things that can be downloaded or rebuilt again are ticked by default; videos and personal files are shown for you to decide, system files are never touched, and on a Mac iCloud, Dropbox and Google Drive folders are protected. Everything runs offline with no account. The interface is in Vietnamese. It is free for everyone, companies included, with a donate button; the code is published but the licence keeps all rights.",
+      "longDescription": "Kleaner looks for the space that piles up on a developer's machine without anyone noticing: node_modules folders from old projects, npm, pip, uv, Gradle and Cargo caches, HuggingFace and Ollama models you tried once, Docker, Xcode and simulator data, plus the usual temp files, recycle bin, old update installers and browser caches (history and passwords are kept). It also lists apps you have not opened in a long time and duplicate downloads, shows which folders take the most space and checks drive health.\n\nOnly things that can be downloaded or rebuilt again are ticked by default; videos and personal files are shown for you to decide, system files are never touched, and on a Mac iCloud, Dropbox and Google Drive folders are protected. Everything runs offline with no account. The interface is in Vietnamese. It is free for everyone, companies included, with a donate button; the code is published but the license keeps all rights.",
       "builtWith": ["claude"],
       "builtWithAI": "60 of the repository's 62 commits are co-authored by Claude (git history, checked 2026-12-09).",
       "keywords": [
@@ -29911,7 +29910,7 @@
       ],
       "maker": "jjss-c",
       "icon": "🌙",
-      "longDescription": "Pick the first day (today by default), check the period length and cycle length, and moon-note works out the end date and a guess for the next start. Each button opens Google Calendar's new event screen with the dates filled in, so your records live in your own calendar.\n\nThe page itself stores nothing: no account, no server and nothing in the browser. Your numbers are kept only in the link, so you can copy your own link and add it to your home screen like an app. It is one HTML file with a hand-drawn SVG moon. The interface is in Traditional Chinese, with an English README. The next date is an estimate, not birth control. The repository has no licence file.",
+      "longDescription": "Pick the first day (today by default), check the period length and cycle length, and moon-note works out the end date and a guess for the next start. Each button opens Google Calendar's new event screen with the dates filled in, so your records live in your own calendar.\n\nThe page itself stores nothing: no account, no server and nothing in the browser. Your numbers are kept only in the link, so you can copy your own link and add it to your home screen like an app. It is one HTML file with a hand-drawn SVG moon. The interface is in Traditional Chinese, with an English README. The next date is an estimate, not birth control. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "All three commits are co-authored by Claude, and the repository keeps its CLAUDE.md working notes (git history, checked 2026-12-09).",
       "keywords": [
@@ -29954,7 +29953,7 @@
       ],
       "maker": "chaminaud",
       "icon": "🏔️",
-      "longDescription": "Cimélune works out the sun's and moon's paths for any place, date and time and draws them against the real horizon, mountains included. It answers questions like what time the sun will actually clear the ridge this morning, when the terrace falls into shade, or which evening the full moon will rise right behind a given summit.\n\nIt has 2D and 3D relief maps, a horizon view with summit alignments, rise and set times and a lunar calendar, with a user guide in English, French, Spanish and German. A ready-to-install APK is attached to each release (Android 8.0 or later). It is a personal project tested on a few devices, with no Play Store plans. The repository has no licence file.",
+      "longDescription": "Cimélune works out the sun's and moon's paths for any place, date and time and draws them against the real horizon, mountains included. It answers questions like what time the sun will actually clear the ridge this morning, when the terrace falls into shade, or which evening the full moon will rise right behind a given summit.\n\nIt has 2D and 3D relief maps, a horizon view with summit alignments, rise and set times and a lunar calendar, with a user guide in English, French, Spanish and German. A ready-to-install APK is attached to each release (Android 8.0 or later). It is a personal project tested on a few devices, with no Play Store plans. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says it is \"entirely vibe coded\": all of the code was written by Claude Code from plain-language requests (README, checked 2026-12-09); every commit is co-authored by Claude.",
       "keywords": [
@@ -30009,7 +30008,7 @@
       ],
       "maker": "sau22rane",
       "icon": "✍️",
-      "longDescription": "Science Notes is a pen-first notes app for a Samsung tablet. Pages fill the screen, a book (PDF) can sit beside your notes and turns like a real book, and you can drop in graphs of functions, polar plots and complex planes with grid and π ticks. Handwriting can be turned into text and LaTeX, and a long press selects just one figure or title.\n\nEvery note is also saved as a PDF in your Obsidian vault, which Syncthing keeps the same on your Mac; a small Mac app and receiver round it out, and a book can be shown in a laptop's browser over Wi-Fi. A ready-built APK sits in the repository's android-app folder. The website has an interactive feature tour. The repository has no licence file.",
+      "longDescription": "Science Notes is a pen-first notes app for a Samsung tablet. Pages fill the screen, a book (PDF) can sit beside your notes and turns like a real book, and you can drop in graphs of functions, polar plots and complex planes with grid and π ticks. Handwriting can be turned into text and LaTeX, and a long press selects just one figure or title.\n\nEvery note is also saved as a PDF in your Obsidian vault, which Syncthing keeps the same on your Mac; a small Mac app and receiver round it out, and a book can be shown in a laptop's browser over Wi-Fi. A ready-built APK sits in the repository's android-app folder. The website has an interactive feature tour. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says Claude was the main coder: nearly all of the Android app, the Mac app and the training tools were written by Claude in Claude Code from their ideas and testing (README, checked 2026-12-09); all 33 commits are co-authored by Claude.",
       "keywords": [
@@ -30089,7 +30088,7 @@
       ],
       "maker": "fcasesg",
       "icon": "⚔️",
-      "longDescription": "It is September 1714 and the city wall has fallen. You fight in the breach with WASD to move, left click to attack, right click for a spin attack and Space to dodge, while wave after wave of Bourbon troops pours in. The aim is simply to last as long as you can.\n\nIt is made for a laptop or desktop with keyboard and mouse, and the first load takes a few seconds. The game is in English, Catalan and Spanish. The repository has no licence file.",
+      "longDescription": "It is September 1714 and the city wall has fallen. You fight in the breach with WASD to move, left click to attack, right click for a spin attack and Space to dodge, while wave after wave of Bourbon troops pours in. The aim is simply to last as long as you can.\n\nIt is made for a laptop or desktop with keyboard and mouse, and the first load takes a few seconds. The game is in English, Catalan and Spanish. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says it was built with Claude Code, with characters made in ChatGPT and Meshy (README, checked 2026-12-09); 103 of its 109 commits are co-authored by Claude.",
       "keywords": [
@@ -30294,7 +30293,7 @@
       ],
       "maker": "shim0114",
       "icon": "🗡️",
-      "longDescription": "Eclipse Tokyo (月蝕トーキョー) is a 3D sword-action game set in a city under an eclipse. You play five knights, each with a signature move: Mikage's spinning blades, Tsubaki's crystals, Shizuru's mirror images, Nagi's change into a black dragon and Astraea's lanes.\n\nIt ships as one HTML file on three.js r128, and the characters, city, animation, sound effects and music are all generated by code when the page loads, with no model, texture or audio files. It is played as a Claude artifact, or from the repository's docs folder; on-screen text comes in five languages. The repository has no licence file.",
+      "longDescription": "Eclipse Tokyo (月蝕トーキョー) is a 3D sword-action game set in a city under an eclipse. You play five knights, each with a signature move: Mikage's spinning blades, Tsubaki's crystals, Shizuru's mirror images, Nagi's change into a black dragon and Astraea's lanes.\n\nIt ships as one HTML file on three.js r128, and the characters, city, animation, sound effects and music are all generated by code when the page loads, with no model, texture or audio files. It is played as a Claude artifact, or from the repository's docs folder; on-screen text comes in five languages. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker made it by vibe coding with Claude: the repository keeps CLAUDE.md and the Claude skills used to build and check it, and it is published as a Claude artifact (README, checked 2026-12-09).",
       "keywords": [
@@ -30341,7 +30340,7 @@
       ],
       "maker": "FuriousMitch",
       "icon": "🧟",
-      "longDescription": "You fight at the corner of Main Street and Mill Road, between a farmhouse, a market, a chapel and a red barn, as ever tougher waves of walkers, brutes and bruisers close in. A boss arrives every five waves, with a red warning circle that shows exactly where and when its slam will land. Kill zombies and grab loot crates for points, then use the shop between waves to buy and upgrade a pistol, shotgun, SMG, rifle, LMG and rocket launcher, or to heal.\n\nIt works with mouse and keyboard or a gamepad. Everything is drawn and heard by the browser: download the repository and open index.html, with no install, internet or build. The repository has no licence file.",
+      "longDescription": "You fight at the corner of Main Street and Mill Road, between a farmhouse, a market, a chapel and a red barn, as ever tougher waves of walkers, brutes and bruisers close in. A boss arrives every five waves, with a red warning circle that shows exactly where and when its slam will land. Kill zombies and grab loot crates for points, then use the shop between waves to buy and upgrade a pistol, shotgun, SMG, rifle, LMG and rocket launcher, or to heal.\n\nIt works with mouse and keyboard or a gamepad. Everything is drawn and heard by the browser: download the repository and open index.html, with no install, internet or build. The repository has no license file.",
       "builtWith": [],
       "builtWithAI": "The maker describes it as \"an AI vibe-coded\" game (README, checked 2026-12-09).",
       "keywords": [
@@ -30628,7 +30627,7 @@
       ],
       "maker": "niknah",
       "icon": "🗺️",
-      "longDescription": "Click land next to your border to send a wave of troops: neutral land is cheap, enemy land fights back. Click across the sea to launch a transport boat. Your army grows faster with more land and cities, but a long border has more places to defend. Win by holding the most land when the timer ends, or by wiping out every rival.\n\nPick a map (Isles, Continent, World, Archipelago, Pangaea or Lakes), up to several rival nations and a difficulty from Chill to Brutal. A slider sets how much of your army each attack sends. It plays with mouse, keyboard or touch, with no download or account. The repository has no licence file.",
+      "longDescription": "Click land next to your border to send a wave of troops: neutral land is cheap, enemy land fights back. Click across the sea to launch a transport boat. Your army grows faster with more land and cities, but a long border has more places to defend. Win by holding the most land when the timer ends, or by wiping out every rival.\n\nPick a map (Isles, Continent, World, Archipelago, Pangaea or Lakes), up to several rival nations and a difficulty from Chill to Brutal. A slider sets how much of your army each attack sends. It plays with mouse, keyboard or touch, with no download or account. The repository has no license file.",
       "builtWith": [],
       "builtWithAI": "The maker describes it as a \"Vibe coded game like openfront.io, territorial.io\" (repository description, checked 2026-12-10).",
       "keywords": [
@@ -30679,7 +30678,7 @@
       ],
       "maker": "rggentil",
       "icon": "🏰",
-      "longDescription": "Exiled from Castile, Rodrigo Díaz de Vivar rides out to win back his honor across Vivar by day, the castle of Alcocer at dusk and the pine woods of Tévar at night, where Count Berenguer of Barcelona waits. Boars, crows, archers, spike traps and pits stand in the way.\n\nHit red royal chests from below for coins (100 give a life), a shield that breaks stone bricks, the sword Tizona, or the golden horseshoe that lets you gallop on Babieca. Each level has a checkpoint and a timer, and your high score is saved. Every sprite is drawn in code and the music is synthesized. Keyboard or on-screen touch controls; the repository has no licence file.",
+      "longDescription": "Exiled from Castile, Rodrigo Díaz de Vivar rides out to win back his honor across Vivar by day, the castle of Alcocer at dusk and the pine woods of Tévar at night, where Count Berenguer of Barcelona waits. Boars, crows, archers, spike traps and pits stand in the way.\n\nHit red royal chests from below for coins (100 give a life), a shield that breaks stone bricks, the sword Tizona, or the golden horseshoe that lets you gallop on Babieca. Each level has a checkpoint and a timer, and your high score is saved. Every sprite is drawn in code and the music is synthesized. Keyboard or on-screen touch controls; the repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "Every commit is co-authored by Claude Opus 5.5, and the repository name says it was made with Opus 5.5 (checked 2026-12-10).",
       "keywords": [
@@ -30731,7 +30730,7 @@
       ],
       "maker": "MarcoLaduu",
       "icon": "🏁",
-      "longDescription": "Eleven drivers, each with a custom car and a final special move that makes no physical sense. Destroyed cars explode and leave coins on the track, which you spend in the garage on real weapons; you also get a coin bonus for your finishing place. Top speed is the same for everyone, and drivers at the back get a small boost and slipstream, so races stay open to the last corner.\n\nPlay alone against the computer (easy, normal or nasty), two players split-screen on one keyboard, online with a four-letter room code, or in TV mode with phones as controllers. The game text is in Italian. The repository has no licence file.",
+      "longDescription": "Eleven drivers, each with a custom car and a final special move that makes no physical sense. Destroyed cars explode and leave coins on the track, which you spend in the garage on real weapons; you also get a coin bonus for your finishing place. Top speed is the same for everyone, and drivers at the back get a small boost and slipstream, so races stay open to the last corner.\n\nPlay alone against the computer (easy, normal or nasty), two players split-screen on one keyboard, online with a four-letter room code, or in TV mode with phones as controllers. The game text is in Italian. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says it is vibe coded, \"written by chatting with Claude (Anthropic), one request at a time\" (checked 2026-12-10).",
       "keywords": [
@@ -30777,7 +30776,7 @@
       ],
       "maker": "megnect",
       "icon": "🏎️",
-      "longDescription": "Race at the coastal Costa Solare circuit and the mountain Cinder Ridge, at times of day from midday to midnight. The tyres have a limit you can feel, braking shifts weight forward and the handbrake lets the rear go; the seven rivals take racing lines, brake on their marks and fight for position.\n\nThere is nitro, drifting, a four-round championship and replays with TV cameras. It is built from scratch in Three.js, needs no install or account, and the game text is in Portuguese. The repository has no licence file.",
+      "longDescription": "Race at the coastal Costa Solare circuit and the mountain Cinder Ridge, at times of day from midday to midnight. The tyres have a limit you can feel, braking shifts weight forward and the handbrake lets the rear go; the seven rivals take racing lines, brake on their marks and fight for position.\n\nThere is nitro, drifting, a four-round championship and replays with TV cameras. It is built from scratch in Three.js, needs no install or account, and the game text is in Portuguese. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "Every commit is co-authored by Claude Opus 5.5 (repository history, checked 2026-12-10).",
       "keywords": [
@@ -30882,7 +30881,7 @@
       ],
       "maker": "TheRealCromell",
       "icon": "🔮",
-      "longDescription": "Each level is a maze with its own creatures, starting with giant rats in the old mine tunnels. Find the golden key, reach the exit door on the far east side, and drink red potions to heal; mana fuels your energy balls. Something terrible guards the last door.\n\nMove with WASD, turn with the mouse or arrow keys, cast with a click or Space, and press M for the full map. It is a single HTML file that runs in the browser. The repository has no licence file.",
+      "longDescription": "Each level is a maze with its own creatures, starting with giant rats in the old mine tunnels. Find the golden key, reach the exit door on the far east side, and drink red potions to heal; mana fuels your energy balls. Something terrible guards the last door.\n\nMove with WASD, turn with the mouse or arrow keys, cast with a click or Space, and press M for the full map. It is a single HTML file that runs in the browser. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker describes it as a \"Short first-person shooter. Made with Claude.\" (repository description, checked 2026-12-10).",
       "keywords": [
@@ -30933,7 +30932,7 @@
       ],
       "maker": "tryagainfpv",
       "icon": "🍱",
-      "longDescription": "An opening cutscene sets things up: the bento is empty and the forest is dark. Explore a procedural woodland by lantern light, fight phantom Shades with chopstick slashes, and recruit the bento buddies you rescue, who ride in your box and lend you their skills and passives. Light is your friend: the Shades are weak in it.\n\nIt is cel-shaded 3D with a minimap, backpack skill bar and objectives, all in one HTML file. The maker made it as a cozy game for their wife. The repository has no licence file.",
+      "longDescription": "An opening cutscene sets things up: the bento is empty and the forest is dark. Explore a procedural woodland by lantern light, fight phantom Shades with chopstick slashes, and recruit the bento buddies you rescue, who ride in your box and lend you their skills and passives. Light is your friend: the Shades are weak in it.\n\nIt is cel-shaded 3D with a minimap, backpack skill bar and objectives, all in one HTML file. The maker made it as a cozy game for their wife. The repository has no license file.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says it was \"Coded in Claude Opus 5.5\" (repository description, checked 2026-12-10).",
       "keywords": [
@@ -30985,7 +30984,7 @@
       ],
       "maker": "Lightning-Driver",
       "icon": "🤠",
-      "longDescription": "Create a character and a horse, outfit yourself in the eastern shops, and head into a multi-biome frontier with a day and night cycle, stylized water and living NPCs. Survive with campfires and provisions, work one of 12 gold panning claims, sell at the assayer, and drive wagons. Death is permanent.\n\nIt runs in the browser with Three.js and procedural Web Audio and no external assets. It is an early prototype made for the OpenGame jam. The repository has no licence file.",
+      "longDescription": "Create a character and a horse, outfit yourself in the eastern shops, and head into a multi-biome frontier with a day and night cycle, stylized water and living NPCs. Survive with campfires and provisions, work one of 12 gold panning claims, sell at the assayer, and drive wagons. Death is permanent.\n\nIt runs in the browser with Three.js and procedural Web Audio and no external assets. It is an early prototype made for the OpenGame jam. The repository has no license file.",
       "builtWith": [],
       "builtWithAI": "The maker describes it as \"A completly AI generated game to be submitted to the OpenGame jam\" (repository description, checked 2026-12-10).",
       "keywords": [
@@ -31031,7 +31030,7 @@
       "license": "MIT or Apache-2.0",
       "maker": "AlienTech Software",
       "icon": "📓",
-      "longDescription": "NoteCraft brings back the familiar OneNote layout: a ribbon, coloured notebooks and section tabs, pages and sub-pages, tags such as To Do and Important, tables, equations and pictures. Everything is stored as plain folders and files, so you can sync and back up your notes with whatever you already use, such as Syncthing, Nextcloud or a cloud drive folder.\n\nIt is written in Rust, with builds for Windows (MSI or portable) and Linux, and it can import folders of OneNote .one section files. The builds are not code-signed yet, so Windows may show a SmartScreen warning.",
+      "longDescription": "NoteCraft brings back the familiar OneNote layout: a ribbon, colored notebooks and section tabs, pages and sub-pages, tags such as To Do and Important, tables, equations and pictures. Everything is stored as plain folders and files, so you can sync and back up your notes with whatever you already use, such as Syncthing, Nextcloud or a cloud drive folder.\n\nIt is written in Rust, with builds for Windows (MSI or portable) and Linux, and it can import folders of OneNote .one section files. The builds are not code-signed yet, so Windows may show a SmartScreen warning.",
       "builtWith": ["claude"],
       "builtWithAI": "About 940 of its 2,265 commits are co-authored by Claude (counted 2026-12-11), and the maker tags the repository vibecoding.",
       "keywords": [
@@ -31080,7 +31079,7 @@
       "license": "GPL-3.0",
       "maker": "Aditya Telange",
       "icon": "📸",
-      "longDescription": "Capture a region, a window, the active window, all monitors or the last region, with an optional delay. The region picker freezes the screen and shows a crosshair, a pixel magnifier with colour readout and a size label, and you can adjust the selection before capturing.\n\nThe editor has rectangles, ellipses, arrows, freehand, text, a highlighter, pixelate and blur, numbered step counters and crop, with undo and zoom. Save as PNG or JPEG, copy to the clipboard or print. It is written in Rust with GTK 4 and ships .deb and .rpm packages for x86_64 and arm64.",
+      "longDescription": "Capture a region, a window, the active window, all monitors or the last region, with an optional delay. The region picker freezes the screen and shows a crosshair, a pixel magnifier with color readout and a size label, and you can adjust the selection before capturing.\n\nThe editor has rectangles, ellipses, arrows, freehand, text, a highlighter, pixelate and blur, numbered step counters and crop, with undo and zoom. Save as PNG or JPEG, copy to the clipboard or print. It is written in Rust with GTK 4 and ships .deb and .rpm packages for x86_64 and arm64.",
       "builtWith": ["claude"],
       "builtWithAI": "All 37 commits are co-authored by Claude (counted 2026-12-11), and the maker tags it made-with-ai.",
       "keywords": [
@@ -31302,7 +31301,7 @@
       "name": "Yarn Planet",
       "slug": "yarn-planet",
       "alternative": "A cozy small-planet walking game",
-      "description": "Carry a giant spool across a pencil-sketch planet; the path you walk becomes a coloured thread that brings the town back to life.",
+      "description": "Carry a giant spool across a pencil-sketch planet; the path you walk becomes a colored thread that brings the town back to life.",
       "category": "Games",
       "url": "https://yarn.ynot.games/",
       "linkText": "Play now",
@@ -31317,7 +31316,7 @@
       "license": "MIT",
       "maker": "makerjackie",
       "icon": "🧶",
-      "longDescription": "Run power from the generator to the lighthouse, water from the hilltop spring to the waterwheel and a string of lights down the old street. When a thread connects, colour spreads from that spot like watercolour. You may meet other players and wave with preset greetings, and your finished walk stays on the planet as one coloured thread.\n\nChapter 1 has three districts and nine threads to connect; Chapter 2, the Cloud Pasture, has you lasso runaway cloud sheep. It plays on desktop and phone with no install, in Chinese, English, Japanese and Korean. Every model, animation and sound is generated in code.",
+      "longDescription": "Run power from the generator to the lighthouse, water from the hilltop spring to the waterwheel and a string of lights down the old street. When a thread connects, color spreads from that spot like watercolor. You may meet other players and wave with preset greetings, and your finished walk stays on the planet as one colored thread.\n\nChapter 1 has three districts and nine threads to connect; Chapter 2, the Cloud Pasture, has you lasso runaway cloud sheep. It plays on desktop and phone with no install, in Chinese, English, Japanese and Korean. Every model, animation and sound is generated in code.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says \"The game was built with AI. Claude Opus 5.5 (in Claude Code) did most of the planning, coding and integration\" (README, checked 2026-12-11).",
       "keywords": [
@@ -31370,7 +31369,7 @@
       "license": "MIT",
       "maker": "Ulrik Hjort",
       "icon": "🗼",
-      "longDescription": "The whole city, out to La Défense, is built from OpenStreetMap: buildings, streets, parks and the Seine, with traffic and pedestrians, day and night, and rain. Drive up the Champs-Élysées, get out and walk, ride a Vélib' or the night bus, or fly past the Eiffel Tower. A racing wheel or game controller works too.\n\nIt is written in Ada with GtkAda. There is a prebuilt download for Linux x86_64; you can also build it from source, starting with a small 4 by 4 km centre of Paris and adding the rest later.",
+      "longDescription": "The whole city, out to La Défense, is built from OpenStreetMap: buildings, streets, parks and the Seine, with traffic and pedestrians, day and night, and rain. Drive up the Champs-Élysées, get out and walk, ride a Vélib' or the night bus, or fly past the Eiffel Tower. A racing wheel or game controller works too.\n\nIt is written in Ada with GtkAda. There is a prebuilt download for Linux x86_64; you can also build it from source, starting with a small 4 by 4 km center of Paris and adding the rest later.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says \"Every line of code, shader, script and documentation here was written by Claude\" (Claude Opus 5.5 in Claude Code; README, checked 2026-12-11).",
       "keywords": [
@@ -31420,7 +31419,7 @@
       ],
       "maker": "huangserva",
       "icon": "🏙️",
-      "longDescription": "Explore an open Midtown with the Empire State Building, the Chrysler Building, Grand Central and Times Square among 45 landmarks, with cars and pedestrians, plus a Christmas season with lights and a gingerbread balloon over Fifth Avenue. It runs in Chrome on a computer; the first visit downloads about 280 MB of models.\n\nThe same project includes the Blender and Cycles pipeline that rendered it as a 60-second 2K film. The landmark models are AI-generated (CC BY 4.0). The README is mostly in Chinese and the repository has no licence file.",
+      "longDescription": "Explore an open Midtown with the Empire State Building, the Chrysler Building, Grand Central and Times Square among 45 landmarks, with cars and pedestrians, plus a Christmas season with lights and a gingerbread balloon over Fifth Avenue. It runs in Chrome on a computer; the first visit downloads about 280 MB of models.\n\nThe same project includes the Blender and Cycles pipeline that rendered it as a 60-second 2K film. The landmark models are AI-generated (CC BY 4.0). The README is mostly in Chinese and the repository has no license file.",
       "builtWith": [],
       "builtWithAI": "The maker says \"All code was written by AI coding assistants\" (README, checked 2026-12-11).",
       "keywords": [
@@ -31511,7 +31510,7 @@
       ],
       "maker": "137 Finder LLC",
       "icon": "🪐",
-      "longDescription": "Look up any confirmed exoplanet and see its host star, its sibling worlds, the nearest systems, what you would weigh standing on it, whether it could be habitable and how long the trip would take. Open a galaxy to find the black hole at its centre and its famous stars.\n\nThe data comes from the NASA Exoplanet Archive, OpenNGC, GWOSC and Wikidata. Every landscape and globe that is not a photograph is drawn by the site's own renderer from each world's measured data.",
+      "longDescription": "Look up any confirmed exoplanet and see its host star, its sibling worlds, the nearest systems, what you would weigh standing on it, whether it could be habitable and how long the trip would take. Open a galaxy to find the black hole at its center and its famous stars.\n\nThe data comes from the NASA Exoplanet Archive, OpenNGC, GWOSC and Wikidata. Every landscape and globe that is not a photograph is drawn by the site's own renderer from each world's measured data.",
       "builtWith": [],
       "builtWithAI": "The maker says they \"vibe coded a way to 'explore' them using NASA data\" (Show HN post, https://news.ycombinator.com/item?id=50661906, checked 2026-12-11).",
       "keywords": [
@@ -31598,7 +31597,7 @@
       "name": "STARCROP TROOPERS",
       "slug": "starcrop-troopers",
       "alternative": "Farm by day, defend by night",
-      "description": "A farm and defence game on a tiny round planet: grow and sell strange crops by day, then fight off the gloops with your blaster by night.",
+      "description": "A farm and defense game on a tiny round planet: grow and sell strange crops by day, then fight off the gloops with your blaster by night.",
       "category": "Games",
       "url": "https://growblocks.itch.io/starcrop-troopers",
       "linkText": "Play now",
@@ -32008,7 +32007,7 @@
       "license": "MIT",
       "maker": "Daryl Ginn (starzonmyarmz)",
       "icon": "🌿",
-      "longDescription": "Tendril is made for curious beginners. You build artwork from blocks, and every sketch is plain p5.js underneath, so you can switch between blocks and code at any time and nothing is locked in the app. Sketches declare knobs (ranges, colours, palettes, switches) and Tendril builds a control panel from them.\n\nEvery image comes from a seed plus its knobs: browse seed thumbnails, compare versions and save presets. It animates and loops, turns JSON or CSV data into art, has interactive tutorials and examples, and exports PNG up to 4x, SVG for pen plotters, video through your own ffmpeg, or a standalone web page. Builds for macOS, Windows and Linux are unsigned.",
+      "longDescription": "Tendril is made for curious beginners. You build artwork from blocks, and every sketch is plain p5.js underneath, so you can switch between blocks and code at any time and nothing is locked in the app. Sketches declare knobs (ranges, colors, palettes, switches) and Tendril builds a control panel from them.\n\nEvery image comes from a seed plus its knobs: browse seed thumbnails, compare versions and save presets. It animates and loops, turns JSON or CSV data into art, has interactive tutorials and examples, and exports PNG up to 4x, SVG for pen plotters, video through your own ffmpeg, or a standalone web page. Builds for macOS, Windows and Linux are unsigned.",
       "builtWith": ["claude"],
       "builtWithAI": "159 of its 189 commits are co-authored by Claude (git history, counted 2026-12-11), and the repository ships CLAUDE.md and AGENTS.md files for its AI coding agents.",
       "keywords": [
@@ -32181,7 +32180,7 @@
       "license": "WTFPL",
       "maker": "active-chevy2",
       "icon": "📝",
-      "longDescription": "Switch between Visual, Markdown and Split views with a menu bar and a formatting toolbar for headings, lists, quotes, code and links. Open and save .md files, drag a file onto the page, or copy the Markdown out. Your draft is saved in the browser and nothing is sent to a server.\n\nIt has light, dark and automatic modes plus eight colour palettes such as Nord, Solarized, Gruvbox and Dracula, optional line numbers, and works offline once installed. It can also be self-hosted with Docker.",
+      "longDescription": "Switch between Visual, Markdown and Split views with a menu bar and a formatting toolbar for headings, lists, quotes, code and links. Open and save .md files, drag a file onto the page, or copy the Markdown out. Your draft is saved in the browser and nothing is sent to a server.\n\nIt has light, dark and automatic modes plus eight color palettes such as Nord, Solarized, Gruvbox and Dracula, optional line numbers, and works offline once installed. It can also be self-hosted with Docker.",
       "builtWith": [],
       "builtWithAI": "The maker labels it \"AI Generated\" with an AI honesty badge and says \"This content has been generated with the assistance of AI\" (README, checked 2026-12-11).",
       "keywords": [
@@ -32264,7 +32263,7 @@
       "name": "Asset Librarian",
       "slug": "asset-librarian",
       "alternative": "Alternative to managing game asset packs by hand",
-      "description": "A free Windows app that keeps a big library of game assets in order: import packs with their licences, preview anything and send files to Unity projects.",
+      "description": "A free Windows app that keeps a big library of game assets in order: import packs with their licenses, preview anything and send files to Unity projects.",
       "category": "Gaming tools",
       "url": "https://github.com/SabreCodes/asset-librarian",
       "linkText": "View on GitHub",
@@ -32276,7 +32275,7 @@
       "license": "MIT",
       "maker": "SabreCodes",
       "icon": "📚",
-      "longDescription": "Import zips, rar and 7z archives, .blend files, .unitypackages or loose files through a review screen: see what's inside, preview it, untick what you don't want and choose where it goes. Every pack keeps its licence attached, and the app reads licence files and readmes and warns about non-commercial terms.\n\nIt tells you what you already own, previews models, textures and sounds before you open anything, and copies just the files a project needs into your Unity projects. The maker calls it young and changing fast.",
+      "longDescription": "Import zips, rar and 7z archives, .blend files, .unitypackages or loose files through a review screen: see what's inside, preview it, untick what you don't want and choose where it goes. Every pack keeps its license attached, and the app reads license files and readmes and warns about non-commercial terms.\n\nIt tells you what you already own, previews models, textures and sounds before you open anything, and copies just the files a project needs into your Unity projects. The maker calls it young and changing fast.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says \"It is AI-coded: the code was written by Claude, Anthropic's AI model. A human directs the work and tests the app\" (README, checked 2026-12-11).",
       "keywords": [
@@ -32636,7 +32635,7 @@
       "license": "No license (source visible)",
       "maker": "Eren Ciracioglu",
       "icon": "🎮",
-      "longDescription": "LOKUM LK-8 has a 160x120 screen, a 16-colour palette and 4-channel 8-bit sound. It comes with a space shooter, a platformer, a boss-fight arena and a box-pushing puzzle. Turn the key and the back cover opens on a studio with a pixel painter, level editor, 8-bit music board and rule sliders to change a game or make your own.\n\nEvery game saves as a cartridge picture (PNG) with a cover you draw; send it to a friend and they drop it on the console to play. Cartridges carry data only, never code. Keyboard, touch and gamepad work, including on phones. The interface is in Turkish.",
+      "longDescription": "LOKUM LK-8 has a 160x120 screen, a 16-color palette and 4-channel 8-bit sound. It comes with a space shooter, a platformer, a boss-fight arena and a box-pushing puzzle. Turn the key and the back cover opens on a studio with a pixel painter, level editor, 8-bit music board and rule sliders to change a game or make your own.\n\nEvery game saves as a cartridge picture (PNG) with a cover you draw; send it to a friend and they drop it on the console to play. Cartridges carry data only, never code. Keyboard, touch and gamepad work, including on phones. The interface is in Turkish.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says \"Built with Claude (Anthropic)\"; the cover art and magazine ad were generated with Qwen Image 2.1 (README, checked 2026-12-11).",
       "keywords": [
@@ -32788,7 +32787,7 @@
       "license": "MIT",
       "maker": "stustang",
       "icon": "🔌",
-      "longDescription": "Each world adds one mechanic: push blocks, fill sinkholes, slide on ice, flip doors with switches, hold gates open with counterweights, one-way arrows, floors that crack behind you, portals, two-colour logic gates and a mirrored twin. Each puzzle takes a minute or two.\n\nIt is free with no sign-up, works on phones, and has verified leaderboards and community puzzles. The maker names the Chrome dinosaur game, Circuit Dude and Chip's Challenge as inspirations.",
+      "longDescription": "Each world adds one mechanic: push blocks, fill sinkholes, slide on ice, flip doors with switches, hold gates open with counterweights, one-way arrows, floors that crack behind you, portals, two-color logic gates and a mirrored twin. Each puzzle takes a minute or two.\n\nIt is free with no sign-up, works on phones, and has verified leaderboards and community puzzles. The maker names the Chrome dinosaur game, Circuit Dude and Chip's Challenge as inspirations.",
       "builtWith": ["claude"],
       "builtWithAI": "The maker says it was \"Built with Claude as coding partner\"; all 20 commits are co-authored by Claude (README and git history, checked 2026-12-11).",
       "keywords": [
@@ -32880,7 +32879,7 @@
       "maker": "Levin",
       "icon": "⌨",
       "tile": "code",
-      "longDescription": "Klakk sits in the menu bar or system tray and plays a mechanical keyboard click for every key you press, so a quiet laptop keyboard sounds like a clacky desktop one through your speakers or headphones. It has 14 sound packs, a volume control, a shortcut to turn it on and off, and a choice of output device. The website lets you try the sounds in your browser before you install anything.\n\nThe Mac version is one notarized download for Apple silicon and Intel Macs (macOS 14 or later) and is also in the Mac App Store. The Windows version installs the right x64 or ARM64 build for Windows 10 or 11 (not S mode); its installer is unsigned, so Windows may warn you. Both have a 3-day free trial, then cost US$6.99 once per platform, with each licence good for up to 3 of your own devices.",
+      "longDescription": "Klakk sits in the menu bar or system tray and plays a mechanical keyboard click for every key you press, so a quiet laptop keyboard sounds like a clacky desktop one through your speakers or headphones. It has 14 sound packs, a volume control, a shortcut to turn it on and off, and a choice of output device. The website lets you try the sounds in your browser before you install anything.\n\nThe Mac version is one notarized download for Apple silicon and Intel Macs (macOS 14 or later) and is also in the Mac App Store. The Windows version installs the right x64 or ARM64 build for Windows 10 or 11 (not S mode); its installer is unsigned, so Windows may warn you. Both have a 3-day free trial, then cost US$6.99 once per platform, with each license good for up to 3 of your own devices.",
       "builtWith": ["codex"],
       "builtWithAI": "The developer, Levin, told us when submitting it (December 2026) that OpenAI Codex was the main coding tool for both the Mac and Windows apps. The app is closed source, so we could not check the code ourselves.",
       "keywords": [

@@ -4,7 +4,7 @@
 name: Weekly link check
 on:
   schedule:
-    - cron: '0 15 * * 1' # Mondays 15:00 UTC (9 AM Central)
+    - cron: '23 14 * * 1' # Mondays 14:23 UTC (8:23 AM Central); off the hour because GitHub drops top-of-hour schedule runs under load
   workflow_dispatch:
 permissions:
   contents: read
