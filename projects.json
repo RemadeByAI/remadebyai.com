@@ -7353,6 +7353,11 @@
       "longDescription": "The dock shows your apps with notification badges, live window previews, jump-list commands, a Downloads stack and the Recycle Bin, and can sit on any edge of the screen or follow you to another monitor. The notch at the top grows to show volume, notifications, the song playing with its controls and a timer, and has a shelf you can drag files onto. The control center groups Wi-Fi, Bluetooth, dark theme, keep awake, silent mode, timer, calendar, weather and news.\n\nIt is a portable zip with nothing to install, it never changes Windows system files, and it checks for updates itself. It is a one-person hobby project.",
       "builtWith": ["claude"],
       "builtWithAI": "97 of its 108 commits are co-authored by Claude (counted 2026-11-23).",
+      "similar": [
+        "arcdockwin",
+        "harbor-dock",
+        "crest"
+      ],
       "screenshots": [
         {
           "src": "/assets/apps/fluidwin/1.webp",
@@ -7720,7 +7725,7 @@
       "license": "GPL-3.0",
       "price": "Free",
       "maker": "Gabriel Faucon",
-      "longDescription": "Dimble sorts menu bar icons into Visible, Hidden and Always Hidden. You arrange them in a layout editor with real icon previews or by Command-dragging in the bar, and hidden icons come back on a hover, a click, a keyboard shortcut, or as tiles in a panel under the menu bar. Menu bar search (Option-Command-K) opens any icon's menu by name, and it can keep Live Activities visible, set behaviour per display, tighten icon spacing and add separators, app launchers and stand-ins for system items such as media controls and AirDrop.\n\nIt needs macOS 27, because it drives the native hiding built into the rebuilt macOS 27 menu bar through a private Apple framework, so a macOS update could break hiding. It asks for Accessibility (Screen Recording is optional, for animations), has no account or analytics, and installs from a notarized DMG or with brew install --cask dimble. It was called Pelmet until version 0.3.1 and is still in beta.",
+      "longDescription": "Dimble sorts menu bar icons into Visible, Hidden and Always Hidden. You arrange them in a layout editor with real icon previews or by Command-dragging in the bar, and hidden icons come back on a hover, a click, a keyboard shortcut, or as tiles in a panel under the menu bar. Menu bar search (Option-Command-K) opens any icon's menu by name, and it can keep Live Activities visible, set behavior per display, tighten icon spacing and add separators, app launchers and stand-ins for system items such as media controls and AirDrop.\n\nIt needs macOS 27, because it drives the native hiding built into the rebuilt macOS 27 menu bar through a private Apple framework, so a macOS update could break hiding. It asks for Accessibility (Screen Recording is optional, for animations), has no account or analytics, and installs from a notarized DMG or with brew install --cask dimble. It was called Pelmet until version 0.3.1 and is still in beta.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-23: 982 of 1,040 commits are co-authored by Claude.",
       "keywords": [
@@ -7745,7 +7750,7 @@
         },
         {
           "src": "/assets/apps/dimble/3.webp",
-          "alt": "Dimble's General settings with menu bar icon styles, accent colours, keyboard shortcuts, language and permission status",
+          "alt": "Dimble's General settings with menu bar icon styles, accent colors, keyboard shortcuts, language and permission status",
           "caption": "General settings"
         }
       ],
@@ -16659,7 +16664,7 @@
       ],
       "maker": "nervouna",
       "icon": "⛰️",
-      "longDescription": "Fifty fictional nations follow real province-level borders across East Asia, Siberia and Southeast Asia, each taking its flavour from its place. A whole 150-turn game can already be played against the AI, with cities, combat, war and peace, a tech tree and three ways to win. Terrain comes from public elevation data and everything else is drawn by shaders, with no model or texture files.\n\nIt is early: policies, diplomacy, trade and national traits are still to come, and there is no hosted build yet, so you clone it and run it with Node 24. The interface is in Chinese and English.",
+      "longDescription": "Fifty fictional nations follow real province-level borders across East Asia, Siberia and Southeast Asia, each taking its flavor from its place. A whole 150-turn game can already be played against the AI, with cities, combat, war and peace, a tech tree and three ways to win. Terrain comes from public elevation data and everything else is drawn by shaders, with no model or texture files.\n\nIt is early: policies, diplomacy, trade and national traits are still to come, and there is no hosted build yet, so you clone it and run it with Node 24. The interface is in Chinese and English.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says the whole game, from design to code, is written by Claude (Fable) with a human owner making product decisions; Claude subagents deliver the work as pull requests. Checked 2026-11-28: the 32 commits are merged pull requests and carry no co-author lines, so this rests on the README.",
       "keywords": [
@@ -27522,9 +27527,16 @@
         "dock",
         "taskbar",
         "macos dock",
+        "mac dock for windows",
+        "taskbar replacement",
         "menu bar",
         "windows 11",
         "rust"
+      ],
+      "similar": [
+        "fluidwin",
+        "harbor-dock",
+        "crest"
       ],
       "tile": "",
       "screenshots": [
@@ -29103,7 +29115,7 @@
       ],
       "maker": "Sagitit",
       "icon": "⚓",
-      "longDescription": "Harbor Dock replaces the taskbar with a frosted-glass dock written in Rust. Hover an app to see live previews of its windows, and minimized windows pour into their icon in a magic-lamp animation. The clock and tray sit on their own glass island, and the calendar rises out of the dock with your notifications.\n\nWidgets for now playing, weather, PC resources, stocks, device batteries and Steam downloads sit beside the apps. Quick Settings covers Wi-Fi, Bluetooth, volume, per-screen brightness, HDR, dark mode and night light. There are six icon styles, a dock on every screen, smart auto-hide, OLED care and a Windows 11-style settings window. The repository has no licence file, so it is source available rather than open source.",
+      "longDescription": "Harbor Dock replaces the taskbar with a frosted-glass dock written in Rust. Hover an app to see live previews of its windows, and minimized windows pour into their icon in a magic-lamp animation. The clock and tray sit on their own glass island, and the calendar rises out of the dock with your notifications.\n\nWidgets for now playing, weather, PC resources, stocks, device batteries and Steam downloads sit beside the apps. Quick Settings covers Wi-Fi, Bluetooth, volume, per-screen brightness, HDR, dark mode and night light. There are six icon styles, a dock on every screen, smart auto-hide, OLED care and a Windows 11-style settings window. The repository has no license file, so it is source available rather than open source.",
       "builtWith": ["claude"],
       "builtWithAI": "172 of its 181 commits are co-authored by Claude Opus 5.5 (git history, checked 2026-12-09).",
       "keywords": [
