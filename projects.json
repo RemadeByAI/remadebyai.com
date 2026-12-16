@@ -33443,6 +33443,263 @@
         "checked": "2026-12-14",
         "none": true
       }
+    },
+    {
+      "name": "GlassShell",
+      "slug": "glassshell",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to the Windows taskbar and Start menu",
+      "description": "A portable Windows 10 and 11 desktop shell in pure Rust: a macOS-style top bar, a magnifying dock, Spotlight search and ten optional power tools.",
+      "category": "Utilities",
+      "url": "https://github.com/leqsiii/GlassShell",
+      "linkText": "GitHub",
+      "icon": "🪟",
+      "added": "2026-12-16",
+      "source": "https://github.com/leqsiii/GlassShell",
+      "download": "https://github.com/leqsiii/GlassShell/releases",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "leqsiii",
+      "longDescription": "GlassShell replaces the look of the Windows desktop with a glassy top bar and a dock. The top bar has three zones you can rearrange by dragging, a system tray that hides icons behind an arrow, and a control center for Wi-Fi, Bluetooth, brightness, per-app volume, Night Light, media and power. The dock magnifies icons, shows live window previews and can sit on one monitor or all of them. Alt+Space opens a Spotlight-style launcher with a calculator and web search, and there is a full-screen Launchpad.\n\nTen extra tools are off until you turn them on: always on top, keep awake, color picker, screen ruler, window snapping zones, plain-text paste and more. It is one exe with no installer and no admin rights, keeps all settings in its own folder, never injects into Explorer, and can restore the normal taskbar and remove itself. The interface comes in 25 languages.",
+      "builtWith": ["gemini"],
+      "builtWithAI": "Checked 2026-12-16: the README says GlassShell was created through vibe coding with Google Antigravity powered by Gemini.",
+      "keywords": [
+        "Windows shell",
+        "macOS dock for Windows",
+        "taskbar replacement",
+        "Spotlight for Windows",
+        "desktop customization"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/glassshell/1.webp",
+          "alt": "The GlassShell top bar and dock on a Windows desktop",
+          "caption": "Top bar and dock"
+        },
+        {
+          "src": "/assets/apps/glassshell/2.webp",
+          "alt": "The full-screen Launchpad app grid",
+          "caption": "Launchpad"
+        },
+        {
+          "src": "/assets/apps/glassshell/3.webp",
+          "alt": "The GlassShell settings center",
+          "caption": "Settings"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-16",
+        "none": true
+      }
+    },
+    {
+      "name": "AI Frame Generator",
+      "slug": "ai-frame-generator",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Lossless Scaling and SVP",
+      "description": "Smooths any video window on Windows with RIFE AI frame generation on your graphics card, up to 200 FPS, while the browser keeps sound and controls.",
+      "category": "Video",
+      "url": "https://github.com/bozsi-debug/AiFrameGenerator",
+      "linkText": "GitHub",
+      "icon": "🎞️",
+      "added": "2026-12-16",
+      "source": "https://github.com/bozsi-debug/AiFrameGenerator",
+      "download": "https://github.com/bozsi-debug/AiFrameGenerator/releases/latest",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "bozsi-debug",
+      "longDescription": "Play a film in your browser, pick its window and turn frame generation on: the app captures the window, adds in-between frames with RIFE (nine versions from 4.6 to 4.26) and shows the result in a click-through overlay in the same place, also in full screen. The browser keeps the sound, subtitles and controls, and nothing is installed into it. By default it matches your display's refresh rate, detects scene cuts so shots are never blended, and handles HDR displays.\n\nNVIDIA RTX cards can use TensorRT after a one-click download for about twice the speed; every other DirectX 12 card uses DirectML. There are optional crops, black-bar removal, AMD FSR 1 sharpening and upscaling, a built-in benchmark, 9 color themes and 25 languages. It is a portable zip for Windows 11 24H2 (Windows 10 is in beta), does not run in the background and leaves no processes behind. Everything runs locally.",
+      "builtWith": ["codex", "claude"],
+      "builtWithAI": "Checked 2026-12-16: the README says the code was written with AI coding agents: OpenAI Codex built the first versions and Claude Code added TensorRT, the model list and most later features.",
+      "keywords": [
+        "frame generation",
+        "RIFE",
+        "video interpolation",
+        "60 FPS video",
+        "TensorRT"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ai-frame-generator/1.webp",
+          "alt": "The AI Frame Generator main window while a film plays at 200 FPS",
+          "caption": "Main window"
+        },
+        {
+          "src": "/assets/apps/ai-frame-generator/2.webp",
+          "alt": "The window in four color themes and four languages",
+          "caption": "Themes and languages"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-16",
+        "none": true
+      }
+    },
+    {
+      "name": "Atlas-Fab",
+      "slug": "atlas-fab",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Meshmixer and Fusion",
+      "description": "A Windows STL and STEP modeler that repairs scans, edits meshes, does parametric CAD, checks parts against a reference and prepares them for 3D printing.",
+      "category": "3D and CAD",
+      "url": "https://voxjusticia.github.io/atlas-fab/",
+      "linkText": "Website",
+      "icon": "🦴",
+      "added": "2026-12-16",
+      "source": "https://github.com/VoxJusticia/atlas-fab",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "GPL-3.0",
+      "maker": "VoxJusticia",
+      "longDescription": "Atlas-Fab opens a scan or part (STL, STEP, OBJ, PLY or 3MF) and puts in one app what usually takes three or four programs. Repair and clean scans by filling holes, smoothing, remeshing and simplifying. Edit meshes by thickening, offsetting, cutting, drilling, sculpting and exact booleans. Draw constrained sketches and build parametric CAD with extrusions, holes, fillets and variables, then export exact STEP files and PDF drawings.\n\nIt can compare a part to a reference with a PDF report, measure wall thickness and check interference, then orient the part, find overhangs, hollow it and send it to PrusaSlicer. A step-by-step assistant covers orthotics and prosthetics work (it is not a certified medical device). Install it with pipx from PyPI on Python 3.12. The interface and docs are in French, with an English summary; Linux and macOS are untested.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-16: the README says it is 100% vibe-coded: all the code was written by Claude Code from the maker's instructions, and they wrote no line by hand.",
+      "keywords": [
+        "STL editor",
+        "STEP CAD",
+        "mesh repair",
+        "3D scan",
+        "3D printing prep"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/atlas-fab/1.webp",
+          "alt": "A scan and a part open in Atlas-Fab",
+          "caption": "Mesh and part"
+        },
+        {
+          "src": "/assets/apps/atlas-fab/2.webp",
+          "alt": "Drawing a constrained sketch",
+          "caption": "CAD sketch"
+        },
+        {
+          "src": "/assets/apps/atlas-fab/3.webp",
+          "alt": "Preparing a part for 3D printing",
+          "caption": "Print prep"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-16",
+        "none": true
+      }
+    },
+    {
+      "name": "Stem Tracker",
+      "slug": "stem-tracker",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by FastTracker II",
+      "description": "A FastTracker-style music tracker in your browser that records any audio on your computer, splits it into stems with Demucs and lets you sample from them.",
+      "category": "Audio",
+      "url": "https://github.com/jtjk/stem-tracker",
+      "linkText": "GitHub",
+      "icon": "🎛️",
+      "added": "2026-12-16",
+      "source": "https://github.com/jtjk/stem-tracker",
+      "price": "Free",
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "jtjk",
+      "longDescription": "Stem Tracker is a multichannel tracker with FastTracker II behavior: patterns, XM effects, envelopes and MOD and XM import, with key maps for FastTracker II, Impulse Tracker and Scream Tracker or your own bindings. Record system audio, a microphone or a file and it separates the recording into 4 or 6 stems with Demucs, then a sample editor trims, levels and loops what you pick.\n\nTracker copy turns a recording into a pattern-based song that adds back up to the original, ready for remixing, and Compact and Chop slice it into bars. Optional AI features use your local Claude Code command to build samples and suggest edits, without sending any audio. It runs as a small local server opened in Chrome; the first start downloads about 2 GB for Demucs and PyTorch. Tested on macOS; the interface is in English and Finnish.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-16: all 5 of the repo's commits are co-authored by Claude.",
+      "keywords": [
+        "music tracker",
+        "FastTracker",
+        "stem separation",
+        "Demucs",
+        "sampler"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/stem-tracker/1.webp",
+          "alt": "The pattern editor",
+          "caption": "Pattern editor"
+        },
+        {
+          "src": "/assets/apps/stem-tracker/2.webp",
+          "alt": "A recording split into stems in the studio view",
+          "caption": "Studio with stems"
+        },
+        {
+          "src": "/assets/apps/stem-tracker/3.webp",
+          "alt": "The sample editor",
+          "caption": "Sample editor"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-16",
+        "none": true
+      }
+    },
+    {
+      "name": "Sydney Harbour Drive",
+      "slug": "sydney-harbour-drive",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by endless lane runners",
+      "description": "A free 3D lane-dodging drive in your browser past the Opera House, over the Harbour Bridge and into the city at night, dodging bins and ibises.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving",
+        "Arcade"
+      ],
+      "url": "https://wakeupjeff-ai.github.io/sydney-harbour-drive/",
+      "linkText": "Play now",
+      "icon": "🚗",
+      "added": "2026-12-16",
+      "source": "https://github.com/WakeUpJeff-AI/sydney-harbour-drive",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "WakeUpJeff-AI",
+      "longDescription": "Start beside the Opera House, cross the Harbour Bridge and drive on into the city at night. Switch lanes to dodge roadblocks and the bin-raiding white ibis, and collect the coins that always sit in the one open lane. Spend coins on shields that absorb a crash and magnets that pull in coins from the next lane.\n\nEverything on screen, the car, bridge, Opera House, trees and birds, is drawn in code with no image or model files. Play with the arrow keys or A and D on a computer, or tap or swipe on a phone; P pauses. The menus are in Chinese, but the game is easy to follow without reading them.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-16: the README says the code was written by AI, and the repo's commits are co-authored by Claude.",
+      "keywords": [
+        "driving game",
+        "Sydney",
+        "lane runner",
+        "browser game",
+        "three.js game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/sydney-harbour-drive/1.webp",
+          "alt": "Driving over the Harbour Bridge and into the city at night",
+          "caption": "Bridge and city"
+        },
+        {
+          "src": "/assets/apps/sydney-harbour-drive/2.webp",
+          "alt": "Dodging roadblocks on the harbour road",
+          "caption": "On the road"
+        },
+        {
+          "src": "/assets/apps/sydney-harbour-drive/3.webp",
+          "alt": "The start menu by the Opera House",
+          "caption": "Start menu"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-16",
+        "none": true
+      }
     }
   ]
 }

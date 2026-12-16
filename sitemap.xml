@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://remadebyai.com/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://remadebyai.com/apps/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://remadebyai.com/games/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://remadebyai.com/new/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://remadebyai.com/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/games/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/new/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/about/</loc></url>
   <url><loc>https://remadebyai.com/editorial/</loc></url>
   <url><loc>https://remadebyai.com/press/</loc></url>
@@ -23,7 +23,7 @@
   <url><loc>https://remadebyai.com/news/302-apps-built-with-ai/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://remadebyai.com/news/authors/dennis-baker/</loc></url>
   <url><loc>https://remadebyai.com/alternatives/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/adobe/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/lightroom/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/microsoft-office/</loc><lastmod>2026-12-07</lastmod></url>
@@ -34,20 +34,20 @@
   <url><loc>https://remadebyai.com/alternatives/wispr-flow/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/sonarr-radarr/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/bartender/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/windows/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/macos/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/linux/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/web/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/windows/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/macos/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/linux/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/web/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/platforms/ios/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://remadebyai.com/platforms/android/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://remadebyai.com/built-with/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://remadebyai.com/built-with/claude/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://remadebyai.com/built-with/codex/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://remadebyai.com/built-with/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/built-with/claude/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/built-with/codex/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/built-with/cursor/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://remadebyai.com/built-with/lovable/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://remadebyai.com/games/action/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://remadebyai.com/games/adventure/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://remadebyai.com/games/arcade/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://remadebyai.com/games/arcade/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/games/card-games/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://remadebyai.com/games/cozy-and-relaxing/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://remadebyai.com/games/fighting/</loc><lastmod>2026-12-10</lastmod></url>
@@ -57,7 +57,7 @@
   <url><loc>https://remadebyai.com/games/open-world/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://remadebyai.com/games/platformer/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://remadebyai.com/games/puzzle/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://remadebyai.com/games/racing-and-driving/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://remadebyai.com/games/racing-and-driving/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/games/roguelike/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://remadebyai.com/games/rpg/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://remadebyai.com/games/rts/</loc><lastmod>2026-12-10</lastmod></url>
@@ -67,9 +67,9 @@
   <url><loc>https://remadebyai.com/games/story-and-text/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://remadebyai.com/games/strategy/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://remadebyai.com/games/tower-defense/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/3d-and-cad/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/3d-and-cad/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/categories/3d-printing/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/audio/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/audio/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/categories/backup/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://remadebyai.com/categories/business/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://remadebyai.com/categories/developer-tools/</loc><lastmod>2026-12-10</lastmod></url>
@@ -90,8 +90,8 @@
   <url><loc>https://remadebyai.com/categories/science-and-space/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://remadebyai.com/categories/screen-capture/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://remadebyai.com/categories/tv/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/utilities/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/video/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/utilities/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/video/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/apps/inclosemail/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://remadebyai.com/apps/desktopwiki/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://remadebyai.com/apps/desktopedit/</loc><lastmod>2026-12-05</lastmod></url>
@@ -676,4 +676,9 @@
   <url><loc>https://remadebyai.com/apps/strata-backup/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://remadebyai.com/apps/open-gallery/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://remadebyai.com/apps/circuitelier/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/glassshell/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/ai-frame-generator/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/atlas-fab/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/stem-tracker/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/sydney-harbour-drive/</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
