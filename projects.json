@@ -34346,6 +34346,130 @@
         "checked": "2026-12-16",
         "none": true
       }
+    },
+    {
+      "name": "ElixirOffice",
+      "slug": "elixiroffice",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Microsoft Office",
+      "description": "A free, open source office suite that looks and works like Microsoft Word, Excel and PowerPoint, on your desktop or your own server.",
+      "category": "Office",
+      "url": "https://github.com/leag1234/elixiroffice",
+      "linkText": "Get it on GitHub",
+      "icon": "📄",
+      "added": "2026-12-16",
+      "source": "https://github.com/leag1234/elixiroffice",
+      "download": "https://github.com/leag1234/elixiroffice/releases/latest",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "Gaël Duval",
+      "longDescription": "ElixirOffice edits Word, Excel and PowerPoint files (and their OpenDocument versions) with the ribbon, menus, dialogs and keyboard shortcuts of Microsoft Office, so habits carry over from day one. It keeps the mature engine of an existing open source suite and rebuilds everything you touch: KeyTips, the mini toolbar, Track Changes, comments in the margin, mail merge, Flash Fill, Quick Analysis, Slide Sorter and Presenter View.\n\nThe desktop app works fully offline for Windows, macOS (Apple Silicon) and Linux, with no account and no telemetry. A server version runs in the browser with Docker and connects to Nextcloud and Murena Workspace for co-editing. It comes in 45 interface languages. Optional AI features (Ask Elixir) are off by default and use a provider you choose. It is still in beta.",
+      "builtWith": ["claude", "codex"],
+      "builtWithAI": "Checked 2026-12-16: the README says ElixirOffice was developed by large language models working as coding agents under Gaël Duval's direction; repo commits are co-authored by Claude and Codex branches are used. It's FOSS and Cybernews report the same.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "office suite",
+        "Microsoft Office alternative",
+        "Word alternative",
+        "Excel alternative",
+        "PowerPoint alternative",
+        "open source office"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/elixiroffice/1.webp",
+          "alt": "The ElixirOffice word processor with a ribbon like Microsoft Word",
+          "caption": "Word"
+        },
+        {
+          "src": "/assets/apps/elixiroffice/2.webp",
+          "alt": "The ElixirOffice spreadsheet editor with a ribbon like Excel",
+          "caption": "Spreadsheet"
+        },
+        {
+          "src": "/assets/apps/elixiroffice/3.webp",
+          "alt": "The ElixirOffice presentation editor with slide thumbnails",
+          "caption": "Presentation"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-16",
+        "summary": "Tech press covered the beta for copying Microsoft Office's look so closely; Cybernews also flagged licensing disputes tied to the engine it forks.",
+        "praise": [
+          "Familiar Office layout",
+          "Works offline",
+          "Optional AI"
+        ],
+        "complaints": [
+          "Beta",
+          "Licensing questions"
+        ],
+        "sources": [
+          {
+            "title": "This Dev Built an Office Suite Because His Wife Kept Going Back to Microsoft Office",
+            "site": "It's FOSS",
+            "url": "https://itsfoss.com/news/elixiroffice-euro-office-fork/",
+            "date": "2026-10-15",
+            "who": "Sourav Rudra"
+          },
+          {
+            "title": "Mandrake Linux creator develops an open-source office suite",
+            "site": "Cybernews",
+            "url": "https://cybernews.com/tech/elixir-office-microsoft/",
+            "date": "2026-10-16",
+            "who": "Eglė Krištopaitytė"
+          },
+          {
+            "title": "ElixirOffice, a free suite for those who struggle to leave Office",
+            "site": "Korben",
+            "url": "https://korben.info/en/elixiroffice-free-suite-for-those-who-struggle-to-leave-office.html"
+          }
+        ]
+      }
+    },
+    {
+      "name": "BLOCKZILLA",
+      "slug": "blockzilla",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Inspired by Rampage and survivor roguelikes",
+      "description": "A free browser roguelike where you play a giant monster wrecking New York, picking a new mutation every time you level up.",
+      "category": "Games",
+      "genres": [
+        "Roguelike",
+        "Action"
+      ],
+      "url": "https://blockzilla.io/",
+      "linkText": "Play now",
+      "icon": "🦖",
+      "added": "2026-12-16",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "markfersh",
+      "longDescription": "Stomp through a blocky 3D New York as a growing kaiju, smashing buildings and fighting off the forces sent to stop you. Each level up offers three mutations to pick from, so every run builds a different monster, and a threat meter rises the more damage you do. A run ends with a score card of buildings destroyed, enemies beaten and time survived, plus a leaderboard.\n\nIt was made for Vibe Game Jam 2026 and runs in the browser on computers and on phones turned to landscape.",
+      "builtWith": ["cursor", "claude"],
+      "builtWithAI": "Checked 2026-12-16: the game's own page says it was built with Cursor and Claude Code, with music and sound from ElevenLabs, as a Vibe Game Jam 2026 entry.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "kaiju game",
+        "monster game",
+        "browser roguelike",
+        "Vibe Jam",
+        "three.js game"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-16",
+        "none": true
+      }
     }
   ]
 }

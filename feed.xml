@@ -9,10 +9,28 @@
   <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
   <item>
+    <title>BLOCKZILLA: Inspired by Rampage and survivor roguelikes</title>
+    <link>https://remadebyai.com/apps/blockzilla/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/blockzilla/</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Roguelike</category>
+    <category>Action</category>
+    <description>A free browser roguelike where you play a giant monster wrecking New York, picking a new mutation every time you level up. (Web · Free)</description>
+  </item>
+  <item>
+    <title>ElixirOffice: Alternative to Microsoft Office</title>
+    <link>https://remadebyai.com/apps/elixiroffice/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/elixiroffice/</guid>
+    <pubDate>Wed, 16 Dec 2026 11:59:00 GMT</pubDate>
+    <category>Office</category>
+    <description>A free, open source office suite that looks and works like Microsoft Word, Excel and PowerPoint, on your desktop or your own server. (Windows, macOS, Linux, Web · Free · AGPL-3.0)</description>
+  </item>
+  <item>
     <title>Sydney Harbour Drive: Inspired by endless lane runners</title>
     <link>https://remadebyai.com/apps/sydney-harbour-drive/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/sydney-harbour-drive/</guid>
-    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 11:58:00 GMT</pubDate>
     <category>Games</category>
     <category>Racing and driving</category>
     <category>Arcade</category>
@@ -22,7 +40,7 @@
     <title>Stem Tracker: Inspired by FastTracker II</title>
     <link>https://remadebyai.com/apps/stem-tracker/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/stem-tracker/</guid>
-    <pubDate>Wed, 16 Dec 2026 11:59:00 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 11:57:00 GMT</pubDate>
     <category>Audio</category>
     <description>A FastTracker-style music tracker in your browser that records any audio on your computer, splits it into stems with Demucs and lets you sample from them. (macOS, Linux · Free · MIT)</description>
   </item>
@@ -30,7 +48,7 @@
     <title>Atlas-Fab: Alternative to Meshmixer and Fusion</title>
     <link>https://remadebyai.com/apps/atlas-fab/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/atlas-fab/</guid>
-    <pubDate>Wed, 16 Dec 2026 11:58:00 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 11:56:00 GMT</pubDate>
     <category>3D and CAD</category>
     <description>A Windows STL and STEP modeler that repairs scans, edits meshes, does parametric CAD, checks parts against a reference and prepares them for 3D printing. (Windows · Free · GPL-3.0)</description>
   </item>
@@ -38,7 +56,7 @@
     <title>AI Frame Generator: Alternative to Lossless Scaling and SVP</title>
     <link>https://remadebyai.com/apps/ai-frame-generator/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/ai-frame-generator/</guid>
-    <pubDate>Wed, 16 Dec 2026 11:57:00 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 11:55:00 GMT</pubDate>
     <category>Video</category>
     <description>Smooths any video window on Windows with RIFE AI frame generation on your graphics card, up to 200 FPS, while the browser keeps sound and controls. (Windows · Free · MIT)</description>
   </item>
@@ -46,7 +64,7 @@
     <title>GlassShell: Alternative to the Windows taskbar and Start menu</title>
     <link>https://remadebyai.com/apps/glassshell/</link>
     <guid isPermaLink="true">https://remadebyai.com/apps/glassshell/</guid>
-    <pubDate>Wed, 16 Dec 2026 11:56:00 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 11:54:00 GMT</pubDate>
     <category>Utilities</category>
     <description>A portable Windows 10 and 11 desktop shell in pure Rust: a macOS-style top bar, a magnifying dock, Spotlight search and ten optional power tools. (Windows · Free · MIT)</description>
   </item>
@@ -455,24 +473,6 @@
     <category>Open world</category>
     <category>Racing and driving</category>
     <description>An open-world Paris you can drive, walk and fly through, generated from OpenStreetMap data and written in Ada. (Linux · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Yarn Planet: A cozy small-planet walking game</title>
-    <link>https://remadebyai.com/apps/yarn-planet/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/yarn-planet/</guid>
-    <pubDate>Fri, 11 Dec 2026 11:29:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Cozy and relaxing</category>
-    <category>Adventure</category>
-    <description>Carry a giant spool across a pencil-sketch planet; the path you walk becomes a colored thread that brings the town back to life. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>DroidExtend: Alternative to Spacedesk and Duet Display</title>
-    <link>https://remadebyai.com/apps/droidextend/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/droidextend/</guid>
-    <pubDate>Fri, 11 Dec 2026 11:28:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Turns an Android phone or tablet into a real second display for Windows over one USB cable: an extended desktop, not screen mirroring. (Windows, Android · Free · MIT)</description>
   </item>
   <item>
     <title>How people find AI-built apps: Google first, and ChatGPT is catching up</title>

@@ -1,14 +1,14 @@
 # RemadeByAI
 
-> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: 339 apps in 29 categories and 250 games in 22 genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
+> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: 340 apps in 29 categories and 251 games in 22 genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
 
 RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCloseMail, DesktopWiki and DesktopEdit); those are marked as EmuKey apps and are never editor's picks. Listing is free. Each app page has the app's platforms, price, license, maker, links to download or play, and where available "What people say" (short quotes from real coverage, with sources) and our own hands-on review. New listings appear every week.
 
 ## Main pages
 
 - [Home](https://remadebyai.com/): featured apps, newest listings and popular this week
-- [All apps](https://remadebyai.com/apps/): 339 apps, A to Z
-- [Games](https://remadebyai.com/games/): 250 games by genre
+- [All apps](https://remadebyai.com/apps/): 340 apps, A to Z
+- [Games](https://remadebyai.com/games/): 251 games by genre
 - [New arrivals](https://remadebyai.com/new/): every listing, newest first
 - [Editor's picks](https://remadebyai.com/picks/): the 52 apps and games we'd recommend first
 - [Our reviews](https://remadebyai.com/reviews/): apps and games we tested hands-on
@@ -39,7 +39,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 - [Media server](https://remadebyai.com/categories/media-server/): 7 apps
 - [Messaging](https://remadebyai.com/categories/messaging/): 2 apps
 - [Networking](https://remadebyai.com/categories/networking/): 9 apps
-- [Office](https://remadebyai.com/categories/office/): 15 apps
+- [Office](https://remadebyai.com/categories/office/): 16 apps
 - [Passwords](https://remadebyai.com/categories/passwords/): 2 apps
 - [Productivity](https://remadebyai.com/categories/productivity/): 28 apps
 - [Reading](https://remadebyai.com/categories/reading/): 13 apps
@@ -52,7 +52,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 ## Game genres
 
-- [Action games](https://remadebyai.com/games/action/): 43 games
+- [Action games](https://remadebyai.com/games/action/): 44 games
 - [Adventure games](https://remadebyai.com/games/adventure/): 33 games
 - [Arcade games](https://remadebyai.com/games/arcade/): 38 games
 - [Card games games](https://remadebyai.com/games/card-games/): 9 games
@@ -65,7 +65,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 - [Platformer games](https://remadebyai.com/games/platformer/): 13 games
 - [Puzzle games](https://remadebyai.com/games/puzzle/): 28 games
 - [Racing and driving games](https://remadebyai.com/games/racing-and-driving/): 16 games
-- [Roguelike games](https://remadebyai.com/games/roguelike/): 19 games
+- [Roguelike games](https://remadebyai.com/games/roguelike/): 20 games
 - [RPG games](https://remadebyai.com/games/rpg/): 18 games
 - [RTS games](https://remadebyai.com/games/rts/): 12 games
 - [Shooter games](https://remadebyai.com/games/shooter/): 19 games
@@ -79,7 +79,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 - [Alternatives to Adobe apps](https://remadebyai.com/alternatives/adobe/): 18 listings
 - [Alternatives to Adobe Lightroom](https://remadebyai.com/alternatives/lightroom/): 4 listings
-- [Alternatives to Microsoft Office](https://remadebyai.com/alternatives/microsoft-office/): 7 listings
+- [Alternatives to Microsoft Office](https://remadebyai.com/alternatives/microsoft-office/): 8 listings
 - [Alternatives to Google apps](https://remadebyai.com/alternatives/google-apps/): 13 listings
 - [Alternatives to Confluence](https://remadebyai.com/alternatives/confluence/): 3 listings
 - [Alternatives to Obsidian, Notion and Confluence](https://remadebyai.com/alternatives/obsidian-notion/): 9 listings
@@ -90,18 +90,18 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 ## Platforms
 
-- [Windows](https://remadebyai.com/platforms/windows/): 176 listings
-- [macOS](https://remadebyai.com/platforms/macos/): 190 listings
-- [Linux](https://remadebyai.com/platforms/linux/): 153 listings
-- [Web](https://remadebyai.com/platforms/web/): 336 listings
+- [Windows](https://remadebyai.com/platforms/windows/): 177 listings
+- [macOS](https://remadebyai.com/platforms/macos/): 191 listings
+- [Linux](https://remadebyai.com/platforms/linux/): 154 listings
+- [Web](https://remadebyai.com/platforms/web/): 338 listings
 - [iOS](https://remadebyai.com/platforms/ios/): 33 listings
 - [Android](https://remadebyai.com/platforms/android/): 52 listings
 
 ## Built with (by AI tool)
 
-- [Built with Claude](https://remadebyai.com/built-with/claude/): 528 listings
-- [Built with OpenAI Codex](https://remadebyai.com/built-with/codex/): 27 listings
-- [Built with Cursor](https://remadebyai.com/built-with/cursor/): 10 listings
+- [Built with Claude](https://remadebyai.com/built-with/claude/): 530 listings
+- [Built with OpenAI Codex](https://remadebyai.com/built-with/codex/): 28 listings
+- [Built with Cursor](https://remadebyai.com/built-with/cursor/): 11 listings
 - [Built with Lovable](https://remadebyai.com/built-with/lovable/): 8 listings
 
 ## Editor's picks
