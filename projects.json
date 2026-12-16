@@ -7472,6 +7472,7 @@
       "similar": [
         "arcdockwin",
         "harbor-dock",
+        "glassshell",
         "crest"
       ],
       "screenshots": [
@@ -12437,7 +12438,15 @@
         "retro music player",
         "iPod classic",
         "music player",
-        "lyrics"
+        "lyrics",
+        "iPod app for Android",
+        "Android music player",
+        "offline music player"
+      ],
+      "similar": [
+        "ipodkit",
+        "wisp-player",
+        "lemonmusic"
       ],
       "screenshots": [
         {
@@ -28025,6 +28034,7 @@
       "similar": [
         "fluidwin",
         "harbor-dock",
+        "glassshell",
         "crest"
       ],
       "tile": "",
@@ -29056,8 +29066,8 @@
       "group": "open",
       "owner": "Open source",
       "price": "Free",
-      "alternative": "69 analogue video filters in your browser",
-      "description": "Stack 69 analogue video filters (VHS tape, CRT tubes, video synths, film faults) on your own clips and export an MP4.",
+      "alternative": "Free VHS and CRT video filters online",
+      "description": "Stack 69 analog video filters (VHS tape, CRT tubes, video synths, film faults) on your own clips and export an MP4.",
       "category": "Video",
       "url": "https://www.vhs.productions",
       "linkText": "Open app",
@@ -29068,7 +29078,7 @@
       "license": "MIT",
       "maker": "Dmitry Kurash",
       "icon": "📼",
-      "longDescription": "VHS Productions is a browser video editor for analogue looks: worn VHS tape, picture tubes and aperture grilles, video-synth instruments, lens and film faults, and tape and glitch transitions. Each filter models the machine it imitates (a signal, a tube, a deck, a lens) instead of laying an overlay on top.\n\nUpload a video, stack filters, tweak their settings and export an MP4. Nothing is uploaded: the file stays in your browser. Sample footage is included to try it.",
+      "longDescription": "VHS Productions is a browser video editor for analog looks: worn VHS tape, picture tubes and aperture grilles, video-synth instruments, lens and film faults, and tape and glitch transitions. Each filter models the machine it imitates (a signal, a tube, a deck, a lens) instead of laying an overlay on top.\n\nUpload a video, stack filters, tweak their settings and export an MP4. Nothing is uploaded: the file stays in your browser. Sample footage is included to try it.",
       "builtWith": ["claude"],
       "builtWithAI": "Both commits in the public repository are co-authored by Claude, and the repository is written to be handed to a coding agent (checked 2026-12-08).",
       "aiLevel": "AI-built",
@@ -29079,7 +29089,15 @@
         "glitch",
         "analog video",
         "video filter",
-        "lofi"
+        "lofi",
+        "vhs filter online",
+        "camcorder effect",
+        "old tv effect"
+      ],
+      "similar": [
+        "effectcraft",
+        "projoloop",
+        "concat"
       ],
       "tile": "",
       "screenshots": [
@@ -29652,6 +29670,7 @@
       "similar": [
         "arcdockwin",
         "fluidwin",
+        "glassshell",
         "crest"
       ],
       "tile": "",
@@ -34087,7 +34106,15 @@
         "macOS dock for Windows",
         "taskbar replacement",
         "Spotlight for Windows",
-        "desktop customization"
+        "desktop customization",
+        "mac dock for windows",
+        "mac menu bar for windows",
+        "Launchpad for Windows"
+      ],
+      "similar": [
+        "fluidwin",
+        "arcdockwin",
+        "harbor-dock"
       ],
       "screenshots": [
         {
