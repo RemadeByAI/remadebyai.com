@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-14T22:00",
+ "updated": "2026-12-15T13:59",
  "days": 7,
  "apps": [
   "fluidwin",
-  "layby",
-  "dockly",
-  "trainsworld",
-  "wrist-canvas",
   "arcdockwin",
+  "trainsworld",
+  "dockly",
   "tiny-little-office",
+  "wrist-canvas",
   "concat",
   "fewchat",
+  "halo-battery",
   "brushwild",
-  "geolibre",
-  "amberwick-farm"
+  "amberwick-farm",
+  "aru"
  ]
 }

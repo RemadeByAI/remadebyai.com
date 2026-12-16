@@ -19142,6 +19142,10 @@
       ],
       "maker": "Renan Leonel",
       "icon": "🔋",
+      "similar": [
+        "halo-battery",
+        "batteryhub"
+      ],
       "tile": "",
       "added": "2026-11-30",
       "longDescription": "taskbar-battery puts a small percentage for each wireless device next to the system tray, with an icon per device type, red text at 15% or below, a charging bolt, and a notification when a device runs low. It finds devices on its own: Logitech receivers and headsets, Bluetooth LE and classic Bluetooth, Xbox and PlayStation controllers, and dongles from Razer, Corsair, SteelSeries and others. It can also use HeadsetControl, if you install it, for more headsets.\n\nIt is a single executable of about 600 KB written in Rust, with no installer and no network requests. Many of the listed devices are marked as implemented but not yet tested on real hardware, so check the README's table for yours. It targets Windows 11 (Windows 10 is untested), and the exe is not code-signed, so SmartScreen warns on first run.",
@@ -21734,6 +21738,10 @@
       "price": "Free",
       "maker": "HeyOkay",
       "icon": "🔋",
+      "similar": [
+        "batteryhub",
+        "taskbar-battery"
+      ],
       "tile": "",
       "added": "2026-12-04",
       "longDescription": "Halo Battery puts one small ring per device in the Windows notification area, so you can see at a glance how much charge is left in your mouse, keyboard, headset or game controller without opening each brand's own software. Hover a ring for the exact reading, and set a separate low-battery alert for each device.\n\nIt reads Logitech, Razer, SteelSeries, Corsair, HyperX, Xbox and PlayStation hardware and more, and can also show health trackers and smart home devices. It comes as an installer or a portable ZIP for Windows 10 and 11.",
@@ -21800,6 +21808,10 @@
       "price": "Free",
       "maker": "ferloom",
       "icon": "🔋",
+      "similar": [
+        "halo-battery",
+        "taskbar-battery"
+      ],
       "tile": "",
       "added": "2026-12-04",
       "longDescription": "BatteryHub shows the charge of your wireless gear as a small strip right on the Windows taskbar, next to the notification area. Hover a device for a card with its exact level, an estimate of the time left, a chart of the last 12 hours and a 12-hour forecast. Newer versions add CPU, GPU and RAM widgets.\n\nThis is a Rust rewrite of the original C++ BatteryHub by krisgfx9 (whose GitHub account is suspended, so the original is offline for now). It installs per user without admin rights, runs in under 1 MB of RAM, and adds new devices from user requests. The maker stresses it is free: if someone sold it to you, ask for a refund.",
@@ -29625,11 +29637,17 @@
         "dock",
         "taskbar replacement",
         "macos dock",
+        "mac dock for windows",
         "windows 11",
         "customization",
         "widgets",
         "quick settings",
         "rust"
+      ],
+      "similar": [
+        "arcdockwin",
+        "fluidwin",
+        "crest"
       ],
       "tile": "",
       "screenshots": [
