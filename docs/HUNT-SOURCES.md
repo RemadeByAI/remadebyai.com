@@ -25,6 +25,18 @@ web-search scan of new sources and a trial hunt (hunt 32: 18 listings from the n
 4. Older sources that still yield: new-repo GitHub README searches, itch.io AI jams
    (github.com/munimtechnologies/game-jam-ai-rules), ummydev/awesome-claude-fable-games via EX2
    Chrome, press checks, madewithlovable.com.
+5. **AI Rebuilds** (ai-rebuilds.com, added 2026-12-15 by the owner): ~92 tracked projects that rebuild
+   existing software or games, in 7 categories, each tagged AI-built, AI-assisted or no label, often
+   naming the tool (Claude Code, Codex, Cursor), mostly GitHub repos with stars. New entries feed:
+   ai-rebuilds.com/feed.xml. Take only AI-built/AI-assisted end-user apps and games (it already has
+   PhotoCraft, so expect overlap: dedupe). Skip game decompilations, engine reimplementations and
+   clones of commercial games, and the "tools for rebuilders" section.
+6. **Foundplay "best AI games"** (foundplay.io/lists/best-ai-games, added 2026-12-15 by the owner):
+   ranked free browser games made WITH AI (not games with AI features); the site tracks ~360 AI-made
+   games and names the tool per game (Claude/Claude Code, Cursor, ChatGPT, Gemini, Rosebud, Gameer).
+   Each game runs on its maker's own site, so check the maker's page for the AI statement, a licence
+   or price, and screenshots. Skip Rosebud/Gameer no-code builder games only if nothing beyond the
+   builder is shown; the separate "games where AI makes the content" list is out of scope.
 
 ## Monthly
 
