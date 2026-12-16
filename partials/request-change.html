@@ -1,0 +1,46 @@
+<!-- Hand-edited body of /request-change/. build.js wraps it in the site header and footer: run "node build.js" after editing.
+     Every app page links here as /request-change/?app=<slug>; change.js fills in the listing from that.
+     It posts to the same forms Worker as List your app, using the fields that Worker already knows (see change.js),
+     so the email arrives at listings@ with the subject "List my app: Change request: <listing>". -->
+<section class="wrap list-app page-section" id="request-change" aria-labelledby="change-title">
+    <div class="list-app-box">
+      <div>
+        <p class="section-label">✦ Corrections and removals</p>
+        <h1 class="page-title" id="change-title">Request a change or removal</h1>
+        <p>Made one of the apps or games listed here, or hold the rights to something in a listing? Tell us what's wrong or what you'd like taken down. Anyone can point out a mistake; removals are for makers and rights holders.</p>
+        <ul class="list-rules" aria-label="How requests work">
+          <li><strong>Corrections.</strong> Wrong name, link, price, platform, screenshot or AI level? Tell us what it should say.</li>
+          <li><strong>Removals.</strong> Makers and rights holders can ask for a listing to be taken down. We don't ask why.</li>
+          <li><strong>Proof helps.</strong> A link that shows you're the maker or rights holder (your repo, site or profile) speeds things up.</li>
+          <li><strong>What happens next.</strong> A person reads every request, usually within a day or two, and replies by email if we have a question.</li>
+        </ul>
+      </div>
+      <form class="list-form" id="change-form" data-endpoint="https://forms.remadebyai.com/submit" data-sitekey="0x4AAAAAAGlIXxkHjHzYB9Fp" hidden novalidate>
+        <p class="form-tip change-for" hidden></p>
+        <div class="form-grid">
+          <label><span>Which listing</span><input name="listing" required maxlength="80" placeholder="App or game name, or its RemadeByAI link"></label>
+          <label><span>What you'd like</span><select name="kind" required>
+            <option value="Correction">Correct something in the listing</option>
+            <option value="Removal">Remove the listing</option>
+            <option value="Other">Something else</option>
+          </select></label>
+          <label><span>You are</span><select name="role" required>
+            <option value="The maker">The maker</option>
+            <option value="A rights holder">A rights holder (art, music, name or code)</option>
+            <option value="Someone else">Someone else</option>
+          </select></label>
+          <label><span>Link that shows it's yours <span class="optional">(optional)</span></span><input name="proof" type="url" maxlength="500" placeholder="https://"></label>
+          <label class="wide"><span>Details</span><textarea name="details" rows="6" required maxlength="3500" placeholder="What's wrong and what it should say, or what you'd like removed."></textarea></label>
+          <label><span>Your name</span><input name="name" autocomplete="name" required maxlength="100"></label>
+          <label><span>Your email <span class="optional">(only used to reply about this)</span></span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+          <label class="trap" aria-hidden="true">Leave this empty<input name="company_website" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <div class="form-foot">
+          <div class="turnstile"></div>
+          <button class="button primary" type="submit">Send request</button>
+        </div>
+        <div class="form-progress" hidden><span></span></div>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>

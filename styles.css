@@ -710,3 +710,20 @@ html[data-theme="light"] .subscribe-inline input[type="email"] { border-color: #
 .tool-facts li { padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: .9rem; }
 .tool-others li > span:first-child { flex: none; font-weight: 700; color: inherit; font-size: 1rem; }
 .tool-others li > span:last-child { white-space: normal; }
+/* AI level tag ("aiLevel": AI-built or AI-assisted) on cards, app pages and the directory filter (2026-12-16).
+   AI-built is green; AI-assisted is a quieter blue so the two read apart at a glance. */
+.ai-mark { display: inline-block; padding: 2px 7px; border: 1px solid #3d6a34; border-radius: 999px; color: var(--green); font: 700 .72rem var(--mono); letter-spacing: .02em; text-transform: uppercase; white-space: nowrap; vertical-align: middle; }
+.ai-mark.is-assisted { border-color: #35566e; color: #9cd2ff; }
+.card-tags small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+h2 .ai-mark { margin-left: 8px; font-size: .7rem; position: relative; top: -2px; }
+.facts .fact-note { margin-left: 6px; color: var(--muted); font-size: .85rem; }
+html[data-theme="light"] .ai-mark { border-color: #9cc795; background: #f0f9ec; color: #2f6b1c; }
+html[data-theme="light"] .ai-mark.is-assisted { border-color: #9bbbd6; background: #eef5fb; color: #1f5480; }
+/* "Request a change or removal" under the app page buttons, and the selects on that form. */
+.change-link { margin: 14px 0 0; color: var(--muted); font-size: .88rem; }
+.change-link a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+.change-link a:hover { color: var(--green); }
+.form-grid select { width: 100%; padding: 10px 12px; border: 1px solid #354b3d; border-radius: 8px; background: #0c120e; color: var(--ink); font: inherit; font-size: 1rem; }
+.form-grid select:focus { border-color: var(--green); outline: none; }
+.change-for a { color: var(--green); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+html[data-theme="light"] .form-grid select { border-color: #b9cbbd; background: #fff; }

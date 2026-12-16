@@ -12,6 +12,11 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
 
+### AI level labels and change/removal form (2026-12-16, about 9:45 PM Central Dec 15)
+
+- **Every listing has `aiLevel`** ("AI-built" or "AI-assisted"), set by hand from its `builtWithAI` note: 522 AI-built, 66 AI-assisted (Locode has no note, so no label). Rule: AI-built = maker says AI wrote most/all of it, or most commits are AI co-authored; AI-assisted = a person wrote a meaningful share (maker says AI helped with parts, or a minority of commits). build.js fails if a listing has `builtWithAI` but no `aiLevel`, so **every new listing needs `aiLevel`**. Shown as a tag on cards, in the app page facts and "How it was built" heading, as an "Any AI level" filter on /apps/ and /games/, and defined at /editorial/#ai-level.
+- **/request-change/?app=slug** (partials/request-change.html + change.js), linked under the buttons on every app page. It posts to the existing forms Worker with the old field set (no Worker redeploy): the email arrives at listings@ with subject "List my app: Change request: X" or "List my app: Removal request: X", and the body starts "CHANGE OR REMOVAL REQUEST".
+
 ### Current state (2026-12-15, sync review, 12:30 AM Central)
 
 - **main is 7d2353d5 and live: 584 listings, 249 games** (promo/2026-12-14-pm: Popular this week refresh, ArcDockWin/FluidWin similar rows, US spelling for Dimble, Shanhe, Harbor Dock). Pages build ok; IndexNow pinged. No open pull requests. The promo and weekly-email items in the 2026-12-14 section below are done (the weekly email now skips when any issue went out in the last 5 days).

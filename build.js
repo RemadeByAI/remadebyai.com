@@ -45,7 +45,7 @@ const REMOVED_APPS = {
   'frontier-command': ['/games/rts/', 'Real-time strategy games'], // site and repo gone (404), removed 2026-12-11
   'bagel': ['/categories/audio/', 'Audio apps'], // repo gone (404), removed 2026-12-11
 };
-const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial', 'picks', 'press', 'reviews', 'built-with'];
+const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial', 'picks', 'press', 'reviews', 'built-with', 'request-change'];
 
 // Games are their own section (/games/), apart from the app categories. Every entry with category "Games"
 // lists one or more of these genres in "genres"; the first one is its main genre (card label, "More in").
@@ -160,6 +160,12 @@ function appTitle(app) {
 const PRICES = ['Free', 'Freemium', 'Paid'];
 const LICENCES = ['MIT', 'Apache-2.0', 'GPL-3.0', 'AGPL-3.0', 'Unlicense'];
 const CLOSED = 'Closed source';
+// How much of a listing AI wrote (the "aiLevel" field, read from its "builtWithAI" evidence). Explained on /editorial/#ai-level.
+// AI-built: AI wrote most or all of the code (the maker says so, or most commits are AI co-authored).
+// AI-assisted: a person wrote a meaningful share and AI helped (the maker says AI helped with parts, or only a minority of commits).
+const AI_LEVELS = ['AI-built', 'AI-assisted'];
+const aiTags = app => app.aiLevel ? [app.aiLevel] : [];
+const aiMark = app => app.aiLevel ? `<span class="ai-mark${app.aiLevel === 'AI-assisted' ? ' is-assisted' : ''}" title="${app.aiLevel === 'AI-built' ? 'AI wrote most or all of the code' : 'A person wrote a meaningful share, with AI helping'}">${esc(app.aiLevel)}</span>` : '';
 function priceTags(app) {
   const text = String(app.price || '');
   const tags = [];
@@ -290,6 +296,8 @@ function load() {
         if (src.quote && src.quote.split(/\s+/).length > 40) problems.push(`${where}: keep whatPeopleSay quotes short (40 words max).`);
       }
     }
+    if (app.aiLevel !== undefined && !AI_LEVELS.includes(app.aiLevel)) problems.push(`${where}: "aiLevel" must be one of ${AI_LEVELS.join(', ')}.`);
+    if (app.builtWithAI && !app.aiLevel) problems.push(`${where}: add "aiLevel" (${AI_LEVELS.join(' or ')}), read from "builtWithAI".`);
     if (app.builtWith !== undefined) {
       if (!Array.isArray(app.builtWith) || app.builtWith.some(t => !TOOLS[t])) problems.push(`${where}: "builtWith" must be a list of ${Object.keys(TOOLS).join(', ')} (or empty when the maker names no tool).`);
     }
@@ -427,12 +435,12 @@ function card(app, level = 3, { whyPick = false, blurb = '', withData = false, h
     .filter(Boolean).join(' ').toLowerCase();
   const list = values => esc(values.join('|'));
   const label = sectionLink(app);
-  const data = withData ? ` data-group="${esc(app.group)}" data-category="${esc(app.categorySlug)}"${isGame(app) ? ` data-genre="${list(app.genreList.map(g => g.slug))}"` : ''} data-platform="${list(app.platforms || [])}" data-price="${list(priceTags(app))}" data-licence="${list(licenceTags(app))}" data-search="${esc(search)}"` : '';
+  const data = withData ? ` data-group="${esc(app.group)}" data-category="${esc(app.categorySlug)}"${isGame(app) ? ` data-genre="${list(app.genreList.map(g => g.slug))}"` : ''} data-platform="${list(app.platforms || [])}" data-price="${list(priceTags(app))}" data-licence="${list(licenceTags(app))}" data-ai="${list(aiTags(app))}" data-search="${esc(search)}"` : '';
   // Games and web apps get a direct tracked "Play" / "Open" link on the card, so visitors don't need the details page first.
   const quick = isGame(app) && (app.platforms || []).includes('Web') ? 'Play' : (app.platforms || []).length === 1 && app.platforms[0] === 'Web' ? 'Open' : '';
   const quickLink = quick && !/github\.com/.test(app.url) ? `<a class="card-go" href="${esc(app.url)}" data-track="site" data-app="${app.slug}" aria-label="${quick} ${esc(app.name)} (opens the ${isGame(app) ? 'game' : 'app'})">${quick} ↗</a>` : '';
   return `<article class="card${isPick(app) ? ' is-pick' : ''}"${data}>
-  <div class="card-top">${tile(app)}<span class="card-tags">${isPick(app) ? PICK_MARK : ''}${home && app.owner === 'Open source' ? '' : `<small>${esc(app.owner)}</small>`}</span></div>
+  <div class="card-top">${tile(app)}<span class="card-tags">${isPick(app) ? PICK_MARK : ''}${aiMark(app)}${home && app.owner === 'Open source' ? '' : `<small>${esc(app.owner)}</small>`}</span></div>
   <h${level} class="card-title"><a class="card-link" href="/apps/${app.slug}/">${esc(app.name)}</a></h${level}>
   <p class="alternative">${esc(app.alternative)}</p>
   <p${whyPick || blurb ? ' class="pick-why"' : ''}>${esc(blurb || (whyPick ? app.pick : app.description))}</p>
@@ -512,6 +520,7 @@ function appPage(app, all) {
     ['Made by', esc(app.maker || (app.group === 'emukey' ? app.owner : ''))],
     ['Source code', app.source ? `<a href="${esc(app.source)}" data-track="source" data-app="${app.slug}">${esc(app.source.replace(/^https?:\/\/(www\.)?/, ''))}</a>` : ''],
     ['Listed', esc(formatDate(app.added))],
+    ['AI level', app.aiLevel ? `${aiMark(app)} <a class="fact-note" href="/editorial/#ai-level">what this means</a>` : ''],
     ['Built with', (app.tools || []).map(t => app.toolPages && app.toolPages.has(t) ? `<a href="/built-with/${t}/">${esc(TOOLS[t].name)}</a>` : esc(TOOLS[t].name)).join(', ')],
     ['See also', (app.topics || []).map(t => `<a href="/alternatives/${t.slug}/">Alternatives to ${esc(t.name)}</a>`).join(', ')],
   ].filter(([, value]) => value);
@@ -615,6 +624,7 @@ function appPage(app, all) {
       <p class="app-summary">${esc(app.description)}</p>
       ${isPick(app) ? `<p class="pick-line"><a href="/picks/">★ Editor's pick</a> ${esc(app.pick)}</p>` : ''}
       <div class="app-actions">${actions.join('')}</div>
+      <p class="change-link"><a href="/request-change/?app=${app.slug}">Request a change or removal</a> <span>for makers and rights holders</span></p>
     </div>
     <dl class="facts">
 ${facts.map(([k, v]) => `      <div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n')}
@@ -623,7 +633,7 @@ ${facts.map(([k, v]) => `      <div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n'
   ${app.longDescription ? `<section class="app-section" aria-labelledby="about-app-title"><h2 id="about-app-title">About ${esc(app.name)}</h2><div class="prose">${paragraphs(app.longDescription)}</div></section>` : ''}
   ${shots}
   <section class="app-section" aria-labelledby="built-title">
-    <h2 id="built-title">How it was built with AI</h2>
+    <h2 id="built-title">How it was built with AI${app.aiLevel ? ` ${aiMark(app)}` : ''}</h2>
     <div class="prose">${built}</div>
   </section>
   ${buzz}
@@ -1376,7 +1386,8 @@ function filterOptions(sections, apps, { key = 'category', label = 'Category', a
     : '';
   const price = select('price', 'Price', 'Any price', used(priceTags, PRICES));
   const licence = select('licence', 'License', 'Any license', used(licenceTags, [...LICENCES, CLOSED]));
-  return cat + plat + price + licence;
+  const ai = select('ai', 'AI level', 'Any AI level', used(aiTags, AI_LEVELS));
+  return cat + plat + ai + price + licence;
 }
 
 // A searchable, filterable A to Z list (directory.js): All apps at /apps/ and the games list on /games/.
@@ -1527,8 +1538,8 @@ function redirectPage(to, name = 'Games', heading = 'This page has moved') {
 ${foot}`;
 }
 // About (/about/) and List your app (/list/): hand-edited bodies in partials/, wrapped in the site shell.
-function partialPage({ canonical, title, description, partial, scripts = '' }) {
-  return `${head({ title, description, canonical, scripts })}
+function partialPage({ canonical, title, description, partial, scripts = '', noindex = false }) {
+  return `${head({ title, description, canonical, scripts, noindex })}
 ${read(`partials/${partial}`).trim()}
 ${foot}`;
 }
@@ -1542,7 +1553,7 @@ function searchIndex(apps) {
       ...(isGame(a) ? { g: 1 } : {}),
       ...(a.keywords || a.genres ? { k: [...(a.keywords || []), ...a.genreList.map(g => g.name)].join(' ') } : {}),
       c: isGame(a) ? `Game · ${a.genreList[0].name}` : a.category, m: a.maker || a.owner, p: a.platforms || [], d: a.description,
-      $: priceTags(a), l: licenceTags(a), o: a.group === 'open',
+      $: priceTags(a), l: licenceTags(a), o: a.group === 'open', ...(a.aiLevel ? { a: a.aiLevel } : {}),
     })),
   });
 }
@@ -1691,7 +1702,7 @@ ${foot}`;
 function main() {
   const apps = load();
   const articles = loadArticles();
-  ASSET_VERSION = { css: hash('styles.css'), js: hash('directory.js'), contact: hash('contact.js'), site: hash('site.js') };
+  ASSET_VERSION = { css: hash('styles.css'), js: hash('directory.js'), contact: hash('contact.js'), change: hash('change.js'), site: hash('site.js') };
   // Games are their own section; categories, All apps and the alternatives pages are for apps only.
   const software = apps.filter(a => !isGame(a));
   const games = apps.filter(isGame);
@@ -1809,6 +1820,10 @@ ${foot}`);
   write('list/index.html', partialPage({ canonical: '/list/', title: 'List your app | RemadeByAI', partial: 'list.html',
     description: 'Made a working alternative to familiar software with AI? Ask to have it listed on RemadeByAI.',
     scripts: `\n  <script src="/contact.js?v=${ASSET_VERSION.contact}" defer></script>` }));
+  // Request a change or removal (/request-change/?app=slug): linked from every app page. change.js fills in the listing.
+  write('request-change/index.html', partialPage({ canonical: '/request-change/', title: 'Request a change or removal | RemadeByAI', partial: 'request-change.html',
+    description: 'Makers and rights holders can ask RemadeByAI to correct or remove a listing.', noindex: true,
+    scripts: `\n  <script src="/change.js?v=${ASSET_VERSION.change}" defer></script>` }));
 
   let home = read('index.html');
   home = replaceRegion(home, 'assets', siteAssets());
