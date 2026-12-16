@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-15 12:30 AM Central (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-15 10:05 PM Central (handoff to another Claude Code account) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -11,6 +11,16 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
+
+### Current state (2026-12-15 10 PM Central, handoff to another Claude Code account)
+
+- **Read first:** the private memory repo dpb1999/claude-memory (`git pull --rebase`, then memory/global-rules.md and memory/remadebyai.md). It wins over this file.
+- **FULL AUTO is always on** (owner, 2026-12-15 8:17 PM Central): every thread builds, tests and goes live on its own (commit, push to `main`, Pages deploy, IndexNow) with no Go live / Push / Publish cards. Ask only real choices, as buttons. Permission prompts on the owner's PCs still need their Allow. Posts and emails outside the project still need an OK button.
+- **main is 2ec7d846 and live: 589 listings, 250 games.** No open pull requests. Today, in order: Myna Call Recorder update (3636576e, IndexNow pinged), hunt 35 (be3f9725: GlassShell, AI Frame Generator, Atlas-Fab, Stem Tracker, Sydney Harbour Drive; IndexNow pinged), AI level labels + /request-change/ form (54a5a5d3, see section below), and the traffic run's `promo/2026-12-15-am` (dock and battery cross-links, Popular refresh), re-applied onto main by hand as 2ec7d846. IndexNow is NOT pinged for 2ec7d846 yet (cloud can't reach api.indexnow.org): ping /, /apps/harbor-dock/, /apps/halo-battery/, /apps/batteryhub/, /apps/taskbar-battery/ from EX2.
+- **Hunt sources:** ai-rebuilds.com and foundplay.io/lists/best-ai-games added to docs/HUNT-SOURCES.md (items 5-6); not mined yet, do them in hunt 36. Held from hunt 35: AI Snake (needs an npm run for screenshots) and LoudspeakerStudio (no screenshots).
+- **Social:** Survive Coders posted on Bluesky 2026-12-15 4:42 PM Central; the app-of-the-day queue on EX2 is empty (the traffic run drafts the next from the newest listings). **Listing inbox:** nothing new on 2026-12-15.
+- **Branches to delete (all merged, from EX2):** `promo/2026-12-15-am` (now on main as 2ec7d846), `claude/project-thread-69i6zt`, `-kp4t9b`, `-m959ga`, `-w23e55`. Keep `claude/de-inside-look-aside`. The EX2 allow rule for the guarded delete script is not added yet (owner said "Later").
+- **Still open:** check the Fri Dec 18 weekly email run (8:17 AM Central; offer Send on a card if it is missing); story "What ChatGPT recommends" (earliest Dec 18); check the Mon Dec 21 link-check run; awesome-vibecoded-apps PR (eligible from Dec 21); PC Gamer and gameschart reporter drafts wait on the owner creating pcgamer@/gameschart@ lists; EX2 traffic RUN-PROMPT.md still says to ask before going live (update it to full auto); 27 listings with no public screenshot.
 
 ### AI level labels and change/removal form (2026-12-16, about 9:45 PM Central Dec 15)
 
