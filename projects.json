@@ -22641,6 +22641,10 @@
       "price": "Free",
       "maker": "Prasenjit Nayak",
       "icon": "🚂",
+      "similar": [
+        "tokyo-subway-simulator",
+        "trainsworld"
+      ],
       "tile": "",
       "added": "2026-12-04",
       "longDescription": "The Golden Line is a relaxing ride rather than a game with goals. A steam train runs through European-style countryside from golden hour through sunset into dusk, past wheat fields, lakes, pine forest, tunnels, station towns and a great stone viaduct, while the train's lights come on.\n\nSwitch between the drone view, the driver's cab and a window seat in the dining car, or add ?director=1 for a hands-off film that cuts between cameras. There are no image files, 3D models or audio recordings: the train, land, water, sky, steam and sound are all generated. It needs WebGPU, so use a current Chrome or Edge with a desktop GPU.",
@@ -28314,6 +28318,7 @@
       ],
       "similar": [
         "dread-and-district",
+        "tokyo-subway-simulator",
         "little-city",
         "inkline-town",
         "the-golden-line"
@@ -33722,6 +33727,10 @@
       "url": "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/?lang=en",
       "linkText": "Play now",
       "icon": "🚇",
+      "similar": [
+        "trainsworld",
+        "the-golden-line"
+      ],
       "added": "2026-12-14",
       "source": "https://github.com/oneplus7profan-jpg/tokyo-subway-simulator",
       "price": "Free",
@@ -33739,7 +33748,11 @@
         "subway simulator",
         "Tokyo Metro",
         "train driving game",
-        "railway"
+        "railway",
+        "free train simulator",
+        "browser train simulator",
+        "Tokyo subway game",
+        "Japan train game"
       ],
       "screenshots": [
         {

@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15T13:59",
+ "updated": "2026-12-15T22:01",
  "days": 7,
  "apps": [
   "fluidwin",
-  "arcdockwin",
   "trainsworld",
+  "arcdockwin",
+  "wrist-canvas",
   "dockly",
   "tiny-little-office",
-  "wrist-canvas",
   "concat",
   "fewchat",
   "halo-battery",
