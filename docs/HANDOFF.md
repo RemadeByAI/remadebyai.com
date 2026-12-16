@@ -12,6 +12,14 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
 
+### Current state (2026-12-16 2:45 PM Central, handoff to another Claude Code account)
+
+- **Read first:** dpb1999/claude-memory memory/global-rules.md + memory/remadebyai.md (section "Current state"). They win over this file. Full auto is still always on.
+- **main is 21478abc and live: 589 listings, 250 games.** No open pull requests. Since the Dec 15 night handoff, only the twice-daily EX2 traffic runs changed the site: `promo/2026-12-15-pm` (46779335, train-game cross-links) and `promo/2026-12-16-am` (21478abc, GlassShell dock row, Podium and VHS Productions rows, Popular row refresh). Both went live on their own and pinged IndexNow (200).
+- **Waiting on the owner's OK (outside posts):** Bluesky app of the day Stem Tracker, the Windows docks post, the Tokyo Subway Simulator post, and a badge note to Podium. Drafts are in EX2 `traffic\reports\latest.md` and `traffic\app-of-the-day.md`.
+- **Branches to delete (all merged, from EX2):** `promo/2026-12-15-am`, `promo/2026-12-15-pm`, `promo/2026-12-16-am`, `claude/project-thread-69i6zt`, `-kp4t9b`, `-m959ga`, `-w23e55`. Keep `claude/de-inside-look-aside`.
+- **Still open:** EX2 `traffic\RUN-PROMPT.md` still says never push main (update to full auto); popular.py should compare the visible home row, not the raw top 6; Fri Dec 18 weekly email check; story "What ChatGPT recommends" (from Dec 18); Mon Dec 21 link-check and awesome-vibecoded-apps; hunt 36 (ai-rebuilds.com, foundplay).
+
 ### Current state (2026-12-15 10 PM Central, handoff to another Claude Code account)
 
 - **Read first:** the private memory repo dpb1999/claude-memory (`git pull --rebase`, then memory/global-rules.md and memory/remadebyai.md). It wins over this file.
