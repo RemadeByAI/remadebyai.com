@@ -34466,6 +34466,23 @@
         "Vibe Jam",
         "three.js game"
       ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/blockzilla/1.webp",
+          "alt": "The BLOCKZILLA title screen with Destroy New York and Tap to start",
+          "caption": "Title screen"
+        },
+        {
+          "src": "/assets/apps/blockzilla/2.webp",
+          "alt": "The blocky green kaiju stomping through a New York street full of smashed blocks",
+          "caption": "Smashing the street"
+        },
+        {
+          "src": "/assets/apps/blockzilla/3.webp",
+          "alt": "The kaiju walking toward a red fire truck on a city street",
+          "caption": "A fire truck shows up"
+        }
+      ],
       "whatPeopleSay": {
         "checked": "2026-12-16",
         "none": true
