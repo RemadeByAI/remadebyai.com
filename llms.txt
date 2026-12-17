@@ -79,6 +79,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 - [Alternatives to Adobe apps](https://remadebyai.com/alternatives/adobe/): 18 listings
 - [Alternatives to Adobe Lightroom](https://remadebyai.com/alternatives/lightroom/): 4 listings
+- [Alternatives to Adobe Acrobat](https://remadebyai.com/alternatives/adobe-acrobat/): 4 listings
 - [Alternatives to Microsoft Office](https://remadebyai.com/alternatives/microsoft-office/): 8 listings
 - [Alternatives to Google apps](https://remadebyai.com/alternatives/google-apps/): 13 listings
 - [Alternatives to Confluence](https://remadebyai.com/alternatives/confluence/): 3 listings

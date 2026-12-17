@@ -596,6 +596,19 @@
     },
     {
       "name": "PdfCraft",
+      "similar": [
+        "pdf4free",
+        "folio",
+        "stellarvisor"
+      ],
+      "keywords": [
+        "PDF editor",
+        "free PDF editor",
+        "PDF editor for Mac",
+        "PDF editor for Linux",
+        "Acrobat",
+        "Adobe Acrobat alternative"
+      ],
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to Adobe Acrobat",
@@ -13184,6 +13197,11 @@
       "tile": "wiki",
       "added": "2026-11-25",
       "name": "Folio",
+      "similar": [
+        "pdf4free",
+        "pdfcraft",
+        "stellarvisor"
+      ],
       "slug": "folio",
       "alternative": "Alternative to Adobe Acrobat Reader",
       "description": "A fast, clean PDF reader for Windows, Mac and Linux: tabs, highlights and notes, signing, and optional Ask AI about your documents. No account.",
@@ -16277,6 +16295,11 @@
       "added": "2026-11-28",
       "linkText": "Download",
       "name": "PDF4Free",
+      "similar": [
+        "pdfcraft",
+        "folio",
+        "stellarvisor"
+      ],
       "slug": "pdf4free",
       "alternative": "Alternative to Adobe Acrobat Pro",
       "description": "A free Windows PDF viewer and editor modeled on Acrobat Pro's tool set: edit, comment, organize, convert, OCR, fill and design forms, redact and sign.",
@@ -26986,6 +27009,11 @@
     },
     {
       "name": "StellarVisor",
+      "similar": [
+        "folio",
+        "pdf4free",
+        "pdfcraft"
+      ],
       "slug": "stellarvisor",
       "group": "open",
       "owner": "Open source",

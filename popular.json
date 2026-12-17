@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:02",
+ "updated": "2026-12-16T22:02",
  "days": 7,
  "apps": [
   "fluidwin",
@@ -8,11 +8,11 @@
   "wrist-canvas",
   "dockly",
   "tiny-little-office",
+  "aru",
   "concat",
-  "halo-battery",
-  "brushwild",
-  "glassshell",
-  "amberwick-farm",
-  "aru"
+  "frontier-wild-west",
+  "harbor-dock",
+  "tokyo-subway-simulator",
+  "halo-battery"
  ]
 }

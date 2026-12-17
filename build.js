@@ -860,7 +860,10 @@ const ALTERNATIVE_TOPICS = [
   { slug: 'adobe', name: 'Adobe apps', match: /\bAdobe\b|Photoshop|Lightroom|Illustrator|InDesign|Premiere|After Effects|Acrobat/,
     intro: 'Photoshop, Lightroom, Premiere Pro, Acrobat and the rest of Creative Cloud, rebuilt with AI. Most of these are free or open source, and none need an Adobe subscription.' },
   { slug: 'lightroom', name: 'Adobe Lightroom', match: /Lightroom/,
-    intro: 'Photo organising and raw editing without the Lightroom subscription. Some run on your own computer, others work with a self-hosted photo library.' },
+    intro: 'Photo organizing and raw editing without the Lightroom subscription. Some run on your own computer, others work with a self-hosted photo library.' },
+  // PDF readers and editors (added 2026-12-16 traffic run: ChatGPT visitors browse these together).
+  { slug: 'adobe-acrobat', name: 'Adobe Acrobat', match: /Acrobat/,
+    intro: 'PDF readers and editors built with AI: read, highlight, sign, fill in forms, edit and convert PDFs without an Acrobat subscription. Most are free and open source.' },
   { slug: 'microsoft-office', name: 'Microsoft Office', match: /Microsoft (Outlook|Word|Excel|PowerPoint|Office|Lens)|Excel/,
     intro: 'Replacements for Word, Excel, PowerPoint and Outlook, built with AI. Open your documents, spreadsheets and email without a Microsoft 365 plan.' },
   { slug: 'google-apps', name: 'Google apps', match: /Google/,
