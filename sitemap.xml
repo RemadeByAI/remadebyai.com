@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://remadebyai.com/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://remadebyai.com/apps/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://remadebyai.com/games/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://remadebyai.com/new/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/games/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://remadebyai.com/new/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://remadebyai.com/about/</loc></url>
   <url><loc>https://remadebyai.com/editorial/</loc></url>
   <url><loc>https://remadebyai.com/press/</loc></url>
@@ -23,7 +23,7 @@
   <url><loc>https://remadebyai.com/news/302-apps-built-with-ai/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://remadebyai.com/news/authors/dennis-baker/</loc></url>
   <url><loc>https://remadebyai.com/alternatives/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/adobe/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/lightroom/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/adobe-acrobat/</loc><lastmod>2026-12-07</lastmod></url>
@@ -38,17 +38,17 @@
   <url><loc>https://remadebyai.com/platforms/windows/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/platforms/macos/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/platforms/linux/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/web/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/web/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://remadebyai.com/platforms/ios/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://remadebyai.com/platforms/android/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://remadebyai.com/built-with/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/built-with/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://remadebyai.com/built-with/claude/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/built-with/codex/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/built-with/cursor/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/built-with/lovable/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://remadebyai.com/games/action/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/games/action/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://remadebyai.com/games/adventure/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://remadebyai.com/games/arcade/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/games/arcade/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://remadebyai.com/games/card-games/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://remadebyai.com/games/cozy-and-relaxing/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://remadebyai.com/games/fighting/</loc><lastmod>2026-12-10</lastmod></url>
@@ -684,4 +684,5 @@
   <url><loc>https://remadebyai.com/apps/sydney-harbour-drive/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/apps/elixiroffice/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://remadebyai.com/apps/blockzilla/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/mouse-trouble/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

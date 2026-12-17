@@ -6,8 +6,18 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>Mouse Trouble: A party game in the spirit of cat-and-mouse cartoons</title>
+    <link>https://remadebyai.com/apps/mouse-trouble/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/mouse-trouble/</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Action</category>
+    <category>Arcade</category>
+    <description>A free multiplayer browser game for 2 to 8 players: sneak around a kitchen as mice, grab the cheese and stay away from the cat and the robot vacuum. (Web · Free)</description>
+  </item>
   <item>
     <title>BLOCKZILLA: Inspired by Rampage and survivor roguelikes</title>
     <link>https://remadebyai.com/apps/blockzilla/</link>
@@ -463,16 +473,6 @@
     <category>Games</category>
     <category>Open world</category>
     <description>Midtown Manhattan you can walk, drive and fly through in the browser, built from OpenStreetMap with 45 landmark models. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Dérive: An open-world drive through all of Paris</title>
-    <link>https://remadebyai.com/apps/derive-paris/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/derive-paris/</guid>
-    <pubDate>Fri, 11 Dec 2026 11:30:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Open world</category>
-    <category>Racing and driving</category>
-    <description>An open-world Paris you can drive, walk and fly through, generated from OpenStreetMap data and written in Ada. (Linux · Free · MIT)</description>
   </item>
   <item>
     <title>How people find AI-built apps: Google first, and ChatGPT is catching up</title>

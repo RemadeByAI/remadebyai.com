@@ -34515,6 +34515,43 @@
         "checked": "2026-12-16",
         "none": true
       }
+    },
+    {
+      "name": "Mouse Trouble",
+      "slug": "mouse-trouble",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A party game in the spirit of cat-and-mouse cartoons",
+      "description": "A free multiplayer browser game for 2 to 8 players: sneak around a kitchen as mice, grab the cheese and stay away from the cat and the robot vacuum.",
+      "category": "Games",
+      "genres": [
+        "Action",
+        "Arcade"
+      ],
+      "url": "https://mouse.ryanfitzpatrick.io/",
+      "linkText": "Play now",
+      "icon": "🐭",
+      "added": "2026-12-17",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Ryan Fitzpatrick",
+      "longDescription": "Two to eight players scurry around a 3D kitchen as mice, collecting cheese while a cat hunts them and a robot vacuum sweeps the floor. Rounds are short and loud with friends, and the cat is driven by a language model so it does not just follow a fixed path.\n\nIt was made for Vibe Jam 2026 and runs in the browser with Three.js, with online play handled by PartyKit.",
+      "builtWith": [],
+      "builtWithAI": "Checked 2026-12-17: the maker's blog post \"Building Mouse Trouble for Vibe Jam 2026\" says it was built for Vibe Jam 2026, whose rules require at least 90% of the code to be written by AI. The maker does not name the tool.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "mouse game",
+        "multiplayer browser game",
+        "party game",
+        "Vibe Jam",
+        "three.js game"
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-17",
+        "none": true
+      }
     }
   ]
 }
