@@ -34548,6 +34548,18 @@
         "Vibe Jam",
         "three.js game"
       ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/mouse-trouble/1.webp",
+          "alt": "The Kitchen Raid 101 how-to card over the house: grab cheese, avoid predators, cause mischief, extract, brag",
+          "caption": "How a raid works"
+        },
+        {
+          "src": "/assets/apps/mouse-trouble/2.webp",
+          "alt": "The 3D house and its garage door on a green lawn, before the mice sneak in",
+          "caption": "The house"
+        }
+      ],
       "whatPeopleSay": {
         "checked": "2026-12-17",
         "none": true
