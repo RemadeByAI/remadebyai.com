@@ -1,14 +1,14 @@
 # RemadeByAI
 
-> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: 346 apps in 29 categories and 260 games in 22 genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
+> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: 349 apps in 29 categories and 266 games in 22 genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
 
 RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCloseMail, DesktopWiki and DesktopEdit); those are marked as EmuKey apps and are never editor's picks. Listing is free. Each app page has the app's platforms, price, license, maker, links to download or play, and where available "What people say" (short quotes from real coverage, with sources) and our own hands-on review. New listings appear every week.
 
 ## Main pages
 
 - [Home](https://remadebyai.com/): featured apps, newest listings and popular this week
-- [All apps](https://remadebyai.com/apps/): 346 apps, A to Z
-- [Games](https://remadebyai.com/games/): 260 games by genre
+- [All apps](https://remadebyai.com/apps/): 349 apps, A to Z
+- [Games](https://remadebyai.com/games/): 266 games by genre
 - [New arrivals](https://remadebyai.com/new/): every listing, newest first
 - [Editor's picks](https://remadebyai.com/picks/): the 52 apps and games we'd recommend first
 - [Our reviews](https://remadebyai.com/reviews/): apps and games we tested hands-on
@@ -38,7 +38,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 - [Maps and GIS](https://remadebyai.com/categories/maps-and-gis/): 5 apps
 - [Media server](https://remadebyai.com/categories/media-server/): 7 apps
 - [Messaging](https://remadebyai.com/categories/messaging/): 2 apps
-- [Networking](https://remadebyai.com/categories/networking/): 9 apps
+- [Networking](https://remadebyai.com/categories/networking/): 10 apps
 - [Office](https://remadebyai.com/categories/office/): 16 apps
 - [Passwords](https://remadebyai.com/categories/passwords/): 2 apps
 - [Productivity](https://remadebyai.com/categories/productivity/): 28 apps
@@ -47,28 +47,28 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 - [Screen capture](https://remadebyai.com/categories/screen-capture/): 10 apps
 - [Translation](https://remadebyai.com/categories/translation/): 2 apps
 - [TV](https://remadebyai.com/categories/tv/): 13 apps
-- [Utilities](https://remadebyai.com/categories/utilities/): 68 apps
+- [Utilities](https://remadebyai.com/categories/utilities/): 70 apps
 - [Video](https://remadebyai.com/categories/video/): 8 apps
 
 ## Game genres
 
-- [Action games](https://remadebyai.com/games/action/): 47 games
-- [Adventure games](https://remadebyai.com/games/adventure/): 35 games
-- [Arcade games](https://remadebyai.com/games/arcade/): 40 games
+- [Action games](https://remadebyai.com/games/action/): 48 games
+- [Adventure games](https://remadebyai.com/games/adventure/): 38 games
+- [Arcade games](https://remadebyai.com/games/arcade/): 41 games
 - [Card games games](https://remadebyai.com/games/card-games/): 9 games
-- [Cozy and relaxing games](https://remadebyai.com/games/cozy-and-relaxing/): 51 games
-- [Fighting games](https://remadebyai.com/games/fighting/): 5 games
+- [Cozy and relaxing games](https://remadebyai.com/games/cozy-and-relaxing/): 52 games
+- [Fighting games](https://remadebyai.com/games/fighting/): 6 games
 - [Flight games](https://remadebyai.com/games/flight/): 19 games
 - [Idle games](https://remadebyai.com/games/idle/): 8 games
 - [MMO games](https://remadebyai.com/games/mmo/): 3 games
 - [Open world games](https://remadebyai.com/games/open-world/): 23 games
 - [Platformer games](https://remadebyai.com/games/platformer/): 13 games
 - [Puzzle games](https://remadebyai.com/games/puzzle/): 29 games
-- [Racing and driving games](https://remadebyai.com/games/racing-and-driving/): 17 games
-- [Roguelike games](https://remadebyai.com/games/roguelike/): 20 games
+- [Racing and driving games](https://remadebyai.com/games/racing-and-driving/): 18 games
+- [Roguelike games](https://remadebyai.com/games/roguelike/): 22 games
 - [RPG games](https://remadebyai.com/games/rpg/): 18 games
 - [RTS games](https://remadebyai.com/games/rts/): 12 games
-- [Shooter games](https://remadebyai.com/games/shooter/): 22 games
+- [Shooter games](https://remadebyai.com/games/shooter/): 23 games
 - [Simulation games](https://remadebyai.com/games/simulation/): 51 games
 - [Sports games](https://remadebyai.com/games/sports/): 7 games
 - [Story and text games](https://remadebyai.com/games/story-and-text/): 15 games
@@ -91,17 +91,17 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 ## Platforms
 
-- [Windows](https://remadebyai.com/platforms/windows/): 181 listings
-- [macOS](https://remadebyai.com/platforms/macos/): 193 listings
-- [Linux](https://remadebyai.com/platforms/linux/): 154 listings
-- [Web](https://remadebyai.com/platforms/web/): 347 listings
+- [Windows](https://remadebyai.com/platforms/windows/): 182 listings
+- [macOS](https://remadebyai.com/platforms/macos/): 195 listings
+- [Linux](https://remadebyai.com/platforms/linux/): 155 listings
+- [Web](https://remadebyai.com/platforms/web/): 354 listings
 - [iOS](https://remadebyai.com/platforms/ios/): 33 listings
-- [Android](https://remadebyai.com/platforms/android/): 53 listings
+- [Android](https://remadebyai.com/platforms/android/): 54 listings
 
 ## Built with (by AI tool)
 
-- [Built with Claude](https://remadebyai.com/built-with/claude/): 537 listings
-- [Built with OpenAI Codex](https://remadebyai.com/built-with/codex/): 32 listings
+- [Built with Claude](https://remadebyai.com/built-with/claude/): 545 listings
+- [Built with OpenAI Codex](https://remadebyai.com/built-with/codex/): 33 listings
 - [Built with Cursor](https://remadebyai.com/built-with/cursor/): 11 listings
 - [Built with Lovable](https://remadebyai.com/built-with/lovable/): 8 listings
 

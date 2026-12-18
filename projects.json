@@ -35360,6 +35360,515 @@
         "checked": "2026-12-18",
         "none": true
       }
+    },
+    {
+      "name": "Inscribe",
+      "slug": "inscribe",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to balenaEtcher and Raspberry Pi Imager",
+      "description": "A free, open source Mac app that writes a disk image, such as a Linux ISO, to a USB drive or memory card, with checksum and verify checks.",
+      "category": "Utilities",
+      "url": "https://github.com/dbishai/Inscribe",
+      "linkText": "Get it on GitHub",
+      "icon": "💽",
+      "added": "2026-12-18",
+      "source": "https://github.com/dbishai/Inscribe",
+      "download": "https://github.com/dbishai/Inscribe/releases/latest",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "David Bishai",
+      "longDescription": "Inscribe is a small native macOS app for making a bootable USB drive or memory card from a disk image such as a Linux ISO. It lists only removable drives, asks before erasing and names the drive it will erase, and checks again just before writing that the drive is still the one you picked.\n\nYou can paste a SHA-256 checksum (or a whole SHA256SUMS file) and the Write button stays off until the image matches. It reads the drive back after writing to verify it, refuses compressed files and DMGs that would not boot, and ejects the drive when done. It needs no root helper or Full Disk Access, and follows Apple's design guidelines in light and dark mode.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-18: both repo commits are co-authored by Claude, and the maker's Show HN post says the app was written with heavy AI-assisted coding.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "ISO to USB",
+        "balenaEtcher alternative",
+        "bootable USB Mac",
+        "disk image writer",
+        "Raspberry Pi Imager alternative",
+        "macOS utility"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/inscribe/1.webp",
+          "alt": "The Inscribe window with an ISO image, a matching checksum and a USB drive chosen",
+          "caption": "Ready to write"
+        },
+        {
+          "src": "/assets/apps/inscribe/2.webp",
+          "alt": "The writing sheet with a progress bar and time remaining",
+          "caption": "Writing"
+        },
+        {
+          "src": "/assets/apps/inscribe/3.webp",
+          "alt": "The Inscribe window in dark mode",
+          "caption": "Dark mode"
+        },
+        {
+          "src": "/assets/apps/inscribe/4.webp",
+          "alt": "The finished sheet saying the drive is ready",
+          "caption": "Done"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-18",
+        "none": true
+      }
+    },
+    {
+      "name": "Kawaii 95 Launcher",
+      "slug": "kawaii95-launcher",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A cute home screen for Android flip phones",
+      "description": "A free, open source Android home screen for keypad flip phones that looks like Windows 95 crossed with a Nintendo DS menu, with pixel fonts, a pet and two themes.",
+      "category": "Utilities",
+      "url": "https://github.com/leeashlee/kawaii95-launcher",
+      "linkText": "Get it on GitHub",
+      "icon": "🌸",
+      "added": "2026-12-18",
+      "source": "https://github.com/leeashlee/kawaii95-launcher",
+      "download": "https://github.com/leeashlee/kawaii95-launcher/releases",
+      "price": "Free",
+      "platforms": [
+        "Android"
+      ],
+      "license": "GPL-3.0",
+      "maker": "leeashlee",
+      "longDescription": "Kawaii 95 Launcher turns a keypad flip phone into a little retro desktop: beveled windows, pixel fonts, an animated pet and a Start menu. Its pages, Home, Dial, Widgets, Tools, Photos and Programs, sit in a ring and are moved through with the D-pad or by swiping, and number keys open apps and speed dials.\n\nIt has weather, a step counter, radio, notes, a flashlight and photo frames, a lock screen skin and two themes, Cozy Camp and Retro Girly. It runs on Android 5.0 and later, with no ads, analytics or Google Play Services. The APK on GitHub uses free pixel art; some art in the maker's own build is purchased and not included.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-18: the README says most of the code was written by Claude through Claude Code, while the maker designed the themes and tested each change; 54 of 62 repo commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "Android launcher",
+        "flip phone launcher",
+        "Windows 95 theme",
+        "kawaii launcher",
+        "pixel art home screen",
+        "keypad phone"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/kawaii95-launcher/1.webp",
+          "alt": "The Cozy Camp home page with a clock, a pixel cat and nine app tiles",
+          "caption": "Home"
+        },
+        {
+          "src": "/assets/apps/kawaii95-launcher/2.webp",
+          "alt": "The widgets page with weather, steps and radio windows",
+          "caption": "Widgets"
+        },
+        {
+          "src": "/assets/apps/kawaii95-launcher/3.webp",
+          "alt": "The program manager listing apps nine to a page",
+          "caption": "Programs"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-18",
+        "none": true
+      }
+    },
+    {
+      "name": "PcapTriage",
+      "slug": "pcaptriage",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Wireshark expert info and paid Wi-Fi analyzers",
+      "description": "A free, open source app that opens packet captures and names the problems in them, from TCP and DNS faults to Wi-Fi roaming and retries, all offline.",
+      "category": "Networking",
+      "url": "https://github.com/KjetilTeigen/PcapTriage",
+      "linkText": "Get it on GitHub",
+      "icon": "📡",
+      "added": "2026-12-18",
+      "source": "https://github.com/KjetilTeigen/PcapTriage",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "Kjetil Teigen Hansen",
+      "longDescription": "PcapTriage opens .pcap and .pcapng captures and checks them with fixed rules. For each problem it finds, it shows the evidence (frame numbers and times), the likely cause, who should fix it, the steps to fix and verify it, and a Wireshark filter to look at it yourself.\n\nIt covers wired traffic (TCP, DNS, DHCP, HTTP, TLS, VoIP, routing and login protocols) and 802.11 monitor-mode Wi-Fi captures: roaming, failed handshakes, rates and retries per MCS and client capabilities. It runs as an installable web app, a single HTML file or a command-line tool, and nothing is uploaded. The maker says it is still under construction, so check its findings in Wireshark.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-18: the README says PcapTriage was vibe coded with Claude and the code was written by Claude; 13 of 20 repo commits are co-authored by Claude. The app itself uses no AI.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "pcap analyzer",
+        "Wireshark alternative",
+        "Wi-Fi roaming analysis",
+        "packet capture troubleshooting",
+        "network triage",
+        "offline web app"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pcaptriage/1.webp",
+          "alt": "The PcapTriage overview with a severity score and the top problems in a Wi-Fi capture",
+          "caption": "Overview"
+        },
+        {
+          "src": "/assets/apps/pcaptriage/2.webp",
+          "alt": "Bar charts of failed attempts per MCS rate for downlink and uplink",
+          "caption": "Retries per MCS"
+        },
+        {
+          "src": "/assets/apps/pcaptriage/3.webp",
+          "alt": "A roam timeline with signal and retry charts between two access points",
+          "caption": "Roam detail"
+        },
+        {
+          "src": "/assets/apps/pcaptriage/4.webp",
+          "alt": "An issue page about a rogue DHCP server with steps to fix it",
+          "caption": "Issues"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-18",
+        "none": true
+      }
+    },
+    {
+      "name": "Duel Knights",
+      "slug": "duel-knights",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A 3D sword-dueling game",
+      "description": "A free, open source 3D sword duel in the browser: pick a knight, a foe and an arena, then fight to three rounds with blocks, parries and feints.",
+      "category": "Games",
+      "genres": [
+        "Fighting",
+        "Action"
+      ],
+      "url": "https://bitofastickler.github.io/duel-knights/",
+      "linkText": "Play now",
+      "icon": "⚔️",
+      "added": "2026-12-18",
+      "source": "https://github.com/bitofastickler/duel-knights",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Dan Kendall",
+      "longDescription": "Duel Knights is a torch-lit one-on-one sword fight. Choose your knight and weapon, a foe and a battleground, or enter the lists and fight for the title. Light and heavy attacks, feints, blocks, timed parries and dodges decide each round, and the first to three wins.\n\nEverything, from the knights and arenas to the sound, is built in code with Three.js, with no models or textures loaded. Play it in a desktop browser with keyboard and mouse.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-18: 24 of the 32 repo commits were made by Claude (Claude Opus and Fable), the rest by the maker.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "sword fighting game",
+        "browser fighting game",
+        "3D duel",
+        "Three.js game",
+        "knight game",
+        "free browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/duel-knights/1.webp",
+          "alt": "The Duel Knights select screen with two knights, their stats and arenas",
+          "caption": "Choose your knight"
+        },
+        {
+          "src": "/assets/apps/duel-knights/2.webp",
+          "alt": "Two knights trading blows in a torch-lit courtyard",
+          "caption": "The fight"
+        },
+        {
+          "src": "/assets/apps/duel-knights/3.webp",
+          "alt": "A knight in the Starfall arena under a night sky",
+          "caption": "Starfall"
+        },
+        {
+          "src": "/assets/apps/duel-knights/4.webp",
+          "alt": "A knight facing a horned brazier in the Wyrmfire arena",
+          "caption": "Wyrmfire"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-18",
+        "none": true
+      }
+    },
+    {
+      "name": "Door Simulator",
+      "slug": "door-simulator",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A co-op maze explorer",
+      "description": "A free browser game: wake up on a ship, then explore procedural mazes of strange doors alone or with friends, with voice chat and a creature that mimics your voice.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Roguelike"
+      ],
+      "url": "https://dndnoob.github.io/EmberDeep/",
+      "linkText": "Play now",
+      "icon": "🚪",
+      "added": "2026-12-18",
+      "source": "https://github.com/DNDNoob/EmberDeep",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "DNDNoob",
+      "longDescription": "Door Simulator (its repo is called EmberDeep) is a procedural maze explorer that runs in one HTML file. You start aboard a ship, then head down through generated floors full of strange doors, shards, gate keys and creatures, earning gems and upgrades as you go.\n\nClick Host for friends to share an invite link and play the same maze together, with text and voice chat and no server. While your mic is live, a mimic creature can wear a friend's look and play back their voice, so check where they really are. Signing in with Google to sync saves is optional.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-18: 142 of the 356 repo commits were made by Claude and most of the rest are co-authored by Claude; the repo has CLAUDE.md and AGENTS.md files for the AI agents that build it.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "maze game",
+        "co-op browser game",
+        "procedural dungeon",
+        "voice chat game",
+        "mimic horror",
+        "free browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/door-simulator/1.webp",
+          "alt": "The ship's observation window looking out at stars and two planets",
+          "caption": "Aboard the ship"
+        },
+        {
+          "src": "/assets/apps/door-simulator/2.webp",
+          "alt": "A ship cabin with the Delver jacket hanging by the bunk",
+          "caption": "Put on your jacket"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-18",
+        "none": true
+      }
+    },
+    {
+      "name": "Last Return",
+      "slug": "last-return",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A LiDAR horror game",
+      "description": "A free, open source first-person horror game where a handheld LiDAR scanner is the only way to see in a pitch-black pumping station.",
+      "category": "Games",
+      "genres": [
+        "Adventure"
+      ],
+      "url": "https://last-return.sknol.com",
+      "linkText": "Play now",
+      "icon": "🔦",
+      "added": "2026-12-18",
+      "source": "https://github.com/StefanKnol/Last-Return",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Stefan Knol",
+      "longDescription": "Last Return sends you 212 metres down into Kessel-9, a pumping annex sealed in 1987, to recover three survey spools left by the last crew. There is no light: all you ever see is the cloud of points your scanner paints onto the dark.\n\nSomething else is down there, and it shows only as the returns a scan leaves on its body. Stop scanning and there is nothing to see, however close it is. It plays in the browser on desktop or mobile, with difficulty levels, a map, uncharted stations and a mode for descending together with friends.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-18: almost every repo commit is co-authored by Claude (Claude Fable, Opus and Sonnet), and 37 were made by Claude directly.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "LiDAR horror game",
+        "first-person horror",
+        "browser horror game",
+        "point cloud game",
+        "scanner game",
+        "free horror game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/last-return/1.webp",
+          "alt": "The Last Return title with the field card of controls and difficulty",
+          "caption": "Title"
+        },
+        {
+          "src": "/assets/apps/last-return/2.webp",
+          "alt": "A corridor drawn only in blue scanner points",
+          "caption": "A scanned corridor"
+        },
+        {
+          "src": "/assets/apps/last-return/3.webp",
+          "alt": "The pump hall in points of light with pipes overhead",
+          "caption": "Pump hall"
+        },
+        {
+          "src": "/assets/apps/last-return/4.webp",
+          "alt": "The plan-view map of the rooms scanned so far",
+          "caption": "The map"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-18",
+        "none": true
+      }
+    },
+    {
+      "name": "Lightlane",
+      "slug": "lightlane",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by Trailblazer",
+      "description": "A free, open source 80s-style browser racer: roll a chrome ball down a track of light against the clock, where each tile color changes what the ball does.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving",
+        "Arcade"
+      ],
+      "url": "https://lightlane.kruppa.app",
+      "linkText": "Play now",
+      "icon": "🟣",
+      "added": "2026-12-18",
+      "source": "https://github.com/sergejf/lightlane",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "sergejf",
+      "longDescription": "Lightlane is an original arcade racer with an 80s look, inspired by Trailblazer (1986). You steer a chrome ball down a neon grid track against the clock, and the color of each tile speeds you up, slows you down, makes you jump or worse.\n\nRace online tracks in three difficulties with top-10 tables and the record holder's ghost, play best of three against a computer rival, learn the tiles in a 12-track tutorial, or write your own tracks as small text files and challenge a friend with a link. No account is needed. Play with a keyboard or gamepad.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-18: all 115 repo commits are co-authored by Claude Fable.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "Trailblazer game",
+        "neon racing game",
+        "ball racing game",
+        "80s arcade game",
+        "track editor",
+        "free browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/lightlane/1.webp",
+          "alt": "The Lightlane title menu over a neon grid",
+          "caption": "Title"
+        },
+        {
+          "src": "/assets/apps/lightlane/2.webp",
+          "alt": "A chrome ball rolling down a purple light track under a retro sun",
+          "caption": "Racing"
+        },
+        {
+          "src": "/assets/apps/lightlane/3.webp",
+          "alt": "The ball on a red track that ends in a gap",
+          "caption": "Mind the gap"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-18",
+        "none": true
+      }
+    },
+    {
+      "name": "Hollowcore",
+      "slug": "hollowcore",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A bullet-hell dungeon shooter",
+      "description": "A free, open source top-down bullet-hell shooter drawn like a 1990s anime film: fight nine generated floors down under a drowned city.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Roguelike"
+      ],
+      "url": "https://kevintngo.github.io/hollowcore/",
+      "linkText": "Play now",
+      "icon": "🔫",
+      "added": "2026-12-18",
+      "source": "https://github.com/kevintngo/hollowcore",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Kevin Ngo",
+      "longDescription": "In Hollowcore, Rin goes nine floors down under a drowned city to shut off its core, with an operator on the radio. Every floor is generated fresh across six zones, from the Drowned Market to the server catacombs, and mixes about fifty hand-made rooms with generated ones.\n\nDodge bullet patterns by rolling, chain kills to fill an Overdrive gauge, swap four guns, and use lightning arcs and flares. Rooms come as swarms, timed blitzes, storm cells, champion fights and generators to hold, and each zone has a hazard that hurts foes too. It plays with keyboard and mouse, a gamepad or touch.",
+      "builtWith": ["claude"],
+      "builtWithAI": "Checked 2026-12-18: all 9 repo commits are co-authored by Claude (Claude Opus and Fable).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "bullet hell game",
+        "top-down shooter",
+        "anime game",
+        "roguelite shooter",
+        "dungeon shooter",
+        "free browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/hollowcore/1.webp",
+          "alt": "Hollowcore art of Rin on a walkway facing a giant mechanical spider",
+          "caption": "Hollowcore"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-18",
+        "none": true
+      }
+    },
+    {
+      "name": "Bellweather: Bramble & the Skyfish",
+      "slug": "bellweather",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A cozy 3D cat adventure",
+      "description": "A free, open source 3D browser game: guide Bramble the cat over rooftops and canals, find lost things for the neighbors and ring four wind bells.",
+      "category": "Games",
+      "genres": [
+        "Cozy and relaxing",
+        "Adventure"
+      ],
+      "url": "https://ryanbow230.com/bellweather/play/",
+      "linkText": "Play now",
+      "icon": "🐈",
+      "added": "2026-12-18",
+      "source": "https://github.com/RyanBowie/bellweather",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Ryan Bowen",
+      "longDescription": "Bellweather follows Bramble the cat around a lantern-lit harbor town. Run over rooftops, across the canal and up to the shrine, collect 30 skyfish and ring four wind bells to light the harbor. Seven neighbors have lost something, and finding it earns fish; there are side quests, outfits for nine cats, a photo mode and a cat's-eye view.\n\nIt plays in the browser with keyboard and mouse, touch or a gamepad, and there is a single 4 MB HTML file for offline play.",
+      "builtWith": ["copilot", "codex"],
+      "builtWithAI": "Checked 2026-12-18: the README says it was built with GitHub Copilot and GPT-6.3 Astra, and every repo commit is co-authored by Copilot.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "cat game",
+        "cozy 3D game",
+        "browser adventure",
+        "harbor town game",
+        "Three.js game",
+        "free browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/bellweather/1.webp",
+          "alt": "Bramble the cat on a rooftop above a lantern-lit harbor",
+          "caption": "The harbor"
+        },
+        {
+          "src": "/assets/apps/bellweather/2.webp",
+          "alt": "Bramble in an inn courtyard with flowers and lanterns",
+          "caption": "Inn courtyard"
+        },
+        {
+          "src": "/assets/apps/bellweather/3.webp",
+          "alt": "Bramble crossing a red bridge to the shrine at night",
+          "caption": "Night at the shrine"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-18",
+        "none": true
+      }
     }
   ]
 }
