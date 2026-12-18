@@ -7529,7 +7529,6 @@
         "tested": "Windows PC, about 7 minutes; we used the dock, notch, control center and settings but didn't try the file shelf or multi-monitor"
       },
       "pick": "A Mac-style dock and control center for Windows that goes away cleanly when you quit.",
-      "featured": true,
       "tagline": "A Mac-style dock and control center for Windows 11.",
       "featureText": "Swaps the taskbar for a dock with live window previews, adds a notch for the time, music, volume and notifications, and a glass control center. It is a portable zip that never changes Windows system files, so closing it puts Windows back exactly as it was. Free and open source.",
       "featureImage": "/assets/apps/fluidwin/feature.webp"
@@ -10945,6 +10944,10 @@
     {
       "name": "Mirli",
       "slug": "mirli",
+      "featured": true,
+      "tagline": "A local studio for AI sound effects, music, songs and voices.",
+      "featureText": "Describe a sound effect or a piece of music, give it lyrics for a song or a script to voice, then arrange it all on a multi-track timeline and export. It runs open models on your own GPU with no account and no credits, and works offline once a model is downloaded. Free and open source.",
+      "featureImage": "/assets/apps/mirli/1.webp",
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to ElevenLabs and Suno",
@@ -19951,6 +19954,10 @@
     {
       "name": "rustyfiles",
       "slug": "rustyfiles",
+      "featured": true,
+      "tagline": "A fast file manager for Windows and Mac that never freezes.",
+      "featureText": "Tabs, dual panes, a picture grid, archives you browse like folders and instant previews, built in Rust so slow drives and huge folders never lock up the window. A daily replacement for File Explorer and the Finder whose installers update themselves. Free and open source.",
+      "featureImage": "/assets/apps/rustyfiles/2.webp",
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to Windows File Explorer and the Finder",
@@ -21410,7 +21417,6 @@
         "tested": "Windows PC with the dashboard in a phone-sized browser window, about 6 minutes; we didn't try it on a real phone over Wi-Fi or use Lock and Sleep"
       },
       "pick": "Turns a spare phone into a private desk dashboard and control deck for your PC.",
-      "featured": true,
       "tagline": "Turn a spare phone into a desk dashboard for your PC.",
       "featureText": "Shows the time, weather, what is playing and your system stats on an old phone or tablet, with big buttons to open apps, switch windows, change the volume or lock the PC. It runs on your own computer with no account and no cloud. Free and open source.",
       "featureImage": "/assets/apps/dockly/1.webp"
@@ -22281,6 +22287,10 @@
     {
       "name": "Layby",
       "slug": "layby",
+      "featured": true,
+      "tagline": "Streaming, live TV and lyrics on your Android Auto screen while parked.",
+      "featureText": "Puts your streaming services, your own live TV playlists with a TV guide, and Spotify lyrics in time with the music on the car's Android Auto display, for when you are waiting or charging. The picture hides as soon as the car moves, with no way to turn that off. Free and open source.",
+      "featureImage": "/assets/apps/layby/1.webp",
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to CarStream and AA Mirror",
@@ -28316,6 +28326,10 @@
     {
       "name": "trainsworld",
       "slug": "trainsworld",
+      "featured": true,
+      "tagline": "Build train, bus and ferry lines anywhere on Earth.",
+      "featureText": "Lay track and stations on a real world map, from New York to Tokyo, and watch the game work out trip by trip who rides your lines and who drives. A tutorial gets your first line running, and a sandbox mode lets you build freely. Free in your browser and open source.",
+      "featureImage": "/assets/apps/trainsworld/1.webp",
       "group": "open",
       "owner": "Open source",
       "price": "Free",
