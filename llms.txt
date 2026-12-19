@@ -162,7 +162,6 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 ## News
 
-- [What ChatGPT sends people to: browser games, a train map and smartwatch faces](https://remadebyai.com/news/what-chatgpt-recommends-2026-12/): 2026-12-18
 - [New this week: 42 AI-built apps and games, from a free Microsoft Office lookalike to a Tokyo subway you can drive](https://remadebyai.com/news/new-this-week-2026-12-18/): 2026-12-18
 - [New this week: 52 AI-built apps and games, from a OneNote you keep on your own disk to a Wild West you can ride across](https://remadebyai.com/news/new-this-week-2026-12-12/): 2026-12-12
 - [Steam's AI label counts AI art, not AI code. Here are 245 games where AI wrote the code](https://remadebyai.com/news/steam-ai-label-misses-code-2026-12/): 2026-12-11
