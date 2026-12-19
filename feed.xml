@@ -6,8 +6,18 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 18 Dec 2026 20:41:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 04:10:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>What ChatGPT sends people to: browser games, a train map and smartwatch faces</title>
+    <link>https://remadebyai.com/news/what-chatgpt-recommends-2026-12/</link>
+    <guid isPermaLink="true">https://remadebyai.com/news/what-chatgpt-recommends-2026-12/</guid>
+    <pubDate>Sat, 19 Dec 2026 04:10:00 GMT</pubDate>
+    <dc:creator>Dennis Baker</dc:creator>
+    <category>News</category>
+    <category>Analysis</category>
+    <description>For 12 days we tracked every visit ChatGPT sent to RemadeByAI that ended in a click on an app. Half were games, most were free things that run in a browser, and two listings got a third of the visits. Here is the list, and the caveats.</description>
+  </item>
   <item>
     <title>New this week: 42 AI-built apps and games, from a free Microsoft Office lookalike to a Tokyo subway you can drive</title>
     <link>https://remadebyai.com/news/new-this-week-2026-12-18/</link>
