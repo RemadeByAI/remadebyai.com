@@ -17,6 +17,7 @@ const ROOT = __dirname;
 const SITE = 'https://remadebyai.com';
 const NEW_ON_HOME = 6;
 const NEW_PAGE_ITEMS = 60; // /new/ shows only the newest listings, so the page stays light
+const FEATURED_MAX = 5; // Featured rotates through at most 5 apps, 2 shown per visit (owner, 2026-12-19).
 const FEATURE_EMUKEY_APPS = false; // EmuKey's own apps stay out of Featured until they are out of beta (owner, 2026-12-09).
 const GROUPS = { emukey: 'EmuKey app', open: 'Open source', indie: 'Independent' }; // indie = closed source, not by EmuKey
 const PLATFORMS = ['Windows', 'macOS', 'Linux', 'Web', 'iOS', 'Android'];
@@ -1835,7 +1836,11 @@ ${foot}`);
   home = replaceRegion(home, 'stats', `${software.length} apps in ${categories.length} categories · ${games.length} games in ${genres.length} genres`);
   // Each app shows once on the home page: featured, then popular, then new arrivals, then picks (design review, 2026-12-11).
   const shownOnHome = new Set(apps.filter(a => a.featured).map(a => a.slug));
-  home = replaceRegion(home, 'featured', featured(apps.filter(a => a.featured)));
+  // Featured is a small pool of the top picks by outbound clicks (owner, 2026-12-19: "a top 5 or
+  // something" that rotates); the home page shows 2 of them at random on each visit.
+  const featuredApps = apps.filter(a => a.featured);
+  if (featuredApps.length > FEATURED_MAX) throw new Error(`${featuredApps.length} apps are featured; keep it to ${FEATURED_MAX} (FEATURED_MAX in build.js).`);
+  home = replaceRegion(home, 'featured', featured(featuredApps));
   home = replaceRegion(home, 'popular', homePopular(apps, shownOnHome));
   const newOnHome = newest.filter(a => !shownOnHome.has(a.slug)).slice(0, NEW_ON_HOME);
   newOnHome.forEach(a => shownOnHome.add(a.slug));

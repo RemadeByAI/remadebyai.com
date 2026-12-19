@@ -7463,6 +7463,7 @@
       "added": "2026-11-23",
       "name": "FluidWin",
       "slug": "fluidwin",
+      "featured": true,
       "alternative": "Alternative to the Windows 11 taskbar",
       "description": "Reshapes Windows 11 with a dock that replaces the taskbar, a notch that shows the time, volume, music and notifications, and a glass control center. Close it and Windows goes back exactly as it was.",
       "category": "Utilities",
@@ -13677,6 +13678,10 @@
       "added": "2026-11-25",
       "name": "Brushwild",
       "slug": "brushwild",
+      "featured": true,
+      "tagline": "An open-world action RPG drawn in ballpoint and colored pencil.",
+      "featureText": "Pick a sword, spell or bow class, grow a skill tree, chase loot and clear dungeons across a world that looks hand-drawn in pen and pencil on cream paper. It plays in your browser with a mouse and keyboard, a gamepad or touch on a phone. Free and open source.",
+      "featureImage": "/assets/apps/brushwild/1.webp",
       "alternative": "Inspired by action RPGs",
       "description": "An open-world action RPG drawn in ballpoint and colored pencil, in your browser on desktop, phone or gamepad. Classes, skill tree, loot and dungeons.",
       "category": "Games",
@@ -19956,7 +19961,6 @@
     {
       "name": "rustyfiles",
       "slug": "rustyfiles",
-      "featured": true,
       "tagline": "A fast file manager for Windows and Mac that never freezes.",
       "featureText": "Tabs, dual panes, a picture grid, archives you browse like folders and instant previews, built in Rust so slow drives and huge folders never lock up the window. A daily replacement for File Explorer and the Finder whose installers update themselves. Free and open source.",
       "featureImage": "/assets/apps/rustyfiles/2.webp",
@@ -21354,6 +21358,7 @@
     {
       "name": "Dockly",
       "slug": "dockly",
+      "featured": true,
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to Stream Deck",
@@ -28328,7 +28333,6 @@
     {
       "name": "trainsworld",
       "slug": "trainsworld",
-      "featured": true,
       "tagline": "Build train, bus and ferry lines anywhere on Earth.",
       "featureText": "Lay track and stations on a real world map, from New York to Tokyo, and watch the game work out trip by trip who rides your lines and who drives. A tutorial gets your first line running, and a sandbox mode lets you build freely. Free in your browser and open source.",
       "featureImage": "/assets/apps/trainsworld/1.webp",
