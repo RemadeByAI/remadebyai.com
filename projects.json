@@ -13682,7 +13682,7 @@
       "tagline": "An open-world action RPG drawn in ballpoint and colored pencil.",
       "featureText": "Pick a sword, spell or bow class, grow a skill tree, chase loot and clear dungeons across a world that looks hand-drawn in pen and pencil on cream paper. It plays in your browser with a mouse and keyboard, a gamepad or touch on a phone. Free and open source.",
       "featureImage": "/assets/apps/brushwild/1.webp",
-      "alternative": "Inspired by action RPGs",
+      "alternative": "Inspired by Diablo-style action RPGs",
       "description": "An open-world action RPG drawn in ballpoint and colored pencil, in your browser on desktop, phone or gamepad. Classes, skill tree, loot and dungeons.",
       "category": "Games",
       "genres": [
@@ -13707,7 +13707,10 @@
         "Diablo-like",
         "open world",
         "hand-drawn",
+        "pencil drawn",
+        "procedural RPG",
         "browser game",
+        "free RPG",
         "loot"
       ],
       "similar": [

@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-19T10:01",
+ "updated": "2026-12-19T22:00",
  "days": 7,
  "apps": [
   "fluidwin",
   "trainsworld",
-  "arcdockwin",
   "brushwild",
+  "arcdockwin",
   "glassshell",
   "compositor",
-  "concat",
   "harbor-dock",
   "dockly",
-  "podium",
+  "concat",
+  "wrist-canvas",
   "tiny-little-office",
-  "tokyo-subway-simulator"
+  "podium"
  ]
 }
