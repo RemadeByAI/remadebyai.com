@@ -550,12 +550,12 @@
         "summary": "PhotoCraft got press attention as part of the ArtCraft suite, a set of AI-built, open-source stand-ins for Adobe apps. Reviewers like that it is free, needs no account or internet connection, and looks familiar to Photoshop users. Hands-on testing of early alpha builds found real problems: no HEIC support, unreliable selections, and trouble saving layered files on a Mac. Coverage also raises wider questions about the quality, security and copyright status of code written mostly by AI.",
         "praise": [
           "Free and open source, with no account or cloud subscription needed",
-          "Familiar Photoshop-style layout that handles basic edits like colour correction and titles",
+          "Familiar Photoshop-style layout that handles basic edits like color correction and titles",
           "Broad feature list for an alpha, including layers, masks and PSD handling"
         ],
         "complaints": [
           "Early alpha builds had bugs with selections, moving objects and saving",
-          "Could not open HEIC photos and was not optimised for Macs in testing",
+          "Could not open HEIC photos and was not optimized for Macs in testing",
           "Doubts about the quality, security and copyright status of AI-written code"
         ],
         "sources": [
@@ -982,7 +982,7 @@
         ],
         "complaints": [
           "Trimming and extended timeline editing work poorly",
-          "Confusing colour coding for trim modes",
+          "Confusing color coding for trim modes",
           "Very early alpha; reviewers doubt professionals will rely on AI-built software yet"
         ],
         "sources": [
@@ -1873,7 +1873,7 @@
         "complaints": [
           "Opening real InDesign .indd files is still unproven",
           "IDML compatibility only shown with files it created itself",
-          "Some behaviour differs from InDesign"
+          "Some behavior differs from InDesign"
         ],
         "sources": [
           {
@@ -3480,7 +3480,7 @@
         "complaints": [
           "English only, which made it hard for non-English players",
           "Some skepticism that the rebuild really took only a weekend",
-          "Coverage centres on the AI story more than long-term play"
+          "Coverage centers on the AI story more than long-term play"
         ],
         "sources": [
           {
@@ -3692,7 +3692,7 @@
       "license": "MIT",
       "price": "Free",
       "maker": "Bill Chan",
-      "longDescription": "On the street the car hovers a hand's width off the road; in the air it holds altitude through five lanes of sky traffic up to a spire 1,418 metres high. There are four time trials with medals, 31 hidden data shards, a city map and a radio. Rain, lightning and a score that builds with speed are all made at runtime.\n\nIt runs on three.js with WebGPU and a WebGL2 fallback, and works with keyboard, gamepad or touch, with a lighter mode for phones.",
+      "longDescription": "On the street the car hovers a hand's width off the road; in the air it holds altitude through five lanes of sky traffic up to a spire 1,418 meters high. There are four time trials with medals, 31 hidden data shards, a city map and a radio. Rain, lightning and a score that builds with speed are all made at runtime.\n\nIt runs on three.js with WebGPU and a WebGL2 fallback, and works with keyboard, gamepad or touch, with a lighter mode for phones.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says it was built over a weekend in October 2026 with Claude Code running Claude Opus 5.5: the maker set the direction and reviewed every pass, and the model wrote the code, the shaders and the Blender pipelines.",
       "aiLevel": "AI-built",
@@ -6025,7 +6025,7 @@
       ],
       "whatPeopleSay": {
         "checked": "2026-11-23",
-        "summary": "Steam players are broadly positive about Meet Claude. They describe it as a short, thought-provoking satire whose design makes you feel your growing reliance on the AI helper, and many recommend playing it once. Criticism centres on tiring side quests, confusing word puzzles, a story some found predictable, and its heavy use of generative AI. All of the coverage comes from Steam user reviews and a game aggregator. We found no press reviews.",
+        "summary": "Steam players are broadly positive about Meet Claude. They describe it as a short, thought-provoking satire whose design makes you feel your growing reliance on the AI helper, and many recommend playing it once. Criticism centers on tiring side quests, confusing word puzzles, a story some found predictable, and its heavy use of generative AI. All of the coverage comes from Steam user reviews and a game aggregator. We found no press reviews.",
         "praise": [
           "Thought-provoking take on how dependent people become on AI",
           "Players say the story is the strongest part",
@@ -7210,7 +7210,7 @@
       "name": "Starfall",
       "slug": "starfall",
       "alternative": "Inspired by Homeworld",
-      "description": "A 3D space real-time strategy game in the browser: build and command fleets from scouts to a two-kilometre mothership in full 3D, against a computer opponent.",
+      "description": "A 3D space real-time strategy game in the browser: build and command fleets from scouts to a two-kilometer mothership in full 3D, against a computer opponent.",
       "pick": "Homeworld-style 3D space strategy in your browser, every ship and nebula drawn by code.",
       "category": "Games",
       "genres": [
@@ -9743,7 +9743,7 @@
           "Imports an existing Sonarr or Radarr setup without changing it, so it is easy to try side by side"
         ],
         "complaints": [
-          "Very young, with many releases a day at launch, so behaviour can change",
+          "Very young, with many releases a day at launch, so behavior can change",
           "Relies on a metadata server run and paid for by the maker",
           "Doubts about long-term maintenance of a largely AI-written project",
           "Some feel the separate *arr apps exist for good reasons"
@@ -10398,7 +10398,7 @@
       ],
       "whatPeopleSay": {
         "checked": "2026-11-23",
-        "summary": "The only feedback so far comes from players on itch.io, mostly fellow entrants in the AI Browser Game Jam 3, where it ranked first overall from 14 ratings. Players enjoyed the fast matches, the depth and the tutorial, and several called it their favourite entry. The common criticism is balance: difficulty jumps after level 5, the tank AI wanders, and the mix of clicker and RTS can feel busy. Coverage is thin and limited to jam comments.",
+        "summary": "The only feedback so far comes from players on itch.io, mostly fellow entrants in the AI Browser Game Jam 3, where it ranked first overall from 14 ratings. Players enjoyed the fast matches, the depth and the tutorial, and several called it their favorite entry. The common criticism is balance: difficulty jumps after level 5, the tank AI wanders, and the mix of clicker and RTS can feel busy. Coverage is thin and limited to jam comments.",
         "praise": [
           "Fast, action-packed matches",
           "Deeper strategy than expected for a jam game",
@@ -11441,7 +11441,7 @@
       ],
       "whatPeopleSay": {
         "checked": "2026-11-24",
-        "summary": "The feedback comes from players on itch.io, mostly fellow entrants in the AI Browser Game Jam 5, where it tied for 4th place overall from 24 ratings. Players like the satisfying colour change of the sugar, the voices and sound, and the double meaning of the theme, and several called it polished. Criticism is mild: the first dish is the hardest, the hint to keep the torch moving comes too late, and the core action can feel slow or repetitive after a few plates. Coverage is limited to jam comments.",
+        "summary": "The feedback comes from players on itch.io, mostly fellow entrants in the AI Browser Game Jam 5, where it tied for 4th place overall from 24 ratings. Players like the satisfying color change of the sugar, the voices and sound, and the double meaning of the theme, and several called it polished. Criticism is mild: the first dish is the hardest, the hint to keep the torch moving comes too late, and the core action can feel slow or repetitive after a few plates. Coverage is limited to jam comments.",
         "praise": [
           "Very satisfying sugar that browns exactly where the flame goes",
           "Good voice acting and sound design",
@@ -16411,7 +16411,7 @@
       ],
       "maker": "Toritan",
       "icon": "🎹",
-      "longDescription": "Every note is calculated sample by sample inside the browser's AudioWorklet: a hammer striking stiff, slightly inharmonic strings for the piano, plucked strings with a body for guitar, koto, harp and shamisen, bowed strings for violin and cello, air jets and reeds for flute, clarinet and trumpet, and resonators for marimba, vibraphone and bells. There are no recordings in it.\n\nPlay with the on-screen keys or the computer keyboard, change brightness, decay and reverb, or turn on a headphone 3D mode that puts the piano about a metre in front of you. Drop a General MIDI file on the page and it is played with all 128 GM sounds and the drum kit mapped to the models. The piano was tuned against Steinway and Yamaha recordings and the drums against an open drum sample set. The page is in Japanese with an English summary.",
+      "longDescription": "Every note is calculated sample by sample inside the browser's AudioWorklet: a hammer striking stiff, slightly inharmonic strings for the piano, plucked strings with a body for guitar, koto, harp and shamisen, bowed strings for violin and cello, air jets and reeds for flute, clarinet and trumpet, and resonators for marimba, vibraphone and bells. There are no recordings in it.\n\nPlay with the on-screen keys or the computer keyboard, change brightness, decay and reverb, or turn on a headphone 3D mode that puts the piano about a meter in front of you. Drop a General MIDI file on the page and it is played with all 128 GM sounds and the drum kit mapped to the models. The piano was tuned against Steinway and Yamaha recordings and the drums against an open drum sample set. The page is in Japanese with an English summary.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says the code was written by Claude in Claude Code, with the author playing it by ear many times and Claude tracing each complaint against real piano recordings to fix it. Checked 2026-11-28: 8 of 12 commits carry Claude co-author lines.",
       "aiLevel": "AI-built",
@@ -18454,7 +18454,7 @@
           "Gizmodo said the game is \"really coming together nicely\"."
         ],
         "complaints": [
-          "Coverage centres on the maker's day job, not the game itself."
+          "Coverage centers on the maker's day job, not the game itself."
         ],
         "sources": [
           {
@@ -29196,7 +29196,7 @@
       "license": "MIT",
       "maker": "Andrea Acanfora",
       "icon": "🏝️",
-      "longDescription": "The whole Isola di San Pietro (Carloforte, Sardinia), 50.9 square kilometres, rebuilt in Three.js from open data: 1-metre LiDAR terrain, orthophotos and every building footprint on the island. Walk or roam with WASD and the mouse through Carloforte's streets and port, the countryside's dry-stone walls and the cliffs of Capo Sandalo, with a map (M) and a time-of-day control (Y) for sunsets and night.\n\nOn a phone, hold it sideways for a joystick. The first load fetches 30 to 60 MB and the rest streams in as you move.",
+      "longDescription": "The whole Isola di San Pietro (Carloforte, Sardinia), 50.9 square kilometers, rebuilt in Three.js from open data: 1-meter LiDAR terrain, orthophotos and every building footprint on the island. Walk or roam with WASD and the mouse through Carloforte's streets and port, the countryside's dry-stone walls and the cliffs of Capo Sandalo, with a map (M) and a time-of-day control (Y) for sunsets and night.\n\nOn a phone, hold it sideways for a joystick. The first load fetches 30 to 60 MB and the rest streams in as you move.",
       "builtWith": ["claude"],
       "builtWithAI": "109 of its 136 commits are co-authored by Claude (checked 2026-12-08).",
       "aiLevel": "AI-built",
@@ -35679,7 +35679,7 @@
       ],
       "license": "MIT",
       "maker": "Stefan Knol",
-      "longDescription": "Last Return sends you 212 metres down into Kessel-9, a pumping annex sealed in 1987, to recover three survey spools left by the last crew. There is no light: all you ever see is the cloud of points your scanner paints onto the dark.\n\nSomething else is down there, and it shows only as the returns a scan leaves on its body. Stop scanning and there is nothing to see, however close it is. It plays in the browser on desktop or mobile, with difficulty levels, a map, uncharted stations and a mode for descending together with friends.",
+      "longDescription": "Last Return sends you 212 meters down into Kessel-9, a pumping annex sealed in 1987, to recover three survey spools left by the last crew. There is no light: all you ever see is the cloud of points your scanner paints onto the dark.\n\nSomething else is down there, and it shows only as the returns a scan leaves on its body. Stop scanning and there is nothing to see, however close it is. It plays in the browser on desktop or mobile, with difficulty levels, a map, uncharted stations and a mode for descending together with friends.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-12-18: almost every repo commit is co-authored by Claude (Claude Fable, Opus and Sonnet), and 37 were made by Claude directly.",
       "aiLevel": "AI-built",

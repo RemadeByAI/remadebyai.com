@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-19T22:00",
+ "updated": "2026-12-20T10:01",
  "days": 7,
  "apps": [
   "fluidwin",
-  "trainsworld",
   "brushwild",
   "arcdockwin",
+  "trainsworld",
   "glassshell",
-  "compositor",
-  "harbor-dock",
-  "dockly",
   "concat",
+  "harbor-dock",
+  "rustyfiles",
+  "dockly",
   "wrist-canvas",
-  "tiny-little-office",
-  "podium"
+  "compositor",
+  "nota"
  ]
 }
