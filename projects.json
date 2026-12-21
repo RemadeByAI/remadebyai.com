@@ -13698,7 +13698,7 @@
       ],
       "maker": "Kevin Ngo",
       "icon": "✎",
-      "longDescription": "Pick one of three classes (the sword-and-shield Warden, the spell-casting Emberwright or the bow-wielding Strider), grow a seven-branch skill tree, chase loot through five rarities and clear dungeons across a procedural world. Every pixel is drawn by shaders to look like pen hatching and pencil on cream paper, with night falling as a darker layer of ink.\n\nThe whole game is a single small HTML file. It plays with mouse and keyboard, a gamepad, or touch controls on a phone held either way.",
+      "longDescription": "Pick one of three classes (the sword-and-shield Warden, the spell-casting Emberwright or the bow-wielding Strider), grow a seven-branch skill tree, chase loot through five rarities and clear dungeons across a procedural world. Every pixel is drawn by shaders to look like pen hatching and pencil on cream paper, with night falling as a darker layer of ink.\n\nIt is a small download (about 600 KB when we checked on December 21, 2026) and plays with mouse and keyboard, a gamepad, or touch controls on a phone held either way.",
       "builtWith": ["claude"],
       "builtWithAI": "Checked 2026-11-25: all 17 commits are co-authored by Claude (13 by Fable 5.2, 4 by Opus 5.5).",
       "aiLevel": "AI-built",
@@ -13734,7 +13734,7 @@
         }
       ],
       "whatPeopleSay": {
-        "checked": "2026-12-09",
+        "checked": "2026-12-21",
         "none": true
       }
     },

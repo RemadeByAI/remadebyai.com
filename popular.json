@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:01",
+ "updated": "2026-12-21T10:00",
  "days": 7,
  "apps": [
   "fluidwin",
@@ -7,10 +7,10 @@
   "arcdockwin",
   "trainsworld",
   "glassshell",
-  "concat",
+  "dockly",
   "harbor-dock",
   "rustyfiles",
-  "dockly",
+  "concat",
   "wrist-canvas",
   "compositor",
   "nota"
