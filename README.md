@@ -2,6 +2,8 @@
 
 RemadeByAI is EmuKey LLC's directory of AI-assisted apps and alternatives to familiar software: everyday tools, rebuilt around the way people actually work.
 
+The site itself is built with AI: its pages, build script and data checks were written with Claude Code (Anthropic), and every change is reviewed before it goes live.
+
 This is a static site served by GitHub Pages from the `main` branch at https://remadebyai.com. The pages are generated from `projects.json` by a small build script that needs only Node.js 18+ (no packages).
 
 ## Adding or editing an app
