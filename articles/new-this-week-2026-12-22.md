@@ -1,6 +1,6 @@
 ---
 title: "New this week: 67 AI-built apps and games, from an open source Skydive rival to a jet flight through oil paintings"
-description: From Saturday, December 19 to Tuesday, December 22, RemadeByAI added 41 apps and 26 games, our biggest batch yet. Here are the ones worth trying first, from Opensky and Pagefern to Black Ice and Low Sun.
+description: From Saturday, December 19 to Tuesday, December 22, RemadeByAI added 41 apps and 26 games. Here are the ones worth trying first, from Opensky and Pagefern to Black Ice and Low Sun.
 published: 2026-12-22T02:16:00-06:00
 section: Weekly roundup
 image: /assets/news/new-this-week-2026-12-22/lead.jpg

@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-22 1:40 AM Central (handoff to another Claude Code account) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-22 2:30 AM Central (triple hunt and weekly roundup live) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -11,6 +11,13 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
+
+### Current state (2026-12-22 2:30 AM Central, after the triple hunt)
+
+- **Read first:** dpb1999/claude-memory memory/global-rules.md and memory/remadebyai.md. They win over this file. Full auto is still always on.
+- **main is live: 679 listings, 291 games.** Hunts 39 to 41 (one "triple hunt", +67: 41 apps, 26 games) and the roundup "New this week" for Dec 19-22 (`/news/new-this-week-2026-12-22/`). The next roundup covers Dec 23 onward.
+- **How it was checked:** README, license, commits and AI trailers for each; browser games were opened to see that they load. Apps were not installed. Outside coverage was found only for Opensky; re-check the others in a few weeks. Notes, held and skipped finds: project-files/app-hunt/2026-12-22-hunt-39-41.md.
+- **Next:** check the Fri Dec 25 weekly email; Mon Dec 28 link check (recheck Casa de Gemas and Markdown Studio); DesktopWiki's beta ends Dec 31, so check its listing.
 
 ### Current state (2026-12-22 1:40 AM Central, handoff to another Claude account)
 
