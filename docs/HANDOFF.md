@@ -19,7 +19,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - **Since Dec 16:** hunts 36 to 38, weekly roundup Dec 13-18, Featured is now a rotating pool of 5, About and README say the site is built with Claude Code, the ChatGPT referrals story was removed (don't write it again), and three listings whose repos are gone were removed (Open Source Barware, GliderX, moon-note).
 - **Next:** weekly roundup from Dec 19; check the Fri Dec 25 weekly email; Mon Dec 28 link check (recheck Casa de Gemas and Markdown Studio); DesktopWiki's beta ends Dec 31, so check its listing; 27 listings still have no screenshots.
 - **GitHub schedules run late:** the Dec 21 link check ran at 4:07 PM Central. Wait until evening before calling a run skipped.
-- **Branches:** keep `claude/de-inside-look-aside`. The `promo/2026-12-19-pm` to `promo/2026-12-21-pm` branches are merged and can go once the owner taps the delete card.
+- **Branches:** keep `claude/de-inside-look-aside`. All merged branches were deleted on Dec 22.
 
 ### Current state (2026-12-16 2:45 PM Central, handoff to another Claude Code account)
 
