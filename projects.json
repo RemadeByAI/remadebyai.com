@@ -21854,7 +21854,7 @@
       "icon": "🖥️",
       "tile": "",
       "added": "2026-12-04",
-      "longDescription": "rustytsc connects a Linux desktop to Windows machines over RDP and tries to behave like Windows' own mstsc.exe: one fullscreen surface per monitor, the familiar connection bar, standard .rdp files and mstsc-style command-line options. It is written in Rust on top of FreeRDP 3 and draws with the GPU, including H.264 video decoding.\n\nAlready working: windowed and fullscreen sessions on one or several monitors, HiDPI, keyboard and mouse, remote audio and microphone, shared drives, printers and a rich clipboard. RD Gateway, Entra ID sign-in, RemoteApp and a GTK connection dialog are planned. It is early development, built by someone who remotes into Windows servers all day.",
+      "longDescription": "rustytsc connects a Linux desktop to Windows machines over RDP and tries to behave like Windows' own mstsc.exe: one fullscreen surface per monitor, the familiar connection bar, standard .rdp files and mstsc-style command-line options. It is written in Rust on top of FreeRDP 3 and draws with the GPU, including H.264 video decoding.\n\nSince December it also has a connection manager for many servers, with groups, search, tabs and an encrypted file for saved connections, and it can open RemoteApp programs in windows of their own. Remote audio and microphone, shared drives, printers and the clipboard work too. The maker remotes into Windows servers all day. The remote desktops in the pictures are drawn examples, as the project notes; the windows around them are the real app.",
       "builtWith": ["claude"],
       "builtWithAI": "The README says the project is \"entirely vibe coded with Claude\": the maker is a C# developer who has never written Rust, and Claude writes the code, tests and docs. 192 of its 197 commits are co-authored by Claude.",
       "aiLevel": "AI-built",
@@ -21866,6 +21866,33 @@
         "freerdp",
         "linux",
         "multi-monitor"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/rustytsc/1.webp",
+          "alt": "rustytsc connection manager with a Windows session open in a tab",
+          "caption": "Connection manager"
+        },
+        {
+          "src": "/assets/apps/rustytsc/2.webp",
+          "alt": "A RemoteApp program in its own window on a Linux desktop",
+          "caption": "RemoteApp"
+        },
+        {
+          "src": "/assets/apps/rustytsc/3.webp",
+          "alt": "Details of a saved server in the connection manager",
+          "caption": "Saved connection"
+        },
+        {
+          "src": "/assets/apps/rustytsc/4.webp",
+          "alt": "The session menu with full screen and sizing options",
+          "caption": "Session menu"
+        },
+        {
+          "src": "/assets/apps/rustytsc/5.webp",
+          "alt": "rustytsc preferences",
+          "caption": "Preferences"
+        }
       ],
       "whatPeopleSay": {
         "checked": "2026-12-04",
@@ -30467,7 +30494,18 @@
         "samsung tablet"
       ],
       "tile": "",
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "/assets/apps/science-notes/1.webp",
+          "alt": "The maker's feature tour with handwritten physics notes and pen colors",
+          "caption": "Feature tour (drawn example)"
+        },
+        {
+          "src": "/assets/apps/science-notes/2.webp",
+          "alt": "A Bloch sphere and a quantum circuit in the feature tour",
+          "caption": "Quantum tools (drawn example)"
+        }
+      ],
       "added": "2026-12-09",
       "whatPeopleSay": {
         "checked": "2026-12-09",
