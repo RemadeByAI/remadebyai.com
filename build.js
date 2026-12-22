@@ -45,6 +45,9 @@ const REMOVED_APPS = {
   'taskbar-timer': ['/categories/productivity/', 'Productivity apps'], // repo gone (404), removed 2026-12-09
   'frontier-command': ['/games/rts/', 'Real-time strategy games'], // site and repo gone (404), removed 2026-12-11
   'bagel': ['/categories/audio/', 'Audio apps'], // repo gone (404), removed 2026-12-11
+  'open-source-barware': ['/categories/business/', 'Business apps'], // repo gone (404), removed 2026-12-21
+  'gliderx': ['/games/flight/', 'Flight games'], // repo gone (404), removed 2026-12-21
+  'moon-note': ['/categories/health-and-fitness/', 'Health and fitness apps'], // site and repo gone (404), removed 2026-12-21
 };
 const GENERATED_DIRS = ['apps', 'categories', 'new', 'about', 'list', 'badge', 'alternatives', 'platforms', 'games', 'news', 'editorial', 'picks', 'press', 'reviews', 'built-with', 'request-change'];
 

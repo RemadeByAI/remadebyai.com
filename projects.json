@@ -433,81 +433,6 @@
       ]
     },
     {
-      "name": "Open Source Barware",
-      "group": "open",
-      "owner": "Open source",
-      "alternative": "Alternative to paid bar inventory software",
-      "description": "Local-first bar inventory software for counting stock and tracking usage, licensed GPLv3.",
-      "category": "Business",
-      "url": "https://opensourcebarware.com/",
-      "linkText": "Visit site",
-      "icon": "▥",
-      "tile": "bar",
-      "added": "2026-11-21",
-      "license": "GPL-3.0",
-      "price": "Free",
-      "download": "https://opensourcebarware.com/download",
-      "platforms": [
-        "Windows",
-        "macOS"
-      ],
-      "maker": "Richard B. Jamison",
-      "source": "https://github.com/RichardBJamison/open-source-barware",
-      "longDescription": "Walk your shelves and say what you see (\"Tito's, half. Jameson, full.\") and Open Source Barware builds the count sheet, prices every bottle and tells you what's short and what to reorder. Import last week's sales from your POS and it flags bottles that came up short.\n\nIt runs on your own Mac or Windows laptop, works without internet or AI (AI is optional, for reading invoice photos), counts in English or Spanish and can run several locations. There is a sample bar to try in the browser. It is free with no paid tier, under GPLv3.",
-      "builtWith": ["claude"],
-      "builtWithAI": "The maker says AI is what let people from the bar trade build the tool themselves. The GitHub repo keeps CLAUDE.md and AGENTS.md files for AI coding agents, and 56 of its 249 commits (checked 2026-11-22) are co-authored by Claude.",
-      "aiLevel": "AI-built",
-      "whatPeopleSay": {
-        "checked": "2026-11-23",
-        "summary": "Most of the discussion comes from one Hacker News thread, and it was largely skeptical. Some commenters saw it as a possible free alternative to paid bar inventory services. Others questioned why invoice reading needs a cloud AI, called it a thin layer over a spreadsheet, and said the polished, AI-written website made the project harder to trust. A Product Hunt launch drew only a handful of upvotes and one positive comment.",
-        "praise": [
-          "Could replace paid bar inventory subscriptions",
-          "Local-first design, with the cloud used only for reading invoice photos",
-          "Interface looks polished"
-        ],
-        "complaints": [
-          "Uses cloud AI for invoice reading when local OCR could do the job",
-          "Seen by some as a spreadsheet with an opinionated front end",
-          "Marketing site felt AI-generated and short on a plain description of what the program does",
-          "No iPad or mobile app for counting stock behind the bar"
-        ],
-        "sources": [
-          {
-            "title": "Open Source Barware: free, local-first bar inventory software (GPLv3)",
-            "site": "Hacker News",
-            "url": "https://hn.algolia.com/api/v1/items/48837809",
-            "date": "2026-07-08",
-            "quote": "Why does it need cloud AI to read invoices? Basic foss OCR can do this very well, so too the most basic local AI.",
-            "who": "sandworm101",
-            "points": "34 points"
-          },
-          {
-            "title": "Open Source Barware: free, local-first bar inventory software (GPLv3)",
-            "site": "Hacker News",
-            "url": "https://hn.algolia.com/api/v1/items/48837809",
-            "date": "2026-07-08",
-            "quote": "It's hopefully an alternative to paying a company like Orca $200/mo.",
-            "who": "adamsiem"
-          },
-          {
-            "title": "opensourcebarware free bar inventory",
-            "site": "Product Hunt",
-            "url": "https://www.producthunt.com/products/opensourcebarware-free-bar-inventory",
-            "quote": "Love that it stays local-first and only pings the cloud when you snap an invoice photo",
-            "who": "Sefa",
-            "points": "4 upvotes"
-          }
-        ]
-      },
-      "screenshots": [
-        {
-          "src": "/assets/apps/open-source-barware/1.webp",
-          "alt": "Count your bar by talking: spoken bottle levels turned into a priced count sheet",
-          "caption": "Count by talking"
-        }
-      ]
-    },
-    {
       "name": "PhotoCraft",
       "group": "open",
       "owner": "Open source",
@@ -29983,55 +29908,6 @@
       }
     },
     {
-      "name": "GliderX: Water Rift",
-      "slug": "gliderx",
-      "group": "open",
-      "owner": "Open source",
-      "price": "Free",
-      "alternative": "A high-speed ground-effect glider game",
-      "description": "Skim a mirror-hulled glider over an ocean, through canyon rifts and across a desert at up to 2000 km/h, and briefly 15 000 km/h.",
-      "category": "Games",
-      "url": "https://gliderx.neuraldeep.ru",
-      "linkText": "Play now",
-      "source": "https://github.com/vakovalskii/gliderx",
-      "genres": [
-        "Flight",
-        "Racing and driving"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "license": "MIT",
-      "maker": "Valerii Kovalskii",
-      "icon": "🛩️",
-      "longDescription": "A three.js browser game about a ground-effect glider: the lower you fly, the faster you go. Over water you can knife into wave crests, hold the boost at 2000 km/h to trigger a mega-boost, and cool the overheating hull with spray. The ocean is an FFT simulation, and there is a procedural music playlist.\n\nIt needs a desktop with keyboard, mouse and WebGL 2, and has barrel rolls, a look-back camera, an easy mode, an autopilot and an assist mode. The page is in English and Russian.",
-      "builtWith": ["claude"],
-      "builtWithAI": "Both of its commits are co-authored by Claude Opus 5.5 (git history, checked 2026-12-09), and the repository carries Claude Code project notes.",
-      "aiLevel": "AI-built",
-      "keywords": [
-        "glider",
-        "flying",
-        "speed",
-        "ocean",
-        "three.js",
-        "browser game",
-        "webgl"
-      ],
-      "tile": "",
-      "added": "2026-12-09",
-      "whatPeopleSay": {
-        "checked": "2026-12-09",
-        "none": true
-      },
-      "screenshots": [
-        {
-          "src": "/assets/apps/gliderx/1.webp",
-          "alt": "The glider skimming the ocean toward the canyon mesas",
-          "caption": "Over the ocean"
-        }
-      ]
-    },
-    {
       "name": "Skull Bonk",
       "slug": "skull-bonk",
       "group": "indie",
@@ -30494,51 +30370,6 @@
           "src": "/assets/apps/read-aloud-pari/1.webp",
           "alt": "An article being read with the current sentence highlighted and the floating player",
           "caption": "Reading a page"
-        }
-      ],
-      "added": "2026-12-09",
-      "whatPeopleSay": {
-        "checked": "2026-12-09",
-        "none": true
-      }
-    },
-    {
-      "name": "moon-note",
-      "slug": "moon-note",
-      "group": "indie",
-      "owner": "Source available",
-      "price": "Free",
-      "alternative": "A period calendar that saves nothing",
-      "description": "A tiny period calendar web app: enter the start date and length, and it adds this period and the next estimate to your Google Calendar with one tap.",
-      "category": "Health and fitness",
-      "url": "https://jjss-c.github.io/moon-note/",
-      "linkText": "Open app",
-      "source": "https://github.com/jjss-c/moon-note",
-      "platforms": [
-        "Web",
-        "iOS",
-        "Android"
-      ],
-      "maker": "jjss-c",
-      "icon": "🌙",
-      "longDescription": "Pick the first day (today by default), check the period length and cycle length, and moon-note works out the end date and a guess for the next start. Each button opens Google Calendar's new event screen with the dates filled in, so your records live in your own calendar.\n\nThe page itself stores nothing: no account, no server and nothing in the browser. Your numbers are kept only in the link, so you can copy your own link and add it to your home screen like an app. It is one HTML file with a hand-drawn SVG moon. The interface is in Traditional Chinese, with an English README. The next date is an estimate, not birth control. The repository has no license file.",
-      "builtWith": ["claude"],
-      "builtWithAI": "All three commits are co-authored by Claude, and the repository keeps its CLAUDE.md working notes (git history, checked 2026-12-09).",
-      "aiLevel": "AI-built",
-      "keywords": [
-        "period tracker",
-        "menstrual calendar",
-        "google calendar",
-        "privacy",
-        "pwa",
-        "no account"
-      ],
-      "tile": "",
-      "screenshots": [
-        {
-          "src": "/assets/apps/moon-note/1.webp",
-          "alt": "moon-note on a phone with the dates filled in",
-          "caption": "Main screen"
         }
       ],
       "added": "2026-12-09",
