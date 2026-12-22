@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-22 2:30 AM Central (triple hunt and weekly roundup live) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-22 3:25 AM Central (hunt 42 and the year-end story live) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -11,6 +11,14 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
+
+### Current state (2026-12-22 3:25 AM Central, hunt 42 and the year-end story)
+
+- **Read first:** dpb1999/claude-memory memory/global-rules.md and memory/remadebyai.md. They win over this file. Full auto is still always on.
+- **main is live: 730 listings (411 apps, 319 games).** Hunt 42 added 51 (23 apps, 28 games) from the unused lists, plus a new app category, Learning. Notes: project-files/app-hunt/2026-12-22-hunt-42.md.
+- **Year-end story is live:** `/news/year-in-ai-built-software-2026/`, "Apps get kept, games get finished". It is built from the commit histories of all 593 GitHub projects we list; the per-project numbers are in `assets/news/year-in-ai-built-software-2026/projects.csv`. To repeat it: clone each repo bare with `--filter=tree:0`, leave out merges and bots, and compare the last commit with the `listed` date.
+- **Screenshots:** 26 listings still have none, and no public pictures were found for them on Dec 22. rustytsc and Science Notes got theirs.
+- **Next:** check the Fri Dec 25 weekly email; Mon Dec 28 link check (recheck Casa de Gemas and Markdown Studio); DesktopWiki's beta ends Dec 31, so check its listing. The next roundup covers Dec 23 onward (hunt 42 is not in the Dec 19-22 roundup, so mention it there).
 
 ### Current state (2026-12-22 2:30 AM Central, after the triple hunt)
 
