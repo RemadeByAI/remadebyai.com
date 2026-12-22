@@ -97,6 +97,7 @@ const CATEGORY_INTROS = {
   Graphics: 'Photo editing, drawing, vector and design apps, as alternatives to Photoshop, Lightroom, Illustrator and Figma.',
   'Health and fitness': 'Workout logs, posture reminders, break timers and health trackers that keep your data on your own device.',
   Home: 'Smart home dashboards, home maintenance, recipes, security cameras and e-ink displays for around the house.',
+  Learning: 'Free interactive lessons and hands-on simulators: electronics, robotics, photography, biology, parking, origami and big machines you can take apart.',
   'Maps and GIS': 'Map and GIS apps, from QGIS and ArcGIS alternatives to interactive history atlases and live transit maps.',
   'Media server': 'Apps for your home media server: one place for the *arr tools, Plex and Jellyfin alternatives and photo libraries.',
   Messaging: 'Chat apps built with AI, including offline mesh messaging and self-hosted group chat.',
@@ -486,7 +487,7 @@ const APP_CATEGORY = {
   'Maps and GIS': 'TravelApplication', Networking: 'UtilitiesApplication', Games: 'GameApplication', 'Media server': 'MultimediaApplication',
   Family: 'LifestyleApplication', Translation: 'ReferenceApplication', 'File sharing': 'UtilitiesApplication', Backup: 'UtilitiesApplication',
   '3D printing': 'DesignApplication', 'Science and space': 'EducationalApplication', Finance: 'FinanceApplication', Passwords: 'SecurityApplication',
-  'Gaming tools': 'GameApplication',
+  'Gaming tools': 'GameApplication', Learning: 'EducationalApplication',
 };
 // Price for structured data, only when we know it: free apps cost 0, and an exact price stated in "price" is used.
 function appOffers(app) {

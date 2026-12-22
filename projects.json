@@ -37957,7 +37957,7 @@
       "owner": "Open source",
       "alternative": "Flashcards for the language of AI",
       "description": "Free Mac app that teaches AI vocabulary, from LoRA and GGUF to agents, with flashcards, short articles and step-by-step diagrams.",
-      "category": "Reading",
+      "category": "Learning",
       "url": "https://github.com/aitela3d/latent",
       "linkText": "Get it on GitHub",
       "icon": "🧠",
@@ -39494,6 +39494,2422 @@
           "src": "/assets/apps/zero-g-grill/4.webp",
           "alt": "Starting a new game with a tall burger",
           "caption": "New game"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "airsup lab",
+      "slug": "airsup-lab",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Big machines you can cut open in the browser",
+      "description": "Explore 226 interactive 3D machines, from a Raptor 3 rocket engine to an AI data center: cut them open, pull them apart and run them in your browser.",
+      "category": "Learning",
+      "url": "https://www.airsup.ai/lab",
+      "linkText": "Open app",
+      "icon": "🏙️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Konstantin Saifo (airsup)",
+      "longDescription": "airsup lab is a tower with six floors of machines: propulsion, energy, robots, factory, earth and sky, and vehicles. Each of the 226 exhibits is a 3D model you can turn, cut open or pull apart, and many of them run. You can throttle a Raptor 3 engine and follow its oxygen and methane, or shut off the pumps in an AI data center and watch the chips heat up.\n\nIt runs in the browser with nothing to install. The site belongs to airsup, which sells digital twins to companies, and the lab itself is free to look around.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 list, which works from makers' own posts on X, names Claude Opus 5.5 for the Raptor 3, data center and Terafab models, and the matching Fable 5.2 list names Claude Fable 5.2 for others.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "3D machines",
+        "rocket engine",
+        "exploded view",
+        "engineering",
+        "interactive exhibit",
+        "how things work"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/airsup-lab/1.webp",
+          "alt": "The airsup tower at dusk with a list of its six floors of machines",
+          "caption": "The tower"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "All Roads Lead To",
+      "slug": "all-roads-lead-to",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Every fastest drive to one city, on one map",
+      "description": "Pick a US city and see the fastest driving routes to it from everywhere in the lower 48 states, drawn like rivers, and save a poster of the map.",
+      "category": "Maps and GIS",
+      "url": "https://all-roads-lead-to.netlify.app",
+      "linkText": "Open app",
+      "icon": "🛣️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Ethan Mollick",
+      "longDescription": "All Roads Lead To takes the main roads in the US Census road files and works out the fastest route from every junction to the city you choose. Roads that carry more of the country get thicker lines, so the map looks like a river system. Other views show the \"watershed\" of each big city, the fairest place for a group to meet and how much the interstates changed travel times.\n\nChoose paper, night or ink colors and make a print-size image. Speeds are estimated by road type, with no traffic, so it is for curiosity rather than trip planning.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 list, which works from makers' own posts on X, says it was made by Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "US road map",
+        "driving routes",
+        "map poster",
+        "Census data",
+        "data visualization"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/all-roads-lead-to/1.webp",
+          "alt": "Colored driving routes across the United States leading to Chicago",
+          "caption": "All roads to Chicago"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Bayline",
+      "slug": "bayline",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Drive the cable cars, trains and ferries of San Francisco",
+      "description": "A free 3D transit simulator set around San Francisco Bay: drive a cable car, a BART train, a ferry or the bus on 15 routes, or just ride along.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Racing and driving"
+      ],
+      "url": "https://baylinesim.com/",
+      "linkText": "Play now",
+      "icon": "🚋",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Jesse Palmer",
+      "longDescription": "Bayline has 11 vehicles, from the Powell-Hyde cable car and historic streetcars to BART, Caltrain, high-speed rail and an electric ferry. Quick trips take about four minutes, full routes take longer, and each has a driver challenge, such as ringing the bell at the right corner. If you would rather look out of the window, choose Ride along.\n\nThere is a daily ride and a passport to fill in. It runs in the browser with nothing to install.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the game is in Y Combinator's Astra Games gallery, which collects games made with OpenAI's GPT-6.3 Astra. The listing does not say which version was used.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "train simulator",
+        "cable car",
+        "San Francisco",
+        "BART",
+        "transit simulator",
+        "bus simulator"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/bayline/1.webp",
+          "alt": "A red Powell-Hyde cable car on the Bayline start screen",
+          "caption": "Down Hyde Street"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Bistro School",
+      "slug": "bistro-school",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Run a French bistro for one hard night",
+      "description": "You own a one-star French bistro on a busy Friday night. Your staff bring you one problem at a time, and your calls decide whether you earn three stars.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "url": "https://bistroschool.app/",
+      "linkText": "Play now",
+      "icon": "🍽️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "William Zhu",
+      "longDescription": "Bistro School is about the decisions behind the dining room. Your staff come to you with problems, and each answer moves your profit, how happy the guests are and how the team feels. A 3D dining room fills up around you as the evening goes on.\n\nIt starts with a short tour and runs in the browser.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-fable-5.2 list, which works from makers' own posts on X, lists it as made with Claude Fable 5.2.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "restaurant game",
+        "management game",
+        "business game",
+        "bistro",
+        "decision game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/bistro-school/1.webp",
+          "alt": "The Bistro School score sheet next to a grand dining room",
+          "caption": "Before service"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Borrowed Wings",
+      "slug": "borrowed-wings",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A paper-folding puzzle about a fox",
+      "description": "Guide a fox home through three pop-up book worlds with one sheet of paper: fold it into wings, a bridge, a raft or a dam, and undo any fold.",
+      "category": "Games",
+      "genres": [
+        "Puzzle",
+        "Cozy and relaxing"
+      ],
+      "url": "https://chakibbelgaid.com/borrowed-wings/",
+      "linkText": "Play now",
+      "icon": "🦊",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Chakib Belgaid",
+      "longDescription": "Borrowed Wings takes place inside a storybook. You have a single sheet of paper, so everything you make costs you what you had before: to fold a bridge you give up your wings, and the raft that carried you can become the dam that saves you. Any fold can be undone, so you can try things out.\n\nIt is a short, calm game with three worlds that runs in the browser.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-gpt-6.3-astra-games list, which links the maker's post on X, says it was made with GPT-6.3 Astra.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "paper folding game",
+        "fox game",
+        "puzzle game",
+        "cozy game",
+        "storybook"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/borrowed-wings/1.webp",
+          "alt": "The Borrowed Wings storybook with a paper fox on the cover",
+          "caption": "Open the book"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Breathing and Respiration",
+      "slug": "breathing-and-respiration",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A 3D biology lesson about every breath",
+      "description": "A free 3D biology lesson for ages 11 to 16: follow oxygen from the air through the lungs and blood into the cells, with exercises along the way.",
+      "category": "Learning",
+      "url": "https://iamtechartist.com/breathing-and-respiration/",
+      "linkText": "Open app",
+      "icon": "🫁",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Techartist",
+      "longDescription": "Breathing and Respiration is an interactive lesson in ten rooms. It starts with a whole body taking a breath, then zooms in to the lungs, the tiny air sacs, the blood and the cells that use the oxygen. Each step has a moving 3D model, a short exercise and questions.\n\nIt is aimed at students from about 11 to 16 and runs in the browser without an account.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 list, which works from makers' own posts on X, says it was built with Claude Opus 5.5 and three.js.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "biology",
+        "lungs",
+        "respiration",
+        "science lesson",
+        "3D anatomy",
+        "students"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/breathing-and-respiration/1.webp",
+          "alt": "A glass body with its lungs lit up on a stand",
+          "caption": "Breathe in"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Bridge-e-oo",
+      "slug": "bridge-e-oo",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Build a bridge, then send the school bus",
+      "description": "Build a bridge within budget and see if a school bus makes it across. Play the levels, solve the daily puzzle or try anything in the sandbox.",
+      "category": "Games",
+      "genres": [
+        "Puzzle",
+        "Simulation"
+      ],
+      "url": "https://bridge-e-oo.vercel.app/",
+      "linkText": "Play now",
+      "icon": "🌉",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Aarav Iyer",
+      "longDescription": "In Bridge-e-oo you place beams and cables across a gap, watch your spending and then press play. If the bridge bends too far, the bus goes in the river and you try again. There is a new puzzle every day, and a sandbox for trying things out.\n\nIt runs in the browser with 3D graphics and nothing to install.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the game is in Y Combinator's Astra Games gallery, which collects games made with OpenAI's GPT-6.3 Astra. The listing does not say which version was used.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "bridge building game",
+        "physics puzzle",
+        "engineering game",
+        "daily puzzle",
+        "sandbox"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/bridge-e-oo/1.webp",
+          "alt": "A yellow school bus crossing a red bridge over a river",
+          "caption": "The start screen"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Chronicle of Conquest",
+      "slug": "chronicle-of-conquest",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Lead a civilization from bronze to the future",
+      "description": "A free turn-based strategy game in the browser: lead one of six civilizations from ancient times to the future through exploring, city building and war.",
+      "category": "Games",
+      "genres": [
+        "Strategy"
+      ],
+      "url": "https://chronicleofconquest.com/",
+      "linkText": "Play now",
+      "icon": "🏛️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Matt Popovich",
+      "longDescription": "Chronicle of Conquest is a 4X game, the kind where you explore, expand, build up your economy and fight or make deals with your neighbors. You choose one of six civilizations, found cities and move through the ages one turn at a time.\n\nIt runs in the browser, so a new campaign starts in seconds, and there is a How to play guide if you are new to the genre.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-astra-games list verified GPT-6.3 Astra against the maker's own post on X. ",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "4X game",
+        "turn-based strategy",
+        "civilization game",
+        "browser strategy game",
+        "empire building"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/chronicle-of-conquest/1.webp",
+          "alt": "An ancient coastal city with temples on the title screen",
+          "caption": "New campaign"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Cleanly",
+      "slug": "cleanly",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Alternative to CleanMyMac",
+      "description": "A free disk cleaner for Windows and Mac that finds caches, old downloads and duplicates, shows where your space went and clears it without scare tactics.",
+      "category": "Utilities",
+      "url": "https://getcleanly.vercel.app",
+      "download": "https://github.com/0xCodez/cleanly/releases/latest",
+      "linkText": "Visit site",
+      "icon": "🫧",
+      "added": "2026-12-22",
+      "source": "https://github.com/0xCodez/cleanly",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "license": "No license (source visible)",
+      "maker": "0xCodez",
+      "longDescription": "Cleanly scans for temporary files, browser and app caches, crash reports and forgotten downloads, and labels every group Safe, Review or Permanent before you delete it. A space map shows your folders as bubbles sized by how much room they take. It also finds large files and duplicates, uninstalls apps and switches off programs that start with the computer.\n\nCaches are deleted for good, while your own files go to the Trash or Recycle Bin so you can get them back. It has no tracking. The app is new (version 0.2) and is not signed yet, so Windows and macOS will warn you the first time. An optional assistant uses your own Claude or ChatGPT key.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: all 22 repo commits are co-authored by Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "disk cleaner",
+        "free up space",
+        "duplicate finder",
+        "CleanMyMac alternative",
+        "CCleaner alternative",
+        "uninstaller"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/cleanly/1.webp",
+          "alt": "The Cleanly website with a scan that found 26.8 GB to reclaim",
+          "caption": "Smart Scan"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Da Vinci's Living Codex",
+      "slug": "da-vincis-living-codex",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Leonardo's machines, drawn and then built",
+      "description": "Turn the pages of a notebook where a quill draws three of Leonardo da Vinci's machines, then crank them, pull them apart and read his mirror writing.",
+      "category": "Learning",
+      "url": "https://davinci-mechanics.vercel.app/",
+      "linkText": "Open app",
+      "icon": "📜",
+      "added": "2026-12-22",
+      "source": "https://github.com/coding-nanami/davinci-mechanics",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "coding-nanami",
+      "longDescription": "The page opens on a shut leather book. The cover lifts, and a quill draws one of Leonardo's machines: the ornithopter, the self-propelled cart or the aerial screw. Slide a brass rider across the sheet to turn the ink sketch into a working wooden model, wind the crank to run it, and slide a ruler to pull it apart while it moves. A hand mirror lets you read Leonardo's backward notes.\n\nEverything is one web page made in code, with no image or model files. It works on phones and computers.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: all 8 repo commits are co-authored by Claude, including Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "Leonardo da Vinci",
+        "machines",
+        "history of science",
+        "three.js",
+        "ornithopter",
+        "interactive book"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/da-vincis-living-codex/1.webp",
+          "alt": "The ornithopter, half ink sketch and half wooden model",
+          "caption": "The ornithopter"
+        },
+        {
+          "src": "/assets/apps/da-vincis-living-codex/2.webp",
+          "alt": "The self-propelled cart, half ink sketch and half wooden model",
+          "caption": "The self-propelled cart"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Dark Agents",
+      "slug": "dark-agents",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A weekly logic puzzle with liars",
+      "description": "A free logic puzzle in the browser: read the logs, work out which agents are lying and find the rogue ones. New puzzles every Wednesday and Sunday.",
+      "category": "Games",
+      "genres": [
+        "Puzzle"
+      ],
+      "url": "https://playdarkagents.com/",
+      "linkText": "Play now",
+      "icon": "🕵️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Oblomovius",
+      "longDescription": "Each issue of Dark Agents shows a grid of agents and a few log lines. Every correct deduction unlocks a new log, but some agents lie, so you have to check each statement against the rest. A two-minute tutorial explains the rules.\n\nThe look is plain black, white and red, like a printed puzzle page. Older issues stay in the archive.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-astra-games list verified GPT-6.3 Astra against the maker's own post on X. ",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "logic puzzle",
+        "deduction game",
+        "weekly puzzle",
+        "brain teaser",
+        "liar puzzle"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/dark-agents/1.webp",
+          "alt": "The Dark Agents page with a grid of symbols and one red agent",
+          "caption": "Issue 07"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "DiscoDino: Lost Worlds",
+      "slug": "discodino-lost-worlds",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A photo safari with dinosaurs",
+      "description": "Track down and photograph 50 prehistoric creatures across 11 pixel-art levels, in the browser on a phone or computer.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Cozy and relaxing"
+      ],
+      "url": "https://discodino.netlify.app",
+      "linkText": "Play now",
+      "icon": "🦕",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "goethecoin",
+      "longDescription": "DiscoDino drops you into a lost world with a camera instead of a gun. Walk through forests, lakes and other pixel-art places, find the animals that live there and take their picture to fill your collection. There are 50 creatures in 11 levels.\n\nYou can play without an account. Signing in is optional.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 game list, which works from makers' own posts on X, says it was built with Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "dinosaur game",
+        "pixel art",
+        "photo safari",
+        "collecting game",
+        "kids game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/discodino-lost-worlds/1.webp",
+          "alt": "An explorer by a lake in a pixel-art dinosaur world",
+          "caption": "Lost worlds"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "DuoDesk",
+      "slug": "duodesk",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Synergy and Apple Universal Control",
+      "description": "Use your computers, phone and tablet as one desk: one mouse and keyboard, shared clipboard and files, a second screen and phone calls on your PC.",
+      "category": "Utilities",
+      "url": "https://getduodesk.vercel.app",
+      "download": "https://github.com/0xCodez/DuoDesk/releases/latest",
+      "linkText": "Visit site",
+      "icon": "🖱️",
+      "added": "2026-12-22",
+      "source": "https://github.com/0xCodez/DuoDesk",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android"
+      ],
+      "license": "GPL-3.0",
+      "maker": "0xCodez",
+      "longDescription": "DuoDesk links Windows, Mac, Linux and Android devices directly to each other over Wi-Fi, USB or Bluetooth. Move the mouse from one computer to the next, copy on one and paste on the other, drag files across, open the other computer's apps in windows, or use an old laptop or Android tablet as a second screen. It can also bring your phone's calls, texts and camera to the computer.\n\nThere is no account and no cloud, the link is encrypted, and every feature is off until you turn it on. It needs Windows 10 or 11, macOS 13, Linux on an Intel or AMD PC, or Android 10. The apps are not signed, so each system warns you before the first start.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 list, which works from makers' own posts on X, says it was built with Claude Opus 5.5. 14 of the 285 repo commits name Claude Opus 5.5 as co-author.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "share mouse and keyboard",
+        "KVM software",
+        "Synergy alternative",
+        "second screen",
+        "shared clipboard",
+        "phone on PC"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/duodesk/1.webp",
+          "alt": "The DuoDesk window between a Windows PC, a Mac and a phone",
+          "caption": "One desk"
+        },
+        {
+          "src": "/assets/apps/duodesk/2.webp",
+          "alt": "A Windows PC's screen open in a window on a Mac",
+          "caption": "The app"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Exotherm",
+      "slug": "exotherm",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A card game where chemistry does the damage",
+      "description": "A free 3D card game about chemistry with 118 discoveries to make: learn the rules, duel solo, join four-player co-op raids or play ranked 2v2.",
+      "category": "Games",
+      "genres": [
+        "Card games",
+        "Strategy"
+      ],
+      "url": "https://play.exotherm.app",
+      "linkText": "Play now",
+      "icon": "⚗️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Chris Rupp",
+      "longDescription": "In Exotherm two alchemists settle things over a card table, and chemistry is the weapon. A lab notebook keeps track of 118 discoveries as you play. There is a step-by-step tutorial, solo duels, a daily trial, co-op raids for four and ranked team battles, online or with computer teammates.\n\nThe game comes in 11 languages, with a printable rulebook and a page for teachers.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-astra-games list verified GPT-6.3 Astra against the maker's own post on X. ",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "chemistry game",
+        "card game",
+        "periodic table",
+        "educational game",
+        "co-op",
+        "multiplayer"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/exotherm/1.webp",
+          "alt": "Two tiny alchemists playing cards next to the Exotherm menu",
+          "caption": "The main menu"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Faceoff",
+      "slug": "faceoff",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "College lacrosse in the browser",
+      "description": "A free 3D college lacrosse game with fictional teams: play men's or women's rules, a full season, tournaments or an online match against a friend.",
+      "category": "Games",
+      "genres": [
+        "Sports"
+      ],
+      "url": "https://laxfaceoff.com/",
+      "linkText": "Play now",
+      "icon": "🥍",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Jesse Palmer",
+      "longDescription": "Faceoff covers a sport that rarely gets its own game. Play 10-on-10 men's or 12-on-12 women's lacrosse, learn the basics in a first-game lesson, then take a team through a season or a tournament. You can lock onto one player, change uniforms and stadiums and play a friend online.\n\nThe college teams are made up. It runs in the browser with a keyboard or a controller and can be installed as a web app.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the game is in Y Combinator's Astra Games gallery, which collects games made with OpenAI's GPT-6.3 Astra. The listing does not say which version was used.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "lacrosse game",
+        "sports game",
+        "college lacrosse",
+        "online multiplayer",
+        "browser sports game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/faceoff/1.webp",
+          "alt": "Two lacrosse players face off on the start screen",
+          "caption": "Exhibition match"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Francis Turbine Explorer",
+      "slug": "francis-turbine-explorer",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "See how falling water makes electricity",
+      "description": "A free 3D exhibit of a hydropower turbine: take the guided tour, cut it open, pull it apart and control the water to see how much power it makes.",
+      "category": "Learning",
+      "url": "https://cyrilremacle-byte.github.io/francis-turbine-explorer/",
+      "linkText": "Open app",
+      "icon": "💧",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Cyril Remacle",
+      "longDescription": "Francis turbines are the machines inside many hydroelectric dams. This exhibit shows water spiraling through one in 3D. A guided tour explains each part, the Explore view lets you cut the turbine open or pull it apart, and Control the power lets you run it yourself with a live calculator.\n\nIt is available in English and French, lists its sources and runs in the browser.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-fable-5.2 list, which works from makers' own posts on X, lists it as made with Claude Fable 5.2.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "hydropower",
+        "turbine",
+        "engineering",
+        "renewable energy",
+        "3D exhibit",
+        "physics"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/francis-turbine-explorer/1.webp",
+          "alt": "Water flowing through a 3D model of a Francis turbine",
+          "caption": "The power of water"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "GeoPin",
+      "slug": "geopin",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Ten places, one pin each, every day",
+      "description": "A free daily geography game: drop a pin on the map for ten countries and cities, as close as you can, for up to 10,000 points.",
+      "category": "Games",
+      "genres": [
+        "Puzzle"
+      ],
+      "url": "https://playgeopin.netlify.app/",
+      "linkText": "Play now",
+      "icon": "📍",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "devteamdrew",
+      "longDescription": "GeoPin names a place and you tap where you think it is on a map without names. The closer your pin, the more points you get. Everyone gets the same ten places each day, and you can go back to past days or practice countries, cities or a mix.\n\nThere is no account. Your scores and stats stay on your device.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-fable-5.2 list, which works from makers' own posts on X, says it was built with Claude Fable 5.2.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "geography game",
+        "daily game",
+        "map quiz",
+        "capitals",
+        "world map game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/geopin/1.webp",
+          "alt": "The GeoPin menu on a hand-drawn world map",
+          "caption": "The daily round"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Glide for Windows",
+      "slug": "glide-for-windows",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A slide-out sidebar for Windows",
+      "description": "A small pill at the edge of the Windows screen that slides out into clipboard history, capture buttons, recent screenshots, a file shelf and to-do lists.",
+      "category": "Utilities",
+      "url": "https://github.com/Leonxlnx/glide",
+      "linkText": "GitHub",
+      "icon": "💊",
+      "added": "2026-12-22",
+      "source": "https://github.com/Leonxlnx/glide",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "Leonxlnx",
+      "longDescription": "Glide stays out of the way as a small pill until you click it. The panel holds everything you copied, tagged with the app it came from, so one click pastes it again. Below that are buttons for screenshots and recordings, your latest captures, a shelf where you can park files while you switch apps, to-do lists and controls for the music that is playing.\n\nIt runs on Windows 10 (version 2004 or later) and Windows 11. Glide hides itself from screenshots and pauses during full-screen games. There is no ready-made download yet: you install it from the source code with Node.js and a script.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: all 6 repo commits are co-authored by Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "clipboard history",
+        "Windows sidebar",
+        "file shelf",
+        "screenshot tool",
+        "clipboard manager"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/glide-for-windows/1.webp",
+          "alt": "Glide open at the edge of the desktop with clipboard history",
+          "caption": "The panel"
+        },
+        {
+          "src": "/assets/apps/glide-for-windows/2.webp",
+          "alt": "Glide showing recent screenshots and recordings",
+          "caption": "Captures"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "HackerTube",
+      "slug": "hackertube",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "YouTube picked by Hacker News readers",
+      "description": "Browse 6,454 videos that Hacker News readers kept recommending over 20 years, sorted into 150 topics, with no login and no recommendation engine.",
+      "category": "Video",
+      "url": "https://hackertube.org/",
+      "linkText": "Visit site",
+      "icon": "📺",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Andrej Karpathy",
+      "longDescription": "HackerTube started from 43 million Hacker News comments. Claude helped filter them down to the videos people keep sending each other: talks, lectures, science and documentaries. The site looks like a familiar video home page, but no algorithm studies what you watch.\n\nFilter by topic or length, search, and keep a watch-later list, likes and history without an account. The videos play from YouTube.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 list, which works from makers' own posts on X, says it took the maker about 2 hours with Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "YouTube alternative",
+        "curated videos",
+        "Hacker News",
+        "lectures",
+        "talks",
+        "documentaries"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/hackertube/1.webp",
+          "alt": "A wall of recommended talks and science videos on HackerTube",
+          "caption": "The home page"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "summary": "Hacker News readers found it a calm break from the usual YouTube. One missed a way to sort by date.",
+        "praise": [
+          "Calm to browse",
+          "No clickbait"
+        ],
+        "complaints": [
+          "No newest-first sort"
+        ],
+        "sources": [
+          {
+            "title": "Hacker News comment on HackerTube",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50320462",
+            "date": "2026-11-01",
+            "who": "murm",
+            "quote": "It's so refreshing browsing this compared to YouTube, it feels like I don't have to constantly be on high alert"
+          },
+          {
+            "title": "Hacker News comment on HackerTube",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50320482",
+            "date": "2026-11-01",
+            "who": "minimaxa",
+            "quote": "It's 100% pure nerd content, no sneaky influencer videos or clickbaity news."
+          }
+        ]
+      }
+    },
+    {
+      "name": "Harappa",
+      "slug": "harappa",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Anime meadows in Blender with one button",
+      "description": "A free Blender add-on that turns a bare hill into an anime-style meadow in one click, with grass, flowers, trees, clouds, water, seasons and paint styles.",
+      "category": "3D and CAD",
+      "url": "https://github.com/kanaworksai-hue/harappa",
+      "download": "https://github.com/kanaworksai-hue/harappa/releases/latest",
+      "linkText": "GitHub",
+      "icon": "🌾",
+      "added": "2026-12-22",
+      "source": "https://github.com/kanaworksai-hue/harappa",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "maker": "KanaWorks AI",
+      "longDescription": "Harappa adds a tab to Blender with a button for grass, flowers and sky and another for trees. The grass is made of single blades that move in the wind, and light and shade fall in the big soft shapes you know from anime backgrounds. Choose from six seasons and moods and four paint styles, then add ponds, streams and waterfalls.\n\nThe panel is available in English, Japanese, Chinese and Korean, and the pictures you make with it are yours to use, including commercially. You need Blender 5.0 or newer, which is free for Windows, macOS and Linux.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: all 42 repo commits are co-authored by Claude (Opus 5.5 and Fable 5.2).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "Blender add-on",
+        "anime background",
+        "grass generator",
+        "3D scenery",
+        "stylized rendering"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/harappa/1.webp",
+          "alt": "A bare hill next to the same hill as an anime meadow",
+          "caption": "Before and after"
+        },
+        {
+          "src": "/assets/apps/harappa/2.webp",
+          "alt": "The same meadow in six seasons and times of day",
+          "caption": "Seasons"
+        },
+        {
+          "src": "/assets/apps/harappa/3.webp",
+          "alt": "Water in an anime-style meadow",
+          "caption": "Water"
+        },
+        {
+          "src": "/assets/apps/harappa/4.webp",
+          "alt": "The Harappa panel in Blender in four languages",
+          "caption": "The panel"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Hexagonal Earth",
+      "slug": "hexagonal-earth",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "The whole world as a tiny hexagon model",
+      "description": "Explore a hexagon map of the whole Earth with tiny forests, cities, waves and boats, built from real elevation, rainfall, wind and river data.",
+      "category": "Maps and GIS",
+      "url": "https://hexagonal.earth",
+      "linkText": "Open app",
+      "icon": "🌍",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Alex Van de Sande",
+      "longDescription": "Hexagonal Earth unfolds the planet into flat hexagons and fills them in like a miniature landscape. Land heights, ocean depth, moisture, wind and rivers come from real data, and hundreds of small objects show what grows or stands there. Search for a city or landmark, switch between day, sunset and night, and turn on animation for waves, boats and birds.\n\nIt runs in the browser and is better for looking around than for finding your way.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-fable-5.2 list, which works from makers' own posts on X, names Claude Fable 5.2, which generated the small 3D objects and placed them on the map.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "world map",
+        "hexagon map",
+        "map projection",
+        "diorama",
+        "pixel art"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/hexagonal-earth/1.webp",
+          "alt": "The Earth unfolded into hexagons with pixel forests and deserts",
+          "caption": "The unfolded Earth"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Katun 1876",
+      "slug": "katun-1876",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A mountain farm in old Montenegro",
+      "description": "Tend sheep and build up a family farm through the seasons in the mountains of Montenegro in 1876, in a free 3D game in English and Montenegrin.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Cozy and relaxing"
+      ],
+      "url": "https://katun.bogosavljevic.me/",
+      "linkText": "Play now",
+      "icon": "🐑",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Stevan Bogosavljević",
+      "longDescription": "A katun is a summer settlement where Balkan mountain families took their herds. In Katun 1876 you look after the flock and grow the farm through the seasons, in a landscape drawn like an old travel poster. You can also simply walk around, visit farms or build freely in creative mode.\n\nThe game saves on your device and has ten achievements.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the game is in Y Combinator's Astra Games gallery, which collects games made with OpenAI's GPT-6.3 Astra. The listing does not say which version was used.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "farming game",
+        "sheep",
+        "Montenegro",
+        "historical game",
+        "cozy game",
+        "Balkans"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/katun-1876/1.webp",
+          "alt": "A shepherd with a bucket and sheep in front of mountain houses",
+          "caption": "Start the farm"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Learn Arduino",
+      "slug": "learn-arduino",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A 3D first course in Arduino",
+      "description": "Learn Arduino one circuit at a time in 3D: 16 free beginner lessons with labeled parts, working code and a simulator, before you buy any hardware.",
+      "category": "Learning",
+      "url": "https://learn-arduino-red.vercel.app",
+      "linkText": "Open app",
+      "icon": "🔌",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Dilum Sanjaya",
+      "longDescription": "Learn Arduino starts with a 3D Arduino Uno you can turn around, with every port and pin labeled. The 16 lessons then add one idea at a time: blink an LED, push a button, turn a knob, mix colors and so on. Each lesson shows the wiring and the code next to each other, and you can run it in the page.\n\nIt is free, runs in the browser and keeps track of the lessons you have finished. It is not an official Arduino product.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 list, which works from makers' own posts on X, says the maker built it with Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "Arduino",
+        "electronics",
+        "learn to code",
+        "circuits",
+        "simulator",
+        "beginners"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/learn-arduino/1.webp",
+          "alt": "An Arduino Uno board in 3D with its ports and pins labeled",
+          "caption": "Meet the board"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Learn to Park",
+      "slug": "learn-to-park",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Parking practice without the curb",
+      "description": "Learn to park in a 3D simulator that shows where to stop and how far to turn the wheel for parallel, reverse, forward, angle and hill parking.",
+      "category": "Learning",
+      "url": "https://sael.net/parking",
+      "linkText": "Open app",
+      "icon": "🅿️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Ryan Sael",
+      "longDescription": "Learn to Park breaks each maneuver into steps and plays them out in 3D, with the turning point, wheel angle and stopping spot marked on the road. Watch from above, behind or the driver's seat, step through at your own pace, see what common mistakes look like, then try it yourself in practice mode.\n\nIt covers parallel, reverse-in, forward-in, angle and hill parking, for driving on the right or the left. The maker failed the driving test three times and wanted something like this.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 list, which works from makers' own posts on X, lists it as made with Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "parallel parking",
+        "driving test",
+        "driving lessons",
+        "parking simulator",
+        "learner driver"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/learn-to-park/1.webp",
+          "alt": "A car halfway through parallel parking with the next steps marked",
+          "caption": "Parallel parking"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Lumenwake",
+      "slug": "lumenwake",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "An action RPG in one web page",
+      "description": "A sky-island action RPG that fits in a single web page: pick a class and a people, take contracts, fight through nine lands and beat giant bosses for loot.",
+      "category": "Games",
+      "genres": [
+        "RPG",
+        "Action"
+      ],
+      "url": "https://kevintngo.github.io/lumenwake/",
+      "linkText": "Play now",
+      "icon": "🏝️",
+      "added": "2026-12-22",
+      "source": "https://github.com/kevintngo/lumenwake",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Kevin Ngo",
+      "longDescription": "Lumenwake gives you three classes (blade, rifle or magic), five peoples and nine kinds of islands that are made up new each time. Take a contract, clear the island, fight the colossus at the end, then go home with your loot or go deeper for more. A small light follows you, grows through eight forms and helps in fights.\n\nThe whole game is one file of under 1 MB, with the pictures, music and sounds made in code. It works with a mouse and keyboard or on a touch screen and saves in the browser.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: 15 of the 16 repo commits are co-authored by Claude (Fable 5.2 and Opus 5.5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "action RPG",
+        "loot",
+        "sky islands",
+        "procedural",
+        "browser RPG",
+        "cel shaded"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/lumenwake/1.webp",
+          "alt": "The Lumenwake title picture with islands in the sky",
+          "caption": "Lumenwake"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Music Maker",
+      "slug": "music-maker",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Play strings in the air with your webcam",
+      "description": "Stretch strings in the air in front of your webcam, give each one of 24 instruments and play them with a fingertip, then add beats, loop and record.",
+      "category": "Audio",
+      "url": "https://hashem-al-ghaili.github.io/music-maker/",
+      "linkText": "Open app",
+      "icon": "🎻",
+      "added": "2026-12-22",
+      "source": "https://github.com/Hashem-Al-Ghaili/music-maker",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Hashem Al-Ghaili",
+      "longDescription": "Music Maker, also called String Mirror, watches your hands through the webcam. Pinch with both hands and pull apart to stretch a string, pick an instrument and a scale for it, then sweep a finger across to play. You can put a beat underneath, loop your own layers and save the result as video, MP3 or WAV.\n\nNo camera? There is a mouse mode. It works best in Chrome or Edge, and the hand tracker downloads the first time you use it.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: 3 of the 4 repo commits are co-authored by Claude Fable 5.2.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "music maker",
+        "webcam instrument",
+        "hand tracking",
+        "air instrument",
+        "loop station"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/music-maker/1.webp",
+          "alt": "The String Mirror start screen explaining how to stretch, choose and play",
+          "caption": "How to play"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Origami Helper",
+      "slug": "origami-helper",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "An origami book that folds itself",
+      "description": "Fold along with 31 origami models in 3D: the paper on screen folds one step at a time, and you can look at every fold from any angle. Free, no sign-up.",
+      "category": "Learning",
+      "url": "https://origamihelper.com",
+      "linkText": "Open app",
+      "icon": "🦢",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Ryoma Nakajima (Akari Lab)",
+      "longDescription": "Paper instructions are hard to follow when you can't see the back of the fold. Origami Helper shows the paper in 3D instead. Pick a model, such as the paper crane, ninja star, samurai helmet or dart paper airplane, then step through it and turn the paper to check your own.\n\nIt works in the browser. App Store and Google Play versions are marked as coming soon.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-fable-5.2 list, which works from makers' own posts on X, names Claude Fable 5.2 and says it was built in one day.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "origami",
+        "paper crane",
+        "paper folding",
+        "crafts",
+        "kids activities",
+        "3D instructions"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/origami-helper/1.webp",
+          "alt": "The Origami Helper page with a red 3D paper crane",
+          "caption": "A 3D origami textbook"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Paper Snow",
+      "slug": "paper-snow",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "The morning after the first snow",
+      "description": "Walk through a small town made of paper, leave footprints, throw snowballs for the dog and build a snowman, in a game smaller than most photos.",
+      "category": "Games",
+      "genres": [
+        "Cozy and relaxing",
+        "Simulation"
+      ],
+      "url": "https://starknightt.github.io/paper-snow/",
+      "linkText": "Play now",
+      "icon": "⛄",
+      "added": "2026-12-22",
+      "source": "https://github.com/StarKnightt/paper-snow",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "maker": "Prasenjit (StarKnightt)",
+      "longDescription": "You are a paper kid in a red scarf. Roll three snowballs into a snowman, find a carrot, two sticks and a hat, warm up by the fire and ride the sled down the hill. When the snowman is finished, the windows light up and the sun rises over the hill.\n\nThe whole game is one 98 KB file. Every house, snowflake and sound is made in code when the page opens. It works on computers and phones.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: all 11 repo commits are co-authored by Claude (Fable 5.2 and Opus 5.5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "snow game",
+        "snowman",
+        "cozy game",
+        "paper craft",
+        "winter",
+        "relaxing"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/paper-snow/1.webp",
+          "alt": "A paper kid and a dog in a snowy paper town",
+          "caption": "The first snow"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "PC Build Lab",
+      "slug": "pc-build-lab",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Build a gaming PC before you buy one",
+      "description": "Put together a $1,279 gaming PC part by part in 3D, in eight steps, then break it on purpose to see what the common mistakes do.",
+      "category": "Learning",
+      "url": "https://tetriss22.github.io/pc-build-lab/",
+      "linkText": "Open app",
+      "icon": "🖥️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Tetriss22",
+      "longDescription": "PC Build Lab lays the parts of a mid-range gaming PC on a workbench. You drop in the processor, add thermal paste, mount the cooler, seat the memory and storage, fit the graphics card, plug in the power and switch it on. Each step explains what to line up and how hard to push.\n\nLesson mode explains the parts, Mistakes mode lets you get it wrong safely, and an exploded view shows how it all fits. The prices are rough and only there for scale. It runs in the browser.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-fable-5.2 list, which works from makers' own posts on X, lists it as made with Claude Fable 5.2.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "build a PC",
+        "gaming PC",
+        "PC parts",
+        "hardware",
+        "simulator",
+        "beginners"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pc-build-lab/1.webp",
+          "alt": "A motherboard, graphics card and memory on a workbench with the build steps",
+          "caption": "Drop in the CPU"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Pip & Pigment",
+      "slug": "pip-and-pigment",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Run through wet paint as an axolotl",
+      "description": "Run through 14 worlds of swirling wet paint as Pip the axolotl, jump the ridges, blast the paint puffs and see how far you get.",
+      "category": "Games",
+      "genres": [
+        "Arcade",
+        "Platformer"
+      ],
+      "url": "https://linuskon.github.io/pip-and-pigment/",
+      "linkText": "Play now",
+      "icon": "🎨",
+      "added": "2026-12-22",
+      "source": "https://github.com/linuskon/pip-and-pigment",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Linus Konetschnig",
+      "longDescription": "Pip & Pigment is an endless runner on a ribbon of paint. The road shines, swirls and keeps your footprints, and a giant hand comes down now and then. Steer, jump the red ridges, blast the purple puffs and dodge the gold shields. Pip gets faster the farther you go, and your three best distances are saved.\n\nIt plays with a keyboard or by touch, with lo-fi music made in the browser. The code, art and sounds are all under the MIT license.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the maker's README says \"I built Pip & Pigment with Astra 6.3, Three.js, GLSL and Web Audio.\"",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "endless runner",
+        "axolotl",
+        "paint",
+        "three.js",
+        "lo-fi",
+        "mobile browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pip-and-pigment/1.webp",
+          "alt": "Pip the axolotl with a shell blaster in a world of paint",
+          "caption": "Start run"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Pocketling 2",
+      "slug": "pocketling-2",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A pocket pet that lives in a browser tab",
+      "description": "Hatch and look after a small monster in a toy on your screen: feed it, wash it, teach it tricks and unlock new monsters, scenes and charms.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Cozy and relaxing"
+      ],
+      "url": "https://kevintngo.github.io/pocketling2/",
+      "linkText": "Play now",
+      "icon": "🥚",
+      "added": "2026-12-22",
+      "source": "https://github.com/kevintngo/pocketling2",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Kevin Ngo",
+      "longDescription": "Pocketling 2 looks like a plastic toy with a wide screen, twelve rubber keys and charms on a chain. An egg hatches into a monster that needs food, sleep, washing and play. Caring for it raises your friendship from level 1 to 20, which unlocks some of the eight monsters, six scenes and twelve charms.\n\nIt works on phones and computers. The pet gets hungry over about five hours, so it asks for a visit now and then rather than all day.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: all 3 repo commits are co-authored by Claude Fable 5.2.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "virtual pet",
+        "digital pet",
+        "cute",
+        "monster",
+        "cozy game",
+        "idle care"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pocketling-2/1.webp",
+          "alt": "The Pocketling 2 toy with a small monster on its screen",
+          "caption": "The toy"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Ridgeline",
+      "slug": "ridgeline",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Snowboard a whole mountain",
+      "description": "A free 3D snowboarding game in the browser: pick a line down the mountain, grind rails, carve powder and outrun an avalanche.",
+      "category": "Games",
+      "genres": [
+        "Sports",
+        "Racing and driving"
+      ],
+      "url": "https://ridgeline.lol/",
+      "linkText": "Play now",
+      "icon": "🏂",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "klöss",
+      "longDescription": "Ridgeline puts you at the top of a snowy peak with the lifts and forests spread out below. Drop in, choose your line, hit the rails and try to stay ahead when the slope lets go. You can change the weather, the time of day and how deep the powder is, switch cameras and pick your gear.\n\nIt runs in the browser with keyboard controls.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-astra-games list verified GPT-6.3 Astra against the maker's own post on X. ",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "snowboarding game",
+        "winter sports",
+        "open mountain",
+        "3D browser game",
+        "avalanche"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ridgeline/1.webp",
+          "alt": "A snowboarder at the top of a run between orange flags",
+          "caption": "Summit Ridge"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Robotics Engineering",
+      "slug": "robotics-engineering",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A robotics course you play with",
+      "description": "A free interactive robotics course: 16 chapters from rotation matrices to humanoid robots, each with a live 3D simulation, code and a quick quiz.",
+      "category": "Learning",
+      "url": "https://openvibes.si/robotics",
+      "linkText": "Open app",
+      "icon": "🤖",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Khairallah (OpenVibes)",
+      "longDescription": "Every chapter has a plain-English lesson, a worked example, a simulation you can drag around and break, Python or ROS 2 code and quiz questions. The 16 chapters take about seven hours. After that, the course links to 39 free university courses from places such as MIT, Stanford and ETH Zurich.\n\nThere is nothing to pay and no account, and your progress is saved in the browser.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-fable-5.2 list, which works from makers' own posts on X, names Claude Fable 5.2, which generated the 3D models in code.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "robotics",
+        "free course",
+        "ROS 2",
+        "simulation",
+        "engineering",
+        "humanoid robots"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/robotics-engineering/1.webp",
+          "alt": "The robotics course page with its 16 chapters and 48 quiz questions",
+          "caption": "Course overview"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Roomtone",
+      "slug": "roomtone",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Design an apartment in 3D, no sign-up",
+      "description": "Design an apartment in your browser: start from a studio, one, two or three-bedroom plan or draw your own, then furnish, decorate and light it in 3D.",
+      "category": "Home",
+      "url": "https://madebysourasith-sudo.github.io/roomtone",
+      "linkText": "Open app",
+      "icon": "🛋️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Sourasith",
+      "longDescription": "Roomtone shows your home as a cutaway model on its lot. Start with one of the floor plans or an empty lot, add walls, doors, windows, an upstairs and a roof, then place furniture and pick wallpaper and materials. Slide the lighting from sunset to night to see how a room feels in the evening.\n\nIt runs in the browser and you can save your design. The home value it shows is part of the fun, not an appraisal.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 list, which works from makers' own posts on X, says it was built with three.js and Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "home design",
+        "floor plan",
+        "interior design",
+        "room planner",
+        "3D home"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/roomtone/1.webp",
+          "alt": "A furnished one-bedroom home in 3D next to the floor plan list",
+          "caption": "Choose your home"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "RoverKit",
+      "slug": "roverkit",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Build a robot car on screen first",
+      "description": "Learn to build an Arduino or ESP32 robot car in ten 3D steps, from parts and wiring to code, then drive it around a simulated test arena.",
+      "category": "Learning",
+      "url": "https://roverkit.vercel.app",
+      "linkText": "Open app",
+      "icon": "🚙",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Dilum Sanjaya",
+      "longDescription": "RoverKit walks you through a small four-wheeled robot car: gather the parts, put them together, wire the motors and distance sensor, power it and load the code. The last step is a simulator where you drive the finished car yourself or let it steer around obstacles, with a live readout like the one on a real board.\n\nYou can switch between Arduino Uno and ESP32 and lay out your own arena. It is free and runs in the browser.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-fable-5.2 list, which works from makers' own posts on X, lists it as made with Claude Fable 5.2.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "robot car",
+        "Arduino",
+        "ESP32",
+        "robotics kit",
+        "simulator",
+        "electronics"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/roverkit/1.webp",
+          "alt": "A four-wheeled robot car driving past a box in the simulator",
+          "caption": "Drive it"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "School Run",
+      "slug": "school-run",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Get the kids to school in 90 seconds",
+      "description": "A free 3D arcade rally game about the morning drop-off: race through the suburbs and get the kids to school before the 90 seconds run out.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving",
+        "Arcade"
+      ],
+      "url": "https://playschoolrun.com/",
+      "linkText": "Play now",
+      "icon": "🚸",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Anthony Wymond",
+      "longDescription": "School Run turns the most stressful drive of the day into a rally stage. You have a sedan, a suburban town and a minute and a half until the bell. Type in the name of your own school to see it on the signs, then try to get on the daily leaderboard.\n\nIt runs in the browser. The game carries some advertising on its trackside signs.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-astra-games list verified GPT-6.3 Astra against the maker's own post on X. ",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "driving game",
+        "rally",
+        "arcade racer",
+        "parenting",
+        "time trial"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/school-run/1.webp",
+          "alt": "A silver sedan heading down a suburban street to school",
+          "caption": "The school run"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Skyfray",
+      "slug": "skyfray",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A battle royale against computer players",
+      "description": "A free eight-minute battle royale in the browser: glide in on a kite, loot a lantern-lit market, build cover and outlast 15 computer players.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "url": "https://seeconever.github.io/skyfray/",
+      "linkText": "Play now",
+      "icon": "🪁",
+      "added": "2026-12-22",
+      "source": "https://github.com/seeconever/skyfray",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "maker": "seeconvm",
+      "longDescription": "Skyfray is a solo battle royale: you and 15 bots drop onto an island while the storm closes in. Choose Build or No-Build and easy, normal or hard. Practice mode has timed target trials, and the locker holds six characters, kites, tools and emotes. A free camera lets you film your matches.\n\nBecause the opponents run on your computer, there are no other players and no waiting. It needs desktop Chrome or Edge and a graphics card.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the maker's README says it was made with GPT-6.3 Astra, three.js and Blender.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "battle royale",
+        "shooter",
+        "bots",
+        "building",
+        "three.js",
+        "solo battle royale"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/skyfray/1.webp",
+          "alt": "A player gliding over the island market on a striped kite",
+          "caption": "Over Lanternmarket"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Skyhold",
+      "slug": "skyhold",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Build a town on an island that tips",
+      "description": "Build a town on a floating island and keep it level: houses arrive by balloon, the ground tilts under their weight and past 15 degrees it all slides.",
+      "category": "Games",
+      "genres": [
+        "Puzzle",
+        "Simulation"
+      ],
+      "url": "https://skyhold.lol",
+      "linkText": "Play now",
+      "icon": "🎈",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "0xbobaaa",
+      "longDescription": "In Skyhold every house has weight. Place one on the left and the island leans left, so the next one has to balance it. There are five islands to finish and a new daily island that is the same for everyone. The first one takes about a minute.\n\nIt is free with no sign-up and runs in the browser. The cheerful look hides a real balancing puzzle.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the game's own page says it was written by Opus 5.5, and the awesome-opus-5.5 game list adds that it took under 3 hours.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "balance game",
+        "city builder",
+        "floating island",
+        "physics puzzle",
+        "daily challenge"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/skyhold/1.webp",
+          "alt": "A small town on a floating green island with a hot-air balloon",
+          "caption": "Keep the island level"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Soranagi Air Mail",
+      "slug": "soranagi-air-mail",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Deliver the mail by seaplane",
+      "description": "Fly a red seaplane over Japanese summer islands and drop letters onto moving ships. Tour the islands, race the clock or just fly around.",
+      "category": "Games",
+      "genres": [
+        "Flight",
+        "Cozy and relaxing"
+      ],
+      "url": "https://soranagi-post-7ef3.pi-douga.workers.dev/",
+      "linkText": "Play now",
+      "icon": "✉️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "あおぱーかー (Ao Parka)",
+      "longDescription": "Soranagi Air Mail is a short, sunny flying game. Ships cross the bay below and you have to time your throw so the letter lands on deck. Besides the ship deliveries there is an island tour, a timed round and a free flight mode.\n\nThe menus are in Japanese, but the buttons and controls are easy to follow. It runs in the browser.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-astra-games list verified GPT-6.3 Astra against the maker's own post on X. ",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "flying game",
+        "seaplane",
+        "Japan",
+        "cozy game",
+        "delivery game",
+        "summer"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/soranagi-air-mail/1.webp",
+          "alt": "A red seaplane over green islands on the title screen",
+          "caption": "Ship mail"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Spanworks",
+      "slug": "spanworks",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Build bridges across a canyon",
+      "description": "Place beams and cables across a canyon on a budget, then find out whether a truck can cross. With a campaign, level select and free building.",
+      "category": "Games",
+      "genres": [
+        "Puzzle",
+        "Simulation"
+      ],
+      "url": "https://spanworks.vercel.app/",
+      "linkText": "Play now",
+      "icon": "🏗️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Klaus",
+      "longDescription": "Spanworks is a bridge engineering game set in a red rock canyon. Draw your structure, keep an eye on the cost and start the test. If the truck ends up in the canyon, change the design and try again.\n\nPlay the campaign in order, jump to a level or build without limits. It runs in the browser.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-astra-games list verified GPT-6.3 Astra against the maker's own post on X. ",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "bridge building",
+        "engineering game",
+        "physics puzzle",
+        "construction",
+        "canyon"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/spanworks/1.webp",
+          "alt": "A truck crossing a red arch bridge over a canyon",
+          "caption": "Redstone Canyon"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Stillfall",
+      "slug": "stillfall",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Sail through a day in 108 seconds",
+      "description": "A one-button sailing game where a whole day passes in 108 seconds: tap to jump, hold to glide and let the music follow your flight.",
+      "category": "Games",
+      "genres": [
+        "Cozy and relaxing",
+        "Arcade"
+      ],
+      "url": "https://itsfinidi.com/stillfall/",
+      "linkText": "Play now",
+      "icon": "⛵",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Finidi",
+      "longDescription": "In Stillfall a small boat crosses mirror-flat water while the sky goes from dawn to night. Tap to jump and hold to glide. Time the first jump well and you fly next to a humpback whale. The music changes with what you do.\n\nThere is also an ambient mode that plays by itself. It works in the browser with a keyboard or a finger.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-gpt-6.3-astra-games list, which links the maker's post on X, says it was built with GPT-6.3 Astra.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "sailing game",
+        "one-button game",
+        "relaxing",
+        "ambient",
+        "art game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/stillfall/1.webp",
+          "alt": "A small sailboat on purple water under a crescent moon",
+          "caption": "Mirror plains"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Summit Valley",
+      "slug": "summit-valley",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Build a ski resort, then ski it",
+      "description": "A free ski resort tycoon in the browser: lay out runs and lifts, look after guests and money, then ski or snowboard every run you made.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Sports"
+      ],
+      "url": "https://www.playsummitvalley.com/",
+      "linkText": "Play now",
+      "icon": "⛷️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Nat Eliason",
+      "longDescription": "Summit Valley combines two games. In the first you draw ski runs down a real-looking mountain, connect them with lifts, set prices and keep skiers happy. In the second you put on skis or a snowboard and ride what you built, turn by turn, in first person.\n\nIt also has terrain parks and ways to compete. It runs in the browser with no download.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-gpt-6.3-astra-games list, which links the maker's post on X, lists it as made with GPT-6.3 Astra and says it was built overnight.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "ski resort tycoon",
+        "management game",
+        "skiing",
+        "snowboarding",
+        "tycoon game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/summit-valley/1.webp",
+          "alt": "Planning a ski run on a snowy mountain seen from above",
+          "caption": "Build it, ride it"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "The Last Lantern",
+      "slug": "the-last-lantern",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Tower defense drawn like a 90s cartoon",
+      "description": "Defend a great lantern from waves of monsters in eight hand-drawn lands, each with its own tower and special power, in a free tower defense game.",
+      "category": "Games",
+      "genres": [
+        "Tower defense",
+        "Strategy"
+      ],
+      "url": "https://kevintngo.github.io/last-lantern/",
+      "linkText": "Play now",
+      "icon": "🏮",
+      "added": "2026-12-22",
+      "source": "https://github.com/kevintngo/last-lantern",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Kevin Ngo",
+      "longDescription": "Monsters come up the road and you build towers next to it: archers, guards, lightning and bombs, each with two upgrades. Every land adds something of its own, from a hay bale that rolls back down the road to a raft that carries a tower along the harbor. Two spells help when it gets tight.\n\nAll eight lands are open from the start, with story, normal and veteran difficulty. It plays with a mouse, touch, keyboard or gamepad on phones and computers. The art was made with an AI image tool.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: all 6 repo commits are co-authored by Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "tower defense",
+        "cartoon",
+        "strategy game",
+        "fantasy",
+        "mobile browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-last-lantern/1.webp",
+          "alt": "Heroes guarding a burning lantern on a mountain on the title screen",
+          "caption": "Title screen"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "The Plane of Focus",
+      "slug": "the-plane-of-focus",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "See what a camera lens does",
+      "description": "An interactive lens lab that shows how camera focus works: turn the focus ring, change the aperture and watch which part of the scene turns sharp.",
+      "category": "Learning",
+      "url": "https://sael.net/plane-of-focus",
+      "linkText": "Open app",
+      "icon": "📷",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Ryan Sael",
+      "longDescription": "A camera lens sits on a workbench, cut open so you can see the glass move. In front of it is a small scene with a tree, a cabin and a mountain, with a glowing sheet marking where the picture is sharp. Focus nearer or farther, change the aperture and see how deep the sharp zone gets, with the resulting photo next to it.\n\nIt answers questions about blur and depth of field that are hard to explain in words, and it runs in the browser.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 list, which works from makers' own posts on X, names Claude Opus 5.5 and reports the maker's cost as $25.66 in API fees over 1 hour 26 minutes.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "photography",
+        "camera lens",
+        "depth of field",
+        "aperture",
+        "focus",
+        "optics"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-plane-of-focus/1.webp",
+          "alt": "A camera lens cut open on a workbench in front of a small forest scene",
+          "caption": "The lens lab"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Tsunami What-If Simulator",
+      "slug": "tsunami-what-if-simulator",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "See what a tsunami could do to one street in Japan",
+      "description": "Choose a place in Japan to see the official expected flood depth, nearby evacuation sites and the way there, plus a 3D what-if of the water coming in.",
+      "category": "Maps and GIS",
+      "url": "https://share.akirafunakoshi.com/tsunami-simulation/",
+      "linkText": "Open app",
+      "icon": "🌊",
+      "added": "2026-12-22",
+      "source": "https://github.com/Akira-Papa/tsunami-city-webgpu",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Akira Funakoshi",
+      "longDescription": "Pick a spot on the map of Japan and the site first shows the water depth in the government's 2025 estimate, how soon the water could arrive, and the nearest official tsunami evacuation sites with a walking route. After that you can set a wave height and watch the water move through the real terrain and buildings in 3D.\n\nThe 3D part is a what-if, not a forecast, and the maker says so on the page: after strong or long shaking, go to high ground at once. The site is in Japanese. The 3D view needs a browser with WebGPU, such as a recent Chrome or Edge.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: all 25 repo commits are co-authored by Claude, and the README says Opus 5.5 rebuilt it in September 2026 and Fable 5.2 updated it in November.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "tsunami",
+        "disaster preparedness",
+        "Japan",
+        "evacuation",
+        "simulation",
+        "WebGPU"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/tsunami-what-if-simulator/1.webp",
+          "alt": "A map of the port of Nagoya with the expected water depth and evacuation sites",
+          "caption": "Depth and evacuation sites"
+        },
+        {
+          "src": "/assets/apps/tsunami-what-if-simulator/2.webp",
+          "alt": "A 3D view over Nagoya with the wave controls",
+          "caption": "The 3D what-if"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Typed",
+      "slug": "typed",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A typewriter for people who edit too much",
+      "description": "Write on a working 3D typewriter in your browser: type or click the keys, set a writing timer, use white-out and get a prompt when you are stuck.",
+      "category": "Productivity",
+      "url": "https://typed.page/",
+      "linkText": "Open app",
+      "icon": "⌨️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Claire Vo",
+      "longDescription": "Typed puts a green typewriter on a desk by a window at night, with a lamp, a radio and a clock. The keys move as you type, the paper scrolls up line by line, and mistakes stay on the page unless you reach for the white-out. Writing prompts and timers help you get going, and you can change the machine and the desk.\n\nYou can write without an account. There is a sign-in for people who want one, and sound you can turn off.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-fable-5.2 list, which works from makers' own posts on X, lists it as made with Claude Fable 5.2.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "typewriter",
+        "writing app",
+        "distraction-free writing",
+        "writing prompts",
+        "focus timer"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/typed/1.webp",
+          "alt": "A green typewriter on a desk with a lamp and a radio at night",
+          "caption": "The desk"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "Underwritten",
+      "slug": "underwritten",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Run an insurance company for three years",
+      "description": "Run a small insurance company for 12 quarters: set prices, pay claims and survive hail, bushfires and floods, with 15 short lessons on the way.",
+      "category": "Games",
+      "genres": [
+        "Strategy",
+        "Simulation"
+      ],
+      "url": "https://underwritten.netlify.app",
+      "linkText": "Play now",
+      "icon": "☂️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Marcus Rummler (RETSA Group)",
+      "longDescription": "Underwritten makes insurance easier to understand by letting you run it. Charge too little and one bad storm empties the bank, charge too much and customers leave. Surprise disasters test your choices over three years, and 15 lessons explain what just happened.\n\nIt is a training demo from RETSA Group, free with no sign-up, and your scores stay on your device.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 game list, which works from makers' own posts on X, says it was made with Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "insurance",
+        "business game",
+        "strategy",
+        "training game",
+        "risk"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/underwritten/1.webp",
+          "alt": "A row of insured houses and cars on the start screen",
+          "caption": "New game"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "usaciv",
+      "slug": "usaciv",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "The United States as a strategy game map",
+      "description": "A map of the United States that looks like a strategy game, filled with real numbers on people, income, crops, energy and more from 31 public sources.",
+      "category": "Maps and GIS",
+      "url": "https://karpathy.ai/usaciv/",
+      "linkText": "Open app",
+      "icon": "🗺️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Andrej Karpathy",
+      "longDescription": "usaciv lays a grid of hexagons, each about 25 km wide, over the country and draws it like a turn-based strategy game, with terrain, resources, cities and an almanac. Behind the art is public data from agencies such as the Census Bureau, the Bureau of Labor Statistics and NOAA. Search for a city or state, or color the map by population, income, degrees and other lenses.\n\nIt is a map to explore, not a game you can win. It covers the mainland states, and at least one reader found a university on the wrong side of a state line, so check the source before you rely on a detail.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 list, which works from makers' own posts on X, says Claude Opus 5.5 gathered and matched 31 public sources over 7 hours and wrote about 45,000 lines of code.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "US map",
+        "Census data",
+        "data map",
+        "strategy game map",
+        "statistics"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/usaciv/1.webp",
+          "alt": "The United States drawn as a strategy game map with city labels",
+          "caption": "The whole map"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "summary": "One Hacker News reader spotted a university on the wrong side of a state line. The International Business Times noted that some states and territories are missing.",
+        "praise": [],
+        "complaints": [
+          "Some places are misplaced",
+          "Some states and territories missing"
+        ],
+        "sources": [
+          {
+            "title": "Hacker News comment on usaciv",
+            "site": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50659213",
+            "who": "sixo",
+            "quote": "Duke University appears to be in Virginia."
+          },
+          {
+            "title": "AI Superstar Andrej Karpathy Lets Claude Write 45,000 Lines of Code to Turn America Into a Strategy Game Map",
+            "site": "International Business Times UK",
+            "url": "https://www.ibtimes.co.uk/karpathy-claude-interactive-us-map-31-data-sources-1835504",
+            "date": "2026-11-29",
+            "who": "Dani Oh",
+            "quote": "Karpathy acknowledged that some states and territories were missing."
+          }
+        ]
+      }
+    },
+    {
+      "name": "VibeSail",
+      "slug": "vibesail",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Sail the world and race every day",
+      "description": "A free 3D sailing simulator in the browser with daily races, a world map of places to sail, real sail trim and lessons for beginners.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Sports"
+      ],
+      "url": "https://vibesail.com/",
+      "linkText": "Play now",
+      "icon": "🌬️",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Nicola Manzini",
+      "longDescription": "VibeSail teaches you to sail and then lets you race. You trim the sails, watch the wind and pick a course through islands and city harbors. A new race every day puts you on a leaderboard, and Learn to Sail explains the basics step by step.\n\nIt comes in 13 languages and runs in the browser. Some of the signs in the game are ads.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the game is in Y Combinator's Astra Games gallery, which collects games made with OpenAI's GPT-6.3 Astra. The listing does not say which version was used, and the maker has been working on the game in public since March 2025, before Astra came out.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "sailing simulator",
+        "sailing game",
+        "daily race",
+        "regatta",
+        "boat game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/vibesail/1.webp",
+          "alt": "A sunset over islands on the VibeSail start screen",
+          "caption": "Set sail"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "summary": "Sailors on Reddit liked an early version in March 2025 and asked for finer sail trim, a clearer wind display and wing-on-wing sailing. The maker answered and made changes.",
+        "praise": [
+          "Fun and playable",
+          "Maker listens to sailors"
+        ],
+        "complaints": [
+          "Early sail trim was too sensitive",
+          "Boat and wind speed were easy to mix up"
+        ],
+        "sources": [
+          {
+            "title": "Browser sailing simulator update",
+            "site": "Reddit r/sailing",
+            "url": "https://www.reddit.com/r/sailing/comments/1j9nxg0/browser_sailing_simulator_update/mhxfz2h/",
+            "date": "2025-03",
+            "who": "HD_Sailor",
+            "quote": "Still really impressed and playable as is! Keep up the good work."
+          },
+          {
+            "title": "Browser sailing simulator update",
+            "site": "Reddit r/sailing",
+            "url": "https://www.reddit.com/r/sailing/comments/1j9nxg0/browser_sailing_simulator_update/mhqojy8/",
+            "date": "2025-03",
+            "who": "LeafcutterAnt42",
+            "quote": "This is so awesome!!!! The only feedback I have is maybe allow for wing on wing downwind sailing"
+          }
+        ]
+      }
+    },
+    {
+      "name": "We Regret the Eel",
+      "slug": "we-regret-the-eel",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A newspaper where typos come true",
+      "description": "You edit a small-town newspaper where whatever you print comes true. Two letters fell out of FERRIS WHEEL, and now you have to fix the town.",
+      "category": "Games",
+      "genres": [
+        "Puzzle",
+        "Story and text"
+      ],
+      "url": "https://cnoles1980.github.io/we-regret-the-eel/",
+      "linkText": "Play now",
+      "icon": "📰",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "Corey Noles",
+      "longDescription": "We Regret the Eel is a word puzzle set in the seaside town of Port Errata. A headline lost two letters, so the Ferris wheel became an eel, and it has turned out to be rather nice. As the stand-in editor you change what the paper says to change what is real, and try to put things right without erasing the town's new friend.\n\nIt is short and funny, drawn like an old newspaper, and runs in the browser. There are eight clippings to collect.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-gpt-6.3-astra-games list, which links the maker's post on X, lists it as made with GPT-6.3 Astra.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "word game",
+        "puzzle game",
+        "newspaper",
+        "funny game",
+        "wordplay"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/we-regret-the-eel/1.webp",
+          "alt": "The Port Errata Gazette with a giant eel as a Ferris wheel",
+          "caption": "The front page"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-22",
+        "none": true
+      }
+    },
+    {
+      "name": "World Domination",
+      "slug": "world-domination",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Take over the map with other people",
+      "description": "A free multiplayer strategy game on a real world map: run a country, build its economy, make alliances and fight over borders for days at a time.",
+      "category": "Games",
+      "genres": [
+        "Strategy",
+        "MMO"
+      ],
+      "url": "https://world-domination.lol",
+      "linkText": "Play now",
+      "icon": "🌐",
+      "added": "2026-12-22",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "maker": "oak_investor",
+      "longDescription": "You take over a nation and play against people around the world on a map that keeps moving while you are away. Grow the economy, talk to your neighbors, sign pacts and decide when to break them. A game lasts several days, and there is a single-player mode and private worlds for friends with voice chat.\n\nIt runs in the browser on computers and phones, and you can start without an account. The handbook explains the rules.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-22: the awesome-opus-5.5 game list, which works from makers' own posts on X, says it was built with Claude Opus 5.5 and checked with Claude Fable 5.2.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "multiplayer strategy",
+        "geopolitics",
+        "world map",
+        "grand strategy",
+        "diplomacy"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/world-domination/1.webp",
+          "alt": "A world map split between players on the start page",
+          "caption": "Borders are never permanent"
         }
       ],
       "whatPeopleSay": {
