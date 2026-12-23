@@ -18,7 +18,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - **The site coasts, except for the Google plan.** No hunts, stories, roundups, posts or directory submissions unless the owner asks. Google plan step 1 is live; step 2 is four hands-on reviews a week. Its notes are in claude-memory: plans/remadebyai-google.md and plans/remadebyai-reviews-2026-12-23.md.
 - **main is live: 775 listings (437 apps, 338 games).** No open pull requests. Issue 3 is the link check's own report.
 - **Scheduled work:** only the weekly email (check Fri Dec 25) and the link check (Mon Dec 28), both GitHub workflows here. Keep the EX2 traffic task off and don't create tasks.
-- **Branches:** keep `claude/de-inside-look-aside`. The `promo/2026-12-22-*` and `claude/project-thread-*` branches have nothing that isn't in main.
+- **Branches:** keep `claude/de-inside-look-aside`. Keep `claude/project-thread-aqxxkr` until the first four Google plan reviews are live; it holds their screenshots. The two `promo/2026-12-22-*` branches and `claude/project-thread-dnmdrz` were fully in main and were deleted on 2026-12-23.
 
 ### Current state (2026-12-23, hunt 43)
 
