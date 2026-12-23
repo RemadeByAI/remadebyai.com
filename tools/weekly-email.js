@@ -70,7 +70,7 @@ const count = (n, one, many) => `${n} new ${n === 1 ? one : many}`;
 const parts = [apps.length && count(apps.length, 'app', 'apps'), games.length && count(games.length, 'game', 'games')].filter(Boolean);
 const subject = `RemadeByAI Weekly: ${parts.join(' and ') || 'this week\'s news'} (${range})`;
 const body = [
-  `This week (${range}) we added ${parts.join(' and ') || 'no new listings'} to [RemadeByAI](${link('/')}), the directory of apps and games built with AI. Every listing is checked by hand.`,
+  `This week (${range}) we added ${parts.join(' and ') || 'no new listings'} to [RemadeByAI](${link('/')}), the directory of apps and games built with AI. Every listing is checked against our rules.`,
   news.length ? `## From the news desk\n\n${news.map(a => `- **[${md(a.title)}](${link(`/news/${a.slug}/`)})**: ${md(a.description)}`).join('\n')}\n` : '',
   section('New apps', apps, 'apps'),
   section('New games', games, 'games'),

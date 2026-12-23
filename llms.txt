@@ -1,6 +1,6 @@
 # RemadeByAI
 
-> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: 411 apps in 30 categories and 319 games in 22 genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
+> RemadeByAI is a free directory of real software built mostly with AI: 411 apps in 30 categories and 319 games in 22 genres. Every listing is checked against our rules: it has to be usable today and show evidence that it was built with AI.
 
 RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCloseMail, DesktopWiki and DesktopEdit); those are marked as EmuKey apps and are never editor's picks. Listing is free. Each app page has the app's platforms, price, license, maker, links to download or play, and where available "What people say" (short quotes from real coverage, with sources) and our own hands-on review. New listings appear every week.
 

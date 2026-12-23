@@ -810,7 +810,7 @@ function siteJsonLd() {
   return { '@context': 'https://schema.org', '@graph': [
     { ...PUBLISHER, '@context': undefined },
     { '@type': 'WebSite', '@id': `${SITE}/#site`, name: 'RemadeByAI', url: `${SITE}/`, publisher: { '@id': PUBLISHER['@id'] },
-      description: 'A hand-checked directory of apps and games built with AI: familiar software rebuilt around how people actually work.' },
+      description: 'A free directory of apps and games built with AI: familiar software rebuilt around how people actually work.' },
   ] };
 }
 // GitHub Pages serves 404.html for any missing address. Kept out of search results; links use the site root.
@@ -1010,7 +1010,7 @@ function toolPage(g, all, hubs) {
     ${cardGrid([...reviewed].sort(byNewest), 3, { blurb: a => a.review.verdict })}
   </section>` : '';
   return `${head({ title: siteTitle(`${counts} built with ${g.name}`), canonical: `/built-with/${g.slug}/`,
-    description: clip(`${counts} built with ${g.long}, including ${sample}. Each listing checked by hand, with how AI was used and links to download or play.`),
+    description: clip(`${counts} built with ${g.long}, including ${sample}. Each listing checked against our rules, with how AI was used and links to download or play.`),
     jsonLd: [itemList(`Apps and games built with ${g.name}`, [...g.apps].sort(byName)), breadcrumbs([['Home', '/'], ['Built with', '/built-with/'], [g.name, `/built-with/${g.slug}/`]])] })}
 <div class="wrap list-page">
   <p class="section-label">✦ Built with</p>
@@ -1483,7 +1483,7 @@ function llmsTxt({ apps, software, games, categories, genres, topics, platforms,
   const count = (n, noun) => plural(n, noun);
   return `# RemadeByAI
 
-> RemadeByAI is a free, hand-checked directory of real software built mostly with AI: ${software.length} apps in ${categories.length} categories and ${games.length} games in ${genres.length} genres. Every listing is checked by hand to make sure it works today and that it really was built with AI.
+> RemadeByAI is a free directory of real software built mostly with AI: ${software.length} apps in ${categories.length} categories and ${games.length} games in ${genres.length} genres. Every listing is checked against our rules: it has to be usable today and show evidence that it was built with AI.
 
 RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCloseMail, DesktopWiki and DesktopEdit); those are marked as EmuKey apps and are never editor's picks. Listing is free. Each app page has the app's platforms, price, license, maker, links to download or play, and where available "What people say" (short quotes from real coverage, with sources) and our own hands-on review. New listings appear every week.
 
@@ -1656,9 +1656,9 @@ function pressPage({ apps, software, games, categories, genres, picks, articles 
     ['Nov 21, 2026', 'first listings went up'],
     ['$0', 'to be listed; we sell no listings, rankings or reviews'],
   ];
-  const boiler = `RemadeByAI (remadebyai.com) is a free directory of software built mostly with AI: ${software.length} apps and ${games.length} games so far, each checked by hand to make sure it works today and that it really was built with AI. It also publishes data stories on AI-built software. RemadeByAI is run by EmuKey LLC.`;
+  const boiler = `RemadeByAI (remadebyai.com) is a free directory of software built mostly with AI: ${software.length} apps and ${games.length} games so far, each checked against our rules: it has to be usable today and show evidence that it was built with AI. It also publishes data stories on AI-built software. RemadeByAI is run by EmuKey LLC.`;
   return `${head({ title: 'Press kit: facts, data and logos | RemadeByAI', canonical: '/press/',
-    description: `Facts, data, logos and contacts for writing about RemadeByAI, a hand-checked directory of ${software.length} apps and ${games.length} games built with AI.` })}
+    description: `Facts, data, logos and contacts for writing about RemadeByAI, a free directory of ${software.length} apps and ${games.length} games built with AI.` })}
 <section class="wrap list-page editorial-page press-page" aria-labelledby="press-title">
   <p class="section-label">✦ Press</p>
   <div class="news-top"><h1 class="page-title" id="press-title">Press kit</h1><p class="page-intro">Everything you need to write about RemadeByAI or use our numbers. Questions go to <a href="mailto:info@remadebyai.com">info@remadebyai.com</a>.</p></div>
@@ -1808,7 +1808,7 @@ ${foot}`);
   const latest = newest.slice(0, NEW_PAGE_ITEMS);
   write('new/index.html', listPage({
     canonical: '/new/', title: siteTitle('New arrivals: the newest AI-built apps and games'),
-    description: `The ${latest.length} newest of ${apps.length} AI-built apps and games on RemadeByAI, most recent first. New listings go up several times a week, each checked by hand.`,
+    description: `The ${latest.length} newest of ${apps.length} AI-built apps and games on RemadeByAI, most recent first. New listings go up several times a week, each checked against our rules.`,
     jsonLd: [itemList('Newest apps and games', latest), breadcrumbs([['Home', '/'], ['New arrivals', '/new/']])],
     label: 'New arrivals', heading: 'Newest apps and games',
     intro: `The ${latest.length} most recent of our ${apps.length} listings, newest first. For everything, see <a href="/apps/">all apps</a> and <a href="/games/">all games</a>, or follow new listings with the <a href="/feed.xml">RSS feed</a>.`,
