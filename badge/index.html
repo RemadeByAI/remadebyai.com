@@ -809,11 +809,11 @@
   </section>
 </div>
 <script>
-// Swap the app in the snippets when another one is picked (?app=slug preselects it).
+// Swap the app in the snippets when another one is picked (/badge/#slug preselects it; older links use ?app=slug).
 (function () {
   var pick = document.getElementById('badge-app'); if (!pick) return;
   var site = pick.dataset.site, first = "100mail";
-  var wanted = new URLSearchParams(location.search).get('app');
+  var wanted = new URLSearchParams(location.search).get('app') || location.hash.slice(1);
   if (wanted && pick.querySelector('option[value="' + CSS.escape(wanted) + '"]')) pick.value = wanted;
   function update() {
     document.querySelectorAll('code[data-badge]').forEach(function (c) {

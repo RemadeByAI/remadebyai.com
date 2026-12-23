@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-23 (new work paused, traffic task off) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-23 (Google sees only the best pages; hands-on reviews starting) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -11,6 +11,16 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
+
+### Current state (2026-12-23 8 AM Central, Google plan started)
+
+- **Read first:** dpb1999/claude-memory memory/global-rules.md and memory/remadebyai.md. They win over this file.
+- **The owner started the plan to win back Google traffic** (2026-12-23 7:10 AM Central). The site is no longer coasting for that work: thin listings are hidden from Google, then four hands-on reviews a week.
+- **What Google may show** is decided in build.js ("what Google may show"). 157 of 730 listings are open to Google: those with our review, an editor's pick, real quotes under "What people say", or on the short `GOOGLE_KEEP_APPS` list (people found them through Google before December 9). The other 573, and list pages that only repeat listings, carry `<meta name="googlebot" content="noindex">`. That tag is for Google only; Bing and visitors see everything. Never swap it for `robots`, which would hide the pages from Bing too.
+- **New listings start hidden from Google** and appear by themselves once they get a review or real quotes. Nothing to do by hand.
+- **A list page comes back** by adding it to `GOOGLE_KEEP_LISTS`, once it has a real comparison of its own. To undo everything, set `HIDE_THIN_FROM_GOOGLE` to false and rebuild.
+- **App pages no longer say** "We haven't reviewed X yet" or "No outside reviews of X yet": the section is left out until there is something in it. Keep recording `{ checked, none: true }`.
+- **Badge and change links** are now `/badge/#slug` and `/request-change/#slug`, so Google sees one page instead of one per listing. Old `?app=slug` links still work.
 
 ### Current state (2026-12-23, handoff)
 

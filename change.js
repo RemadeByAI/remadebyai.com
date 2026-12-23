@@ -1,5 +1,5 @@
 // "Request a change or removal" form (/request-change/, from partials/request-change.html), linked from every app page
-// as /request-change/?app=<slug>. It posts to the same forms Worker as List your app (forms-worker/), sending only the
+// as /request-change/#<slug> (older links use ?app=<slug>). It posts to the same forms Worker as List your app (forms-worker/), sending only the
 // fields that Worker already accepts, so no Worker change is needed:
 //   app_name = "Change request: <listing>"  (email subject "List my app: Change request: ...")
 //   app_url  = the listing's page on remadebyai.com
@@ -33,9 +33,9 @@
   script.async = true;
   document.head.appendChild(script);
 
-  // ?app=<slug>: fill in the listing with its name (from the site search index) and show which listing this is about.
+  // #<slug> or ?app=<slug>: fill in the listing with its name (from the site search index) and show which listing this is about.
   const params = new URLSearchParams(location.search);
-  const slug = (params.get('app') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');
+  const slug = (params.get('app') || location.hash.slice(1)).toLowerCase().replace(/[^a-z0-9-]/g, '');
   const kind = params.get('kind');
   if (kind && [...field('kind').options].some(o => o.value === kind)) field('kind').value = kind;
   let listingUrl = '';

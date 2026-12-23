@@ -79,6 +79,29 @@ const GENRES = [
   { name: 'Strategy', noun: 'strategy games', intro: 'Real-time strategy, space fleets, city building and god games, against the computer or a friend.' },
   { name: 'Tower defense', noun: 'tower defense games', intro: 'Build defences and hold the line against waves, with twists like rewinding time or wiring every turret to a lighthouse.' },
 ].map(g => ({ ...g, slug: g.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') })); // same as slugify() below
+// ---------- what Google may show (owner's choice, 2026-12-23) ----------
+// Google sees only the pages with something of our own or real outside voices on them. Every other listing and
+// thin list page stays on the site, in the sitemap and in Bing, but carries <meta name="googlebot" content="noindex">.
+// A listing shows in Google when it has our review, is an editor's pick, has real quotes under "What people say",
+// or is in GOOGLE_KEEP_APPS (people found it through Google in the ten days before December 9). So a new listing
+// starts hidden and appears by itself once it gets a review or real quotes. To undo it all, set HIDE_THIN_FROM_GOOGLE to false.
+const HIDE_THIN_FROM_GOOGLE = true;
+const GOOGLE_RULE_DATE = '2026-12-23'; // when the tag was added: the sitemap's lastmod for hidden pages
+const GOOGLE_KEEP_APPS = [
+  'aevum', 'backroad-rally', 'backupzit', 'bee-garden', 'bharat-itihaas', 'brushwild', 'clanker-racing', 'cups-admin', 'davit', 'dimble',
+  'dockly', 'dusk-patrol', 'fewchat', 'fluidwin', 'folio-library', 'four-ages', 'girocrab', 'hearth', 'helixscreen',
+  'hfix-windows-11-tools', 'kitherm', 'koshelf', 'layby', 'legatum', 'lipflow', 'little-city', 'macmix', 'mctl', 'micforge', 'mirli', 'nekodrop',
+  'neonplan-3d', 'papertrails', 'podium', 'red-clay-chase', 'rembrandt', 'shanhe', 'tempora', 'unsung-vale', 'voidstruck', 'waarm64',
+  'windows-chosen-utilities', 'wrist-canvas',
+];
+// List pages under these paths are hidden unless named here (genres people found through Google). Add a list page
+// back when it gets a real comparison of its own.
+const GOOGLE_LIST_PATHS = /^\/(categories|alternatives|platforms|built-with|games)\/[^/]+\/$|^\/(alternatives|platforms|built-with)\/$/;
+const GOOGLE_KEEP_LISTS = ['/games/fighting/', '/games/mmo/', '/games/open-world/', '/games/shooter/', '/games/sports/', '/games/strategy/'];
+const hasRealQuotes = app => Boolean(app.whatPeopleSay && !app.whatPeopleSay.none);
+const showInGoogle = app => !HIDE_THIN_FROM_GOOGLE || Boolean(app.review) || isPick(app) || hasRealQuotes(app) || GOOGLE_KEEP_APPS.includes(app.slug);
+const isHiddenList = url => HIDE_THIN_FROM_GOOGLE && GOOGLE_LIST_PATHS.test(url) && !GOOGLE_KEEP_LISTS.includes(url);
+
 // App categories: our own one-line intro for each category page (like GENRES). Categories with fewer than
 // MIN_TOPIC_APPS apps still get a page for visitors, but it is kept out of search results and the sitemap.
 const CATEGORY_INTROS = {
@@ -334,8 +357,9 @@ const byName = (a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base
 let ASSET_VERSION = {};
 // The site-wide link preview picture, used when a page has no screenshot of its own.
 const OG_DEFAULT = { src: '/assets/og-image.png', w: 1200, h: 630, alt: 'RemadeByAI logo with the tagline Familiar software. Rebuilt with AI.' };
-// image: { src, w, h, alt } for the link preview (an app's first screenshot); noindex: keep the page out of search results.
-function head({ title, description, canonical, ogType = 'website', scripts = '', image = OG_DEFAULT, noindex = false, jsonLd = [] }) {
+// image: { src, w, h, alt } for the link preview (an app's first screenshot); noindex: keep the page out of all search results;
+// googleHide: keep it out of Google only (see "what Google may show" above). List pages are decided by their address.
+function head({ title, description, canonical, ogType = 'website', scripts = '', image = OG_DEFAULT, noindex = false, googleHide = isHiddenList(canonical), jsonLd = [] }) {
   const desc = clip(description);
   const img = /^https?:/.test(image.src) ? image.src : SITE + image.src;
   return `<!doctype html>
@@ -348,7 +372,7 @@ function head({ title, description, canonical, ogType = 'website', scripts = '',
   <meta name="darkreader-lock">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(desc)}">
-${noindex ? '  <meta name="robots" content="noindex">\n' : ''}${canonical ? `  <link rel="canonical" href="${SITE}${canonical}">\n` : ''}  <link rel="icon" href="/favicon.ico" sizes="any">
+${noindex ? '  <meta name="robots" content="noindex">\n' : googleHide ? '  <meta name="googlebot" content="noindex">\n' : ''}${canonical ? `  <link rel="canonical" href="${SITE}${canonical}">\n` : ''}  <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -551,9 +575,9 @@ function appPage(app, all) {
       <div class="prose">${paragraphs(app.review.body)}</div>
       ${(app.review.good || []).length || (app.review.bad || []).length ? `<div class="buzz-cols">${reviewList('Good', app.review.good, 'good')}${reviewList('Watch out for', app.review.bad, 'bad')}</div>` : ''}
       <p class="review-meta">Reviewed ${esc(formatDate(app.review.date))}${app.review.version ? ` · version ${esc(app.review.version)}` : ''}${app.review.tested ? ` · tested: ${esc(app.review.tested)}` : ''}${app.review.author ? ` · by ${esc(app.review.author)}` : ''} · <a href="/editorial/#reviews">how we review</a></p>
-    </div>` : `<p class="muted">We haven't reviewed ${esc(app.name)} yet.</p>`;
+    </div>` : '';
 
-  // EmuKey's own apps never get a review; they can get an "Inside look" (a tour, no verdict) with a disclosure.
+  // No review yet: no section (and no "not reviewed" line). EmuKey's own apps never get a review; they can get an "Inside look" (a tour, no verdict) with a disclosure.
   const look = app.insideLook;
   const reviewSection = look ? `<section class="app-section" aria-labelledby="inside-title" id="inside-look">
     <h2 id="inside-title">Inside look</h2>
@@ -563,7 +587,7 @@ function appPage(app, all) {
       ${(look.highlights || []).length ? `<div class="buzz-cols">${reviewList('What we tried', look.highlights, 'good')}</div>` : ''}
       <p class="review-meta">Looked at ${esc(formatDate(look.date))}${look.version ? ` · version ${esc(look.version)}` : ''} · tested: ${esc(look.tested)} · <a href="/editorial/#reviews">why EmuKey apps get no review</a></p>
     </div>
-  </section>` : `<section class="app-section" aria-labelledby="review-title">
+  </section>` : !review && app.group !== 'emukey' ? '' : `<section class="app-section" aria-labelledby="review-title">
     <h2 id="review-title">Our review</h2>
     ${app.group === 'emukey' ? `<p class="muted">${esc(app.name)} is made by EmuKey LLC, which runs RemadeByAI, so we don't review it.</p>` : review}
   </section>`;
@@ -618,7 +642,7 @@ function appPage(app, all) {
     : [[app.category, `/categories/${app.categorySlug}/`]];
   const crumbs = breadcrumbs([['Home', '/'], ...trail, [app.name, `/apps/${app.slug}/`]]);
   return `${head({ title, description: `${app.name}, ${app.alternative.charAt(0).toLowerCase()}${app.alternative.slice(1)}. ${app.description}`,
-    canonical: `/apps/${app.slug}/`, image: preview, jsonLd: [software, crumbs] })}
+    canonical: `/apps/${app.slug}/`, image: preview, googleHide: !showInGoogle(app), jsonLd: [software, crumbs] })}
 <div class="wrap app-page">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / ${trail.map(([name, url]) => `<a href="${url}">${esc(name)}</a> / `).join('')}<span>${esc(app.name)}</span></nav>
   <section class="app-hero" aria-labelledby="app-title">
@@ -629,7 +653,7 @@ function appPage(app, all) {
       <p class="app-summary">${esc(app.description)}</p>
       ${isPick(app) ? `<p class="pick-line"><a href="/picks/">★ Editor's pick</a> ${esc(app.pick)}</p>` : ''}
       <div class="app-actions">${actions.join('')}</div>
-      <p class="change-link"><a href="/request-change/?app=${app.slug}">Request a change or removal</a> <span>for makers and rights holders</span></p>
+      <p class="change-link"><a href="/request-change/#${app.slug}">Request a change or removal</a> <span>for makers and rights holders</span></p>
     </div>
     <dl class="facts">
 ${facts.map(([k, v]) => `      <div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n')}
@@ -652,20 +676,15 @@ ${foot}`;
 
 // ---------- "What people say" (compiled from public discussion) ----------
 // Our own summary of what others say about an app, with short attributed quotes and links to the
-// full threads/reviews. Never paste whole reviews. Apps without a whatPeopleSay entry show nothing;
-// { checked, none: true } means we looked and found no real outside coverage, and shows one short line.
+// full threads/reviews. Never paste whole reviews. Apps without a whatPeopleSay entry show nothing, and neither
+// does { checked, none: true }, which only records that we looked and found no real outside coverage.
 // Our own review's "Good" / "Watch out for" lists (same look as What people say).
 function reviewList(title, items, cls) {
   return items && items.length ? `<div class="buzz-col ${cls}"><h3>${title}</h3><ul>${items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>` : '';
 }
 function whatPeopleSay(app) {
   const w = app.whatPeopleSay;
-  if (!w) return '';
-  if (w.none) return `
-  <section class="app-section" aria-labelledby="buzz-title">
-    <h2 id="buzz-title">What people say</h2>
-    <p class="muted">No outside reviews of ${esc(app.name)} yet. We last checked ${esc(formatDate(w.checked))}.</p>
-  </section>`;
+  if (!w || w.none) return '';
   const list = (title, items, cls) => items && items.length
     ? `<div class="buzz-col ${cls}"><h3>${title}</h3><ul>${items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>` : '';
   const sources = (w.sources || []).map(src => {
@@ -719,7 +738,7 @@ function badgeBox(app) {
       <p class="badge-previews"><img src="/assets/badge/listed-dark.svg" alt="${BADGE.alt} (dark)" width="172" height="28" loading="lazy"> <img src="/assets/badge/listed-light.svg" alt="${BADGE.alt} (light)" width="172" height="28" loading="lazy"></p>
       ${snippetBox('Markdown, dark badge', s.dark)}
       ${snippetBox('Markdown, light badge', s.light)}
-      <p class="muted">Want it to follow the reader's light or dark mode on GitHub? See <a href="/badge/?app=${app.slug}">the badge page</a>.</p>
+      <p class="muted">Want it to follow the reader's light or dark mode on GitHub? See <a href="/badge/#${app.slug}">the badge page</a>.</p>
     </div>
   </details>`;
 }
@@ -756,11 +775,11 @@ ${sorted.map(a => `      <option value="${a.slug}"${a === first ? ' selected' : 
   </section>
 </div>
 <script>
-// Swap the app in the snippets when another one is picked (?app=slug preselects it).
+// Swap the app in the snippets when another one is picked (/badge/#slug preselects it; older links use ?app=slug).
 (function () {
   var pick = document.getElementById('badge-app'); if (!pick) return;
   var site = pick.dataset.site, first = ${JSON.stringify(first.slug)};
-  var wanted = new URLSearchParams(location.search).get('app');
+  var wanted = new URLSearchParams(location.search).get('app') || location.hash.slice(1);
   if (wanted && pick.querySelector('option[value="' + CSS.escape(wanted) + '"]')) pick.value = wanted;
   function update() {
     document.querySelectorAll('code[data-badge]').forEach(function (c) {
@@ -1828,7 +1847,7 @@ ${foot}`);
   write('list/index.html', partialPage({ canonical: '/list/', title: 'List your app | RemadeByAI', partial: 'list.html',
     description: 'Made a working alternative to familiar software with AI? Ask to have it listed on RemadeByAI.',
     scripts: `\n  <script src="/contact.js?v=${ASSET_VERSION.contact}" defer></script>` }));
-  // Request a change or removal (/request-change/?app=slug): linked from every app page. change.js fills in the listing.
+  // Request a change or removal (/request-change/#slug): linked from every app page. change.js fills in the listing.
   write('request-change/index.html', partialPage({ canonical: '/request-change/', title: 'Request a change or removal | RemadeByAI', partial: 'request-change.html',
     description: 'Makers and rights holders can ask RemadeByAI to correct or remove a listing.', noindex: true,
     scripts: `\n  <script src="/change.js?v=${ASSET_VERSION.change}" defer></script>` }));
@@ -1860,6 +1879,8 @@ ${foot}`);
 
   // lastmod: the newest date we know for each page (listed, reviewed, or "What people say" checked).
   const appDate = a => [a.added, a.review && a.review.date, a.insideLook && a.insideLook.date, a.whatPeopleSay && a.whatPeopleSay.checked].filter(Boolean).sort().pop();
+  // A page hidden from Google changed when the tag was added, so its lastmod is at least that day.
+  const pageDate = a => showInGoogle(a) ? appDate(a) : [appDate(a), GOOGLE_RULE_DATE].filter(Boolean).sort().pop();
   const newestOf = list => list.map(appDate).sort().pop();
   const all = newestOf(apps);
   const urls = [['/', all], ['/apps/', newestOf(software)], ['/games/', newestOf(games)], ['/categories/', all], ['/new/', newestOf(apps.map(a => ({ added: a.added })))],
@@ -1868,7 +1889,8 @@ ${foot}`);
     ...Object.values(AUTHORS).map(au => [`/news/authors/${au.slug}/`]), ['/alternatives/', newestOf(topics.flatMap(t => t.apps))], ['/platforms/', all],
     ...topics.map(t => [`/alternatives/${t.slug}/`, newestOf(t.apps)]), ...platforms.map(g => [`/platforms/${g.slug}/`, newestOf(g.apps)]),
     ['/built-with/', all], ...toolHubs.map(g => [`/built-with/${g.slug}/`, newestOf(g.apps)]),
-    ...genres.map(g => [`/games/${g.slug}/`, newestOf(g.apps)]), ...categories.filter(c => c.apps.length >= MIN_TOPIC_APPS).map(c => [`/categories/${c.slug}/`, newestOf(c.apps)]), ...apps.map(a => [`/apps/${a.slug}/`, appDate(a)])];
+    ...genres.map(g => [`/games/${g.slug}/`, newestOf(g.apps)]), ...categories.filter(c => c.apps.length >= MIN_TOPIC_APPS).map(c => [`/categories/${c.slug}/`, newestOf(c.apps)]), ...apps.map(a => [`/apps/${a.slug}/`, pageDate(a)])]
+    .map(([u, d]) => [u, isHiddenList(u) ? [d, GOOGLE_RULE_DATE].filter(Boolean).sort().pop() : d]);
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n')}
@@ -1883,6 +1905,9 @@ ${urls.map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastm
     write('subscribed/confirmed/index.html', subscribedPage(true, newest));
   }
 
+  for (const slug of GOOGLE_KEEP_APPS) if (!apps.some(a => a.slug === slug)) console.warn(`GOOGLE_KEEP_APPS names ${slug}, which is not listed.`);
+  const shown = apps.filter(showInGoogle).length;
+  console.log(`Google may show ${shown} of ${apps.length} listings; ${apps.length - shown} are hidden from Google only.`);
   console.log(`Built ${apps.length} app pages (${games.length} games), ${categories.length} category pages, ${genres.length} game genre pages, ${topics.length} alternatives pages, ${platforms.length} platform pages, ${toolHubs.length} built-with pages, ${articles.length} news articles, new arrivals, RSS feed, home page, sitemap and news sitemap.`);
 }
 
