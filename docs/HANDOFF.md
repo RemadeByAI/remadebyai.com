@@ -15,7 +15,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 ### Current state (2026-12-23, handoff)
 
 - **Read first:** dpb1999/claude-memory memory/global-rules.md and memory/remadebyai.md. They win over this file. "Current state" there has the full open list, including items kept out of this public repo.
-- **New work is paused until the owner decides what comes next:** no hunts, stories, roundups or directory submissions. The open question and the numbers behind it are in the shared memory.
+- **The site is coasting (owner's choice, 2026-12-23):** it stays up with the weekly email and link check, and gets no hunts, stories, roundups, posts or directory submissions unless the owner asks.
 - **main is live: 730 listings (411 apps, 319 games).** No open pull requests. Since the section below, only wording changed: the site says listings are "checked against our rules", never "by hand".
 - **EX2 traffic task ("RBA traffic promo", 10 AM and 10 PM Central): off** since 2026-12-23, turned off by the owner. Don't turn it back on unless the owner asks. The home page's "Popular this week" row no longer refreshes, because that task updated it.
 - **Still on:** the weekly email (Fridays) and the link check (Mondays), both GitHub workflows in this repo. Check the Fri Dec 25 email and the Mon Dec 28 link check.
