@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-23 (Google sees only the best pages; hands-on reviews starting) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2026-12-23 (handoff to another Claude account) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -11,6 +11,14 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
+
+### Current state (2026-12-23, second handoff of the day, to another Claude account)
+
+- **Read first:** dpb1999/claude-memory memory/global-rules.md, memory/remadebyai.md and handoff/remadebyai-2026-12-23/START-HERE.md. They win over this file.
+- **The site coasts, except for the Google plan.** No hunts, stories, roundups, posts or directory submissions unless the owner asks. Google plan step 1 is live; step 2 is four hands-on reviews a week. Its notes are in claude-memory: plans/remadebyai-google.md and plans/remadebyai-reviews-2026-12-23.md.
+- **main is live: 775 listings (437 apps, 338 games).** No open pull requests. Issue 3 is the link check's own report.
+- **Scheduled work:** only the weekly email (check Fri Dec 25) and the link check (Mon Dec 28), both GitHub workflows here. Keep the EX2 traffic task off and don't create tasks.
+- **Branches:** keep `claude/de-inside-look-aside`. The `promo/2026-12-22-*` and `claude/project-thread-*` branches have nothing that isn't in main.
 
 ### Current state (2026-12-23, hunt 43)
 
