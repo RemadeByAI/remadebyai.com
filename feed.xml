@@ -6,8 +6,398 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>Rift Chess: Chess on a board that moves</title>
+    <link>https://remadebyai.com/apps/rift-chess/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/rift-chess/</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Strategy</category>
+    <category>Puzzle</category>
+    <description>Chess on fourteen sliding tiles: move a piece, or shift part of the board into a hole and change everything. (Web, Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Recess Sports: Backyard Baseball for the browser</title>
+    <link>https://remadebyai.com/apps/recess-sports/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/recess-sports/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:59:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Sports</category>
+    <description>Draft nine neighborhood kids and play a short, easy game of baseball in your browser. (Web · Free · No license (source visible))</description>
+  </item>
+  <item>
+    <title>Airgap: Two phones, no internet</title>
+    <link>https://remadebyai.com/apps/airgap/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/airgap/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:58:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Strategy</category>
+    <category>Arcade</category>
+    <description>Play chess, checkers and more between two phones that pass moves by sound or QR code, with no connection at all. (Web · Free · No license (source visible))</description>
+  </item>
+  <item>
+    <title>Failure Is Not an Option: You are the flight director</title>
+    <link>https://remadebyai.com/apps/failure-is-not-an-option/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/failure-is-not-an-option/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:57:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Simulation</category>
+    <category>Story and text</category>
+    <description>Run mission control in the 1960s: plan a Gemini flight, then make the calls when the spacecraft starts to spin. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>CityMaker 2048: 2048 with famous buildings</title>
+    <link>https://remadebyai.com/apps/citymaker/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/citymaker/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:56:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Puzzle</category>
+    <description>Play 2048 with 3D landmarks instead of numbers, and merge small buildings into famous ones in twelve cities. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>GLUP: A platformer with a hungry catfish</title>
+    <link>https://remadebyai.com/apps/glup/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/glup/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:55:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Platformer</category>
+    <description>A pixel platformer in Spanish: Nila and her catfish suck up snails, frogs and crates and spit them back out. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Brothers: Two brothers on one stretchy rope</title>
+    <link>https://remadebyai.com/apps/brothers/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/brothers/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:54:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Puzzle</category>
+    <description>A puzzle about two brothers tied together: pull the rope tight, let go and fly to the target before your moves run out. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Claude Chess: Chess against Stockfish in one tab</title>
+    <link>https://remadebyai.com/apps/claude-chess/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/claude-chess/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:53:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Strategy</category>
+    <description>Play chess in the browser at eight levels, from Novice to Super GM, and see where you went wrong afterward. (Web · Free · No license (source visible))</description>
+  </item>
+  <item>
+    <title>GridWatch: Signal Breach: Tower defense inside a computer network</title>
+    <link>https://remadebyai.com/apps/gridwatch/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/gridwatch/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:52:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Tower defense</category>
+    <category>Puzzle</category>
+    <description>Defend a hacked network: place relays, firewalls and turrets on small grids and hold out for twelve waves. (Web · Free · No license (source visible))</description>
+  </item>
+  <item>
+    <title>Seabright: A small Cities: Skylines by the sea</title>
+    <link>https://remadebyai.com/apps/seabright/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/seabright/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:51:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Simulation</category>
+    <category>Strategy</category>
+    <description>Build a seaside town in 3D: lay streets, zone homes and shops, and watch the lights come on at night. (Web, macOS · Free · No license (source visible))</description>
+  </item>
+  <item>
+    <title>Mangoidiots Solitaire: Klondike with Indian card art</title>
+    <link>https://remadebyai.com/apps/mangoidiots-solitaire/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/mangoidiots-solitaire/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:50:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Card games</category>
+    <description>Classic solitaire in the browser with cards drawn in Chola and Mughal styles, no account, and offline play. (Web · Free · No license (source visible))</description>
+  </item>
+  <item>
+    <title>Breakneck Baseball: Quick arcade baseball for one or two</title>
+    <link>https://remadebyai.com/apps/breakneck-baseball/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/breakneck-baseball/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:49:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Sports</category>
+    <description>A fast baseball game in the browser: pitch, swing and steal bases against the computer or a friend. (Web · Free · Apache-2.0)</description>
+  </item>
+  <item>
+    <title>Wild Haggis Survivors: Vampire Survivors with a haggis</title>
+    <link>https://remadebyai.com/apps/wild-haggis-survivors/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/wild-haggis-survivors/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:48:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Roguelike</category>
+    <category>Action</category>
+    <description>Survive the Highlands as a wild haggis whose uneven legs always pull it clockwise, with 28 haggis and 36 weapons. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Drecksloch: Dig a hole, build a company</title>
+    <link>https://remadebyai.com/apps/drecksloch/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/drecksloch/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:47:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Simulation</category>
+    <category>Open world</category>
+    <description>Dig, haul and build roads with heavy machines in a 3D browser game in German, alone or with up to four friends. (Web · Free · All rights reserved)</description>
+  </item>
+  <item>
+    <title>Moonrifle: A witch with one good shot</title>
+    <link>https://remadebyai.com/apps/moonrifle/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/moonrifle/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:46:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Action</category>
+    <category>Adventure</category>
+    <description>Play Selena, a witch with a rifle and very few charges, and wake up a sleeping castle room by room. (Web, Windows, Android · Free · No license (source visible))</description>
+  </item>
+  <item>
+    <title>Ride Around SF: San Francisco on an electric scooter</title>
+    <link>https://remadebyai.com/apps/ride-around-sf/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/ride-around-sf/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:45:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Open world</category>
+    <category>Cozy and relaxing</category>
+    <description>Ride an electric scooter through a 3D San Francisco built from real map data, with 1,190 miles of streets. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Mate o Muerte: Run and gun to save the mate</title>
+    <link>https://remadebyai.com/apps/mate-o-muerte/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/mate-o-muerte/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:44:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Shooter</category>
+    <category>Platformer</category>
+    <description>A retro run and gun in Spanish: in 2126 an AI has stolen all the yerba mate, and you have ten levels to get it back. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>RallyBench: Trollvei 84: One wet forest stage against the clock</title>
+    <link>https://remadebyai.com/apps/rallybench/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/rallybench/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:43:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Racing and driving</category>
+    <description>Drive an old rally car down one wet, narrow forest road in your browser and try to beat the times on the board. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Salmon Run: You are the salmon fillet</title>
+    <link>https://remadebyai.com/apps/salmon-run/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/salmon-run/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:42:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Arcade</category>
+    <category>Adventure</category>
+    <description>Swim upstream as a salmon fillet: steer through a 3D river, dive, sprint and leap out of the water in your browser. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>PurJam: Alternative to FigJam, made for ADHD</title>
+    <link>https://remadebyai.com/apps/purjam/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/purjam/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:41:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>A calm shared whiteboard for people with ADHD: notes, small steps, a focus timer and voice chat on one canvas. (Web, Windows, macOS, Linux · Free · No license (source visible))</description>
+  </item>
+  <item>
+    <title>ChipTune Studio: Alternative to FamiTracker</title>
+    <link>https://remadebyai.com/apps/chiptune-studio/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/chiptune-studio/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:40:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>Write music for 15 classic game sound chips on Windows, by hand or by asking an AI such as Claude. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Cuecast: A screen recorder with a hidden teleprompter</title>
+    <link>https://remadebyai.com/apps/cuecast/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/cuecast/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:39:00 GMT</pubDate>
+    <category>Screen capture</category>
+    <description>Record your screen while your script scrolls beside it. The script never shows up in the video. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Cam: Alternative to Arc</title>
+    <link>https://remadebyai.com/apps/cam-browser/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/cam-browser/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:38:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A small native Mac browser with spaces, a sidebar, split view and a command bar, and a way to bring your tabs over from Arc. (macOS · Free · MPL-2.0)</description>
+  </item>
+  <item>
+    <title>SeizuCutter: A vinyl cutter from your Bambu printer</title>
+    <link>https://remadebyai.com/apps/seizucutter/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/seizucutter/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:37:00 GMT</pubDate>
+    <category>3D printing</category>
+    <description>Use a Bambu Lab 3D printer to cut vinyl, paper and stencils with a drag knife on the print head. (Windows, macOS, Linux · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Vader5Hub: Alternative to Flydigi Space Station</title>
+    <link>https://remadebyai.com/apps/vader5hub/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/vader5hub/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:36:00 GMT</pubDate>
+    <category>Gaming tools</category>
+    <description>Set up the buttons, sticks, gyro, lights and macros of a Flydigi Vader 5 Pro controller on Windows. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Web Remote for QLab: Run a stage show from any browser</title>
+    <link>https://remadebyai.com/apps/web-remote-for-qlab/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/web-remote-for-qlab/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:35:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>Control QLab 5 from a phone, tablet or another computer, with the cue list, notes, GO and PANIC on one page. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Dranslate: Translate text without leaving the page</title>
+    <link>https://remadebyai.com/apps/dranslate/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/dranslate/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:34:00 GMT</pubDate>
+    <category>Translation</category>
+    <description>Select text anywhere on your Mac and the translation opens in a small window right next to it, even over full-screen apps. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Revelador GB: Game Boy Camera photos without extra hardware</title>
+    <link>https://remadebyai.com/apps/revelador-gb/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/revelador-gb/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:33:00 GMT</pubDate>
+    <category>Graphics</category>
+    <description>Rescue your old Game Boy Camera pictures: take a phone photo of the screen and it rebuilds the picture pixel by pixel. (Web · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>Xupedal: Guitar pedals on a Raspberry Pi</title>
+    <link>https://remadebyai.com/apps/xupedal/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/xupedal/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:32:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>Plug in a guitar and build a pedalboard from your phone: pick pedals, patch the cables, turn the knobs and save presets. (Linux, Windows · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>PentaxUtility: Twelve tools for a Pentax camera</title>
+    <link>https://remadebyai.com/apps/pentaxutility/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/pentaxutility/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:31:00 GMT</pubDate>
+    <category>Graphics</category>
+    <description>Connect a Pentax camera to your computer by USB to shoot, focus, scan film, stack photos and check the sensor for dust. (macOS, Windows, Linux · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>FrameShell: A new look for the Windows 11 desktop</title>
+    <link>https://remadebyai.com/apps/frameshell/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/frameshell/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:30:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A slim bar and a thin rounded frame for Windows 11, with themes, quick settings, search and a desktop clock. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>SkyDock: Alternative to NotchNook</title>
+    <link>https://remadebyai.com/apps/skydock/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/skydock/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:29:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Turns the MacBook notch into a small live panel for music, meetings, files, clipboard history and timers. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>FluidCraft: See how air and water flow around a shape</title>
+    <link>https://remadebyai.com/apps/fluidcraft/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/fluidcraft/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:28:00 GMT</pubDate>
+    <category>3D and CAD</category>
+    <description>A desktop app that simulates air and water flowing around cars, wings, ships and buildings, and checks your setup as you go. (Windows, macOS, Linux · Free · AGPL-3.0)</description>
+  </item>
+  <item>
+    <title>Kadraj: Alternative to Screen Studio</title>
+    <link>https://remadebyai.com/apps/kadraj/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/kadraj/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:27:00 GMT</pubDate>
+    <category>Screen capture</category>
+    <description>Record your screen, camera and voice, then polish the video in the same free app, with zooms that follow the cursor. (Windows, macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Wednesday: Alternative to monday.com</title>
+    <link>https://remadebyai.com/apps/wednesday/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/wednesday/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:26:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>Project boards, timelines and calendars for small teams, on your own server and in your own colors. (Windows, macOS, Linux, Web · Free · AGPL-3.0)</description>
+  </item>
+  <item>
+    <title>Tandem: One page for Proxmox, TrueNAS and backups</title>
+    <link>https://remadebyai.com/apps/tandem/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/tandem/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:25:00 GMT</pubDate>
+    <category>Networking</category>
+    <description>See and manage all your Proxmox, TrueNAS and Proxmox Backup servers on one web page, in plain language. (Linux, Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Floorcery: Alternative to Floorplanner and Planner 5D</title>
+    <link>https://remadebyai.com/apps/floorcery/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/floorcery/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:24:00 GMT</pubDate>
+    <category>Home</category>
+    <description>Draw your home to scale in the browser, furnish it with real products, walk through it in 3D and plan a renovation. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>AbueloOS: A phone screen made for grandparents</title>
+    <link>https://remadebyai.com/apps/abueloos/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/abueloos/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:23:00 GMT</pubDate>
+    <category>Family</category>
+    <description>Turns an Android phone into big family photos that call with one tap, with reminders that relatives can set from their own phones. (Android · Free · MIT)</description>
+  </item>
+  <item>
+    <title>DocuView: One viewer for 54 kinds of files</title>
+    <link>https://remadebyai.com/apps/docuview/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/docuview/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:22:00 GMT</pubDate>
+    <category>Office</category>
+    <description>Opens PDF, Word, Excel, PowerPoint, EPUB, Markdown, images and more in one fast app, without uploading anything. (Windows, Linux, Android · Free · MIT)</description>
+  </item>
+  <item>
+    <title>EmberDeck: A job for your small second screen</title>
+    <link>https://remadebyai.com/apps/emberdeck/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/emberdeck/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:21:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Turns a small touchscreen, spare monitor or phone into a dashboard for your Windows PC: performance, music, volume, games and shortcuts. (Windows, Android, iOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>OpenFlow3D: A whole warehouse running in a browser tab</title>
+    <link>https://remadebyai.com/apps/openflow3d/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/openflow3d/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:20:00 GMT</pubDate>
+    <category>Science and space</category>
+    <description>Watch and change a working robot warehouse in 3D: shuttles, conveyors, forklifts and over 6,000 loads, simulated live in your browser. (Web · Free · Apache-2.0)</description>
+  </item>
+  <item>
+    <title>RBS: Alternative to OBS Studio</title>
+    <link>https://remadebyai.com/apps/rbs/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/rbs/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:19:00 GMT</pubDate>
+    <category>Video</category>
+    <description>A free studio for live streaming and recording on Windows and macOS, with scenes, an audio mixer and several outputs at once. (Windows, macOS · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>Kelvin: Alternative to KiCad and Altium Designer</title>
+    <link>https://remadebyai.com/apps/kelvin/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/kelvin/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:18:00 GMT</pubDate>
+    <category>3D and CAD</category>
+    <description>A fast editor for circuit boards that opens and saves KiCad 10 projects, with the schematic, board and 3D view in one window. (Windows, macOS, Linux · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>HoloBurn: Holograms on blank discs</title>
+    <link>https://remadebyai.com/apps/holoburn/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/holoburn/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:17:00 GMT</pubDate>
+    <category>Graphics</category>
+    <description>Burn holograms onto ordinary blank DVD-R and Blu-ray discs, from a 3D model, a photo or a short animation. (Linux, Windows, macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>CircuitPlan: From a circuit drawing to a finished breadboard</title>
+    <link>https://remadebyai.com/apps/circuitplan/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/circuitplan/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:16:00 GMT</pubDate>
+    <category>Learning</category>
+    <description>Take a photo of a schematic and get a 3D breadboard layout that you build one part at a time, with checks before you switch the power on. (Web · Free · AGPL-3.0)</description>
+  </item>
   <item>
     <title>World Domination: Take over the map with other people</title>
     <link>https://remadebyai.com/apps/world-domination/</link>
@@ -55,410 +445,6 @@
     <category>Strategy</category>
     <category>Simulation</category>
     <description>Run a small insurance company for 12 quarters: set prices, pay claims and survive hail, bushfires and floods, with 15 short lessons on the way. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Typed: A typewriter for people who edit too much</title>
-    <link>https://remadebyai.com/apps/typed/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/typed/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:55:00 GMT</pubDate>
-    <category>Productivity</category>
-    <description>Write on a working 3D typewriter in your browser: type or click the keys, set a writing timer, use white-out and get a prompt when you are stuck. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Tsunami What-If Simulator: See what a tsunami could do to one street in Japan</title>
-    <link>https://remadebyai.com/apps/tsunami-what-if-simulator/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/tsunami-what-if-simulator/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:54:00 GMT</pubDate>
-    <category>Maps and GIS</category>
-    <description>Choose a place in Japan to see the official expected flood depth, nearby evacuation sites and the way there, plus a 3D what-if of the water coming in. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>The Plane of Focus: See what a camera lens does</title>
-    <link>https://remadebyai.com/apps/the-plane-of-focus/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/the-plane-of-focus/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:53:00 GMT</pubDate>
-    <category>Learning</category>
-    <description>An interactive lens lab that shows how camera focus works: turn the focus ring, change the aperture and watch which part of the scene turns sharp. (Web · Free)</description>
-  </item>
-  <item>
-    <title>The Last Lantern: Tower defense drawn like a 90s cartoon</title>
-    <link>https://remadebyai.com/apps/the-last-lantern/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/the-last-lantern/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:52:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Tower defense</category>
-    <category>Strategy</category>
-    <description>Defend a great lantern from waves of monsters in eight hand-drawn lands, each with its own tower and special power, in a free tower defense game. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Summit Valley: Build a ski resort, then ski it</title>
-    <link>https://remadebyai.com/apps/summit-valley/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/summit-valley/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:51:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Sports</category>
-    <description>A free ski resort tycoon in the browser: lay out runs and lifts, look after guests and money, then ski or snowboard every run you made. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Stillfall: Sail through a day in 108 seconds</title>
-    <link>https://remadebyai.com/apps/stillfall/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/stillfall/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:50:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Cozy and relaxing</category>
-    <category>Arcade</category>
-    <description>A one-button sailing game where a whole day passes in 108 seconds: tap to jump, hold to glide and let the music follow your flight. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Spanworks: Build bridges across a canyon</title>
-    <link>https://remadebyai.com/apps/spanworks/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/spanworks/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:49:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <category>Simulation</category>
-    <description>Place beams and cables across a canyon on a budget, then find out whether a truck can cross. With a campaign, level select and free building. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Soranagi Air Mail: Deliver the mail by seaplane</title>
-    <link>https://remadebyai.com/apps/soranagi-air-mail/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/soranagi-air-mail/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:48:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Flight</category>
-    <category>Cozy and relaxing</category>
-    <description>Fly a red seaplane over Japanese summer islands and drop letters onto moving ships. Tour the islands, race the clock or just fly around. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Skyhold: Build a town on an island that tips</title>
-    <link>https://remadebyai.com/apps/skyhold/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/skyhold/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:47:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <category>Simulation</category>
-    <description>Build a town on a floating island and keep it level: houses arrive by balloon, the ground tilts under their weight and past 15 degrees it all slides. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Skyfray: A battle royale against computer players</title>
-    <link>https://remadebyai.com/apps/skyfray/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/skyfray/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:46:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Shooter</category>
-    <category>Action</category>
-    <description>A free eight-minute battle royale in the browser: glide in on a kite, loot a lantern-lit market, build cover and outlast 15 computer players. (Web · Free · No license (source visible))</description>
-  </item>
-  <item>
-    <title>School Run: Get the kids to school in 90 seconds</title>
-    <link>https://remadebyai.com/apps/school-run/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/school-run/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:45:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Racing and driving</category>
-    <category>Arcade</category>
-    <description>A free 3D arcade rally game about the morning drop-off: race through the suburbs and get the kids to school before the 90 seconds run out. (Web · Free)</description>
-  </item>
-  <item>
-    <title>RoverKit: Build a robot car on screen first</title>
-    <link>https://remadebyai.com/apps/roverkit/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/roverkit/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:44:00 GMT</pubDate>
-    <category>Learning</category>
-    <description>Learn to build an Arduino or ESP32 robot car in ten 3D steps, from parts and wiring to code, then drive it around a simulated test arena. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Roomtone: Design an apartment in 3D, no sign-up</title>
-    <link>https://remadebyai.com/apps/roomtone/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/roomtone/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:43:00 GMT</pubDate>
-    <category>Home</category>
-    <description>Design an apartment in your browser: start from a studio, one, two or three-bedroom plan or draw your own, then furnish, decorate and light it in 3D. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Robotics Engineering: A robotics course you play with</title>
-    <link>https://remadebyai.com/apps/robotics-engineering/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/robotics-engineering/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:42:00 GMT</pubDate>
-    <category>Learning</category>
-    <description>A free interactive robotics course: 16 chapters from rotation matrices to humanoid robots, each with a live 3D simulation, code and a quick quiz. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Ridgeline: Snowboard a whole mountain</title>
-    <link>https://remadebyai.com/apps/ridgeline/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/ridgeline/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:41:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Sports</category>
-    <category>Racing and driving</category>
-    <description>A free 3D snowboarding game in the browser: pick a line down the mountain, grind rails, carve powder and outrun an avalanche. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Pocketling 2: A pocket pet that lives in a browser tab</title>
-    <link>https://remadebyai.com/apps/pocketling-2/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/pocketling-2/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:40:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Cozy and relaxing</category>
-    <description>Hatch and look after a small monster in a toy on your screen: feed it, wash it, teach it tricks and unlock new monsters, scenes and charms. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Pip &amp; Pigment: Run through wet paint as an axolotl</title>
-    <link>https://remadebyai.com/apps/pip-and-pigment/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/pip-and-pigment/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:39:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Arcade</category>
-    <category>Platformer</category>
-    <description>Run through 14 worlds of swirling wet paint as Pip the axolotl, jump the ridges, blast the paint puffs and see how far you get. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>PC Build Lab: Build a gaming PC before you buy one</title>
-    <link>https://remadebyai.com/apps/pc-build-lab/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/pc-build-lab/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:38:00 GMT</pubDate>
-    <category>Learning</category>
-    <description>Put together a $1,279 gaming PC part by part in 3D, in eight steps, then break it on purpose to see what the common mistakes do. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Paper Snow: The morning after the first snow</title>
-    <link>https://remadebyai.com/apps/paper-snow/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/paper-snow/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:37:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Cozy and relaxing</category>
-    <category>Simulation</category>
-    <description>Walk through a small town made of paper, leave footprints, throw snowballs for the dog and build a snowman, in a game smaller than most photos. (Web · Free · No license (source visible))</description>
-  </item>
-  <item>
-    <title>Origami Helper: An origami book that folds itself</title>
-    <link>https://remadebyai.com/apps/origami-helper/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/origami-helper/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:36:00 GMT</pubDate>
-    <category>Learning</category>
-    <description>Fold along with 31 origami models in 3D: the paper on screen folds one step at a time, and you can look at every fold from any angle. Free, no sign-up. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Music Maker: Play strings in the air with your webcam</title>
-    <link>https://remadebyai.com/apps/music-maker/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/music-maker/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:35:00 GMT</pubDate>
-    <category>Audio</category>
-    <description>Stretch strings in the air in front of your webcam, give each one of 24 instruments and play them with a fingertip, then add beats, loop and record. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Lumenwake: An action RPG in one web page</title>
-    <link>https://remadebyai.com/apps/lumenwake/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/lumenwake/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:34:00 GMT</pubDate>
-    <category>Games</category>
-    <category>RPG</category>
-    <category>Action</category>
-    <description>A sky-island action RPG that fits in a single web page: pick a class and a people, take contracts, fight through nine lands and beat giant bosses for loot. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Learn to Park: Parking practice without the curb</title>
-    <link>https://remadebyai.com/apps/learn-to-park/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/learn-to-park/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:33:00 GMT</pubDate>
-    <category>Learning</category>
-    <description>Learn to park in a 3D simulator that shows where to stop and how far to turn the wheel for parallel, reverse, forward, angle and hill parking. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Learn Arduino: A 3D first course in Arduino</title>
-    <link>https://remadebyai.com/apps/learn-arduino/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/learn-arduino/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:32:00 GMT</pubDate>
-    <category>Learning</category>
-    <description>Learn Arduino one circuit at a time in 3D: 16 free beginner lessons with labeled parts, working code and a simulator, before you buy any hardware. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Katun 1876: A mountain farm in old Montenegro</title>
-    <link>https://remadebyai.com/apps/katun-1876/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/katun-1876/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:31:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Cozy and relaxing</category>
-    <description>Tend sheep and build up a family farm through the seasons in the mountains of Montenegro in 1876, in a free 3D game in English and Montenegrin. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Hexagonal Earth: The whole world as a tiny hexagon model</title>
-    <link>https://remadebyai.com/apps/hexagonal-earth/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/hexagonal-earth/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:30:00 GMT</pubDate>
-    <category>Maps and GIS</category>
-    <description>Explore a hexagon map of the whole Earth with tiny forests, cities, waves and boats, built from real elevation, rainfall, wind and river data. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Harappa: Anime meadows in Blender with one button</title>
-    <link>https://remadebyai.com/apps/harappa/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/harappa/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:29:00 GMT</pubDate>
-    <category>3D and CAD</category>
-    <description>A free Blender add-on that turns a bare hill into an anime-style meadow in one click, with grass, flowers, trees, clouds, water, seasons and paint styles. (Windows, macOS, Linux · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>HackerTube: YouTube picked by Hacker News readers</title>
-    <link>https://remadebyai.com/apps/hackertube/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/hackertube/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:28:00 GMT</pubDate>
-    <category>Video</category>
-    <description>Browse 6,454 videos that Hacker News readers kept recommending over 20 years, sorted into 150 topics, with no login and no recommendation engine. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Glide for Windows: A slide-out sidebar for Windows</title>
-    <link>https://remadebyai.com/apps/glide-for-windows/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/glide-for-windows/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:27:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>A small pill at the edge of the Windows screen that slides out into clipboard history, capture buttons, recent screenshots, a file shelf and to-do lists. (Windows · Free · MIT)</description>
-  </item>
-  <item>
-    <title>GeoPin: Ten places, one pin each, every day</title>
-    <link>https://remadebyai.com/apps/geopin/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/geopin/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:26:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <description>A free daily geography game: drop a pin on the map for ten countries and cities, as close as you can, for up to 10,000 points. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Francis Turbine Explorer: See how falling water makes electricity</title>
-    <link>https://remadebyai.com/apps/francis-turbine-explorer/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/francis-turbine-explorer/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:25:00 GMT</pubDate>
-    <category>Learning</category>
-    <description>A free 3D exhibit of a hydropower turbine: take the guided tour, cut it open, pull it apart and control the water to see how much power it makes. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Faceoff: College lacrosse in the browser</title>
-    <link>https://remadebyai.com/apps/faceoff/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/faceoff/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:24:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Sports</category>
-    <description>A free 3D college lacrosse game with fictional teams: play men's or women's rules, a full season, tournaments or an online match against a friend. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Exotherm: A card game where chemistry does the damage</title>
-    <link>https://remadebyai.com/apps/exotherm/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/exotherm/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:23:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Card games</category>
-    <category>Strategy</category>
-    <description>A free 3D card game about chemistry with 118 discoveries to make: learn the rules, duel solo, join four-player co-op raids or play ranked 2v2. (Web · Free)</description>
-  </item>
-  <item>
-    <title>DuoDesk: Alternative to Synergy and Apple Universal Control</title>
-    <link>https://remadebyai.com/apps/duodesk/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/duodesk/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:22:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Use your computers, phone and tablet as one desk: one mouse and keyboard, shared clipboard and files, a second screen and phone calls on your PC. (Windows, macOS, Linux, Android · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>DiscoDino: Lost Worlds: A photo safari with dinosaurs</title>
-    <link>https://remadebyai.com/apps/discodino-lost-worlds/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/discodino-lost-worlds/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:21:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Adventure</category>
-    <category>Cozy and relaxing</category>
-    <description>Track down and photograph 50 prehistoric creatures across 11 pixel-art levels, in the browser on a phone or computer. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Dark Agents: A weekly logic puzzle with liars</title>
-    <link>https://remadebyai.com/apps/dark-agents/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/dark-agents/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:20:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <description>A free logic puzzle in the browser: read the logs, work out which agents are lying and find the rogue ones. New puzzles every Wednesday and Sunday. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Da Vinci's Living Codex: Leonardo's machines, drawn and then built</title>
-    <link>https://remadebyai.com/apps/da-vincis-living-codex/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/da-vincis-living-codex/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:19:00 GMT</pubDate>
-    <category>Learning</category>
-    <description>Turn the pages of a notebook where a quill draws three of Leonardo da Vinci's machines, then crank them, pull them apart and read his mirror writing. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Cleanly: Alternative to CleanMyMac</title>
-    <link>https://remadebyai.com/apps/cleanly/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/cleanly/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:18:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>A free disk cleaner for Windows and Mac that finds caches, old downloads and duplicates, shows where your space went and clears it without scare tactics. (Windows, macOS · Free · No license (source visible))</description>
-  </item>
-  <item>
-    <title>Chronicle of Conquest: Lead a civilization from bronze to the future</title>
-    <link>https://remadebyai.com/apps/chronicle-of-conquest/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/chronicle-of-conquest/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:17:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Strategy</category>
-    <description>A free turn-based strategy game in the browser: lead one of six civilizations from ancient times to the future through exploring, city building and war. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Bridge-e-oo: Build a bridge, then send the school bus</title>
-    <link>https://remadebyai.com/apps/bridge-e-oo/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/bridge-e-oo/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:16:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <category>Simulation</category>
-    <description>Build a bridge within budget and see if a school bus makes it across. Play the levels, solve the daily puzzle or try anything in the sandbox. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Breathing and Respiration: A 3D biology lesson about every breath</title>
-    <link>https://remadebyai.com/apps/breathing-and-respiration/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/breathing-and-respiration/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:15:00 GMT</pubDate>
-    <category>Learning</category>
-    <description>A free 3D biology lesson for ages 11 to 16: follow oxygen from the air through the lungs and blood into the cells, with exercises along the way. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Borrowed Wings: A paper-folding puzzle about a fox</title>
-    <link>https://remadebyai.com/apps/borrowed-wings/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/borrowed-wings/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:14:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <category>Cozy and relaxing</category>
-    <description>Guide a fox home through three pop-up book worlds with one sheet of paper: fold it into wings, a bridge, a raft or a dam, and undo any fold. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Bistro School: Run a French bistro for one hard night</title>
-    <link>https://remadebyai.com/apps/bistro-school/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/bistro-school/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:13:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Strategy</category>
-    <description>You own a one-star French bistro on a busy Friday night. Your staff bring you one problem at a time, and your calls decide whether you earn three stars. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Bayline: Drive the cable cars, trains and ferries of San Francisco</title>
-    <link>https://remadebyai.com/apps/bayline/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/bayline/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:12:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Racing and driving</category>
-    <description>A free 3D transit simulator set around San Francisco Bay: drive a cable car, a BART train, a ferry or the bus on 15 routes, or just ride along. (Web · Free)</description>
-  </item>
-  <item>
-    <title>All Roads Lead To: Every fastest drive to one city, on one map</title>
-    <link>https://remadebyai.com/apps/all-roads-lead-to/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/all-roads-lead-to/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:11:00 GMT</pubDate>
-    <category>Maps and GIS</category>
-    <description>Pick a US city and see the fastest driving routes to it from everywhere in the lower 48 states, drawn like rivers, and save a poster of the map. (Web · Free)</description>
   </item>
   <item>
     <title>Apps get kept, games get finished: what 593 AI-built projects did in 2026</title>

@@ -49,7 +49,7 @@ web-search scan of new sources and a trial hunt (hunt 32: 18 listings from the n
   aigameshq/awesome-astra-games: mined 2026-12-22 in hunt 42 (about 1,000 unlisted entries, 60 opened,
   51 listed). They work from makers' X posts, so they give AI evidence but rarely a license. Next time
   look only at entries added after Dec 22. OpenAI's own games showcase has 29 demos without makers or
-  licenses: skip. Still not mined: gamingnews5/awesome-opus-5.5-games (games.omgithub.com, 3,000+
+  licenses: skip. Mined for GitHub entries in hunt 43 (2026-12-23): gamingnews5/awesome-opus-5.5-games (games.omgithub.com, 3,000+
   games), ygx2378/awesome-fable-5-2-games.
 
 ## Not worth it (checked 2026-12-11)

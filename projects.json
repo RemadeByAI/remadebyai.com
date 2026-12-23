@@ -41954,6 +41954,2542 @@
         "checked": "2026-12-22",
         "none": true
       }
+    },
+    {
+      "name": "CircuitPlan",
+      "slug": "circuitplan",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "From a circuit drawing to a finished breadboard",
+      "description": "Take a photo of a schematic and get a 3D breadboard layout that you build one part at a time, with checks before you switch the power on.",
+      "category": "Learning",
+      "url": "https://circuitplan.com",
+      "linkText": "Open app",
+      "icon": "🔌",
+      "added": "2026-12-23",
+      "source": "https://github.com/boraiks/circuitplan.com",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "Bora",
+      "longDescription": "Snap a photo of a circuit diagram, open an LTspice, KiCad or SPICE file, or draw the circuit in the app. CircuitPlan shows what it read next to your picture so you can fix mistakes, then gives every leg a hole and walks you through the build in 3D, one part per step.\n\nIt knows 466 parts and five microcontroller boards, including the Arduino Uno and Raspberry Pi Pico. A checklist looks for a backward LED or a missing resistor before the power goes on. It is free, needs no account and speaks eight languages. Photos are read by an AI service; circuit files stay in your browser.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 272 of 275 repo commits are co-authored by Claude (Opus 5.5 and Fable 5.2).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "breadboard",
+        "schematic",
+        "Arduino",
+        "electronics",
+        "KiCad"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/circuitplan/1.webp",
+          "alt": "The CircuitPlan start page with the line Paper in. Breadboard out.",
+          "caption": "Paper in, breadboard out"
+        },
+        {
+          "src": "/assets/apps/circuitplan/2.webp",
+          "alt": "A photo of a schematic being checked part by part on a phone",
+          "caption": "Check what it read from your photo"
+        },
+        {
+          "src": "/assets/apps/circuitplan/3.webp",
+          "alt": "Step 8 of a 3D breadboard build, placing a capacitor",
+          "caption": "One part per step, in 3D"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "HoloBurn",
+      "slug": "holoburn",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Holograms on blank discs",
+      "description": "Burn holograms onto ordinary blank DVD-R and Blu-ray discs, from a 3D model, a photo or a short animation.",
+      "category": "Graphics",
+      "url": "https://github.com/Tymec/holoburn",
+      "download": "https://github.com/Tymec/holoburn/releases/latest",
+      "linkText": "GitHub",
+      "icon": "💿",
+      "added": "2026-12-23",
+      "source": "https://github.com/Tymec/holoburn",
+      "price": "Free",
+      "platforms": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "Tymec",
+      "longDescription": "A disc burner writes tiny marks along a spiral. HoloBurn works out which data makes those marks bend light, so a picture appears on the disc's surface when you hold it under one small lamp. It makes 3D holograms, tilt discs that switch pictures, zoetropes, flat artwork, and mixtapes that keep files on the same disc.\n\nIt runs in Docker on a Linux machine with a burner and you use it from a browser. The maker has confirmed one drive so far, the Pioneer BDR-UD03, so check the supported drives page first. On Windows or macOS you can use a preset instead of calibrating.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 436 of 514 repo commits are co-authored by Claude (mostly Opus 5.5 and Sonnet 5.5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "hologram",
+        "DVD burner",
+        "Blu-ray",
+        "disc art",
+        "self-hosted"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/holoburn/1.webp",
+          "alt": "The HoloBurn disc page with a 3D preview of the hologram",
+          "caption": "Design a disc and preview it"
+        },
+        {
+          "src": "/assets/apps/holoburn/2.webp",
+          "alt": "A simulated disc seen from three angles",
+          "caption": "The same disc from three angles"
+        },
+        {
+          "src": "/assets/apps/holoburn/3.webp",
+          "alt": "A simulated disc showing a knot hologram",
+          "caption": "A 3D model on a blank disc"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Kelvin",
+      "slug": "kelvin",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to KiCad and Altium Designer",
+      "description": "A fast editor for circuit boards that opens and saves KiCad 10 projects, with the schematic, board and 3D view in one window.",
+      "category": "3D and CAD",
+      "url": "https://trykelvin.app",
+      "download": "https://github.com/hridaya423/kelvin/releases/latest",
+      "linkText": "Visit site",
+      "icon": "🟩",
+      "added": "2026-12-23",
+      "source": "https://github.com/hridaya423/kelvin",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "maker": "Hridya Agrawal",
+      "longDescription": "Kelvin opens your KiCad 10 files directly and keeps your shortcuts, colors and libraries. You can go from the schematic to the board and the 3D view in one window, let the autorouter lay traces, run circuit simulations and export the files a board factory needs. Hover over a trace to see its length, width and impedance.\n\nIt is written in Rust and runs on Windows, Apple silicon Macs and Linux. It is a beta, and the maker asks you to open a copy of your project and compare the checks before you have a board made. Two sample boards are included.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 7,333 of 15,176 repo commits are co-authored by Claude (Sonnet 5.5, Fable 5.2 and Opus 5.5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "PCB design",
+        "KiCad",
+        "circuit board",
+        "electronics",
+        "Gerber"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/kelvin/1.webp",
+          "alt": "A board layout beside a green 3D view of the same board",
+          "caption": "Layout and 3D side by side"
+        },
+        {
+          "src": "/assets/apps/kelvin/2.webp",
+          "alt": "Hovering over a trace shows its length, width and impedance",
+          "caption": "Hover a trace for its numbers"
+        },
+        {
+          "src": "/assets/apps/kelvin/3.webp",
+          "alt": "A board open in the dark editor",
+          "caption": "The board editor"
+        },
+        {
+          "src": "/assets/apps/kelvin/4.webp",
+          "alt": "A schematic with the checks panel open",
+          "caption": "Checks on the schematic"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "RBS",
+      "slug": "rbs",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to OBS Studio",
+      "description": "A free studio for live streaming and recording on Windows and macOS, with scenes, an audio mixer and several outputs at once.",
+      "category": "Video",
+      "url": "https://salihcantekin.github.io/rbs/",
+      "download": "https://github.com/salihcantekin/rbs/releases/latest",
+      "linkText": "Visit site",
+      "icon": "🔴",
+      "added": "2026-12-23",
+      "source": "https://github.com/salihcantekin/rbs",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "license": "GPL-3.0",
+      "maker": "Salih Cantekin",
+      "longDescription": "RBS stands for Rust Broadcasting Software. You build scenes from your screen, windows and camera, mix the sound, and then record or go live to more than one place at the same time. It uses your graphics card for encoding, has a vertical canvas for phone video, and can bring over scenes from OBS.\n\nThe download is a zip that you unpack and run, with no installer. It is a young beta and is not code-signed yet, so Windows and macOS warn you the first time. The maker suggests testing it beside your current setup before you use it for a real show.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 282 of 370 repo commits are co-authored by Claude, and Claude is the listed author of 280.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "live streaming",
+        "screen recording",
+        "OBS alternative",
+        "audio mixer",
+        "Rust"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/rbs/1.webp",
+          "alt": "RBS with preview and program views, scenes and the mixer",
+          "caption": "Preview on one side, live on the other"
+        },
+        {
+          "src": "/assets/apps/rbs/2.webp",
+          "alt": "Settings for moving and cropping a source",
+          "caption": "Move, crop and scale a source"
+        },
+        {
+          "src": "/assets/apps/rbs/3.webp",
+          "alt": "Studio mode with two previews",
+          "caption": "Studio mode"
+        },
+        {
+          "src": "/assets/apps/rbs/4.webp",
+          "alt": "The audio mixer with loudness meters",
+          "caption": "The mixer"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "OpenFlow3D",
+      "slug": "openflow3d",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A whole warehouse running in a browser tab",
+      "description": "Watch and change a working robot warehouse in 3D: shuttles, conveyors, forklifts and over 6,000 loads, simulated live in your browser.",
+      "category": "Science and space",
+      "url": "https://davidscotttufts.github.io/openflow3d/",
+      "linkText": "Open app",
+      "icon": "🏭",
+      "added": "2026-12-23",
+      "source": "https://github.com/davidscotttufts/openflow3d",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "Apache-2.0",
+      "maker": "David Tufts",
+      "longDescription": "Open the page and a fulfillment center starts working: 96 shuttles, 16 lifts, 10 picking stations, a sorter, forklifts and trucks. Take the guided tour, speed up the orders, or break an aisle and watch the work find another way. One button measures how much the building can handle.\n\nEverything runs on your own computer and nothing is sent to a server. Under it is an open simulation engine for conveyors, storage and robots that developers can use for their own layouts.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 423 of 704 repo commits are co-authored by Claude (Opus 5.5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "warehouse simulation",
+        "logistics",
+        "3D simulation",
+        "conveyor",
+        "robots"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/openflow3d/1.webp",
+          "alt": "A warehouse from above with shuttle aisles and conveyors",
+          "caption": "Eight aisles and over 6,000 loads"
+        },
+        {
+          "src": "/assets/apps/openflow3d/2.webp",
+          "alt": "An orange robot arm stacking boxes on a pallet",
+          "caption": "A robot stacking a pallet"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "EmberDeck",
+      "slug": "emberdeck",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A job for your small second screen",
+      "description": "Turns a small touchscreen, spare monitor or phone into a dashboard for your Windows PC: performance, music, volume, games and shortcuts.",
+      "category": "Utilities",
+      "url": "https://github.com/morty8170/EmberDeck",
+      "download": "https://github.com/morty8170/EmberDeck/releases/latest",
+      "linkText": "GitHub",
+      "icon": "🎛️",
+      "added": "2026-12-23",
+      "source": "https://github.com/morty8170/EmberDeck",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "Android",
+        "iOS"
+      ],
+      "license": "MIT",
+      "maker": "morty8170",
+      "longDescription": "Put a 7-inch touch panel or an old monitor next to your main screen and EmberDeck shows what your PC is doing. You see processor and graphics load, control music and the volume of each program, start games and tap your own shortcuts without leaving a full-screen app. It also works with a mouse.\n\nA phone or tablet on your home network can be the second screen too, with no account. The program is a public preview in English and German and is not code-signed yet, so Windows may warn you when you install it.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 962 of 1,024 repo commits are co-authored by Claude (mostly Opus 5.5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "second screen",
+        "PC dashboard",
+        "hardware monitor",
+        "touchscreen",
+        "media controls"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/emberdeck/1.webp",
+          "alt": "The dashboard with a clock, weather, PC load and music",
+          "caption": "The home page"
+        },
+        {
+          "src": "/assets/apps/emberdeck/2.webp",
+          "alt": "Music controls and a volume mixer",
+          "caption": "Music and volume for each program"
+        },
+        {
+          "src": "/assets/apps/emberdeck/3.webp",
+          "alt": "Graphs of PC performance",
+          "caption": "PC monitoring"
+        },
+        {
+          "src": "/assets/apps/emberdeck/4.webp",
+          "alt": "EmberDeck on a phone in portrait",
+          "caption": "On a phone"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "DocuView",
+      "slug": "docuview",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "One viewer for 54 kinds of files",
+      "description": "Opens PDF, Word, Excel, PowerPoint, EPUB, Markdown, images and more in one fast app, without uploading anything.",
+      "category": "Office",
+      "url": "https://tombytee.github.io/DocuView/",
+      "download": "https://github.com/Tombytee/DocuView/releases/latest",
+      "linkText": "Visit site",
+      "icon": "📄",
+      "added": "2026-12-23",
+      "source": "https://github.com/Tombytee/DocuView",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "license": "MIT",
+      "maker": "Tombytee",
+      "longDescription": "DocuView is for the moment when someone sends you a file and you only want to read it. It opens 54 file types, including Office documents, OpenDocument, e-books, spreadsheets and source code. You can zoom, search, rotate, read in full screen and switch between light and dark.\n\nFiles stay on your device, and scripts inside documents are blocked. A low-end mode turns off animations on slow PCs. It shows up under Open with, but never makes itself the default app.",
+      "builtWith": [],
+      "builtWithAI": "Checked 2026-12-23: the README says the app was \"Vibe-coded with AI\" by an AI-assisted developer. It does not name the AI.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "document viewer",
+        "PDF reader",
+        "Word viewer",
+        "EPUB",
+        "file viewer"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/docuview/1.webp",
+          "alt": "The start page with recent files",
+          "caption": "Your recent files"
+        },
+        {
+          "src": "/assets/apps/docuview/2.webp",
+          "alt": "An invoice in dark mode",
+          "caption": "Reading in dark mode"
+        },
+        {
+          "src": "/assets/apps/docuview/3.webp",
+          "alt": "A spreadsheet open in DocuView",
+          "caption": "Spreadsheets too"
+        },
+        {
+          "src": "/assets/apps/docuview/4.webp",
+          "alt": "The same invoice in light mode",
+          "caption": "Light mode"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "AbueloOS",
+      "slug": "abueloos",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A phone screen made for grandparents",
+      "description": "Turns an Android phone into big family photos that call with one tap, with reminders that relatives can set from their own phones.",
+      "category": "Family",
+      "url": "https://htsecurity.github.io/movil-abuelos/",
+      "download": "https://github.com/htsecurity/movil-abuelos/releases/latest",
+      "linkText": "Visit site",
+      "icon": "👵",
+      "added": "2026-12-23",
+      "source": "https://github.com/htsecurity/movil-abuelos",
+      "price": "Free",
+      "platforms": [
+        "Android"
+      ],
+      "license": "MIT",
+      "maker": "htsecurity",
+      "longDescription": "The makers built this for their own grandmother. The home screen shows large photos of her family, and tapping one starts a call. It can also show reminders with pictures, such as when to take medicine.\n\nA second app, AbueloOS Familia, lets relatives change contacts and reminders from an iPhone or Android phone. That part needs a family cloud that you set up yourself. The app is in Spanish and Italian and runs on Android 9 or later. You can install the app file or follow a guide that uses a cable.",
+      "builtWith": [
+        "claude",
+        "cursor"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 12 of 28 repo commits are co-authored by AI, 11 by Claude Opus 5.5 and one by Cursor. The maker also described building it with Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "senior phone",
+        "launcher",
+        "elderly",
+        "big buttons",
+        "family"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/abueloos/1.webp",
+          "alt": "A grandparent phone with large photos beside two family app screens",
+          "caption": "One phone for them, one app for you"
+        },
+        {
+          "src": "/assets/apps/abueloos/2.webp",
+          "alt": "The family app with contacts and medicine reminders",
+          "caption": "Relatives set contacts and reminders"
+        },
+        {
+          "src": "/assets/apps/abueloos/3.webp",
+          "alt": "A banner in Spanish: a phone your grandparents can really use",
+          "caption": "Made for a real grandmother"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "summary": "We found one news story about it. Tech Times describes how it makes a phone simpler for grandparents and passes on a warning about the family cloud.",
+        "praise": [
+          "Makes an Android phone easier for grandparents"
+        ],
+        "complaints": [
+          "The family cloud in the setup guide has loose access rules"
+        ],
+        "sources": [
+          {
+            "title": "Man Uses Claude AI to Strip Xiaomi Phone of Bloatware and Make Android Easier for Grandparents",
+            "site": "Tech Times",
+            "url": "https://www.techtimes.co.uk/claude-simplifies-xiaomi-phone-older-users-1810925",
+            "date": "2026-12-09",
+            "who": "Dominic Avila, Tech Times",
+            "quote": "The developer warns that the documented single-family setup has permissive database access rules"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Floorcery",
+      "slug": "floorcery",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Floorplanner and Planner 5D",
+      "description": "Draw your home to scale in the browser, furnish it with real products, walk through it in 3D and plan a renovation.",
+      "category": "Home",
+      "url": "https://floorcery.app",
+      "linkText": "Open app",
+      "icon": "🏡",
+      "added": "2026-12-23",
+      "source": "https://github.com/kafk3d/floorcery",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "kafk3d",
+      "longDescription": "Draw the walls, doors and windows, then switch to 3D and walk around. There are more than 750 real products from makers such as IKEA, Samsung and MUJI in their true sizes. The plan also works out how much paint, tile and flooring you need for each room.\n\nFor a renovation you can keep the old and new layout in one file, plan the work and compare quotes line by line. It is free with no sign-up, and projects stay in your browser unless you export them.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 83 of 124 repo commits are co-authored by Claude (mostly Opus 5.5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "floor plan",
+        "room planner",
+        "renovation",
+        "interior design",
+        "3D home"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/floorcery/1.webp",
+          "alt": "A 2D floor plan beside the same home in 3D",
+          "caption": "The plan and the 3D view together"
+        },
+        {
+          "src": "/assets/apps/floorcery/2.webp",
+          "alt": "A furnished home in 3D",
+          "caption": "Walk through it in 3D"
+        },
+        {
+          "src": "/assets/apps/floorcery/3.webp",
+          "alt": "A floor plan with measurements",
+          "caption": "Draw to scale"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Tandem",
+      "slug": "tandem",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "One page for Proxmox, TrueNAS and backups",
+      "description": "See and manage all your Proxmox, TrueNAS and Proxmox Backup servers on one web page, in plain language.",
+      "category": "Networking",
+      "url": "https://tandem.serversatho.me",
+      "linkText": "Open app",
+      "icon": "🖧",
+      "added": "2026-12-23",
+      "source": "https://github.com/serversathome/tandem",
+      "price": "Free",
+      "platforms": [
+        "Linux",
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "serversathome",
+      "longDescription": "If you run servers at home, you may have three different control panels. Tandem puts every machine, disk pool, backup and alert in one list and tells you what needs attention. It shows which virtual machines stop working if a storage box restarts, and can update everything in a safe order.\n\nYou can restore whole machines or single files from backups and copy data between servers. It runs as one Docker container on your own network. A live demo with sample data lets you click around first.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 238 of 239 repo commits are co-authored by Claude (Fable 5.2 and Opus 5.5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "Proxmox",
+        "TrueNAS",
+        "home server",
+        "homelab",
+        "backup"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/tandem/1.webp",
+          "alt": "A page with server health and waiting updates",
+          "caption": "Health and updates in one place"
+        },
+        {
+          "src": "/assets/apps/tandem/2.webp",
+          "alt": "A list of virtual machines and containers",
+          "caption": "Every machine in one list"
+        },
+        {
+          "src": "/assets/apps/tandem/3.webp",
+          "alt": "Apps running on the servers",
+          "caption": "Your apps"
+        },
+        {
+          "src": "/assets/apps/tandem/4.webp",
+          "alt": "A map of which servers depend on which storage",
+          "caption": "What depends on what"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Wednesday",
+      "slug": "wednesday",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to monday.com",
+      "description": "Project boards, timelines and calendars for small teams, on your own server and in your own colors.",
+      "category": "Productivity",
+      "url": "https://inagavazova.github.io/wednesday/",
+      "download": "https://github.com/InaGavazova/wednesday/releases/latest",
+      "linkText": "Open app",
+      "icon": "📋",
+      "added": "2026-12-23",
+      "source": "https://github.com/InaGavazova/wednesday",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "Ina Gavazova",
+      "longDescription": "Ina Gavazova runs an animation studio and got tired of rising prices and an extra $200 AI charge, and made a replacement. You get boards with statuses, people, dates and files, and can see the same work as a Kanban board, a Gantt chart or a calendar. A My work page collects your own tasks.\n\nYou can run it as a desktop app or on a server for the whole team, with no fee per person. A demo with made-up projects runs in the browser, and nothing you change there is saved.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 8 of 13 repo commits are co-authored by Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "project management",
+        "Kanban",
+        "Gantt chart",
+        "self-hosted",
+        "monday alternative"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/wednesday/1.webp",
+          "alt": "A project board for a winter fair",
+          "caption": "A board for a winter fair"
+        },
+        {
+          "src": "/assets/apps/wednesday/2.webp",
+          "alt": "The work as a Kanban board",
+          "caption": "Kanban"
+        },
+        {
+          "src": "/assets/apps/wednesday/3.webp",
+          "alt": "The work as a Gantt chart",
+          "caption": "Gantt"
+        },
+        {
+          "src": "/assets/apps/wednesday/4.webp",
+          "alt": "The My work page",
+          "caption": "Your own tasks"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Kadraj",
+      "slug": "kadraj",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Screen Studio",
+      "description": "Record your screen, camera and voice, then polish the video in the same free app, with zooms that follow the cursor.",
+      "category": "Screen capture",
+      "url": "https://kadraj.space",
+      "download": "https://github.com/tugrawork-creator/kadraj/releases/latest",
+      "linkText": "Visit site",
+      "icon": "🎬",
+      "added": "2026-12-23",
+      "source": "https://github.com/tugrawork-creator/kadraj",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "Tuğra Avcı",
+      "longDescription": "Kadraj records your screen, webcam and microphone together. Afterward it adds smooth zooms where you clicked, a nicer background and your camera in a bubble or beside the screen. It also writes down what you said, and when you delete a sentence from the text, that part of the video goes too.\n\nIt can keep the last seconds of a game as a clip and export MP4 or GIF. There are separate native apps for macOS 26 and Windows, and the Windows one can also stream. The menus are in English and Turkish.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 211 of 216 repo commits are co-authored by Claude (Opus 5.5, Fable 5.2 and Opus 5.6).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "screen recorder",
+        "video editor",
+        "auto zoom",
+        "Screen Studio alternative",
+        "webcam"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/kadraj/1.webp",
+          "alt": "A recording beside the presenter camera in the editor",
+          "caption": "Screen and camera side by side"
+        },
+        {
+          "src": "/assets/apps/kadraj/2.webp",
+          "alt": "A zoom with the camera in a bubble",
+          "caption": "Zooms and a camera bubble"
+        },
+        {
+          "src": "/assets/apps/kadraj/3.webp",
+          "alt": "The export window",
+          "caption": "Export to MP4 or GIF"
+        },
+        {
+          "src": "/assets/apps/kadraj/4.webp",
+          "alt": "A game clip with the camera on top",
+          "caption": "Game clips"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "FluidCraft",
+      "slug": "fluidcraft",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "See how air and water flow around a shape",
+      "description": "A desktop app that simulates air and water flowing around cars, wings, ships and buildings, and checks your setup as you go.",
+      "category": "3D and CAD",
+      "url": "https://fluidcraft.io/",
+      "download": "https://github.com/Assistance-Systems/Fluidcraft/releases/latest",
+      "linkText": "Visit site",
+      "icon": "🌬️",
+      "added": "2026-12-23",
+      "source": "https://github.com/Assistance-Systems/Fluidcraft",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "AGPL-3.0",
+      "maker": "Thomas Bjørnson Larsen",
+      "longDescription": "Import a part, pick a fluid and a speed, and press Run. FluidCraft makes the mesh, solves the flow and shows it as moving scenes and graphs. An advisor compares your setup with published guidelines before and after each run, which helps if you are new to this kind of engineering software.\n\nIt comes with test cases that you can rerun, including ones that don't match the published numbers yet. You can also describe the simulation in plain words to an AI assistant such as Claude. Windows is the main version; the Mac one has not been tested yet.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the project says it was made with AI coding agents (Claude Code) that wrote the code, and 79 of 117 repo commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "CFD",
+        "fluid simulation",
+        "aerodynamics",
+        "engineering",
+        "wind tunnel"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/fluidcraft/1.webp",
+          "alt": "Colored swirls of flow behind a sphere",
+          "caption": "Swirls behind a sphere"
+        },
+        {
+          "src": "/assets/apps/fluidcraft/2.webp",
+          "alt": "A wing in the FluidCraft workspace",
+          "caption": "A wing in the workspace"
+        },
+        {
+          "src": "/assets/apps/fluidcraft/3.webp",
+          "alt": "A plot of flow speed in color",
+          "caption": "Flow speed"
+        },
+        {
+          "src": "/assets/apps/fluidcraft/4.webp",
+          "alt": "A chat with an AI agent beside the simulation",
+          "caption": "Ask an AI agent to set it up"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "SkyDock",
+      "slug": "skydock",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to NotchNook",
+      "description": "Turns the MacBook notch into a small live panel for music, meetings, files, clipboard history and timers.",
+      "category": "Utilities",
+      "url": "https://github.com/karimmattar/SkyDock",
+      "download": "https://github.com/karimmattar/SkyDock/releases/latest",
+      "linkText": "GitHub",
+      "icon": "🏝️",
+      "added": "2026-12-23",
+      "source": "https://github.com/karimmattar/SkyDock",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "Karim Mattar",
+      "longDescription": "Music, timers, downloads and charging show up beside the camera while they happen. Move the pointer to the notch and it opens into a dock with ten tabs, including a place to park files, your clipboard history and the next meetings. A keyboard shortcut opens a command bar.\n\nIt works on macOS 13 or later, on Apple silicon and Intel, and draws a notch on screens that don't have one. The clipboard history skips passwords that password managers mark as secret. Developers get extra tools, such as the status of their coding agents.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 6 of 9 repo commits are co-authored by Claude (Opus 5.5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "MacBook notch",
+        "Dynamic Island",
+        "clipboard history",
+        "menu bar",
+        "now playing"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/skydock/1.webp",
+          "alt": "The command bar with clipboard history",
+          "caption": "The command bar"
+        },
+        {
+          "src": "/assets/apps/skydock/2.webp",
+          "alt": "The SkyDock settings",
+          "caption": "Settings"
+        },
+        {
+          "src": "/assets/apps/skydock/3.webp",
+          "alt": "The notch showing a song",
+          "caption": "What is playing, beside the camera"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "FrameShell",
+      "slug": "frameshell",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A new look for the Windows 11 desktop",
+      "description": "A slim bar and a thin rounded frame for Windows 11, with themes, quick settings, search and a desktop clock.",
+      "category": "Utilities",
+      "url": "https://limat3.github.io/FrameShell/",
+      "download": "https://github.com/limat3/FrameShell/releases/latest",
+      "linkText": "Visit site",
+      "icon": "🪟",
+      "added": "2026-12-23",
+      "source": "https://github.com/limat3/FrameShell",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "Aurelia Business Solutions",
+      "longDescription": "FrameShell gives Windows the look of a customized Linux desktop. You get a slim bar with your apps, panels that slide out for quick settings, a Spotlight-style search, a window switcher and a clock that moves with your music. One click changes the bar, icons, font and colors together.\n\nIt is a small native program that runs on regular and ARM PCs. The settings window shows a live preview, and the website has a picture of every feature.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README says \"Built with Claude\", and 210 of 214 repo commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "Windows 11",
+        "taskbar",
+        "desktop customization",
+        "themes",
+        "launcher"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/frameshell/1.webp",
+          "alt": "The window overview with the bar and frame",
+          "caption": "All your windows"
+        },
+        {
+          "src": "/assets/apps/frameshell/2.webp",
+          "alt": "The themes page",
+          "caption": "Themes in one click"
+        },
+        {
+          "src": "/assets/apps/frameshell/3.webp",
+          "alt": "A desktop with the clock and a map window",
+          "caption": "The desktop clock"
+        },
+        {
+          "src": "/assets/apps/frameshell/4.webp",
+          "alt": "The quick settings panel",
+          "caption": "Quick settings"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "PentaxUtility",
+      "slug": "pentaxutility",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Twelve tools for a Pentax camera",
+      "description": "Connect a Pentax camera to your computer by USB to shoot, focus, scan film, stack photos and check the sensor for dust.",
+      "category": "Graphics",
+      "url": "https://github.com/tli0312/PentaxUtility",
+      "download": "https://github.com/tli0312/PentaxUtility/releases/latest",
+      "linkText": "GitHub",
+      "icon": "📸",
+      "added": "2026-12-23",
+      "source": "https://github.com/tli0312/PentaxUtility",
+      "price": "Free",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "license": "GPL-3.0",
+      "maker": "Tong Li",
+      "longDescription": "Pentax owners get few apps for shooting from a computer. This one shows the live view with a histogram and focus help, saves each photo to a folder as you take it, and can run on a timer. It also turns film negatives into positives while you frame them, and merges Pixel Shift photos.\n\nOther tools find the sharpest setting of a lens and look for dust or hot pixels. This page is the Mac version for macOS 14 or later, and it links to the Windows and Linux versions, which have the same tools.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the maker says it was written by Claude, and 64 of 69 repo commits are co-authored by Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "Pentax",
+        "tethered shooting",
+        "film scanning",
+        "camera",
+        "focus stacking"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/pentaxutility/1.webp",
+          "alt": "A live view of a gramophone with a histogram",
+          "caption": "Live view with a histogram"
+        },
+        {
+          "src": "/assets/apps/pentaxutility/2.webp",
+          "alt": "A film negative turned into a positive",
+          "caption": "Scanning film with the camera"
+        },
+        {
+          "src": "/assets/apps/pentaxutility/3.webp",
+          "alt": "Controls for shooting from the computer",
+          "caption": "Shoot from your computer"
+        },
+        {
+          "src": "/assets/apps/pentaxutility/4.webp",
+          "alt": "A sensor dust check",
+          "caption": "Looking for dust"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Xupedal",
+      "slug": "xupedal",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Guitar pedals on a Raspberry Pi",
+      "description": "Plug in a guitar and build a pedalboard from your phone: pick pedals, patch the cables, turn the knobs and save presets.",
+      "category": "Audio",
+      "url": "https://xupedal.com",
+      "download": "https://github.com/xurihouse/xupedal/releases/latest",
+      "linkText": "Visit site",
+      "icon": "🎸",
+      "added": "2026-12-23",
+      "source": "https://github.com/xurihouse/xupedal",
+      "price": "Free",
+      "platforms": [
+        "Linux",
+        "Windows"
+      ],
+      "license": "GPL-3.0",
+      "maker": "Ramon Rocha Moreira",
+      "longDescription": "Xupedal turns a Raspberry Pi 5 and a USB audio interface into a box of guitar pedals. You open its page on a phone or laptop, drag pedals onto a board and connect them with cables. A Stage page is there for switching presets while you play.\n\nIt can load NAM captures, which are recordings of how a real pedal or amp behaves, so you can add gear you own or one of the many free ones. There is also a Windows version in beta.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README says \"the code written by Claude Code\".",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "guitar effects",
+        "pedalboard",
+        "Raspberry Pi",
+        "NAM",
+        "amp simulator"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/xupedal/1.webp",
+          "alt": "A pedalboard patched with cables on a laptop and a phone",
+          "caption": "Patch your board"
+        },
+        {
+          "src": "/assets/apps/xupedal/2.webp",
+          "alt": "One pedal with its graphs",
+          "caption": "A pedal up close"
+        },
+        {
+          "src": "/assets/apps/xupedal/3.webp",
+          "alt": "A list of pedals on a phone",
+          "caption": "Pick a pedal"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Revelador GB",
+      "slug": "revelador-gb",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Game Boy Camera photos without extra hardware",
+      "description": "Rescue your old Game Boy Camera pictures: take a phone photo of the screen and it rebuilds the picture pixel by pixel.",
+      "category": "Graphics",
+      "url": "https://bignumber4.github.io/revelador-gb/",
+      "linkText": "Open app",
+      "icon": "🎞️",
+      "added": "2026-12-23",
+      "source": "https://github.com/bignumber4/revelador-gb",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "GPL-3.0",
+      "maker": "bignumber4",
+      "longDescription": "Getting pictures off a Game Boy Camera usually takes a cartridge reader or a special cable. Here you show the picture on the Game Boy, photograph the screen with your phone and load the photo. The page finds the picture and rebuilds it in its four original shades.\n\nIt comes out very close with a good photo, but not always exact, and the maker says so plainly. It is a hobby project that is still being tested, in English and Spanish.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 38 of 48 repo commits are co-authored by Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "Game Boy Camera",
+        "retro",
+        "pixel art",
+        "photo restoration",
+        "Nintendo"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/revelador-gb/1.webp",
+          "alt": "A phone photo of a Game Boy screen beside the rebuilt cat picture",
+          "caption": "From phone photo to pixels"
+        },
+        {
+          "src": "/assets/apps/revelador-gb/2.webp",
+          "alt": "The six steps from photo to picture",
+          "caption": "How it works in six steps"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Dranslate",
+      "slug": "dranslate",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Translate text without leaving the page",
+      "description": "Select text anywhere on your Mac and the translation opens in a small window right next to it, even over full-screen apps.",
+      "category": "Translation",
+      "url": "https://itchworks.net/en/dranslate",
+      "download": "https://github.com/taeStyle/Dranslate/releases/latest",
+      "linkText": "Visit site",
+      "icon": "💬",
+      "added": "2026-12-23",
+      "source": "https://github.com/taeStyle/Dranslate",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "Tae Young Kang",
+      "longDescription": "The name is drag plus translate. Select a sentence in a web page, a PDF or a document and a small button appears. Click it, or press a shortcut, and the translation shows up beside the text, even over full-screen apps.\n\nIt works out the language by itself and uses Apple's own translation on your Mac. Google Gemini is optional. The app lives in the menu bar, with a guide in English and Korean.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the maker says it was built with Claude Code, and all 8 repo commits are co-authored by Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "translator",
+        "menu bar",
+        "macOS",
+        "Korean",
+        "PDF translation"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/dranslate/1.webp",
+          "alt": "Korean text with its translation in a small window beside it",
+          "caption": "The translation opens beside the text"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Web Remote for QLab",
+      "slug": "web-remote-for-qlab",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Run a stage show from any browser",
+      "description": "Control QLab 5 from a phone, tablet or another computer, with the cue list, notes, GO and PANIC on one page.",
+      "category": "Audio",
+      "url": "https://github.com/Frittenberger/WebRemoteForQLab",
+      "linkText": "GitHub",
+      "icon": "🎭",
+      "added": "2026-12-23",
+      "source": "https://github.com/Frittenberger/WebRemoteForQLab",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "Fritz Hierzegger",
+      "longDescription": "QLab plays the sound and video for many theater shows from a Mac. This adds a web page to that Mac, so a stage manager can open the cue list on any device on the same network. You see running times, notes and the waveform, and have large buttons for GO, STOP and PANIC.\n\nA second page only shows what is happening, without any controls. It is one Python file that you download and start from the Terminal, with nothing else to install. A passcode can protect the controls.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README says \"Most of this was written by Claude\", and 14 of 15 repo commits are co-authored by Claude Opus 5.5.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "QLab",
+        "theater",
+        "stage management",
+        "cue list",
+        "remote control"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/web-remote-for-qlab/1.webp",
+          "alt": "The tablet view with GO, STOP and PANIC and a waveform",
+          "caption": "On a tablet"
+        },
+        {
+          "src": "/assets/apps/web-remote-for-qlab/2.webp",
+          "alt": "The cue list with running times",
+          "caption": "The cue list"
+        },
+        {
+          "src": "/assets/apps/web-remote-for-qlab/3.webp",
+          "alt": "The remote on a phone",
+          "caption": "On a phone"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Vader5Hub",
+      "slug": "vader5hub",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Flydigi Space Station",
+      "description": "Set up the buttons, sticks, gyro, lights and macros of a Flydigi Vader 5 Pro controller on Windows.",
+      "category": "Gaming tools",
+      "url": "https://github.com/Rayekkk/Vader5Hub",
+      "download": "https://github.com/Rayekkk/Vader5Hub/releases/latest",
+      "linkText": "GitHub",
+      "icon": "🎮",
+      "added": "2026-12-23",
+      "source": "https://github.com/Rayekkk/Vader5Hub",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "Rayek",
+      "longDescription": "The Vader 5 Pro has extra paddles, a gyro and lights that need software to set up. This app changes them and stores the settings in the controller itself, so they stay when you use it on another PC or console. You can record macros, adjust each stick's curve and paint your own light pattern.\n\nIt also hands the controller to Steam Input while Steam runs, so games never see two controllers. You can back up the four profiles and test every button.",
+      "builtWith": [],
+      "builtWithAI": "Checked 2026-12-23: the README says \"Most of this code was written by AI\". It does not name the AI.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "Flydigi",
+        "game controller",
+        "macros",
+        "Steam Input",
+        "gyro"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/vader5hub/1.webp",
+          "alt": "The overview of the connected controller",
+          "caption": "The controller at a glance"
+        },
+        {
+          "src": "/assets/apps/vader5hub/2.webp",
+          "alt": "Giving new jobs to the buttons",
+          "caption": "Change any button"
+        },
+        {
+          "src": "/assets/apps/vader5hub/3.webp",
+          "alt": "Curves for the sticks and triggers",
+          "caption": "Stick and trigger curves"
+        },
+        {
+          "src": "/assets/apps/vader5hub/4.webp",
+          "alt": "Painting the lights",
+          "caption": "Paint the lights"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "SeizuCutter",
+      "slug": "seizucutter",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A vinyl cutter from your Bambu printer",
+      "description": "Use a Bambu Lab 3D printer to cut vinyl, paper and stencils with a drag knife on the print head.",
+      "category": "3D printing",
+      "url": "https://github.com/seizu/seizuCutter",
+      "download": "https://github.com/seizu/seizuCutter/releases/latest",
+      "linkText": "GitHub",
+      "icon": "✂️",
+      "added": "2026-12-23",
+      "source": "https://github.com/seizu/seizuCutter",
+      "price": "Free",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "MIT",
+      "maker": "seizu",
+      "longDescription": "Mount a cutter holder with a drag knife on the print head, load an SVG file, place the shape on the bed and cut. SeizuCutter talks to the printer over your own network, so you don't need Bambu Studio or the Bambu cloud. The printer neither heats nor feeds plastic while it cuts.\n\nIt guides you through calibration, has profiles for materials such as vinyl, heat transfer film and card, and shows the printer's camera. A phone can work as a remote. You need to buy or print the cutter attachment.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README says \"Software built with Claude Code support\".",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "Bambu Lab",
+        "vinyl cutter",
+        "drag knife",
+        "SVG",
+        "stencil"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/seizucutter/1.webp",
+          "alt": "A design on the bed beside the printer camera",
+          "caption": "Place the design and watch it cut"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Cam",
+      "slug": "cam-browser",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Arc",
+      "description": "A small native Mac browser with spaces, a sidebar, split view and a command bar, and a way to bring your tabs over from Arc.",
+      "category": "Utilities",
+      "url": "https://cam-browser.github.io",
+      "download": "https://github.com/cam-browser/cam-browser/releases/latest",
+      "linkText": "Visit site",
+      "icon": "🧭",
+      "added": "2026-12-23",
+      "source": "https://github.com/cam-browser/cam-browser",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MPL-2.0",
+      "maker": "kerem",
+      "longDescription": "Cam keeps tabs in a sidebar and lets you give work, home and a trip their own space with its own tabs and logins. Open two pages side by side, peek at a link without leaving the page, or press a shortcut to find any tab. Its AI helper is free and runs on your Mac.\n\nIf you used Arc, it can bring over your spaces, pinned tabs, folders and bookmarks. The download is under 4 MB. It needs macOS 26 on Apple silicon, and the first start takes one extra step.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 12 of 28 repo commits are co-authored by Claude (Opus 5.5 and Fable 5.2).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "web browser",
+        "Arc alternative",
+        "macOS",
+        "split view",
+        "sidebar tabs"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/cam-browser/1.webp",
+          "alt": "A web page with tabs in the sidebar",
+          "caption": "Tabs in the sidebar"
+        },
+        {
+          "src": "/assets/apps/cam-browser/2.webp",
+          "alt": "Two pages side by side",
+          "caption": "Split view"
+        },
+        {
+          "src": "/assets/apps/cam-browser/3.webp",
+          "alt": "A page peeking over another page",
+          "caption": "Peek at a link"
+        },
+        {
+          "src": "/assets/apps/cam-browser/4.webp",
+          "alt": "The command bar",
+          "caption": "The command bar"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Cuecast",
+      "slug": "cuecast",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A screen recorder with a hidden teleprompter",
+      "description": "Record your screen while your script scrolls beside it. The script never shows up in the video.",
+      "category": "Screen capture",
+      "url": "https://github.com/SecFathy/Cuecast",
+      "download": "https://github.com/SecFathy/Cuecast/releases/latest",
+      "linkText": "GitHub",
+      "icon": "🎤",
+      "added": "2026-12-23",
+      "source": "https://github.com/SecFathy/Cuecast",
+      "price": "Free",
+      "platforms": [
+        "macOS"
+      ],
+      "license": "MIT",
+      "maker": "Mohammed Fathy",
+      "longDescription": "Cuecast is made for teachers and people who record lessons. Your script scrolls while you talk, and only you can see it. The microphone and the computer's sound are kept apart, so you can change either one later without recording again.\n\nLong recordings are saved in five-minute pieces, so a crash costs you little. Course mode names each lesson and puts it in the right course, and can upload it to Google Drive. The whole app is in English and Arabic.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 13 of 36 repo commits are co-authored by Claude Opus 5.5.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "teleprompter",
+        "screen recorder",
+        "online courses",
+        "teaching",
+        "Arabic"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/cuecast/1.webp",
+          "alt": "The teleprompter window with a script",
+          "caption": "The hidden teleprompter"
+        },
+        {
+          "src": "/assets/apps/cuecast/2.webp",
+          "alt": "Lessons sorted into courses",
+          "caption": "Lessons in courses"
+        },
+        {
+          "src": "/assets/apps/cuecast/3.webp",
+          "alt": "The Cuecast cover picture",
+          "caption": "Record, read, export"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "ChipTune Studio",
+      "slug": "chiptune-studio",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to FamiTracker",
+      "description": "Write music for 15 classic game sound chips on Windows, by hand or by asking an AI such as Claude.",
+      "category": "Audio",
+      "url": "https://github.com/djgene01/ChipTuneStudio",
+      "download": "https://github.com/djgene01/ChipTuneStudio/releases/latest",
+      "linkText": "GitHub",
+      "icon": "🎹",
+      "added": "2026-12-23",
+      "source": "https://github.com/djgene01/ChipTuneStudio",
+      "price": "Free",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "Eugene Bosman",
+      "longDescription": "Pick the sound of an NES, a Game Boy, a Commodore 64, an Amiga or another old machine and write notes in a piano roll. A new song starts with a drum beat and an empty melody, so you hear something at once. There is also a full synthesizer for modern sounds.\n\nYou can connect Claude and let it write notes, play the song, check the mix and export it. Songs come out as WAV or MP3, and you can export only the loop, which is handy for game makers.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 7 of 14 repo commits are co-authored by Claude Opus 5.5.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "chiptune",
+        "retro game music",
+        "NES",
+        "Game Boy",
+        "music maker"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/chiptune-studio/1.webp",
+          "alt": "The piano roll in the dark theme",
+          "caption": "The dark piano roll"
+        },
+        {
+          "src": "/assets/apps/chiptune-studio/2.webp",
+          "alt": "Tracks in the blue retro theme",
+          "caption": "The retro blue theme"
+        },
+        {
+          "src": "/assets/apps/chiptune-studio/3.webp",
+          "alt": "A whole song in the piano roll",
+          "caption": "A full piano roll"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "PurJam",
+      "slug": "purjam",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Alternative to FigJam, made for ADHD",
+      "description": "A calm shared whiteboard for people with ADHD: notes, small steps, a focus timer and voice chat on one canvas.",
+      "category": "Productivity",
+      "url": "https://purjam.com",
+      "download": "https://github.com/boracomet/purjam/releases/latest",
+      "linkText": "Open app",
+      "icon": "🟣",
+      "added": "2026-12-23",
+      "source": "https://github.com/boracomet/purjam",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "license": "No license (source visible)",
+      "maker": "Bora Ata Türkoğlu",
+      "longDescription": "Put everything in your head on one canvas, then let PurJam help you split big tasks into small steps. A What now? button picks the next thing to do, and a focus timer keeps you there. The canvas has sticky notes, drawings, Kanban boards, calendars and flow charts.\n\nOther people can join live with cursors, comments, chat and voice. It is free at purjam.com, and you can also run it with Docker or as a desktop app. You can connect an AI app such as Claude or ChatGPT to tidy the board while you watch.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: all 122 repo commits are co-authored by Claude (Opus 5.5 and Opus 5.6).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "ADHD",
+        "whiteboard",
+        "FigJam alternative",
+        "focus timer",
+        "sticky notes"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/purjam/1.webp",
+          "alt": "A shared board with notes and pictures",
+          "caption": "A team canvas"
+        },
+        {
+          "src": "/assets/apps/purjam/2.webp",
+          "alt": "A study plan with checklists and a calendar",
+          "caption": "A study plan"
+        },
+        {
+          "src": "/assets/apps/purjam/3.webp",
+          "alt": "A board with a flow chart and a calendar",
+          "caption": "A project on one canvas"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Salmon Run",
+      "slug": "salmon-run",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "You are the salmon fillet",
+      "description": "Swim upstream as a salmon fillet: steer through a 3D river, dive, sprint and leap out of the water in your browser.",
+      "category": "Games",
+      "genres": [
+        "Arcade",
+        "Adventure"
+      ],
+      "url": "https://salmon.petergostev.chatgpt.site/",
+      "linkText": "Play now",
+      "icon": "🐟",
+      "added": "2026-12-23",
+      "source": "https://github.com/petergpt/salmon-run",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Peter Gostev",
+      "longDescription": "You play a salmon, except that you are already a fillet, and you still want to get up the river. Steer with the keyboard, sprint against the current, dive under trouble and leap out of the water.\n\nThe river, the light and the splashes are drawn in 3D as you play. It needs a browser with WebGPU, such as a recent Chrome or Edge, and a fairly good graphics card helps.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README says it was made by GPT-6.3 Astra in Codex.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "salmon",
+        "river",
+        "3D browser game",
+        "WebGPU",
+        "funny game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/salmon-run/1.webp",
+          "alt": "A salmon fillet leaping out of a river",
+          "caption": "A fillet on its way home"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "RallyBench: Trollvei 84",
+      "slug": "rallybench",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "One wet forest stage against the clock",
+      "description": "Drive an old rally car down one wet, narrow forest road in your browser and try to beat the times on the board.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving"
+      ],
+      "url": "https://rallybenchbymatthewabides.xyz",
+      "linkText": "Play now",
+      "icon": "🚗",
+      "added": "2026-12-23",
+      "source": "https://github.com/matthewthedude/rallybench",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Matthew Abides",
+      "longDescription": "There is one stage, about 1.5 km long, through a dark forest in the rain. The road is slippery, the trees are close, and every run is timed. You can drive from behind the car or from the driver's seat.\n\nThe graphics and the way the car slides were written from scratch instead of using a game engine. It needs a browser with WebGPU, such as a recent Chrome or Edge.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README says everything was made by Claude Opus in Claude Code, directed by Matthew Abides. All 8 repo commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "rally",
+        "racing",
+        "time trial",
+        "WebGPU",
+        "driving"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/rallybench/1.webp",
+          "alt": "A rally car on a wet forest road, seen from behind",
+          "caption": "Wet road, close trees"
+        },
+        {
+          "src": "/assets/apps/rallybench/2.webp",
+          "alt": "The view from the driver seat",
+          "caption": "From the driver seat"
+        },
+        {
+          "src": "/assets/apps/rallybench/3.webp",
+          "alt": "The car in evening light",
+          "caption": "Evening light"
+        },
+        {
+          "src": "/assets/apps/rallybench/4.webp",
+          "alt": "Car number 84",
+          "caption": "Car no. 84"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Mate o Muerte",
+      "slug": "mate-o-muerte",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Run and gun to save the mate",
+      "description": "A retro run and gun in Spanish: in 2126 an AI has stolen all the yerba mate, and you have ten levels to get it back.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Platformer"
+      ],
+      "url": "https://gentleman-programming.github.io/mate-o-muerte/",
+      "linkText": "Play now",
+      "icon": "🧉",
+      "added": "2026-12-23",
+      "source": "https://github.com/Gentleman-Programming/mate-o-muerte",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Gentleman Programming",
+      "longDescription": "It is the year 2126, and a machine called YERMA-9000 has taken every last leaf of yerba mate. You run, jump and shoot through ten levels with three lives, and a boss is waiting along the way. A second player can join in on the same screen.\n\nYou can play with a keyboard, a gamepad or by touch. The game was made for a game jam, and all of its text is in Spanish.",
+      "builtWith": [
+        "claude",
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README credits Claude Opus 5.6 for the code, design and music, and Codex for all the art.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "run and gun",
+        "retro",
+        "co-op",
+        "Spanish",
+        "pixel art"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/mate-o-muerte/1.webp",
+          "alt": "The Mate o Muerte title screen",
+          "caption": "The title screen"
+        },
+        {
+          "src": "/assets/apps/mate-o-muerte/2.webp",
+          "alt": "Pictures of the levels",
+          "caption": "The levels"
+        },
+        {
+          "src": "/assets/apps/mate-o-muerte/3.webp",
+          "alt": "Pictures of the bosses",
+          "caption": "The bosses"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Ride Around SF",
+      "slug": "ride-around-sf",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "San Francisco on an electric scooter",
+      "description": "Ride an electric scooter through a 3D San Francisco built from real map data, with 1,190 miles of streets.",
+      "category": "Games",
+      "genres": [
+        "Open world",
+        "Cozy and relaxing"
+      ],
+      "url": "https://ridearoundsf.com",
+      "linkText": "Play now",
+      "icon": "🛴",
+      "added": "2026-12-23",
+      "source": "https://github.com/asadbekdev/ride-around-sf",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Asadbek Noyibjonov",
+      "longDescription": "The city comes from OpenStreetMap and public city data: 1,190 miles of streets, more than 164,000 buildings and almost 350,000 trees. You can look up an address on the map and ride there, call a Waymo, or hold on to a cable car up a hill.\n\nThere is nothing you have to win. It runs in the browser, and a computer with a good graphics card gives you the best ride. The idea comes from a similar bike ride around New York.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the maker says it was made in 23.7 hours with Claude Opus 5.6 and 69 agents. All 5 repo commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "San Francisco",
+        "scooter",
+        "open world",
+        "OpenStreetMap",
+        "city"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ride-around-sf/1.webp",
+          "alt": "A rider on an electric scooter on a San Francisco street",
+          "caption": "Up and down the hills"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Moonrifle",
+      "slug": "moonrifle",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A witch with one good shot",
+      "description": "Play Selena, a witch with a rifle and very few charges, and wake up a sleeping castle room by room.",
+      "category": "Games",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "url": "https://maxims.top/moonrifle/",
+      "download": "https://github.com/msveshnikov/moonrifle/releases/latest",
+      "linkText": "Play now",
+      "icon": "🌙",
+      "added": "2026-12-23",
+      "source": "https://github.com/msveshnikov/moonrifle",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Windows",
+        "Android"
+      ],
+      "license": "No license (source visible)",
+      "maker": "Max Sveshnikov",
+      "longDescription": "Selena has a rifle, a cat named Felix and hardly any ammunition. Each monster has a weak spot, so one careful shot is worth more than ten fast ones. Between fights you brew potions, forge better charges and bring the castle's rooms back to life.\n\nYou can play in the browser or download it for Windows and Android. It is still being made, so expect rough edges and changes.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: all 22 repo commits are co-authored by Claude Code.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "witch",
+        "castle",
+        "Godot",
+        "fantasy",
+        "aiming"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/moonrifle/1.webp",
+          "alt": "A moonlit castle in the loading picture",
+          "caption": "The castle by moonlight"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Drecksloch",
+      "slug": "drecksloch",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Dig a hole, build a company",
+      "description": "Dig, haul and build roads with heavy machines in a 3D browser game in German, alone or with up to four friends.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Open world"
+      ],
+      "url": "https://tym0o.github.io/Drecksloch/",
+      "linkText": "Play now",
+      "icon": "🚜",
+      "added": "2026-12-23",
+      "source": "https://github.com/tym0o/Drecksloch",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "All rights reserved",
+      "maker": "tym0o",
+      "longDescription": "The ground really changes when you dig. You start with an excavator, load trucks, build roads and grow a construction company until you can take on a dam. There are nine worlds, from snow to a quarry with a giant bucket-wheel excavator, plus a farm with fields to harvest.\n\nIf you only want to play in the dirt, there is a sandbox, and friends can join you online. A driving school explains the controls. The game is in German.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 194 of 241 repo commits are co-authored by Claude (Opus 5.5, Opus 5.6 and Sonnet 5.5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "excavator",
+        "construction",
+        "digging",
+        "German",
+        "multiplayer"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/drecksloch/1.webp",
+          "alt": "An excavator loading a truck in the snow",
+          "caption": "Loading a truck in the snow"
+        },
+        {
+          "src": "/assets/apps/drecksloch/2.webp",
+          "alt": "A huge bucket-wheel excavator",
+          "caption": "The giant bucket-wheel excavator"
+        },
+        {
+          "src": "/assets/apps/drecksloch/3.webp",
+          "alt": "A combine in a wheat field",
+          "caption": "Harvest time"
+        },
+        {
+          "src": "/assets/apps/drecksloch/4.webp",
+          "alt": "A dump truck at dusk",
+          "caption": "Dump truck at dusk"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Wild Haggis Survivors",
+      "slug": "wild-haggis-survivors",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Vampire Survivors with a haggis",
+      "description": "Survive the Highlands as a wild haggis whose uneven legs always pull it clockwise, with 28 haggis and 36 weapons.",
+      "category": "Games",
+      "genres": [
+        "Roguelike",
+        "Action"
+      ],
+      "url": "https://ha.ggis.xyz/wild-survivors/",
+      "linkText": "Play now",
+      "icon": "🐾",
+      "added": "2026-12-23",
+      "source": "https://github.com/Giftedx/wild-haggis-survivors",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Giftedx",
+      "longDescription": "In Scottish jokes, the wild haggis has shorter legs on one side from running around hills. Here that is part of the game: you always drift a little clockwise while crowds of enemies close in. Your weapons fire by themselves, and you choose upgrades as you level up.\n\nThere are 28 haggis to play, 36 weapons, 20 stronger forms and 25 kinds of landscape. The Highland music is made up as you play, and you can switch the text to Scots.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 1,583 of 1,889 repo commits are co-authored by Claude (Opus 4.7, Sonnet 4.6 and Opus 4.6).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "haggis",
+        "Scotland",
+        "survivors-like",
+        "bullet heaven",
+        "Scots"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/wild-haggis-survivors/1.webp",
+          "alt": "A haggis surrounded by enemies",
+          "caption": "Drifting through the crowd"
+        },
+        {
+          "src": "/assets/apps/wild-haggis-survivors/2.webp",
+          "alt": "The main menu",
+          "caption": "The menu"
+        },
+        {
+          "src": "/assets/apps/wild-haggis-survivors/3.webp",
+          "alt": "The page where you pick a haggis",
+          "caption": "Pick your haggis"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Breakneck Baseball",
+      "slug": "breakneck-baseball",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Quick arcade baseball for one or two",
+      "description": "A fast baseball game in the browser: pitch, swing and steal bases against the computer or a friend.",
+      "category": "Games",
+      "genres": [
+        "Sports"
+      ],
+      "url": "https://hynding.github.io/breakneck-baseball/",
+      "linkText": "Play now",
+      "icon": "⚾",
+      "added": "2026-12-23",
+      "source": "https://github.com/hynding/breakneck-baseball",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "Apache-2.0",
+      "maker": "Steve Hynding",
+      "longDescription": "Play one, three, five or nine innings, so a game can fit into a coffee break. You choose from five pitches, time your swing, steal bases, throw out runners and turn double plays.\n\nPlay against the computer, or share one keyboard or two gamepads with a friend. It runs in the browser with nothing to install.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 413 of 585 repo commits are co-authored by Claude (Fable 5 and Opus 5.5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "baseball",
+        "arcade sports",
+        "two players",
+        "gamepad",
+        "Rust"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/breakneck-baseball/1.webp",
+          "alt": "A batter at the plate, seen from the side",
+          "caption": "At the plate"
+        },
+        {
+          "src": "/assets/apps/breakneck-baseball/2.webp",
+          "alt": "A view from behind the pitcher",
+          "caption": "On the mound"
+        },
+        {
+          "src": "/assets/apps/breakneck-baseball/3.webp",
+          "alt": "The game menu",
+          "caption": "Pick your innings"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Mangoidiots Solitaire",
+      "slug": "mangoidiots-solitaire",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Klondike with Indian card art",
+      "description": "Classic solitaire in the browser with cards drawn in Chola and Mughal styles, no account, and offline play.",
+      "category": "Games",
+      "genres": [
+        "Card games"
+      ],
+      "url": "https://solitaire.mangoidiots.com/",
+      "linkText": "Play now",
+      "icon": "🃏",
+      "added": "2026-12-23",
+      "source": "https://github.com/venkatarangan/mangoidiots-solitaire",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "maker": "Venkatarangan",
+      "longDescription": "This is the solitaire you know: seven columns, four piles, and one card turned over at a time. What is different is the look, with card designs based on the Chola and Mughal periods of Indian history.\n\nYou can ask for a hint and take back moves. It works offline after the first visit and doesn't ask you to sign up.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README says it was generated with OpenAI GPT-6 Astra, and all 14 repo commits carry an AI credit.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "solitaire",
+        "Klondike",
+        "cards",
+        "India",
+        "offline"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/mangoidiots-solitaire/1.webp",
+          "alt": "A solitaire table with Indian card art",
+          "caption": "The card table"
+        },
+        {
+          "src": "/assets/apps/mangoidiots-solitaire/2.webp",
+          "alt": "The game cover",
+          "caption": "The cover"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Seabright",
+      "slug": "seabright",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "A small Cities: Skylines by the sea",
+      "description": "Build a seaside town in 3D: lay streets, zone homes and shops, and watch the lights come on at night.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "url": "https://codersusu.github.io/game-city-skylines/",
+      "download": "https://github.com/codersusu/game-city-skylines/releases/latest",
+      "linkText": "Play now",
+      "icon": "🌊",
+      "added": "2026-12-23",
+      "source": "https://github.com/codersusu/game-city-skylines",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "macOS"
+      ],
+      "license": "No license (source visible)",
+      "maker": "codersusu",
+      "longDescription": "You get a piece of coast and room to build. Draw streets, set out areas for homes and work, add services, and keep people happy and employed. A growing town can get its own stadium, and at night the windows light up.\n\nIt was inspired by Cities: Skylines, but it is a small demo with one map. Play it in the browser with a keyboard and mouse, or download the version for Apple silicon Macs.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README says it was built with Codex and GPT-6 Astra from one broad starting prompt.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "city builder",
+        "coast",
+        "Unity",
+        "town",
+        "management"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/seabright/1.webp",
+          "alt": "A coastal town from above",
+          "caption": "The town from above"
+        },
+        {
+          "src": "/assets/apps/seabright/2.webp",
+          "alt": "Streets and houses in Seabright",
+          "caption": "Streets and houses"
+        },
+        {
+          "src": "/assets/apps/seabright/3.webp",
+          "alt": "The town at night",
+          "caption": "Lights at night"
+        },
+        {
+          "src": "/assets/apps/seabright/4.webp",
+          "alt": "The town stadium",
+          "caption": "The stadium"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "GridWatch: Signal Breach",
+      "slug": "gridwatch",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Tower defense inside a computer network",
+      "description": "Defend a hacked network: place relays, firewalls and turrets on small grids and hold out for twelve waves.",
+      "category": "Games",
+      "genres": [
+        "Tower defense",
+        "Puzzle"
+      ],
+      "url": "https://nexus.warsignallabs.net/play/breach/",
+      "linkText": "Play now",
+      "icon": "📡",
+      "added": "2026-12-23",
+      "source": "https://github.com/remeadows/gridwatch-signal-breach",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "maker": "Russell Meadows",
+      "longDescription": "Intruders are coming through the network, and you decide what stands in their way. Relays carry power, firewalls block paths, and turrets do the shooting. The grid is only eight by eight, so each square matters.\n\nThere are three sectors with twelve waves in all, and a tutorial for the first steps. You can play as a guest, and signing in is only needed for the leaderboard.",
+      "builtWith": [
+        "codex",
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README has a section on how Codex helped, and 10 repo commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "tower defense",
+        "hacking",
+        "cyberpunk",
+        "grid",
+        "waves"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/gridwatch/1.webp",
+          "alt": "The title screen with a hooded figure",
+          "caption": "The title screen"
+        },
+        {
+          "src": "/assets/apps/gridwatch/2.webp",
+          "alt": "The page with your tools and turrets",
+          "caption": "Your arsenal"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Claude Chess",
+      "slug": "claude-chess",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Chess against Stockfish in one tab",
+      "description": "Play chess in the browser at eight levels, from Novice to Super GM, and see where you went wrong afterward.",
+      "category": "Games",
+      "genres": [
+        "Strategy"
+      ],
+      "url": "https://mglass222.github.io/claude-chess-web/",
+      "linkText": "Play now",
+      "icon": "♟️",
+      "added": "2026-12-23",
+      "source": "https://github.com/mglass222/claude-chess-web",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "maker": "Matt Glass",
+      "longDescription": "You play against Stockfish, one of the strongest chess programs, set to one of eight levels. A bar shows who is ahead, and you can use a clock, ask for a hint or take a move back.\n\nWhen the game is over, the analysis goes through your moves. It all runs in the browser. The name comes from the AI that helped write it, but you don't play against Claude, and it is not made by Anthropic.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 81 of 90 repo commits are co-authored by Claude (Opus 4.6, Opus 4.8 and Fable 5).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "chess",
+        "Stockfish",
+        "analysis",
+        "board game",
+        "practice"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/claude-chess/1.webp",
+          "alt": "A chess board with the list of moves beside it",
+          "caption": "The board and your moves"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Brothers",
+      "slug": "brothers",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Two brothers on one stretchy rope",
+      "description": "A puzzle about two brothers tied together: pull the rope tight, let go and fly to the target before your moves run out.",
+      "category": "Games",
+      "genres": [
+        "Puzzle"
+      ],
+      "url": "https://brothers.dwheeler.com",
+      "linkText": "Play now",
+      "icon": "🪢",
+      "added": "2026-12-23",
+      "source": "https://github.com/david-a-wheeler/brothers",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "David A. Wheeler",
+      "longDescription": "David and Ken are joined by an elastic tether. Move one brother away, stretch it, and the other goes flying like a stone from a slingshot. Your job is to land on the target with a limited number of moves.\n\nWalls and teleporters make later levels harder. It runs in the browser with nothing to install.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 184 of 293 repo commits are co-authored by Claude (mostly Opus 4.8).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "puzzle",
+        "slingshot",
+        "physics",
+        "teleporter",
+        "brothers"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/brothers/1.webp",
+          "alt": "The brothers joined by a rope in a level",
+          "caption": "Stretch and let go"
+        },
+        {
+          "src": "/assets/apps/brothers/2.webp",
+          "alt": "The Brothers title screen",
+          "caption": "The title screen"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "GLUP",
+      "slug": "glup",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "A platformer with a hungry catfish",
+      "description": "A pixel platformer in Spanish: Nila and her catfish suck up snails, frogs and crates and spit them back out.",
+      "category": "Games",
+      "genres": [
+        "Platformer"
+      ],
+      "url": "https://gavilanbe.github.io/glup/",
+      "linkText": "Play now",
+      "icon": "🐸",
+      "added": "2026-12-23",
+      "source": "https://github.com/gavilanbe/glup",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Nahuel Gavilán",
+      "longDescription": "Nila wears a yellow raincoat and carries a catfish called Bigotes. The fish can swallow almost anything and spit it at whatever is in the way. Crabs are tougher, because you have to flip them over first.\n\nThere are four levels and a fight with a heron at the end. It works on a phone or a computer, you can install it from the browser, and it plays offline. The text is in Spanish.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README says it was built with Claude Fable 5.1, and 95 of 111 repo commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "platformer",
+        "pixel art",
+        "catfish",
+        "Spanish",
+        "offline"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/glup/1.webp",
+          "alt": "Nila in a yellow raincoat in a level",
+          "caption": "Nila and Bigotes"
+        },
+        {
+          "src": "/assets/apps/glup/2.webp",
+          "alt": "The GLUP title screen",
+          "caption": "The title screen"
+        },
+        {
+          "src": "/assets/apps/glup/3.webp",
+          "alt": "The card for the first level",
+          "caption": "The first level"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "CityMaker 2048",
+      "slug": "citymaker",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "2048 with famous buildings",
+      "description": "Play 2048 with 3D landmarks instead of numbers, and merge small buildings into famous ones in twelve cities.",
+      "category": "Games",
+      "genres": [
+        "Puzzle"
+      ],
+      "url": "https://citymaker.0to1app.com",
+      "linkText": "Play now",
+      "icon": "🏙️",
+      "added": "2026-12-23",
+      "source": "https://github.com/derek-wangpch/OpenCityMaker",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Derek Wang",
+      "longDescription": "The rules are the ones from 2048: slide the board, and two of the same become one of the next kind. Here the tiles are small 3D buildings, and each merge gets you a bigger landmark.\n\nThere are 132 landmarks in twelve cities, including Hong Kong. Each city keeps its own saved game, and a gallery lets you look at the models up close. It is in English and Chinese.",
+      "builtWith": [
+        "claude",
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 9 of 25 repo commits are co-authored by Claude Opus 5, and the project says GPT-6 Astra generated the building models.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "2048",
+        "landmarks",
+        "cities",
+        "merge game",
+        "3D models"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/citymaker/1.webp",
+          "alt": "A board of Hong Kong buildings",
+          "caption": "The Hong Kong board"
+        },
+        {
+          "src": "/assets/apps/citymaker/2.webp",
+          "alt": "The gallery of building models",
+          "caption": "The model gallery"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Failure Is Not an Option",
+      "slug": "failure-is-not-an-option",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "You are the flight director",
+      "description": "Run mission control in the 1960s: plan a Gemini flight, then make the calls when the spacecraft starts to spin.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Story and text"
+      ],
+      "url": "https://finaogame.com/demo/",
+      "linkText": "Play now",
+      "icon": "🚀",
+      "added": "2026-12-23",
+      "source": "https://github.com/dan-lee-odinson/failure-is-not-an-option",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "MIT",
+      "maker": "Dan Lee-Odinson",
+      "longDescription": "You are the flight director in Houston. The demo covers Gemini VIII, the 1966 flight that went into a dangerous spin. You listen to your controllers, decide with little time, and then face the review of what you did.\n\nChoices you make in planning come back during the flight. This is a free demo that ends with plans for the next mission, Gemini IX-A. It is not connected to NASA.",
+      "builtWith": [
+        "claude",
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-23: all 24 repo commits are co-authored by Claude Fable 5.1, and Codex helped with the content.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "space",
+        "mission control",
+        "Gemini",
+        "NASA history",
+        "decisions"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/failure-is-not-an-option/1.webp",
+          "alt": "Mission control during a crisis",
+          "caption": "The call is yours"
+        },
+        {
+          "src": "/assets/apps/failure-is-not-an-option/2.webp",
+          "alt": "A spacecraft in the hangar",
+          "caption": "Learning to fly together"
+        },
+        {
+          "src": "/assets/apps/failure-is-not-an-option/3.webp",
+          "alt": "A planning choice with several options",
+          "caption": "Planning the mission"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Airgap",
+      "slug": "airgap",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Two phones, no internet",
+      "description": "Play chess, checkers and more between two phones that pass moves by sound or QR code, with no connection at all.",
+      "category": "Games",
+      "genres": [
+        "Strategy",
+        "Arcade"
+      ],
+      "url": "https://jakeave.github.io/airgap/",
+      "linkText": "Play now",
+      "icon": "📶",
+      "added": "2026-12-23",
+      "source": "https://github.com/JakeAve/airgap",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "maker": "Jake Avery",
+      "longDescription": "Two phones on a plane or a camping trip can play together without Wi-Fi, Bluetooth or a signal. One phone plays a short sound or shows a QR code, and the other one picks up the move.\n\nThere are five games: tic-tac-toe, checkers, chess, spaceships and swarm. Open the page once while you are online and install it, and it works offline from then on. If the game gets interrupted, a QR code picks it up again.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 60 of 63 repo commits are co-authored by Claude (Opus 5 and Fable 5.1).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "offline",
+        "two players",
+        "chess",
+        "checkers",
+        "QR code"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/airgap/1.webp",
+          "alt": "The menu with five games",
+          "caption": "Five games for two phones"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Recess Sports",
+      "slug": "recess-sports",
+      "group": "indie",
+      "owner": "Independent",
+      "alternative": "Backyard Baseball for the browser",
+      "description": "Draft nine neighborhood kids and play a short, easy game of baseball in your browser.",
+      "category": "Games",
+      "genres": [
+        "Sports"
+      ],
+      "url": "https://srgirsky.github.io/recess-sports/",
+      "linkText": "Play now",
+      "icon": "🧢",
+      "added": "2026-12-23",
+      "source": "https://github.com/srgirsky/recess-sports",
+      "price": "Free",
+      "platforms": [
+        "Web"
+      ],
+      "license": "No license (source visible)",
+      "maker": "Seth Girsky",
+      "longDescription": "Captains take turns picking from 30 kids in the neighborhood, and each kid is good at something else. Then you pitch and swing through a short game with simple controls.\n\nIt was made with children in mind, so it is easy to pick up. You can play in 3D or switch to a flat classic look.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2026-12-23: 439 of 495 repo commits are co-authored by Claude (Fable 5, Opus 5 and Fable 5.2).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "baseball",
+        "kids",
+        "draft",
+        "neighborhood",
+        "casual sports"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/recess-sports/1.webp",
+          "alt": "The Recess Sports title screen",
+          "caption": "The title screen"
+        },
+        {
+          "src": "/assets/apps/recess-sports/2.webp",
+          "alt": "The page where you pick your team",
+          "caption": "Pick your team"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
+    },
+    {
+      "name": "Rift Chess",
+      "slug": "rift-chess",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Chess on a board that moves",
+      "description": "Chess on fourteen sliding tiles: move a piece, or shift part of the board into a hole and change everything.",
+      "category": "Games",
+      "genres": [
+        "Strategy",
+        "Puzzle"
+      ],
+      "url": "https://haileystorm.github.io/rift-chess/",
+      "download": "https://github.com/HaileyStorm/rift-chess/releases/latest",
+      "linkText": "Play now",
+      "icon": "🕳️",
+      "added": "2026-12-23",
+      "source": "https://github.com/HaileyStorm/rift-chess",
+      "price": "Free",
+      "platforms": [
+        "Web",
+        "Windows"
+      ],
+      "license": "MIT",
+      "maker": "Hailey Collet",
+      "longDescription": "The board is cut into square tiles of four fields each, with two gaps. On your turn you either move a piece as usual or slide a tile into a gap, with whatever stands on it. Gaps block attacks, so a slide can save your king or open a line.\n\nPlay against the built-in computer player. It works offline, in the browser or as a Windows download that is not code-signed yet.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2026-12-23: the README says GPT-6 Astra assisted with the implementation and review.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "chess variant",
+        "sliding tiles",
+        "board game",
+        "strategy",
+        "offline"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/rift-chess/1.webp",
+          "alt": "A board with a gap in a dark green room",
+          "caption": "A board with holes"
+        },
+        {
+          "src": "/assets/apps/rift-chess/2.webp",
+          "alt": "A white board with a hole in the middle",
+          "caption": "Slide a tile into the gap"
+        },
+        {
+          "src": "/assets/apps/rift-chess/3.webp",
+          "alt": "A blue board at night",
+          "caption": "The night board"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-23",
+        "none": true
+      }
     }
   ]
 }

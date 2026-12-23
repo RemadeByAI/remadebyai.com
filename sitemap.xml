@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://remadebyai.com/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://remadebyai.com/apps/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://remadebyai.com/games/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://remadebyai.com/new/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://remadebyai.com/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/games/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/new/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/about/</loc></url>
   <url><loc>https://remadebyai.com/editorial/</loc></url>
   <url><loc>https://remadebyai.com/press/</loc></url>
@@ -58,18 +58,18 @@
   <url><loc>https://remadebyai.com/games/flight/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/idle/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/mmo/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://remadebyai.com/games/open-world/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://remadebyai.com/games/open-world/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/platformer/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/puzzle/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/racing-and-driving/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/roguelike/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/rpg/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/rts/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/games/shooter/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://remadebyai.com/games/shooter/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/simulation/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/games/sports/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://remadebyai.com/games/sports/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/story-and-text/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/games/strategy/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://remadebyai.com/games/strategy/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/tower-defense/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/categories/3d-and-cad/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/categories/3d-printing/</loc><lastmod>2026-12-23</lastmod></url>
@@ -94,6 +94,7 @@
   <url><loc>https://remadebyai.com/categories/reading/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/categories/science-and-space/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/categories/screen-capture/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/translation/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/categories/tv/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/categories/utilities/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/categories/video/</loc><lastmod>2026-12-23</lastmod></url>
@@ -827,4 +828,49 @@
   <url><loc>https://remadebyai.com/apps/vibesail/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://remadebyai.com/apps/we-regret-the-eel/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/apps/world-domination/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/circuitplan/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/holoburn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/kelvin/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/rbs/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/openflow3d/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/emberdeck/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/docuview/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/abueloos/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/floorcery/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/tandem/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/wednesday/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/kadraj/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/fluidcraft/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/skydock/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/frameshell/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/pentaxutility/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/xupedal/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/revelador-gb/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/dranslate/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/web-remote-for-qlab/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/vader5hub/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/seizucutter/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/cam-browser/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/cuecast/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/chiptune-studio/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/purjam/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/salmon-run/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/rallybench/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/mate-o-muerte/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/ride-around-sf/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/moonrifle/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/drecksloch/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/wild-haggis-survivors/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/breakneck-baseball/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/mangoidiots-solitaire/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/seabright/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/gridwatch/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/claude-chess/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/brothers/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/glup/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/citymaker/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/failure-is-not-an-option/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/airgap/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/recess-sports/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/rift-chess/</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>

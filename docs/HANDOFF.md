@@ -12,6 +12,15 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
 
+### Current state (2026-12-23, hunt 43)
+
+- **Read first:** dpb1999/claude-memory memory/global-rules.md and memory/remadebyai.md. They win over this file.
+- **main is live: 775 listings (437 apps, 338 games).** The owner asked for one hunt; hunt 43 added 45 (26 apps, 19 games). Hunts are still on request only. Notes: project-files/app-hunt/2026-12-23-hunt-43.md.
+- **Google:** 158 of 775 listings are open to Google. AbueloOS is the only new one with outside press; the other 44 stay hidden from Google until they get a review or real quotes.
+- **Held:** GlyphCraft (no download yet, build from source), Rug Burn (license), Beyond Boring: Death March (its page was a 404). Full list in the notes.
+- **Tools:** make-og-cards.py remakes every card after projects.json changes, and shrink-shots.py re-saves old shots that are still over the limit. Restore the old files with git checkout so only new images are committed.
+- The next roundup, if the owner wants one, covers hunts 42 and 43.
+
 ### Current state (2026-12-23 8 AM Central, Google plan started)
 
 - **Read first:** dpb1999/claude-memory memory/global-rules.md and memory/remadebyai.md. They win over this file.
