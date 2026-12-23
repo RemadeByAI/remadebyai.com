@@ -15,7 +15,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 ### Current state (2026-12-23, second handoff of the day, to another Claude account)
 
 - **Read first:** dpb1999/claude-memory memory/global-rules.md, memory/remadebyai.md and handoff/remadebyai-2026-12-23/START-HERE.md. They win over this file.
-- **The site coasts, except for the Google plan.** No hunts, stories, roundups, posts or directory submissions unless the owner asks. Google plan step 1 is live; step 2 is four hands-on reviews a week. Its notes are in the handoff folder above.
+- **The site coasts, except for the Google plan.** No hunts, stories, roundups, posts or directory submissions unless the owner asks. Google plan step 1 is live; step 2 is four hands-on reviews a week. Its notes are in claude-memory: plans/remadebyai-google.md and plans/remadebyai-reviews-2026-12-23.md.
 - **main is live: 775 listings (437 apps, 338 games).** No open pull requests. Issue 3 is the link check's own report.
 - **Scheduled work:** only the weekly email (check Fri Dec 25) and the link check (Mon Dec 28), both GitHub workflows here. Keep the EX2 traffic task off and don't create tasks.
 - **Branches:** keep `claude/de-inside-look-aside`. The `promo/2026-12-22-*` and `claude/project-thread-*` branches have nothing that isn't in main.
