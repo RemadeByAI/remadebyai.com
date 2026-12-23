@@ -17,8 +17,10 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - **Read first:** dpb1999/claude-memory memory/global-rules.md, memory/remadebyai.md and handoff/remadebyai-2026-12-23/START-HERE.md. They win over this file.
 - **The site coasts, except for the Google plan.** No hunts, stories, roundups, posts or directory submissions unless the owner asks. Google plan step 1 is live; step 2 is four hands-on reviews a week. Its notes are in claude-memory: plans/remadebyai-google.md and plans/remadebyai-reviews-2026-12-23.md.
 - **main is live: 775 listings (437 apps, 338 games).** No open pull requests. Issue 3 is the link check's own report.
+- **First four reviews are written** (Tempora, Bharat Itihaas, Dusk Patrol, Legatum; commit da26c250). Still to do: tell Bing about the four pages (IndexNow, from Chrome on EX2), then pick the next four from the plan.
+- **Small known glitch:** at about 1200 px wide, the theme switch in the header runs 51 px past the right edge on every page. Not fixed yet.
 - **Scheduled work:** only the weekly email (check Fri Dec 25) and the link check (Mon Dec 28), both GitHub workflows here. Keep the EX2 traffic task off and don't create tasks.
-- **Branches:** keep `claude/de-inside-look-aside`. Keep `claude/project-thread-aqxxkr` until the first four Google plan reviews are live; it holds their screenshots. The two `promo/2026-12-22-*` branches and `claude/project-thread-dnmdrz` were fully in main and were deleted on 2026-12-23.
+- **Branches:** keep `claude/de-inside-look-aside`. `claude/project-thread-aqxxkr` is fully in main, so nothing depends on it. The two `promo/2026-12-22-*` branches and `claude/project-thread-dnmdrz` were fully in main and were deleted on 2026-12-23.
 
 ### Current state (2026-12-23, hunt 43)
 
