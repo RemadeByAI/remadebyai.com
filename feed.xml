@@ -6,8 +6,16 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
+  <item>
+    <title>ToolsPad: Alternative to separate CRM, booking and invoicing apps</title>
+    <link>https://remadebyai.com/apps/toolspad/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/toolspad/</guid>
+    <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Business</category>
+    <description>One web workspace for small service businesses, with a CRM, invoices, quotes, bookings, tasks, forms and time tracking under one account. (Web · Freemium · Proprietary)</description>
+  </item>
   <item>
     <title>Rift Chess: Chess on a board that moves</title>
     <link>https://remadebyai.com/apps/rift-chess/</link>
@@ -435,16 +443,6 @@
     <pubDate>Tue, 22 Dec 2026 11:57:00 GMT</pubDate>
     <category>Maps and GIS</category>
     <description>A map of the United States that looks like a strategy game, filled with real numbers on people, income, crops, energy and more from 31 public sources. (Web · Free)</description>
-  </item>
-  <item>
-    <title>Underwritten: Run an insurance company for three years</title>
-    <link>https://remadebyai.com/apps/underwritten/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/underwritten/</guid>
-    <pubDate>Tue, 22 Dec 2026 11:56:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Strategy</category>
-    <category>Simulation</category>
-    <description>Run a small insurance company for 12 quarters: set prices, pay claims and survive hail, bushfires and floods, with 15 short lessons on the way. (Web · Free)</description>
   </item>
   <item>
     <title>Apps get kept, games get finished: what 593 AI-built projects did in 2026</title>

@@ -1,13 +1,13 @@
 # RemadeByAI
 
-> RemadeByAI is a free directory of real software built mostly with AI: 437 apps in 30 categories and 338 games in 22 genres. Every listing is checked against our rules: it has to be usable today and show evidence that it was built with AI.
+> RemadeByAI is a free directory of real software built mostly with AI: 438 apps in 30 categories and 338 games in 22 genres. Every listing is checked against our rules: it has to be usable today and show evidence that it was built with AI.
 
 RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCloseMail, DesktopWiki and DesktopEdit); those are marked as EmuKey apps and are never editor's picks. Listing is free. Each app page has the app's platforms, price, license, maker, links to download or play, and where available "What people say" (short quotes from real coverage, with sources) and our own hands-on review. New listings appear every week.
 
 ## Main pages
 
 - [Home](https://remadebyai.com/): featured apps, newest listings and popular this week
-- [All apps](https://remadebyai.com/apps/): 437 apps, A to Z
+- [All apps](https://remadebyai.com/apps/): 438 apps, A to Z
 - [Games](https://remadebyai.com/games/): 338 games by genre
 - [New arrivals](https://remadebyai.com/new/): every listing, newest first
 - [Editor's picks](https://remadebyai.com/picks/): the 52 apps and games we'd recommend first
@@ -24,7 +24,7 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 - [3D printing](https://remadebyai.com/categories/3d-printing/): 7 apps
 - [Audio](https://remadebyai.com/categories/audio/): 39 apps
 - [Backup](https://remadebyai.com/categories/backup/): 4 apps
-- [Business](https://remadebyai.com/categories/business/): 9 apps
+- [Business](https://remadebyai.com/categories/business/): 10 apps
 - [Developer tools](https://remadebyai.com/categories/developer-tools/): 15 apps
 - [Documentation](https://remadebyai.com/categories/documentation/): 1 app
 - [Email](https://remadebyai.com/categories/email/): 8 apps
@@ -95,14 +95,14 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 - [Windows](https://remadebyai.com/platforms/windows/): 227 listings
 - [macOS](https://remadebyai.com/platforms/macos/): 229 listings
 - [Linux](https://remadebyai.com/platforms/linux/): 178 listings
-- [Web](https://remadebyai.com/platforms/web/): 457 listings
+- [Web](https://remadebyai.com/platforms/web/): 458 listings
 - [iOS](https://remadebyai.com/platforms/ios/): 34 listings
 - [Android](https://remadebyai.com/platforms/android/): 67 listings
 
 ## Built with (by AI tool)
 
 - [Built with Claude](https://remadebyai.com/built-with/claude/): 671 listings
-- [Built with OpenAI Codex](https://remadebyai.com/built-with/codex/): 68 listings
+- [Built with OpenAI Codex](https://remadebyai.com/built-with/codex/): 69 listings
 - [Built with Cursor](https://remadebyai.com/built-with/cursor/): 12 listings
 - [Built with Lovable](https://remadebyai.com/built-with/lovable/): 8 listings
 

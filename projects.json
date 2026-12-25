@@ -44618,6 +44618,52 @@
         "checked": "2026-12-23",
         "none": true
       }
+    },
+    {
+      "name": "ToolsPad",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Alternative to separate CRM, booking and invoicing apps",
+      "description": "One web workspace for small service businesses, with a CRM, invoices, quotes, bookings, tasks, forms and time tracking under one account.",
+      "category": "Business",
+      "url": "https://toolspad.com/",
+      "linkText": "Visit site",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Freemium",
+      "license": "Proprietary",
+      "maker": "ToolsPad",
+      "icon": "🧰",
+      "tile": "",
+      "added": "2026-12-24",
+      "longDescription": "ToolsPad puts 21 small business apps behind one login. They include a CRM, appointment scheduling, tasks, time tracking, estimates and invoices, lead forms, surveys, landing pages, notes, whiteboards and dashboards. The apps share the same workspace, so your contacts, notes and tasks sit alongside your invoices and bookings.\n\nThe free plan has no limit on team members, but it caps storage at 250 MB and form and survey responses at 250 a month. Paid plans add more. When we checked in December 2026, Premium was on a holiday offer at $19 a month (normally $49) through January 31, 2027, and new workspaces got 30 days of Premium without a card.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "The ToolsPad team told us when submitting it (December 2026) that they used OpenAI Codex to build the apps and the workspace they share. The site doesn't say how it was built and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "crm",
+        "invoicing",
+        "appointment scheduling",
+        "small business",
+        "quotes",
+        "time tracking",
+        "lead forms",
+        "all-in-one"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/toolspad/1.webp",
+          "alt": "ToolsPad CRM with sample contacts, their lifecycle stage, owner and next action",
+          "caption": "The CRM, with sample contacts"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2026-12-24",
+        "none": true
+      }
     }
   ]
 }
