@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T22:00",
+ "updated": "2026-12-28T14:15",
  "days": 7,
  "apps": [
+  "rallybench",
   "fluidwin",
+  "clean-your-tv",
+  "mister-download-manager",
   "brushwild",
   "rustyfiles",
   "glassshell",
-  "trainsworld",
-  "abyssal-garden",
-  "concat",
-  "bitchat",
-  "compositor",
-  "nota",
-  "podium",
-  "pc-cast2tv"
+  "backroad-rally",
+  "world-of-claudecraft",
+  "emberdeck",
+  "mirli",
+  "cups-admin"
  ]
 }
