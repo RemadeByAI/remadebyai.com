@@ -12,6 +12,13 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
 
+### Current state (2026-12-28, hunts 44 to 46)
+
+- **Read first:** dpb1999/claude-memory memory/global-rules.md and memory/remadebyai.md. They win over this file.
+- **main is live: 862 listings (487 apps, 375 games).** The owner asked for a triple hunt; hunts 44, 45 and 46 added 86 (49 apps, 37 games). Hunts are still on request only. Notes: project-files/app-hunt/2026-12-28-hunt-44-46.md.
+- **Google:** 162 of 862 listings are open to Google. Hyperbox, Rusty Teams, Search and VibeSDR are the new ones with outside quotes; the other 82 stay hidden from Google until they get a review or real quotes.
+- **Two listings are called Afterglow:** AfterGlow (live wallpaper, /apps/afterglow-wallpaper/) and Afterglow (drift game) (/apps/afterglow-drift/).
+
 ### Current state (2026-12-23, second handoff of the day, to another Claude account)
 
 - **Read first:** dpb1999/claude-memory memory/global-rules.md, memory/remadebyai.md and handoff/remadebyai-2026-12-23/START-HERE.md. They win over this file.

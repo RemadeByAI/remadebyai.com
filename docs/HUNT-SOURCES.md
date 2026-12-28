@@ -51,6 +51,9 @@ web-search scan of new sources and a trial hunt (hunt 32: 18 listings from the n
   look only at entries added after Dec 22. OpenAI's own games showcase has 29 demos without makers or
   licenses: skip. Mined for GitHub entries in hunt 43 (2026-12-23): gamingnews5/awesome-opus-5.5-games (games.omgithub.com, 3,000+
   games), ygx2378/awesome-fable-5-2-games.
+  Mined 2026-12-28 in hunts 44 to 46: fengyiqicoder/awesome-opus-5.6 (439 live works, checked by its
+  maker every 12 hours, links each maker's X post), plus new entries in the lists above. The best
+  source of the three hunts for games. Start there next time and look only at entries added since.
 
 ## Not worth it (checked 2026-12-11)
 
