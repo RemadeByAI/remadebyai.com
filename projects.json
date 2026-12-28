@@ -10870,7 +10870,6 @@
     {
       "name": "Mirli",
       "slug": "mirli",
-      "featured": true,
       "tagline": "A local studio for AI sound effects, music, songs and voices.",
       "featureText": "Describe a sound effect or a piece of music, give it lyrics for a song or a script to voice, then arrange it all on a multi-track timeline and export. It runs open models on your own GPU with no account and no credits, and works offline once a model is downloaded. Free and open source.",
       "featureImage": "/assets/apps/mirli/1.webp",
@@ -20017,6 +20016,7 @@
     {
       "name": "rustyfiles",
       "slug": "rustyfiles",
+      "featured": true,
       "tagline": "A fast file manager for Windows and Mac that never freezes.",
       "featureText": "Tabs, dual panes, a picture grid, archives you browse like folders and instant previews, built in Rust so slow drives and huge folders never lock up the window. A daily replacement for File Explorer and the Finder whose installers update themselves. Free and open source.",
       "featureImage": "/assets/apps/rustyfiles/2.webp",
@@ -22377,7 +22377,6 @@
     {
       "name": "Layby",
       "slug": "layby",
-      "featured": true,
       "tagline": "Streaming, live TV and lyrics on your Android Auto screen while parked.",
       "featureText": "Puts your streaming services, your own live TV playlists with a TV guide, and Spotify lyrics in time with the music on the car's Android Auto display, for when you are waiting or charging. The picture hides as soon as the car moves, with no way to turn that off. Free and open source.",
       "featureImage": "/assets/apps/layby/1.webp",
@@ -43625,6 +43624,10 @@
     {
       "name": "RallyBench: Trollvei 84",
       "slug": "rallybench",
+      "featured": true,
+      "tagline": "One wet forest rally stage, against the clock.",
+      "featureText": "Drive an old rally car down 1.5 km of slippery forest road, from behind the car or from the driver's seat, and try to beat the times on the board. It plays in a desktop browser with WebGPU, with a keyboard or gamepad; the first visit loads about 220 MB. Free and open source.",
+      "featureImage": "/assets/apps/rallybench/1.webp",
       "group": "open",
       "owner": "Open source",
       "alternative": "One wet forest stage against the clock",
