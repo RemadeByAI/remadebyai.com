@@ -12,6 +12,15 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
 
+### Current state (2026-12-30, hunt 47)
+
+- **Read first:** dpb1999/claude-memory memory/global-rules.md and memory/remadebyai.md. They win over this file.
+- **main is live: 916 listings (517 apps, 399 games).** The owner asked for one hunt; hunt 47 added 54 (30 apps, 24 games). Hunts are still on request only. Notes: project-files/app-hunt/2026-12-30-hunt-47.md.
+- **Google:** 162 of 916 listings are open to Google. None of the 54 new ones has outside coverage yet, so they stay hidden from Google until they get a review or real quotes. The web was searched for coverage of six of them (Cornice, Mote, Quayside, Sanderling, Sky Above, TapCap); the other 48 have no `whatPeopleSay` record because nobody has looked yet.
+- **Held, worth another look:** EdgePad (AkselSuo/EdgePad) and Open HR Monitor (befaci03/open-hrmonitor). Both are good, but their download pages were still empty on December 30.
+- **Oryvi** only has beta releases, so its download link goes to /releases (GitHub's /releases/latest skips betas).
+- The next roundup, if the owner wants one, covers hunts 42 to 47.
+
 ### Current state (2026-12-28, hunts 44 to 46)
 
 - **Read first:** dpb1999/claude-memory memory/global-rules.md and memory/remadebyai.md. They win over this file.

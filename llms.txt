@@ -1,14 +1,14 @@
 # RemadeByAI
 
-> RemadeByAI is a free directory of real software built mostly with AI: 487 apps in 30 categories and 375 games in 22 genres. Every listing is checked against our rules: it has to be usable today and show evidence that it was built with AI.
+> RemadeByAI is a free directory of real software built mostly with AI: 517 apps in 30 categories and 399 games in 22 genres. Every listing is checked against our rules: it has to be usable today and show evidence that it was built with AI.
 
 RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCloseMail, DesktopWiki and DesktopEdit); those are marked as EmuKey apps and are never editor's picks. Listing is free. Each app page has the app's platforms, price, license, maker, links to download or play, and where available "What people say" (short quotes from real coverage, with sources) and our own hands-on review. New listings appear every week.
 
 ## Main pages
 
 - [Home](https://remadebyai.com/): featured apps, newest listings and popular this week
-- [All apps](https://remadebyai.com/apps/): 487 apps, A to Z
-- [Games](https://remadebyai.com/games/): 375 games by genre
+- [All apps](https://remadebyai.com/apps/): 517 apps, A to Z
+- [Games](https://remadebyai.com/games/): 399 games by genre
 - [New arrivals](https://remadebyai.com/new/): every listing, newest first
 - [Editor's picks](https://remadebyai.com/picks/): the 52 apps and games we'd recommend first
 - [Our reviews](https://remadebyai.com/reviews/): apps and games we tested hands-on
@@ -22,58 +22,58 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 
 - [3D and CAD](https://remadebyai.com/categories/3d-and-cad/): 22 apps
 - [3D printing](https://remadebyai.com/categories/3d-printing/): 7 apps
-- [Audio](https://remadebyai.com/categories/audio/): 46 apps
+- [Audio](https://remadebyai.com/categories/audio/): 51 apps
 - [Backup](https://remadebyai.com/categories/backup/): 4 apps
-- [Business](https://remadebyai.com/categories/business/): 11 apps
-- [Developer tools](https://remadebyai.com/categories/developer-tools/): 15 apps
+- [Business](https://remadebyai.com/categories/business/): 12 apps
+- [Developer tools](https://remadebyai.com/categories/developer-tools/): 17 apps
 - [Documentation](https://remadebyai.com/categories/documentation/): 1 app
 - [Email](https://remadebyai.com/categories/email/): 10 apps
 - [Family](https://remadebyai.com/categories/family/): 8 apps
 - [File sharing](https://remadebyai.com/categories/file-sharing/): 7 apps
 - [Finance](https://remadebyai.com/categories/finance/): 9 apps
-- [Gaming tools](https://remadebyai.com/categories/gaming-tools/): 15 apps
-- [Graphics](https://remadebyai.com/categories/graphics/): 35 apps
-- [Health and fitness](https://remadebyai.com/categories/health-and-fitness/): 7 apps
-- [Home](https://remadebyai.com/categories/home/): 13 apps
-- [Learning](https://remadebyai.com/categories/learning/): 14 apps
+- [Gaming tools](https://remadebyai.com/categories/gaming-tools/): 16 apps
+- [Graphics](https://remadebyai.com/categories/graphics/): 36 apps
+- [Health and fitness](https://remadebyai.com/categories/health-and-fitness/): 9 apps
+- [Home](https://remadebyai.com/categories/home/): 14 apps
+- [Learning](https://remadebyai.com/categories/learning/): 17 apps
 - [Maps and GIS](https://remadebyai.com/categories/maps-and-gis/): 11 apps
 - [Media server](https://remadebyai.com/categories/media-server/): 8 apps
 - [Messaging](https://remadebyai.com/categories/messaging/): 5 apps
 - [Networking](https://remadebyai.com/categories/networking/): 13 apps
 - [Office](https://remadebyai.com/categories/office/): 21 apps
 - [Passwords](https://remadebyai.com/categories/passwords/): 2 apps
-- [Productivity](https://remadebyai.com/categories/productivity/): 38 apps
-- [Reading](https://remadebyai.com/categories/reading/): 15 apps
+- [Productivity](https://remadebyai.com/categories/productivity/): 41 apps
+- [Reading](https://remadebyai.com/categories/reading/): 17 apps
 - [Science and space](https://remadebyai.com/categories/science-and-space/): 12 apps
-- [Screen capture](https://remadebyai.com/categories/screen-capture/): 13 apps
+- [Screen capture](https://remadebyai.com/categories/screen-capture/): 15 apps
 - [Translation](https://remadebyai.com/categories/translation/): 3 apps
 - [TV](https://remadebyai.com/categories/tv/): 15 apps
-- [Utilities](https://remadebyai.com/categories/utilities/): 94 apps
+- [Utilities](https://remadebyai.com/categories/utilities/): 101 apps
 - [Video](https://remadebyai.com/categories/video/): 13 apps
 
 ## Game genres
 
-- [Action games](https://remadebyai.com/games/action/): 65 games
-- [Adventure games](https://remadebyai.com/games/adventure/): 48 games
-- [Arcade games](https://remadebyai.com/games/arcade/): 59 games
+- [Action games](https://remadebyai.com/games/action/): 70 games
+- [Adventure games](https://remadebyai.com/games/adventure/): 53 games
+- [Arcade games](https://remadebyai.com/games/arcade/): 60 games
 - [Card games games](https://remadebyai.com/games/card-games/): 11 games
-- [Cozy and relaxing games](https://remadebyai.com/games/cozy-and-relaxing/): 68 games
-- [Fighting games](https://remadebyai.com/games/fighting/): 7 games
-- [Flight games](https://remadebyai.com/games/flight/): 22 games
+- [Cozy and relaxing games](https://remadebyai.com/games/cozy-and-relaxing/): 69 games
+- [Fighting games](https://remadebyai.com/games/fighting/): 8 games
+- [Flight games](https://remadebyai.com/games/flight/): 23 games
 - [Idle games](https://remadebyai.com/games/idle/): 10 games
 - [MMO games](https://remadebyai.com/games/mmo/): 4 games
-- [Open world games](https://remadebyai.com/games/open-world/): 29 games
-- [Platformer games](https://remadebyai.com/games/platformer/): 21 games
-- [Puzzle games](https://remadebyai.com/games/puzzle/): 44 games
-- [Racing and driving games](https://remadebyai.com/games/racing-and-driving/): 31 games
-- [Roguelike games](https://remadebyai.com/games/roguelike/): 24 games
-- [RPG games](https://remadebyai.com/games/rpg/): 23 games
+- [Open world games](https://remadebyai.com/games/open-world/): 30 games
+- [Platformer games](https://remadebyai.com/games/platformer/): 22 games
+- [Puzzle games](https://remadebyai.com/games/puzzle/): 45 games
+- [Racing and driving games](https://remadebyai.com/games/racing-and-driving/): 32 games
+- [Roguelike games](https://remadebyai.com/games/roguelike/): 25 games
+- [RPG games](https://remadebyai.com/games/rpg/): 24 games
 - [RTS games](https://remadebyai.com/games/rts/): 13 games
-- [Shooter games](https://remadebyai.com/games/shooter/): 32 games
-- [Simulation games](https://remadebyai.com/games/simulation/): 80 games
-- [Sports games](https://remadebyai.com/games/sports/): 19 games
-- [Story and text games](https://remadebyai.com/games/story-and-text/): 21 games
-- [Strategy games](https://remadebyai.com/games/strategy/): 54 games
+- [Shooter games](https://remadebyai.com/games/shooter/): 36 games
+- [Simulation games](https://remadebyai.com/games/simulation/): 84 games
+- [Sports games](https://remadebyai.com/games/sports/): 20 games
+- [Story and text games](https://remadebyai.com/games/story-and-text/): 22 games
+- [Strategy games](https://remadebyai.com/games/strategy/): 58 games
 - [Tower defense games](https://remadebyai.com/games/tower-defense/): 12 games
 
 ## Alternatives to popular software
@@ -82,28 +82,28 @@ RemadeByAI is run by EmuKey LLC, which also makes a few of the listed apps (InCl
 - [Alternatives to Adobe Lightroom](https://remadebyai.com/alternatives/lightroom/): 4 listings
 - [Alternatives to Adobe Acrobat](https://remadebyai.com/alternatives/adobe-acrobat/): 6 listings
 - [Alternatives to Microsoft Office](https://remadebyai.com/alternatives/microsoft-office/): 8 listings
-- [Alternatives to Google apps](https://remadebyai.com/alternatives/google-apps/): 16 listings
+- [Alternatives to Google apps](https://remadebyai.com/alternatives/google-apps/): 18 listings
 - [Alternatives to Confluence](https://remadebyai.com/alternatives/confluence/): 3 listings
 - [Alternatives to Obsidian, Notion and Confluence](https://remadebyai.com/alternatives/obsidian-notion/): 10 listings
-- [Alternatives to Figma and Illustrator](https://remadebyai.com/alternatives/figma/): 6 listings
-- [Alternatives to Wispr Flow, Otter.ai and Granola](https://remadebyai.com/alternatives/wispr-flow/): 11 listings
+- [Alternatives to Figma and Illustrator](https://remadebyai.com/alternatives/figma/): 7 listings
+- [Alternatives to Wispr Flow, Otter.ai and Granola](https://remadebyai.com/alternatives/wispr-flow/): 12 listings
 - [Alternatives to Sonarr, Radarr and Overseerr](https://remadebyai.com/alternatives/sonarr-radarr/): 3 listings
 - [Alternatives to Bartender and the macOS Dock](https://remadebyai.com/alternatives/bartender/): 3 listings
 
 ## Platforms
 
-- [Windows](https://remadebyai.com/platforms/windows/): 269 listings
-- [macOS](https://remadebyai.com/platforms/macos/): 261 listings
-- [Linux](https://remadebyai.com/platforms/linux/): 205 listings
-- [Web](https://remadebyai.com/platforms/web/): 501 listings
+- [Windows](https://remadebyai.com/platforms/windows/): 283 listings
+- [macOS](https://remadebyai.com/platforms/macos/): 273 listings
+- [Linux](https://remadebyai.com/platforms/linux/): 215 listings
+- [Web](https://remadebyai.com/platforms/web/): 529 listings
 - [iOS](https://remadebyai.com/platforms/ios/): 36 listings
-- [Android](https://remadebyai.com/platforms/android/): 71 listings
+- [Android](https://remadebyai.com/platforms/android/): 82 listings
 
 ## Built with (by AI tool)
 
-- [Built with Claude](https://remadebyai.com/built-with/claude/): 754 listings
-- [Built with OpenAI Codex](https://remadebyai.com/built-with/codex/): 78 listings
-- [Built with Cursor](https://remadebyai.com/built-with/cursor/): 12 listings
+- [Built with Claude](https://remadebyai.com/built-with/claude/): 800 listings
+- [Built with OpenAI Codex](https://remadebyai.com/built-with/codex/): 81 listings
+- [Built with Cursor](https://remadebyai.com/built-with/cursor/): 13 listings
 - [Built with Lovable](https://remadebyai.com/built-with/lovable/): 8 listings
 
 ## Editor's picks

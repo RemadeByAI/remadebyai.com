@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://remadebyai.com/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/apps/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/new/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/new/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/about/</loc></url>
   <url><loc>https://remadebyai.com/editorial/</loc></url>
   <url><loc>https://remadebyai.com/press/</loc></url>
@@ -25,79 +25,79 @@
   <url><loc>https://remadebyai.com/news/new-this-week-2026-11-29/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://remadebyai.com/news/302-apps-built-with-ai/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://remadebyai.com/news/authors/dennis-baker/</loc></url>
-  <url><loc>https://remadebyai.com/alternatives/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/alternatives/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/adobe/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/lightroom/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/adobe-acrobat/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/microsoft-office/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/alternatives/google-apps/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/alternatives/google-apps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/confluence/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/obsidian-notion/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/alternatives/figma/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/alternatives/wispr-flow/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/alternatives/figma/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/alternatives/wispr-flow/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/sonarr-radarr/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/alternatives/bartender/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/windows/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/macos/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/linux/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/web/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/windows/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/macos/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/linux/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/web/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/platforms/ios/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/platforms/android/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/built-with/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/built-with/claude/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/built-with/codex/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/built-with/cursor/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/platforms/android/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/built-with/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/built-with/claude/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/built-with/codex/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/built-with/cursor/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/built-with/lovable/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/games/action/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/adventure/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/arcade/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/games/action/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/adventure/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/arcade/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/games/card-games/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/games/cozy-and-relaxing/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/fighting/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/flight/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/games/cozy-and-relaxing/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/fighting/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/flight/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/games/idle/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/games/mmo/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://remadebyai.com/games/open-world/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/platformer/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/puzzle/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/games/racing-and-driving/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/roguelike/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/games/rpg/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/games/open-world/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/platformer/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/puzzle/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/racing-and-driving/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/roguelike/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/rpg/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/games/rts/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/shooter/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/simulation/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/sports/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/story-and-text/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/games/strategy/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/games/shooter/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/simulation/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/sports/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/story-and-text/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/games/strategy/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/games/tower-defense/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/categories/3d-and-cad/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://remadebyai.com/categories/3d-printing/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/audio/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/audio/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/categories/backup/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/business/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/developer-tools/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/business/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/developer-tools/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/categories/email/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://remadebyai.com/categories/family/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/categories/file-sharing/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://remadebyai.com/categories/finance/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/gaming-tools/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/graphics/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/health-and-fitness/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/home/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/learning/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/gaming-tools/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/graphics/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/health-and-fitness/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/home/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/learning/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/categories/maps-and-gis/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://remadebyai.com/categories/media-server/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://remadebyai.com/categories/messaging/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://remadebyai.com/categories/networking/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/categories/office/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/productivity/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/reading/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/productivity/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/reading/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/categories/science-and-space/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/screen-capture/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/screen-capture/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/categories/translation/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/categories/tv/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://remadebyai.com/categories/utilities/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/categories/utilities/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://remadebyai.com/categories/video/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://remadebyai.com/apps/inclosemail/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://remadebyai.com/apps/desktopwiki/</loc><lastmod>2026-12-23</lastmod></url>
@@ -961,4 +961,58 @@
   <url><loc>https://remadebyai.com/apps/vrmin/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://remadebyai.com/apps/wave-ride/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://remadebyai.com/apps/yarc/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/ac-server-host/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/baaz-the-hawk-of-punjab/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/bitflip-repair/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/bread-and-bolts/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/clipper/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/clunk/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/cornice/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/cw-trainer/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/emberdeep/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/fallstar/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/firing-order-3d/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/fotarka/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/generals-of-centaurus/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/gimshot/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/glass-house/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/grid-iron/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/habits/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/hamster-haymaker/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/harbor-for-clamav/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/headroom/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/hold-that/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/istanbul-two-sides/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/kipina/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/kliki/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/lectern/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/little-red-car/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/lock-up/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/lorecue/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/lost-hearts/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/mote/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/noise-floor/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/notyx/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/nozcast/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/oryvi/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/pacific-flight-lab/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/perigee/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/photo-bench/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/python-in-15/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/quayside/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/rainbreak/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/recess/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/recto/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/sanderling/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/seidr-for-linux/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/sharetotext/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/silversight/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/singularity-wars/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/sky-above/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/snowbench/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/sone/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/sylve-machines/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/taggy/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/tapcap/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://remadebyai.com/apps/verdigris/</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>
