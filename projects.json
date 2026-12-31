@@ -1959,6 +1959,10 @@
     {
       "name": "Clean Your TV",
       "slug": "clean-your-tv",
+      "featured": true,
+      "tagline": "Clear the ads and bloat off your Android or Google TV.",
+      "featureText": "Switches off ads, tracking and preloaded apps over Wi-Fi and puts in a clean home screen. Nothing is uninstalled, there is no root, and one command undoes it. You run it from a computer, usually with an AI coding assistant; check the project's warnings for your TV model first. Free and open source.",
+      "featureImage": "/assets/apps/clean-your-tv/1.webp",
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to the stock Google TV home screen",
@@ -20016,7 +20020,6 @@
     {
       "name": "rustyfiles",
       "slug": "rustyfiles",
-      "featured": true,
       "tagline": "A fast file manager for Windows and Mac that never freezes.",
       "featureText": "Tabs, dual panes, a picture grid, archives you browse like folders and instant previews, built in Rust so slow drives and huge folders never lock up the window. A daily replacement for File Explorer and the Finder whose installers update themselves. Free and open source.",
       "featureImage": "/assets/apps/rustyfiles/2.webp",
@@ -21414,7 +21417,6 @@
     {
       "name": "Dockly",
       "slug": "dockly",
-      "featured": true,
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to Stream Deck",
@@ -34127,6 +34129,10 @@
     {
       "name": "GlassShell",
       "slug": "glassshell",
+      "featured": true,
+      "tagline": "A Mac-style top bar and dock for Windows 10 and 11.",
+      "featureText": "Adds a glassy top bar with a control center, a magnifying dock with live window previews, and a Spotlight-style launcher on Alt+Space. It is one portable file that needs no installer or admin rights, and it can bring back the normal taskbar and remove itself. Free and open source.",
+      "featureImage": "/assets/apps/glassshell/1.webp",
       "group": "open",
       "owner": "Open source",
       "alternative": "Alternative to the Windows taskbar and Start menu",
