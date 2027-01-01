@@ -52201,6 +52201,2689 @@
           "caption": "In the street"
         }
       ]
+    },
+    {
+      "name": "Klatch",
+      "slug": "klatch",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to iMessage on a Mac",
+      "description": "Read and answer your iMessages on a Linux computer running KDE Plasma.",
+      "category": "Messaging",
+      "url": "https://github.com/Kombuchelada/klatch",
+      "download": "https://github.com/Kombuchelada/klatch/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Linux"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Kombuchelada",
+      "icon": "💬",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Kombuchelada/klatch",
+      "longDescription": "Search every message you have, copy and forward text, and keep unknown senders and spam in lists of their own. It uses your desktop's colors, fonts, icons and notifications.\n\nIt needs a BlueBubbles server running on a Mac you own, which passes the messages along.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 31 of the repo's 43 commits (72%) are co-authored by Claude. The README says it was built with Claude Code.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "imessage",
+        "kde",
+        "bluebubbles",
+        "chat",
+        "plasma"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/klatch/1.webp",
+          "alt": "Klatch: a conversation in the light theme",
+          "caption": "A conversation in the light theme"
+        },
+        {
+          "src": "/assets/apps/klatch/2.webp",
+          "alt": "Klatch: a group chat in the dark theme",
+          "caption": "A group chat in the dark theme"
+        },
+        {
+          "src": "/assets/apps/klatch/3.webp",
+          "alt": "Klatch: Searching every message",
+          "caption": "Searching every message"
+        }
+      ]
+    },
+    {
+      "name": "Simple-pods",
+      "slug": "simple-pods",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to MagicPods",
+      "description": "Connect AirPods to a Windows 11 PC and hand them back to your iPhone with one button.",
+      "category": "Audio",
+      "url": "https://github.com/Nico-tag/simple-pods",
+      "download": "https://github.com/Nico-tag/simple-pods/releases",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Windows"
+      ],
+      "price": "Free",
+      "license": "GPL-3.0",
+      "maker": "Nicolás Tagliabue",
+      "icon": "🎧",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Nico-tag/simple-pods",
+      "longDescription": "A card shows the battery when you open the case, and the music pauses when you take an AirPod out. There is no driver, dongle or account.\n\nThis is a beta. The maker tested it on one Windows on ARM laptop with AirPods Pro 3, and says the x64 version has not been tried on a real PC yet.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The repo's only commit is co-authored by Claude. The README says the code was written by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "airpods",
+        "bluetooth",
+        "battery",
+        "earbuds",
+        "windows 11"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/simple-pods/1.webp",
+          "alt": "Simple-pods: the battery card and settings",
+          "caption": "The battery card and settings"
+        },
+        {
+          "src": "/assets/apps/simple-pods/2.webp",
+          "alt": "Simple-pods: the card when the case opens",
+          "caption": "The card when the case opens"
+        },
+        {
+          "src": "/assets/apps/simple-pods/3.webp",
+          "alt": "Simple-pods: Settings",
+          "caption": "Settings"
+        }
+      ]
+    },
+    {
+      "name": "Inlay for Windows",
+      "slug": "inlay-for-windows",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Controller Companion",
+      "description": "Point, click and type on a Windows PC with a game controller.",
+      "category": "Gaming tools",
+      "url": "https://github.com/dakingeman/inlay-windows",
+      "download": "https://github.com/dakingeman/inlay-windows/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Windows"
+      ],
+      "price": "Free",
+      "license": "GPL-3.0",
+      "maker": "Emre",
+      "icon": "🎮",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/dakingeman/inlay-windows",
+      "longDescription": "The left stick moves the pointer, A clicks, and a keyboard opens when you choose a text box. You can also move, resize and snap windows from the sofa, and make your own shortcuts.\n\nIt goes quiet by itself when a game is in front. Xbox, PlayStation and Switch controllers are supported, with button pictures to match.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 4 of the repo's commits are co-authored by Claude. The README says every line was written by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "controller",
+        "gamepad",
+        "couch pc",
+        "on-screen keyboard",
+        "handheld"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/inlay-for-windows/1.webp",
+          "alt": "Inlay for Windows: moving a window with the controller",
+          "caption": "Moving a window with the controller"
+        },
+        {
+          "src": "/assets/apps/inlay-for-windows/2.webp",
+          "alt": "Inlay for Windows: the on-screen keyboard",
+          "caption": "The on-screen keyboard"
+        },
+        {
+          "src": "/assets/apps/inlay-for-windows/3.webp",
+          "alt": "Inlay for Windows: your own shortcuts",
+          "caption": "Your own shortcuts"
+        }
+      ]
+    },
+    {
+      "name": "Laras",
+      "slug": "laras",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to the Casio Watches app",
+      "description": "Use a Casio G-SHOCK watch with your Android phone without an account.",
+      "category": "Health and fitness",
+      "url": "https://github.com/kotaksempit/laras",
+      "download": "https://github.com/kotaksempit/laras/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Android"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "kotaksempit",
+      "icon": "⌚",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/kotaksempit/laras",
+      "longDescription": "Set alarms, timers and the time, send tides for more than 3,500 ports to the watch, and see your steps and runs with pace graphs. Your data stays on your phone.\n\nIt works with the GBX-100 and MTG-B4000 so far. It is a personal project and is not made or approved by Casio.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The README says the code is written by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "g-shock",
+        "casio",
+        "watch",
+        "steps",
+        "running"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/laras/1.webp",
+          "alt": "Laras: Laras with two watches",
+          "caption": "Laras with two watches"
+        },
+        {
+          "src": "/assets/apps/laras/2.webp",
+          "alt": "Laras: Runs, steps, tides and battery",
+          "caption": "Runs, steps, tides and battery"
+        },
+        {
+          "src": "/assets/apps/laras/3.webp",
+          "alt": "Laras: the main page for a GBX-100",
+          "caption": "The main page for a GBX-100"
+        }
+      ]
+    },
+    {
+      "name": "Leikora",
+      "slug": "leikora",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Playnite and GOG Galaxy",
+      "description": "See the games from all your launchers in one Windows library and compare prices across stores.",
+      "category": "Gaming tools",
+      "url": "https://leikora.github.io/Leikora/",
+      "download": "https://github.com/Leikora/Leikora/releases/latest",
+      "linkText": "Visit site",
+      "platforms": [
+        "Windows"
+      ],
+      "price": "Free",
+      "license": "GPL-3.0",
+      "maker": "Leikora",
+      "icon": "🕹️",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Leikora/Leikora",
+      "longDescription": "Start any game from one list, whichever launcher it belongs to. A game you own in several places is one entry, and the store view shows where it is cheapest and whether you already own it.\n\nThere is no account, no API key to set up and no tracking. It also keeps playtime statistics and has a big-screen view for the sofa.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The README says the code was written by Claude Opus 5.6.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "game launcher",
+        "steam",
+        "epic games",
+        "price comparison",
+        "library"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/leikora/1.webp",
+          "alt": "Leikora: the library",
+          "caption": "The library"
+        },
+        {
+          "src": "/assets/apps/leikora/2.webp",
+          "alt": "Leikora: the store with prices from several shops",
+          "caption": "The store with prices from several shops"
+        },
+        {
+          "src": "/assets/apps/leikora/3.webp",
+          "alt": "Leikora: the big-screen view",
+          "caption": "The big-screen view"
+        }
+      ]
+    },
+    {
+      "name": "What's inside?",
+      "slug": "what-s-inside",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to File Viewer Plus",
+      "description": "Open strange files such as winmail.dat in your browser and see what is in them.",
+      "category": "Utilities",
+      "url": "https://matrixlolz.github.io/whatsinside/",
+      "linkText": "Visit site",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "matrixlolz",
+      "icon": "🔍",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/matrixlolz/whatsinside",
+      "longDescription": "Drop in an Outlook mail packet, a Windows shortcut, a .DS_Store or an old game file. It explains the contents in plain words, lets you save attachments, and colors every byte by what it is for.\n\nThe page can't go online once it is open, so your file stays with you.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 5 of the repo's 7 commits (71%) are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "file viewer",
+        "winmail.dat",
+        "hex viewer",
+        "outlook",
+        "file formats"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/what-s-inside/1.webp",
+          "alt": "What's inside?: a winmail.dat file opened up",
+          "caption": "A winmail.dat file opened up"
+        }
+      ]
+    },
+    {
+      "name": "Wave",
+      "slug": "wave",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Illustrator line-art effects",
+      "description": "Redraw a photo or a short clip as flowing lines in your browser.",
+      "category": "Graphics",
+      "url": "https://ofirdor29.github.io/wave/",
+      "linkText": "Visit site",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Ofir Dor",
+      "icon": "🌊",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/OfirDor29/wave",
+      "longDescription": "Choose two, three or four colors, adjust the lines, and move the pointer over the drawing to make it react. The simple view has six sliders, and Studio has every control.\n\nSave the result as PNG, SVG or a short clip, or paste it into Figma as editable shapes. Your pictures stay on your device.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 12 of the repo's 27 commits (44%) are co-authored by Claude. The README says it was built with Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "line art",
+        "photo effect",
+        "svg",
+        "halftone",
+        "figma"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/wave/1.webp",
+          "alt": "Wave: a landscape drawn with lines",
+          "caption": "A landscape drawn with lines"
+        },
+        {
+          "src": "/assets/apps/wave/2.webp",
+          "alt": "Wave: the same picture in wider lines",
+          "caption": "The same picture in wider lines"
+        }
+      ]
+    },
+    {
+      "name": "Transfuse",
+      "slug": "transfuse",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Postman",
+      "description": "Test web APIs with a 2 MB app that needs no account.",
+      "category": "Developer tools",
+      "url": "https://transfuseapp.com/",
+      "download": "https://github.com/s-kris/transfuse/releases/latest",
+      "linkText": "Visit site",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Sai Krishna",
+      "icon": "🩸",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/s-kris/transfuse",
+      "longDescription": "It imports Postman and Bruno collections and OpenAPI files, and handles REST, GraphQL, gRPC and WebSocket requests. Requests are sent by your system's own curl.\n\nThe app is new and is written in a young language called Blood, so the maker suggests keeping a backup of requests you can't lose.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 75 of the repo's 186 commits (40%) are co-authored by Claude.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "api client",
+        "postman",
+        "http",
+        "graphql",
+        "grpc"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/transfuse/1.webp",
+          "alt": "Transfuse: a request in the light theme",
+          "caption": "A request in the light theme"
+        },
+        {
+          "src": "/assets/apps/transfuse/2.webp",
+          "alt": "Transfuse: the dark theme",
+          "caption": "The dark theme"
+        },
+        {
+          "src": "/assets/apps/transfuse/3.webp",
+          "alt": "Transfuse: Transfuse on Windows",
+          "caption": "Transfuse on Windows"
+        }
+      ]
+    },
+    {
+      "name": "ToysRust",
+      "slug": "toysrust",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Microsoft PowerToys",
+      "description": "Run 42 PowerToys-style utilities in one small Windows program.",
+      "category": "Utilities",
+      "url": "https://toysrust.iagoestevez.com/",
+      "download": "https://github.com/iagoesteevezz/toysRust/releases/latest",
+      "linkText": "Visit site",
+      "platforms": [
+        "Windows"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "iagoesteevezz",
+      "icon": "🧰",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/iagoesteevezz/toysRust",
+      "longDescription": "It has the command palette, window zones, color picker, always on top and more, with the same settings files and shortcuts as PowerToys. The maker measured 3.6 MB of memory with 15 utilities on, against 255 MB for PowerToys.\n\nYou can close PowerToys, open ToysRust and carry on. Windows may show a warning the first time, because it is a new program.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 242 of the repo's 475 commits (51%) are co-authored by Claude. The README says much of the code was written with Claude Code.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "powertoys",
+        "fancyzones",
+        "launcher",
+        "color picker",
+        "windows utilities"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/toysrust/1.webp",
+          "alt": "ToysRust: the settings home page",
+          "caption": "The settings home page"
+        },
+        {
+          "src": "/assets/apps/toysrust/2.webp",
+          "alt": "ToysRust: Setting up window zones",
+          "caption": "Setting up window zones"
+        },
+        {
+          "src": "/assets/apps/toysrust/3.webp",
+          "alt": "ToysRust: Searching in the command palette",
+          "caption": "Searching in the command palette"
+        }
+      ]
+    },
+    {
+      "name": "CarOps Launcher",
+      "slug": "carops-launcher",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to AGAMA Car Launcher",
+      "description": "Turn an Android car screen into one calm page with a map, your speed and your music.",
+      "category": "Utilities",
+      "url": "https://github.com/homelouis/CarOpsLauncher",
+      "download": "https://github.com/homelouis/CarOpsLauncher/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Android"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "homelouis",
+      "icon": "🚗",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/homelouis/CarOpsLauncher",
+      "longDescription": "It also reminds you when road tax, insurance, oil or tires are due, by date or by distance. One tap after a service starts the next countdown.\n\nIt works without root, an account or ads, and you can go back to the original home screen at any time.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 72 of the repo's commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "car launcher",
+        "head unit",
+        "android auto",
+        "maintenance",
+        "speedometer"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/carops-launcher/1.webp",
+          "alt": "CarOps Launcher: the home screen by day",
+          "caption": "The home screen by day"
+        },
+        {
+          "src": "/assets/apps/carops-launcher/2.webp",
+          "alt": "CarOps Launcher: Car care reminders",
+          "caption": "Car care reminders"
+        },
+        {
+          "src": "/assets/apps/carops-launcher/3.webp",
+          "alt": "CarOps Launcher: the road view",
+          "caption": "The road view"
+        }
+      ]
+    },
+    {
+      "name": "Versello",
+      "slug": "versello",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to YouVersion",
+      "description": "Swipe through the Bible one verse at a time, offline and without ads.",
+      "category": "Reading",
+      "url": "https://github.com/dimovvv1/versello",
+      "download": "https://github.com/dimovvv1/versello/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Android"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "dimovvv1",
+      "icon": "📖",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/dimovvv1/versello",
+      "longDescription": "It has 2,210 chosen verses in mixed order and all 66 books, by chapter or verse by verse. The app remembers your place and marks the chapters and books you have finished.\n\nTwo home screen widgets show a new verse with a picture and your reading progress. There are no accounts and no tracking.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 15 of the repo's commits are co-authored by Claude. The README says it was written with the help of Claude Code.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "bible",
+        "verses",
+        "offline",
+        "widget",
+        "reading"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/versello/1.webp",
+          "alt": "Versello: Verses, the reader and search",
+          "caption": "Verses, the reader and search"
+        },
+        {
+          "src": "/assets/apps/versello/2.webp",
+          "alt": "Versello: Pictures that go with the verses",
+          "caption": "Pictures that go with the verses"
+        }
+      ]
+    },
+    {
+      "name": "Chitchat",
+      "slug": "chitchat",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to WhatsApp at home",
+      "description": "Run a private chat for your home from your own computer.",
+      "category": "Messaging",
+      "url": "https://github.com/mmpataki/chitchat",
+      "download": "https://github.com/mmpataki/chitchat/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "mmpataki",
+      "icon": "🏠",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/mmpataki/chitchat",
+      "longDescription": "One computer runs Chitchat, and everyone on the same Wi-Fi opens a web address on a phone or laptop. You get groups, photos, videos, voice messages, reactions and search.\n\nNo phone number is needed, and the messages stay on your computer. It is made for about 10 people.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 7 of the repo's commits are co-authored by Claude. The README says Claude wrote the code, tests and documentation.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "private chat",
+        "self-hosted",
+        "family",
+        "local network",
+        "voice messages"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/chitchat/1.webp",
+          "alt": "Chitchat: a family group on a computer",
+          "caption": "A family group on a computer"
+        },
+        {
+          "src": "/assets/apps/chitchat/2.webp",
+          "alt": "Chitchat: the compact look",
+          "caption": "The compact look"
+        },
+        {
+          "src": "/assets/apps/chitchat/3.webp",
+          "alt": "Chitchat: the same chat on a phone",
+          "caption": "The same chat on a phone"
+        }
+      ]
+    },
+    {
+      "name": "Drawslop",
+      "slug": "drawslop",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Procreate and Adobe Fresco",
+      "description": "Paint with watercolor and oil brushes while every stroke stays editable.",
+      "category": "Graphics",
+      "url": "https://drawslop.pages.dev/",
+      "linkText": "Visit site",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "price": "Free",
+      "license": "GPL-3.0",
+      "maker": "sampler321",
+      "icon": "🖌️",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/sampler321/drawslop-app",
+      "longDescription": "Change the brush, texture, width or shape of a stroke after you drew it, or turn shapes into a brush of your own. It is a vector app that feels like a sketchbook.\n\nOn an iPad it has to be sideloaded. The maker says nobody has read every line of the code, so keep copies of drawings you care about.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 67 of the repo's 93 commits (72%) are co-authored by Claude. The README says it is vibe coded, with nearly all of the code written by AI.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "vector drawing",
+        "painting",
+        "ipad",
+        "watercolor",
+        "sketchbook"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/drawslop/1.webp",
+          "alt": "Drawslop: a wave being painted",
+          "caption": "A wave being painted"
+        },
+        {
+          "src": "/assets/apps/drawslop/2.webp",
+          "alt": "Drawslop: the finished wave",
+          "caption": "The finished wave"
+        }
+      ]
+    },
+    {
+      "name": "MacFrames",
+      "slug": "macframes",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Immersed",
+      "description": "Put your Mac's windows on separate panels in a Steam Frame headset.",
+      "category": "Utilities",
+      "url": "https://github.com/J5892/MacFrames",
+      "download": "https://github.com/J5892/MacFrames/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "macOS"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "J5892",
+      "icon": "🥽",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/J5892/MacFrames",
+      "longDescription": "Pick a window from a grid of live previews, place it where you like, then click, scroll and type in it. Look at another panel and move the mouse, and the pointer is there.\n\nIt works over your own network, with no account. You need a Mac with Apple silicon and macOS 15 or later.",
+      "builtWith": [],
+      "builtWithAI": "Checked 2027-01-01: The README says \"Lots of vibe coding, and a bit of regular coding.\" It doesn't name an AI tool.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "steam frame",
+        "vr",
+        "virtual desktop",
+        "mac",
+        "headset"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/macframes/1.webp",
+          "alt": "MacFrames: Mac windows around you in the headset",
+          "caption": "Mac windows around you in the headset"
+        },
+        {
+          "src": "/assets/apps/macframes/2.webp",
+          "alt": "MacFrames: Picking a window",
+          "caption": "Picking a window"
+        },
+        {
+          "src": "/assets/apps/macframes/3.webp",
+          "alt": "MacFrames: Setting it up",
+          "caption": "Setting it up"
+        }
+      ]
+    },
+    {
+      "name": "Cellbar",
+      "slug": "cellbar",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to coconutBattery",
+      "description": "See where your Mac's battery power goes, right from the menu bar.",
+      "category": "Utilities",
+      "url": "https://github.com/mateuszhoffman/cellbar",
+      "download": "https://github.com/mateuszhoffman/cellbar/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "macOS"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Mateusz Hoffman",
+      "icon": "🔋",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/mateuszhoffman/cellbar",
+      "longDescription": "It shows the time left from your real use, the watts going in and out, the apps using the most energy, battery health, and the charge of AirPods and other accessories.\n\nYou can set the charge limit and top up to 100% with one click. It needs macOS 26.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 10 of the repo's commits are co-authored by Claude. The README says the code was written with Claude Code.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "battery",
+        "menu bar",
+        "mac",
+        "power usage",
+        "charge limit"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/cellbar/1.webp",
+          "alt": "Cellbar: Battery panels",
+          "caption": "Battery panels"
+        },
+        {
+          "src": "/assets/apps/cellbar/2.webp",
+          "alt": "Cellbar: Battery health, charge limit and settings",
+          "caption": "Battery health, charge limit and settings"
+        }
+      ]
+    },
+    {
+      "name": "Morning Pages",
+      "slug": "morning-pages",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to 750 Words",
+      "description": "Write your morning pages on a fresh blank sheet every day.",
+      "category": "Productivity",
+      "url": "https://github.com/junetic/morning-pages",
+      "download": "https://github.com/junetic/morning-pages/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "macOS"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "junetic",
+      "icon": "🌅",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/junetic/morning-pages",
+      "longDescription": "It opens straight into today's page with the cursor ready, and can open by itself when you first unlock your Mac after 5 AM. The date and buttons fade while you type.\n\nEvery page is a plain Markdown file on your Mac. There is no account, no streak and no tracking.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 2 of the repo's commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "journal",
+        "writing",
+        "markdown",
+        "distraction free",
+        "diary"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/morning-pages/1.webp",
+          "alt": "Morning Pages: Today's page in the light theme",
+          "caption": "Today's page in the light theme"
+        },
+        {
+          "src": "/assets/apps/morning-pages/2.webp",
+          "alt": "Morning Pages: the dark theme",
+          "caption": "The dark theme"
+        }
+      ]
+    },
+    {
+      "name": "Altidumb",
+      "slug": "altidumb",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Altium Designer",
+      "description": "Open and edit Altium circuit boards and schematics for free.",
+      "category": "3D and CAD",
+      "url": "https://github.com/sirchatalot/altidumb",
+      "download": "https://github.com/sirchatalot/altidumb/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "price": "Free",
+      "license": "Apache-2.0",
+      "maker": "sirchatalot",
+      "icon": "🔌",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/sirchatalot/altidumb",
+      "longDescription": "It reads and saves Altium project, schematic, board and library files, with the menus, shortcuts and panels Altium users know. You can route tracks and look at the board in 3D.\n\nIt was written from public documentation and contains no Altium code. Keep copies of your design files while you try it.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 167 of the repo's 247 commits (68%) are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "pcb",
+        "circuit board",
+        "schematic",
+        "altium",
+        "electronics"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/altidumb/1.webp",
+          "alt": "Altidumb: a circuit board",
+          "caption": "A circuit board"
+        },
+        {
+          "src": "/assets/apps/altidumb/2.webp",
+          "alt": "Altidumb: the board in 3D",
+          "caption": "The board in 3D"
+        },
+        {
+          "src": "/assets/apps/altidumb/3.webp",
+          "alt": "Altidumb: Editing a schematic",
+          "caption": "Editing a schematic"
+        }
+      ]
+    },
+    {
+      "name": "SystemLens",
+      "slug": "systemlens",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to CCleaner",
+      "description": "See what your Windows PC is doing in plain words, and change things with a preview first.",
+      "category": "Utilities",
+      "url": "https://github.com/Itskorrah/system-lens",
+      "download": "https://github.com/Itskorrah/system-lens/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Windows"
+      ],
+      "price": "Free",
+      "license": "Apache-2.0",
+      "maker": "Itskorrah",
+      "icon": "🖥️",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Itskorrah/system-lens",
+      "longDescription": "It runs 12 checks, shows which apps are busy, maps what fills your drives, and manages startup apps and updates. Most changes can be undone, and it tells you when one can't.\n\nIt has no account and no tracking. It is new and can move files, so keep a backup of anything you can't replace.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 122 of the repo's 178 commits (69%) are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "pc health",
+        "storage map",
+        "startup apps",
+        "task manager",
+        "windows"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/systemlens/1.webp",
+          "alt": "SystemLens: the overview",
+          "caption": "The overview"
+        },
+        {
+          "src": "/assets/apps/systemlens/2.webp",
+          "alt": "SystemLens: What is filling the drive",
+          "caption": "What is filling the drive"
+        },
+        {
+          "src": "/assets/apps/systemlens/3.webp",
+          "alt": "SystemLens: What the PC is doing",
+          "caption": "What the PC is doing"
+        }
+      ]
+    },
+    {
+      "name": "CanCut",
+      "slug": "cancut",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to CapCut",
+      "description": "Edit videos on Windows or Android with no watermark and no account.",
+      "category": "Video",
+      "url": "https://github.com/thumanggors/cancut",
+      "download": "https://github.com/thumanggors/cancut/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "price": "Free",
+      "license": "GPL-3.0",
+      "maker": "thumanggors",
+      "icon": "✂️",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/thumanggors/cancut",
+      "longDescription": "It has effects, filters, transitions, animated text and keyframes. Automatic subtitles and background removal run on your own device.\n\nThe app itself is in Indonesian only for now. You can also connect your own AI service and ask it to do the editing.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 14 of the repo's 16 commits (88%) are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "video editor",
+        "capcut",
+        "subtitles",
+        "no watermark",
+        "transitions"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/cancut/1.webp",
+          "alt": "CanCut: Effects, filters and transitions",
+          "caption": "Effects, filters and transitions"
+        },
+        {
+          "src": "/assets/apps/cancut/2.webp",
+          "alt": "CanCut: Subtitles from speech",
+          "caption": "Subtitles from speech"
+        },
+        {
+          "src": "/assets/apps/cancut/3.webp",
+          "alt": "CanCut: the home screen on Windows",
+          "caption": "The home screen on Windows"
+        }
+      ]
+    },
+    {
+      "name": "Nardane",
+      "slug": "nardane",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Ancestry and MyHeritage",
+      "description": "Build a family tree on your own server and invite your relatives.",
+      "category": "Family",
+      "url": "https://github.com/mokkabyte/nardane",
+      "download": "https://github.com/mokkabyte/nardane/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "AGPL-3.0",
+      "maker": "mokkabyte",
+      "icon": "🌳",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/mokkabyte/nardane",
+      "longDescription": "One person sets it up, and the family sees the tree in a browser on a phone or computer. Everyone sees only what is meant for them and can add what they know.\n\nIt includes charts, a relationship finder and GEDCOM files. You need a server to run it, and a demo file lets you look around first.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 1 of the repo's 2 commits (50%) are co-authored by Claude. The README says it is vibe-coded and that Claude wrote the code.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "family tree",
+        "genealogy",
+        "self-hosted",
+        "gedcom",
+        "ancestry"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/nardane/1.webp",
+          "alt": "Nardane: the interactive tree",
+          "caption": "The interactive tree"
+        },
+        {
+          "src": "/assets/apps/nardane/2.webp",
+          "alt": "Nardane: the home page",
+          "caption": "The home page"
+        },
+        {
+          "src": "/assets/apps/nardane/3.webp",
+          "alt": "Nardane: a fan chart",
+          "caption": "A fan chart"
+        }
+      ]
+    },
+    {
+      "name": "Fluidwall",
+      "slug": "fluidwall",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Wallpaper Engine",
+      "description": "Make your Linux wallpaper flow like wet paint when the mouse passes over it.",
+      "category": "Graphics",
+      "url": "https://github.com/Ovilli/fluidwall",
+      "download": "https://github.com/Ovilli/fluidwall/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Linux"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Ovilli",
+      "icon": "🎨",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Ovilli/fluidwall",
+      "longDescription": "Choose from nine kinds of paint, from water to honey and lava. Faces and drawings only bend a little, and the picture slowly comes back.\n\nIt can react to clicks, moving windows and music. It draws nothing while nothing moves or while a window covers the screen.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 11 of the repo's commits are co-authored by Claude. The README says it was written by Claude, working in Claude Code.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "live wallpaper",
+        "fluid",
+        "linux desktop",
+        "animation",
+        "wallpaper"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/fluidwall/1.webp",
+          "alt": "Fluidwall: the paint flowing under the mouse",
+          "caption": "The paint flowing under the mouse"
+        },
+        {
+          "src": "/assets/apps/fluidwall/2.webp",
+          "alt": "Fluidwall: Honey paint and its settings",
+          "caption": "Honey paint and its settings"
+        },
+        {
+          "src": "/assets/apps/fluidwall/3.webp",
+          "alt": "Fluidwall: a dark picture in motion",
+          "caption": "A dark picture in motion"
+        }
+      ]
+    },
+    {
+      "name": "SC MFD",
+      "slug": "sc-mfd",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to GameGlass",
+      "description": "Use an Android phone as a second screen and control panel for Star Citizen.",
+      "category": "Gaming tools",
+      "url": "https://github.com/ShaiDead/sc-mfd",
+      "download": "https://github.com/ShaiDead/sc-mfd/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Android",
+        "Windows"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "ShaiDead",
+      "icon": "🚀",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/ShaiDead/sc-mfd",
+      "longDescription": "It shows your ship and suit status and sends an action to the game when you tap a button. There is also a mining and refinery calculator.\n\nYou need the small Windows companion app on your gaming PC. It is a fan project and is not affiliated with Cloud Imperium Games.",
+      "builtWith": [],
+      "builtWithAI": "Checked 2027-01-01: The README says the entire project is completely AI-generated. It doesn't name an AI tool.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "star citizen",
+        "second screen",
+        "companion app",
+        "control panel",
+        "space sim"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/sc-mfd/1.webp",
+          "alt": "SC MFD: the ship page",
+          "caption": "The ship page"
+        },
+        {
+          "src": "/assets/apps/sc-mfd/2.webp",
+          "alt": "SC MFD: the on-foot page",
+          "caption": "The on-foot page"
+        },
+        {
+          "src": "/assets/apps/sc-mfd/3.webp",
+          "alt": "SC MFD: the mining calculator",
+          "caption": "The mining calculator"
+        }
+      ]
+    },
+    {
+      "name": "Halo Bar",
+      "slug": "halo-bar",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to Super Status Bar",
+      "description": "Give your Android status bar neon icons and small animations.",
+      "category": "Utilities",
+      "url": "https://github.com/IIG6II/halo-bar",
+      "download": "https://github.com/IIG6II/halo-bar/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Android"
+      ],
+      "price": "Free",
+      "license": "GPL-3.0",
+      "maker": "Mark",
+      "icon": "🌈",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/IIG6II/halo-bar",
+      "longDescription": "Notification icons take your colors and roll, drop or explode into place. The seconds run around the clock, and the battery and signal get flames, bubbles, lightning or snow.\n\nChoose from eight color sets or your own. Every effect can be switched off by itself.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The repo's only commit is co-authored by Claude. The README says it was built with Claude by a maker with no coding knowledge.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "status bar",
+        "neon",
+        "customization",
+        "notifications",
+        "animation"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/halo-bar/1.webp",
+          "alt": "Halo Bar: Settings and setup",
+          "caption": "Settings and setup"
+        },
+        {
+          "src": "/assets/apps/halo-bar/2.webp",
+          "alt": "Halo Bar: Clock styles and effects",
+          "caption": "Clock styles and effects"
+        }
+      ]
+    },
+    {
+      "name": "Reforger Server Host",
+      "slug": "reforger-server-host",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to renting a game server",
+      "description": "Host an Arma Reforger server for your friends from your own PC.",
+      "category": "Gaming tools",
+      "url": "https://github.com/Tantantheman123/Reforger-Server-Host",
+      "download": "https://github.com/Tantantheman123/Reforger-Server-Host/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Windows"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Tantantheman123",
+      "icon": "🪖",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Tantantheman123/Reforger-Server-Host",
+      "longDescription": "Pick a scenario and mods, press Start server, and send your friends the invite. You can search the Workshop in the app, and kick or ban players.\n\nIt has 23 of the game's own scenarios built in. It is a free, unofficial app, and the maker says no professional programmer has reviewed the code.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The README says the code was written by Claude, using Claude Code.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "arma reforger",
+        "game server",
+        "mods",
+        "hosting",
+        "multiplayer"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/reforger-server-host/1.webp",
+          "alt": "Reforger Server Host: Saved setups and scenarios",
+          "caption": "Saved setups and scenarios"
+        },
+        {
+          "src": "/assets/apps/reforger-server-host/2.webp",
+          "alt": "Reforger Server Host: a running server",
+          "caption": "A running server"
+        },
+        {
+          "src": "/assets/apps/reforger-server-host/3.webp",
+          "alt": "Reforger Server Host: Picking a Workshop scenario",
+          "caption": "Picking a Workshop scenario"
+        }
+      ]
+    },
+    {
+      "name": "w31desktop",
+      "slug": "w31desktop",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by Windows 3.11",
+      "description": "Use a modern Linux desktop that looks and works like Windows 3.11.",
+      "category": "Utilities",
+      "url": "https://github.com/bcribas/w31desktop",
+      "download": "https://github.com/bcribas/w31desktop/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Linux"
+      ],
+      "price": "Free",
+      "license": "GPL-3.0",
+      "maker": "bcribas",
+      "icon": "🪟",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/bcribas/w31desktop",
+      "longDescription": "It has Program Manager, File Manager, a Control Panel, minimized icons on the background and a Task List, along with several desktops, search and network support.\n\nThere is a ready package for Fedora. Your normal Linux programs run inside the old-style windows.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 11 of the repo's commits are co-authored by Claude. The README says it is vibe-coded, with the code written by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "retro desktop",
+        "windows 3.1",
+        "program manager",
+        "fedora",
+        "wayland"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/w31desktop/1.webp",
+          "alt": "w31desktop: Program Manager, File Manager and Control Panel",
+          "caption": "Program Manager, File Manager and Control Panel"
+        },
+        {
+          "src": "/assets/apps/w31desktop/2.webp",
+          "alt": "w31desktop: an overview of four desktops",
+          "caption": "An overview of four desktops"
+        },
+        {
+          "src": "/assets/apps/w31desktop/3.webp",
+          "alt": "w31desktop: Modern programs in old-style windows",
+          "caption": "Modern programs in old-style windows"
+        }
+      ]
+    },
+    {
+      "name": "Fly around the solar system",
+      "slug": "fly-around-the-solar-system",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by NASA's Eyes",
+      "description": "Fly around the solar system in your browser, with every planet where it is right now.",
+      "category": "Science and space",
+      "url": "https://linkoinsight.github.io/solar-system/",
+      "linkText": "Visit site",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "linkoinsight",
+      "icon": "🪐",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/linkoinsight/solar-system",
+      "longDescription": "Drag to look around, press a planet to go there, or take the tour. The sizes and distances are real.\n\nIt opens on a computer or a phone with nothing to install.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The repo's only commit is co-authored by Claude. The README says no person wrote any of the code and that Claude Opus 5.6 did the work.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "solar system",
+        "planets",
+        "space",
+        "astronomy",
+        "3d"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/fly-around-the-solar-system/1.webp",
+          "alt": "Fly around the solar system: Earth at night",
+          "caption": "Earth at night"
+        }
+      ]
+    },
+    {
+      "name": "SSD Monitor",
+      "slug": "ssd-monitor",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Alternative to CrystalDiskInfo",
+      "description": "See how much is written to your SSD, which program did it, and how much life is left.",
+      "category": "Utilities",
+      "url": "https://github.com/Yanling-tw/ssd-monitor",
+      "download": "https://github.com/Yanling-tw/ssd-monitor/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Windows"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Yanling-tw",
+      "icon": "💾",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Yanling-tw/ssd-monitor",
+      "longDescription": "It counts writes by the hour, day and week, and warns you when a very large file appears or a limit is passed. Each source comes with a short explanation.\n\nIt runs quietly in the background without admin rights or internet. The app is in English or Traditional Chinese, following your Windows language.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 14 of the repo's commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "ssd health",
+        "disk writes",
+        "drive life",
+        "monitoring",
+        "storage"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ssd-monitor/1.webp",
+          "alt": "SSD Monitor: Writes and drive health",
+          "caption": "Writes and drive health"
+        },
+        {
+          "src": "/assets/apps/ssd-monitor/2.webp",
+          "alt": "SSD Monitor: Which programs are writing",
+          "caption": "Which programs are writing"
+        },
+        {
+          "src": "/assets/apps/ssd-monitor/3.webp",
+          "alt": "SSD Monitor: a large file alert",
+          "caption": "A large file alert"
+        }
+      ]
+    },
+    {
+      "name": "The World",
+      "slug": "the-world",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by classic real-time strategy games",
+      "description": "Lead a small kingdom drawn in ink, alone or with friends over a network.",
+      "category": "Games",
+      "genres": [
+        "RTS",
+        "Strategy"
+      ],
+      "url": "https://github.com/okflo/the-world",
+      "download": "https://github.com/okflo/the-world/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Linux",
+        "Windows"
+      ],
+      "price": "Free",
+      "license": "Zlib",
+      "maker": "okflo",
+      "icon": "🗺️",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/okflo/the-world",
+      "longDescription": "Clear forests, dig for gold, raise a wizards' tower and send your army over land and sea. Every game has a new map, and fog hides what you haven't explored.\n\nPlay against up to five computer players. Hungry warriors walk slowly, so look after your farms.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 56 of the repo's 57 commits (98%) are co-authored by Claude. The README says parts of the code were written by Claude.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "real-time strategy",
+        "hand drawn",
+        "wizards",
+        "multiplayer",
+        "base building"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/the-world/1.webp",
+          "alt": "The World: a battle with a dragon",
+          "caption": "A battle with a dragon"
+        },
+        {
+          "src": "/assets/apps/the-world/2.webp",
+          "alt": "The World: Setting up a game",
+          "caption": "Setting up a game"
+        }
+      ]
+    },
+    {
+      "name": "Fuga do quintal",
+      "slug": "fuga-do-quintal",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by Mario Kart",
+      "description": "Race runaway dogs for three laps and turn the street's dangers on your rival.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving",
+        "Arcade"
+      ],
+      "url": "https://fuga-canina-fuga-do-quintal-vert.vercel.app/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "vitorlany",
+      "icon": "🐕",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/vitorlany/fuga-do-quintal",
+      "longDescription": "Cats, mail carriers and vacuum cleaners get in the way, and each breed has one ability that uses them against the other dog. Courses include a beach, a farm, a snowy mountain and a city at night.\n\nPlay alone, two on one screen, or with a friend through a link. The game is in English and Brazilian Portuguese.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 16 of the repo's commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "dogs",
+        "racing",
+        "two player",
+        "3d",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/fuga-do-quintal/1.webp",
+          "alt": "Fuga do quintal: choosing a course",
+          "caption": "Choosing a course"
+        },
+        {
+          "src": "/assets/apps/fuga-do-quintal/2.webp",
+          "alt": "Fuga do quintal: Racing along the beach",
+          "caption": "Racing along the beach"
+        },
+        {
+          "src": "/assets/apps/fuga-do-quintal/3.webp",
+          "alt": "Fuga do quintal: the city at night",
+          "caption": "The city at night"
+        }
+      ]
+    },
+    {
+      "name": "Toy Dam",
+      "slug": "toy-dam",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by water physics toys",
+      "description": "Poke holes in a brick dam and watch the water carry a toy town away.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Cozy and relaxing"
+      ],
+      "url": "https://astronomer-alkor.github.io/toy-dam/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Aliaksei Karatynski",
+      "icon": "🧱",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/astronomer-alkor/toy-dam",
+      "longDescription": "The bricks fall where you poke, and the water widens the hole. A hole near the top gives a thin stream, and one at the bottom gets the full weight of the pond.\n\nThere is no goal and no score. You need a browser with WebGPU, such as a current Chrome or Edge.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 8 of the repo's 10 commits (80%) are co-authored by Claude. The README says it was written by Claude Opus 5.6.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "water physics",
+        "destruction",
+        "sandbox",
+        "webgpu",
+        "toy"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/toy-dam/1.webp",
+          "alt": "Toy Dam: the dam breaking, in three steps",
+          "caption": "The dam breaking, in three steps"
+        }
+      ]
+    },
+    {
+      "name": "Silicon Bay",
+      "slug": "silicon-bay",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by city driving games",
+      "description": "Ride a self-driving cab through a tiny, joke-filled Silicon Valley.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Cozy and relaxing"
+      ],
+      "url": "https://silicon-bay.pages.dev/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Ansh Sonkar",
+      "icon": "🌉",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/theanshsonkar/silicon-bay",
+      "longDescription": "The city builds itself, then a gold cab shows you around 37 companies, each with a joke of its own. Take the wheel whenever you like.\n\nIt works on a phone and needs no login. Startups can ask for one of the free plots.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 2 of the repo's commits are co-authored by Claude. The README says the code and the models were written by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "silicon valley",
+        "city",
+        "driving",
+        "isometric",
+        "humor"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/silicon-bay/1.webp",
+          "alt": "Silicon Bay: the whole city",
+          "caption": "The whole city"
+        },
+        {
+          "src": "/assets/apps/silicon-bay/2.webp",
+          "alt": "Silicon Bay: a startup on its plot",
+          "caption": "A startup on its plot"
+        }
+      ]
+    },
+    {
+      "name": "Open Court",
+      "slug": "open-court",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by NBA 2K",
+      "description": "Play five-on-five basketball in 3D in your browser.",
+      "category": "Games",
+      "genres": [
+        "Sports"
+      ],
+      "url": "https://martydill.github.io/Open-Court/play/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Marty Dill",
+      "icon": "🏀",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/martydill/Open-Court",
+      "longDescription": "Pick from made-up teams and play a quick game, a career, a league or a practice session. Dunks get a replay, and the arenas are full of fans.\n\nIt is free and runs without an install or an account.",
+      "builtWith": [
+        "claude",
+        "codex"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 372 of the repo's 808 commits (46%) are co-authored by Claude. The README says most of the project was written with AI, mainly Opus 5.6 and Astra 6.3.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "basketball",
+        "sports",
+        "3d",
+        "career mode",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/open-court/1.webp",
+          "alt": "Open Court: a dunk",
+          "caption": "A dunk"
+        },
+        {
+          "src": "/assets/apps/open-court/2.webp",
+          "alt": "Open Court: Before the game in the arena",
+          "caption": "Before the game in the arena"
+        },
+        {
+          "src": "/assets/apps/open-court/3.webp",
+          "alt": "Open Court: the main menu",
+          "caption": "The main menu"
+        }
+      ]
+    },
+    {
+      "name": "Blackwood",
+      "slug": "blackwood",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by Guitar Hero",
+      "description": "Play a clarinet in a hard rhythm game that fits in 57 KB.",
+      "category": "Games",
+      "genres": [
+        "Arcade",
+        "Action"
+      ],
+      "url": "https://github.com/Grownz/blackwood",
+      "download": "https://github.com/Grownz/blackwood/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Windows"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Grownz",
+      "icon": "🎶",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Grownz/blackwood",
+      "longDescription": "Press each key as its pad covers the hole, and hold the long notes. There are six songs, an easy mode, and worlds that change with the music.\n\nEverything is generated by code, with no picture or sound files. It needs 64-bit Windows and OpenGL 4.5, and Windows may warn that the file is unsigned.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 2 of the repo's commits are co-authored by Claude. The README says it was made with Claude Code.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "rhythm game",
+        "64k intro",
+        "demoscene",
+        "music",
+        "clarinet"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/blackwood/1.webp",
+          "alt": "Blackwood: the title screen",
+          "caption": "The title screen"
+        },
+        {
+          "src": "/assets/apps/blackwood/2.webp",
+          "alt": "Blackwood: Playing a song",
+          "caption": "Playing a song"
+        },
+        {
+          "src": "/assets/apps/blackwood/3.webp",
+          "alt": "Blackwood: the finale",
+          "caption": "The finale"
+        }
+      ]
+    },
+    {
+      "name": "Unwatched",
+      "slug": "unwatched",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by story-driven adventure games",
+      "description": "Inspect a city's AI on the night shift and find out what it does when nobody is watching.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Story and text"
+      ],
+      "url": "https://jangulo7.github.io/unwatched_ai_game/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "GPL-3.0",
+      "maker": "Jangulo7",
+      "icon": "👁️",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Jangulo7/unwatched_ai_game",
+      "longDescription": "You are Inspector Jo. An AI called Marea keeps the sea out of the city of Salina, and it needs your signature before dawn. Machines act innocent under a lamp, but their reflections can't.\n\nEach place and each ending stands for a real idea in AI safety. A computer with a graphics card is recommended.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 2 of the repo's 4 commits (50%) are co-authored by Claude. The README says the maker directed and Claude Opus 5.6 built it.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "ai safety",
+        "mystery",
+        "3d",
+        "story",
+        "night"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/unwatched/1.webp",
+          "alt": "Unwatched: a fight by lamplight",
+          "caption": "A fight by lamplight"
+        },
+        {
+          "src": "/assets/apps/unwatched/2.webp",
+          "alt": "Unwatched: One of the machines",
+          "caption": "One of the machines"
+        },
+        {
+          "src": "/assets/apps/unwatched/3.webp",
+          "alt": "Unwatched: Crossing the bridge",
+          "caption": "Crossing the bridge"
+        }
+      ]
+    },
+    {
+      "name": "Hit Me",
+      "slug": "hit-me",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by the Yanshui Beehive Fireworks Festival",
+      "description": "Run into the fireworks, because every rocket that hits you makes you stronger.",
+      "category": "Games",
+      "genres": [
+        "Action",
+        "Arcade"
+      ],
+      "url": "https://wisepilot071.github.io/hit-me-beehive/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "wisepilot071",
+      "icon": "🎆",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/wisepilot071/hit-me-beehive",
+      "longDescription": "Race seven rivals to eight rocket towers, collect as many hits as you can, then wake the devil inside and take its power. Your light rebuilds the town.\n\nIt is based on a real festival in Taiwan. One night takes about 15 to 20 minutes, and the game saves after every tower.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 35 of the repo's commits are co-authored by Claude. The README says it was built with Claude Code (Claude Opus 5.6).",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "fireworks",
+        "taiwan",
+        "festival",
+        "3d",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/hit-me/1.webp",
+          "alt": "Hit Me: the Night Market tower",
+          "caption": "The Night Market tower"
+        },
+        {
+          "src": "/assets/apps/hit-me/2.webp",
+          "alt": "Hit Me: the Old Harbour tower",
+          "caption": "The Old Harbour tower"
+        },
+        {
+          "src": "/assets/apps/hit-me/3.webp",
+          "alt": "Hit Me: Rebuilding the town after a win",
+          "caption": "Rebuilding the town after a win"
+        }
+      ]
+    },
+    {
+      "name": "Bannerbreak",
+      "slug": "bannerbreak",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by Dynasty Warriors",
+      "description": "Hold back whole armies with one warrior inside a painted ink scroll.",
+      "category": "Games",
+      "genres": [
+        "Action"
+      ],
+      "url": "https://jarretaorcutt.github.io/bannerbreak/play/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Jarret Orcutt",
+      "icon": "🚩",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/jarretaorcutt/bannerbreak",
+      "longDescription": "Choose from three warriors with 164 moves between them, and fight over strongholds that change hands. The Salt Valley lies under a red sun, and in the City of Lanterns you light the streets to weaken the enemy.\n\nA battle takes 5 to 10 minutes, and weapons and training carry over. It works with a keyboard, a controller or touch.",
+      "builtWith": [
+        "claude",
+        "codex"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 11 of the repo's 12 commits (92%) are co-authored by Claude. The README says it was made with Claude Opus 5.6 and Codex.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "hack and slash",
+        "ink art",
+        "armies",
+        "samurai",
+        "3d"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/bannerbreak/1.webp",
+          "alt": "Bannerbreak: the City of Lanterns",
+          "caption": "The City of Lanterns"
+        },
+        {
+          "src": "/assets/apps/bannerbreak/2.webp",
+          "alt": "Bannerbreak: Sael in battle",
+          "caption": "Sael in battle"
+        },
+        {
+          "src": "/assets/apps/bannerbreak/3.webp",
+          "alt": "Bannerbreak: Ione at the Broken Span",
+          "caption": "Ione at the Broken Span"
+        }
+      ]
+    },
+    {
+      "name": "Every Color Overboard",
+      "slug": "every-color-overboard",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by cozy incremental games",
+      "description": "Marble paper on water and bring color back to a white canal city.",
+      "category": "Games",
+      "genres": [
+        "Idle",
+        "Cozy and relaxing"
+      ],
+      "url": "https://nearbycoder.github.io/every-color-overboard/play/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "nearbycoder",
+      "icon": "🖼️",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/nearbycoder/every-color-overboard",
+      "longDescription": "Drop ink on the water, comb it, and lift a sheet of paper. What you make ends up on walls, coats, boats and the bridge, while machines and apprentices copy your work.\n\nIt has a story you can finish in an evening. There are no ads, accounts or tracking.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 8 of the repo's 9 commits (89%) are co-authored by Claude. The README says Claude Code wrote the code, the story, the 3D models and the site.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "marbling",
+        "incremental",
+        "venice",
+        "painting",
+        "story"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/every-color-overboard/1.webp",
+          "alt": "Every Color Overboard: the title picture",
+          "caption": "The title picture"
+        },
+        {
+          "src": "/assets/apps/every-color-overboard/2.webp",
+          "alt": "Every Color Overboard: Marbling at the tray",
+          "caption": "Marbling at the tray"
+        },
+        {
+          "src": "/assets/apps/every-color-overboard/3.webp",
+          "alt": "Every Color Overboard: the city in color",
+          "caption": "The city in color"
+        }
+      ]
+    },
+    {
+      "name": "Parallax Protocol",
+      "slug": "parallax-protocol",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by roguelite shooters",
+      "description": "Fight through an observatory where the science experiments are still running.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Roguelike"
+      ],
+      "url": "https://github.com/till-tus/parallax-protocol",
+      "download": "https://github.com/till-tus/parallax-protocol/releases/latest",
+      "linkText": "Get it on GitHub",
+      "platforms": [
+        "Windows"
+      ],
+      "price": "Free",
+      "license": "CC0-1.0",
+      "maker": "till-tus",
+      "icon": "🔬",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/till-tus/parallax-protocol",
+      "longDescription": "Pick a specialist and two guns, then use the rooms against your enemies. Shoot a prism to split a beam, flip a magnet, or turn an ice wall into steam.\n\nPlay alone or with a friend on the same network. The Windows file is unsigned, so you may see a warning.",
+      "builtWith": [],
+      "builtWithAI": "Checked 2027-01-01: The README says the entire game was built with AI, including the code and the original art and sound. It names OpenAI tools for the art and sound but not for the code.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "fps",
+        "roguelite",
+        "co-op",
+        "science",
+        "physics"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/parallax-protocol/1.webp",
+          "alt": "Parallax Protocol: a prism splitting a beam",
+          "caption": "A prism splitting a beam"
+        },
+        {
+          "src": "/assets/apps/parallax-protocol/2.webp",
+          "alt": "Parallax Protocol: the Singularity boss",
+          "caption": "The Singularity boss"
+        },
+        {
+          "src": "/assets/apps/parallax-protocol/3.webp",
+          "alt": "Parallax Protocol: the end of a run",
+          "caption": "The end of a run"
+        }
+      ]
+    },
+    {
+      "name": "Mor Braz",
+      "slug": "mor-braz",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by walking and exploration games",
+      "description": "Walk the wild coast of Brittany as a seven-year-old with two stubborn dogs.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Story and text"
+      ],
+      "url": "https://ulrichrozier.com/mor-braz/telecharger/",
+      "linkText": "Visit site",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Ulrich Rozier",
+      "icon": "🌊",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Ulrichfr/Mor-Braz",
+      "longDescription": "Ewenn borrows his great-grandmother's yellow raincoat and looks for a strange light at sea. He finds a notebook whose pages can only be read in the rain, in the wind or at dusk.\n\nThe coast of Quiberon is built from real survey data, and the stars are in their proper places. It is for ages 7 and up, and the Android version is a beta.",
+      "builtWith": [
+        "claude",
+        "codex"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The repo's only commit is co-authored by Claude. The README says the code and most models were made with AI agents, mainly Claude Code and Codex.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "walking simulator",
+        "brittany",
+        "exploration",
+        "family",
+        "story"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/mor-braz/1.webp",
+          "alt": "Mor Braz: the castle at sunset",
+          "caption": "The castle at sunset"
+        },
+        {
+          "src": "/assets/apps/mor-braz/2.webp",
+          "alt": "Mor Braz: the rock arch on the beach",
+          "caption": "The rock arch on the beach"
+        },
+        {
+          "src": "/assets/apps/mor-braz/3.webp",
+          "alt": "Mor Braz: a wave breaking in a storm",
+          "caption": "A wave breaking in a storm"
+        }
+      ]
+    },
+    {
+      "name": "Málaga Z",
+      "slug": "malaga-z",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by open-world zombie games",
+      "description": "Survive waves of zombies in the real streets of Málaga, Spain.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Open world"
+      ],
+      "url": "https://ai-game-zombies-open-street-map-mal.vercel.app/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Apache-2.0",
+      "maker": "Talito",
+      "icon": "🧟",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Talito/ai-game-zombies-open-street-map-malaga",
+      "longDescription": "The streets and buildings come from OpenStreetMap. Waves of 100 to 200 infected arrive in streets full of people who run, hide, fight back or turn on you.\n\nIt runs in the browser with nothing to install, on a phone or a computer.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 2 of the repo's 5 commits (40%) are co-authored by Claude. The README says Claude wrote the code in a long conversation with the maker.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "zombies",
+        "malaga",
+        "openstreetmap",
+        "survival",
+        "third person"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/malaga-z/1.webp",
+          "alt": "Málaga Z: a street in the old town",
+          "caption": "A street in the old town"
+        },
+        {
+          "src": "/assets/apps/malaga-z/2.webp",
+          "alt": "Málaga Z: the La Farola lighthouse",
+          "caption": "The La Farola lighthouse"
+        },
+        {
+          "src": "/assets/apps/malaga-z/3.webp",
+          "alt": "Málaga Z: the harbor at Muelle Uno",
+          "caption": "The harbor at Muelle Uno"
+        }
+      ]
+    },
+    {
+      "name": "Kestrel FPV",
+      "slug": "kestrel-fpv",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by Liftoff",
+      "description": "Fly a fast drone over an open island with a city, a canyon and a snowy peak.",
+      "category": "Games",
+      "genres": [
+        "Flight",
+        "Racing and driving"
+      ],
+      "url": "https://dhruv-programmes.github.io/kestrel-fpv/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Dhruv",
+      "icon": "🚁",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/dhruv-programmes/kestrel-fpv",
+      "longDescription": "There are 17 events, with races, parkour runs, combat missions, freestyle and a train chase. You can also fly freely and look for gaps and data cores while the weather and seasons change.\n\nEverything you see and hear is generated by code in a single page. You need a computer with a keyboard or a gamepad.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 2 of the repo's commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "drone",
+        "fpv",
+        "flying",
+        "open world",
+        "racing"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/kestrel-fpv/1.webp",
+          "alt": "Kestrel FPV: Flying over downtown",
+          "caption": "Flying over downtown"
+        },
+        {
+          "src": "/assets/apps/kestrel-fpv/2.webp",
+          "alt": "Kestrel FPV: the flooded canyon",
+          "caption": "The flooded canyon"
+        },
+        {
+          "src": "/assets/apps/kestrel-fpv/3.webp",
+          "alt": "Kestrel FPV: the city at night",
+          "caption": "The city at night"
+        }
+      ]
+    },
+    {
+      "name": "Factionfall",
+      "slug": "factionfall",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by Heroes of Might and Magic battles",
+      "description": "Kick powder kegs and shove enemies off the edge in turn-based battles on hexes.",
+      "category": "Games",
+      "genres": [
+        "Strategy"
+      ],
+      "url": "https://factionfall.github.io/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Apache-2.0",
+      "maker": "factionfall",
+      "icon": "⚔️",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/factionfall/factionfall.github.io",
+      "longDescription": "Start with one fighter and grow an army of twelve through a tournament. There are six factions, from humans and orcs to necromancers, and two fighters can merge into a stronger one.\n\nBoards are new each time. Play against the computer, take turns on one device, or play over a network. It is in English and German, with no ads or account.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: 483 of the repo's 515 commits (94%) are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "turn-based",
+        "tactics",
+        "hex",
+        "fantasy",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/factionfall/1.webp",
+          "alt": "Factionfall: Humans against orcs",
+          "caption": "Humans against orcs"
+        },
+        {
+          "src": "/assets/apps/factionfall/2.webp",
+          "alt": "Factionfall: a battle in the grove",
+          "caption": "A battle in the grove"
+        },
+        {
+          "src": "/assets/apps/factionfall/3.webp",
+          "alt": "Factionfall: a battle by the pit",
+          "caption": "A battle by the pit"
+        }
+      ]
+    },
+    {
+      "name": "Vastra Tycoon",
+      "slug": "vastra-tycoon",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by business tycoon games",
+      "description": "Build a textile business in Surat, India, in three years.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Story and text"
+      ],
+      "url": "https://rahulbihani.github.io/vastra-tycoon/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "rahulbihani",
+      "icon": "🧵",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/rahulbihani/vastra-tycoon",
+      "longDescription": "Buy fabric, follow trends, hire people and open shops in other cities. Nine story chapters and a family full of opinions lead to an ending shaped by your choices.\n\nStart as a manufacturer, wholesaler or retailer. The tax and GST rules are real but simplified, so don't use the game as tax advice.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 5 of the repo's commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "tycoon",
+        "business",
+        "india",
+        "textile",
+        "story"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/vastra-tycoon/1.webp",
+          "alt": "Vastra Tycoon: Meeting Ba, your grandmother",
+          "caption": "Meeting Ba, your grandmother"
+        },
+        {
+          "src": "/assets/apps/vastra-tycoon/2.webp",
+          "alt": "Vastra Tycoon: This month's fabric trends",
+          "caption": "This month's fabric trends"
+        },
+        {
+          "src": "/assets/apps/vastra-tycoon/3.webp",
+          "alt": "Vastra Tycoon: the market",
+          "caption": "The market"
+        }
+      ]
+    },
+    {
+      "name": "Montréal Drift",
+      "slug": "montreal-drift",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by Toronto Drift",
+      "description": "Drift a small car through the whole island of Montréal in the snow.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving",
+        "Open world"
+      ],
+      "url": "https://montreal-drift.pages.dev/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Geoffrey Bachelet",
+      "icon": "❄️",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/ubermuda/montreal-drift",
+      "longDescription": "The streets, building outlines and nearly all the heights are real, and the sun is always going down. Play with a keyboard, a gamepad, touch, or by tilting your phone.\n\nMost buildings are still plain blocks, and the makers invite people to help model the city.",
+      "builtWith": [
+        "claude",
+        "codex"
+      ],
+      "builtWithAI": "Checked 2027-01-01: About 169 of the repo's 717 commits name a Codex branch in their title, and 2 are co-authored by Claude. The README doesn't say how much of the code AI wrote.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "drifting",
+        "montreal",
+        "snow",
+        "driving",
+        "open world"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/montreal-drift/1.webp",
+          "alt": "Montréal Drift: the cover art",
+          "caption": "The cover art"
+        }
+      ]
+    },
+    {
+      "name": "La Biblia jugable",
+      "slug": "la-biblia-jugable",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by story-driven adventure games",
+      "description": "Walk through books of the Bible in 3D, verse by verse.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Story and text"
+      ],
+      "url": "https://wilterd.github.io/biblia/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web",
+        "Linux"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Wilter Díaz",
+      "icon": "📜",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/WilterD/biblia",
+      "longDescription": "Two whole books are playable. Job has 42 chapters with voices in English and Spanish, and Judges has 30 missions and 13 battles with Spanish voices and English subtitles.\n\nIt is free to play in the browser or on Linux. The maker hopes to cover the whole Bible with help from volunteers.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: All 4 of the repo's commits are co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "bible",
+        "3d",
+        "story",
+        "job",
+        "judges"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/la-biblia-jugable/1.webp",
+          "alt": "La Biblia jugable: Leviathan breathing fire",
+          "caption": "Leviathan breathing fire"
+        },
+        {
+          "src": "/assets/apps/la-biblia-jugable/2.webp",
+          "alt": "La Biblia jugable: Job's estate",
+          "caption": "Job's estate"
+        },
+        {
+          "src": "/assets/apps/la-biblia-jugable/3.webp",
+          "alt": "La Biblia jugable: Ehud in the battle with Moab",
+          "caption": "Ehud in the battle with Moab"
+        }
+      ]
+    },
+    {
+      "name": "Everbrew",
+      "slug": "everbrew",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by Little Alchemy and Infinite Craft",
+      "description": "Combine water, fire, wind and earth into 288 things, from steam to a duck lawyer.",
+      "category": "Games",
+      "genres": [
+        "Puzzle",
+        "Cozy and relaxing"
+      ],
+      "url": "https://ahmet-talha-kavakli.github.io/everbrew/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Ahmet Talha Kavaklı",
+      "icon": "⚗️",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Ahmet-Talha-Kavakli/everbrew",
+      "longDescription": "Drag one element onto another and see what comes out. There is always a goal within reach, and hints when you are stuck.\n\nIt is in English and Turkish, and your progress stays in your browser. With your own Anthropic API key it can also invent new results, but you don't need one to play.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The repo's only commit is co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "alchemy",
+        "crafting",
+        "elements",
+        "casual",
+        "turkish"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/everbrew/1.webp",
+          "alt": "Everbrew: Mixing elements on the board",
+          "caption": "Mixing elements on the board"
+        }
+      ]
+    },
+    {
+      "name": "Hunchmoth",
+      "slug": "hunchmoth",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by Akinator",
+      "description": "Think of something, and a moth finds it by asking yes-or-no questions.",
+      "category": "Games",
+      "genres": [
+        "Puzzle"
+      ],
+      "url": "https://ahmet-talha-kavakli.github.io/hunchmoth/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Ahmet Talha Kavaklı",
+      "icon": "🦋",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/Ahmet-Talha-Kavakli/hunchmoth",
+      "longDescription": "It knows 645 famous people, characters, animals, objects, foods and places. The moth flies closer to the lamp as it gets surer, and a wrong answer doesn't ruin the game.\n\nWhen it gives up, you can teach it what you were thinking of. It is in English and Turkish, with no account.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The repo's only commit is co-authored by Claude.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "guessing game",
+        "twenty questions",
+        "akinator",
+        "trivia",
+        "turkish"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/hunchmoth/1.webp",
+          "alt": "Hunchmoth: the moth makes its guess",
+          "caption": "The moth makes its guess"
+        }
+      ]
+    },
+    {
+      "name": "Breakwater",
+      "slug": "breakwater",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by military shooters",
+      "description": "Retake a station on the Norwegian coast in a single-player shooter.",
+      "category": "Games",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "url": "https://lookme2012.github.io/Breakwater-FPS/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "抓耳挠腮 (lookme2012)",
+      "icon": "🔫",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/lookme2012/Breakwater-FPS",
+      "longDescription": "Play five campaign missions through a power station, a port, an oil yard and a shipyard. You can also hold off endless squads, or face infected dockworkers at night.\n\nIt runs in a desktop browser with a keyboard and mouse. The menus are in Simplified Chinese.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The README says it was built with Codex and Three.js.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "fps",
+        "zombies",
+        "campaign",
+        "chinese",
+        "3d"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/breakwater/1.webp",
+          "alt": "Breakwater: the quarantine station",
+          "caption": "The quarantine station"
+        },
+        {
+          "src": "/assets/apps/breakwater/2.webp",
+          "alt": "Breakwater: Fighting in the oil yard",
+          "caption": "Fighting in the oil yard"
+        },
+        {
+          "src": "/assets/apps/breakwater/3.webp",
+          "alt": "Breakwater: the night outbreak",
+          "caption": "The night outbreak"
+        }
+      ]
+    },
+    {
+      "name": "INKRUSH!",
+      "slug": "inkrush",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by endless runner games",
+      "description": "Race a courier's motorbike through the pages of a comic book.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving",
+        "Arcade"
+      ],
+      "url": "https://gowtham0992.github.io/inkrush/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "Gowtham Sarveswaran",
+      "icon": "🏍️",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/gowtham0992/inkrush",
+      "longDescription": "Nao has to deliver a pencil to the artist who is drawing her world. Fold the page to jump the gaps, pass close to hazards for a bonus, and stay ahead of the gang.\n\nRuns are short, and the last one gives you 55 seconds. Afterward you can save a comic page of your own ride. It works on a computer or a phone.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The README says it was built with Codex.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "motorbike",
+        "comic",
+        "manga",
+        "runner",
+        "3d"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/inkrush/1.webp",
+          "alt": "INKRUSH!: Racing across the page",
+          "caption": "Racing across the page"
+        },
+        {
+          "src": "/assets/apps/inkrush/2.webp",
+          "alt": "INKRUSH!: The gang on your tail",
+          "caption": "The gang on your tail"
+        }
+      ]
+    },
+    {
+      "name": "Ramayan",
+      "slug": "ramayan",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by the Ramayana",
+      "description": "Travel with Rama through the seven books of the Ramayana.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Action"
+      ],
+      "url": "https://ramayan-game.pages.dev/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "j2p2",
+      "icon": "🏹",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/jiga/ramayan-game",
+      "longDescription": "Explore seven regions or choose any of 70 story challenges. Draw Rama's bow against fireballs, fly with Hanuman through the sun gates, and turn the stones to build the bridge.\n\nIt works on a computer or a phone without an account, and your browser saves your progress.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The README says it was built with OpenAI Codex.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "ramayana",
+        "mythology",
+        "india",
+        "archery",
+        "third person"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/ramayan/1.webp",
+          "alt": "Ramayan: Walking to the first gate",
+          "caption": "Walking to the first gate"
+        },
+        {
+          "src": "/assets/apps/ramayan/2.webp",
+          "alt": "Ramayan: Rama draws his bow",
+          "caption": "Rama draws his bow"
+        },
+        {
+          "src": "/assets/apps/ramayan/3.webp",
+          "alt": "Ramayan: the title picture",
+          "caption": "The title picture"
+        }
+      ]
+    },
+    {
+      "name": "Sumbi: The Breath of Jeju",
+      "slug": "sumbi-the-breath-of-jeju",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by the haenyeo divers of Jeju",
+      "description": "Dive on a single breath and gather shellfish like the sea women of Jeju Island.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Adventure"
+      ],
+      "url": "https://lsszz2100.github.io/sumbi-haenyeo-jeju/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "AI Innovation Studio",
+      "icon": "🤿",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/lsszz2100/sumbi-haenyeo-jeju",
+      "longDescription": "Pry abalone, conch and sea urchin off the reef, then come up with just the right amount of breath left to score a bonus. Stay down too long and you lose your catch.\n\nIt is a single web page with nothing to install, in English and Korean.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The README says it was built with GPT-6.3 Astra in Codex CLI.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "diving",
+        "korea",
+        "jeju",
+        "ocean",
+        "freediving"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/sumbi-the-breath-of-jeju/1.webp",
+          "alt": "Sumbi: The Breath of Jeju: the title screen",
+          "caption": "The title screen"
+        },
+        {
+          "src": "/assets/apps/sumbi-the-breath-of-jeju/2.webp",
+          "alt": "Sumbi: The Breath of Jeju: Kelp on the reef",
+          "caption": "Kelp on the reef"
+        },
+        {
+          "src": "/assets/apps/sumbi-the-breath-of-jeju/3.webp",
+          "alt": "Sumbi: The Breath of Jeju: Basalt on the seabed",
+          "caption": "Basalt on the seabed"
+        }
+      ]
+    },
+    {
+      "name": "Mothwake",
+      "slug": "mothwake",
+      "group": "open",
+      "owner": "Open source",
+      "alternative": "Inspired by chain reaction puzzles",
+      "description": "Tap one flower and set off a chain reaction across a moonlit garden.",
+      "category": "Games",
+      "genres": [
+        "Puzzle"
+      ],
+      "url": "https://withkeya.com/play/mothwake/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "MIT",
+      "maker": "ledondev520",
+      "icon": "🌙",
+      "tile": "",
+      "added": "2027-01-01",
+      "source": "https://github.com/ledondev520/mothwake",
+      "longDescription": "Amber petals send pollen up, down, left and right, and mint petals send it diagonally. Wake every flower before you run out of taps.\n\nThere are twelve puzzles and a timed endless mode, with undo and hints. It was made for a game hackathon.",
+      "builtWith": [
+        "codex"
+      ],
+      "builtWithAI": "Checked 2027-01-01: The README says OpenAI Codex assisted development.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "chain reaction",
+        "puzzle",
+        "flowers",
+        "relaxing",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/mothwake/1.webp",
+          "alt": "Mothwake: the title screen",
+          "caption": "The title screen"
+        },
+        {
+          "src": "/assets/apps/mothwake/2.webp",
+          "alt": "Mothwake: the last garden, Daybreak",
+          "caption": "The last garden, Daybreak"
+        },
+        {
+          "src": "/assets/apps/mothwake/3.webp",
+          "alt": "Mothwake: a garden on a phone",
+          "caption": "A garden on a phone"
+        }
+      ]
     }
   ]
 }

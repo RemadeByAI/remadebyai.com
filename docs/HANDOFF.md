@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2026-12-23 (handoff to another Claude account) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2027-01-01 (hunt 48) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -11,6 +11,17 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
+
+### Current state (2027-01-01, hunt 48)
+
+- **Read first:** dpb1999/claude-memory memory/global-rules.md and memory/remadebyai.md. They win over this file.
+- **main is live: 968 listings (544 apps, 424 games).** Hunt 48 added 52 (27 apps, 25 games). Hunts are still on request only. Notes: project-files/app-hunt/2027-01-01-hunt-48.md.
+- **Google:** 162 of 968 listings are open to Google. The 52 new ones stay hidden until they get a review or real quotes. Nobody has searched for coverage of them yet, so they have no `whatPeopleSay` record.
+- **Simple-pods** only has beta releases, so its download link goes to /releases (GitHub's /releases/latest skips betas).
+- **Inlay for Windows** (/apps/inlay-for-windows/) is a separate app from Inlay (/apps/inlay/), the Android keyboard by the same maker.
+- **Screenshot tools:** tools/shrink-shots.py and make-og-cards.py also touch old images. Run `git diff --name-only -z -- assets | xargs -0r git checkout -q --` afterward so only new images are committed.
+- **Held, worth another look:** feather-flow (download name not confirmed) and EdgePad (download still missing).
+- The next roundup, if the owner wants one, covers hunts 42 to 48.
 
 ### Current state (2026-12-30, hunt 47)
 
