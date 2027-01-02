@@ -6,452 +6,412 @@
   <atom:link href="https://remadebyai.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>The newest AI-built apps and games listed on RemadeByAI, plus our news and weekly roundups.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 12:00:00 GMT</lastBuildDate>
   <image><url>https://remadebyai.com/assets/icon-512.png</url><title>RemadeByAI: new apps and news</title><link>https://remadebyai.com/new/</link></image>
   <item>
-    <title>Mothwake: Inspired by chain reaction puzzles</title>
-    <link>https://remadebyai.com/apps/mothwake/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/mothwake/</guid>
-    <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <description>Tap one flower and set off a chain reaction across a moonlit garden. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Sumbi: The Breath of Jeju: Inspired by the haenyeo divers of Jeju</title>
-    <link>https://remadebyai.com/apps/sumbi-the-breath-of-jeju/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/sumbi-the-breath-of-jeju/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:59:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Adventure</category>
-    <description>Dive on a single breath and gather shellfish like the sea women of Jeju Island. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Ramayan: Inspired by the Ramayana</title>
-    <link>https://remadebyai.com/apps/ramayan/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/ramayan/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:58:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Adventure</category>
-    <category>Action</category>
-    <description>Travel with Rama through the seven books of the Ramayana. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>INKRUSH!: Inspired by endless runner games</title>
-    <link>https://remadebyai.com/apps/inkrush/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/inkrush/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:57:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Racing and driving</category>
-    <category>Arcade</category>
-    <description>Race a courier's motorbike through the pages of a comic book. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Breakwater: Inspired by military shooters</title>
-    <link>https://remadebyai.com/apps/breakwater/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/breakwater/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:56:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Shooter</category>
-    <category>Action</category>
-    <description>Retake a station on the Norwegian coast in a single-player shooter. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Hunchmoth: Inspired by Akinator</title>
-    <link>https://remadebyai.com/apps/hunchmoth/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/hunchmoth/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:55:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <description>Think of something, and a moth finds it by asking yes-or-no questions. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Everbrew: Inspired by Little Alchemy and Infinite Craft</title>
-    <link>https://remadebyai.com/apps/everbrew/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/everbrew/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:54:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Puzzle</category>
-    <category>Cozy and relaxing</category>
-    <description>Combine water, fire, wind and earth into 288 things, from steam to a duck lawyer. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>La Biblia jugable: Inspired by story-driven adventure games</title>
-    <link>https://remadebyai.com/apps/la-biblia-jugable/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/la-biblia-jugable/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:53:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Adventure</category>
-    <category>Story and text</category>
-    <description>Walk through books of the Bible in 3D, verse by verse. (Web, Linux · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Montréal Drift: Inspired by Toronto Drift</title>
-    <link>https://remadebyai.com/apps/montreal-drift/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/montreal-drift/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:52:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Racing and driving</category>
-    <category>Open world</category>
-    <description>Drift a small car through the whole island of Montréal in the snow. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Vastra Tycoon: Inspired by business tycoon games</title>
-    <link>https://remadebyai.com/apps/vastra-tycoon/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/vastra-tycoon/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:51:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Story and text</category>
-    <description>Build a textile business in Surat, India, in three years. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Factionfall: Inspired by Heroes of Might and Magic battles</title>
-    <link>https://remadebyai.com/apps/factionfall/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/factionfall/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:50:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Strategy</category>
-    <description>Kick powder kegs and shove enemies off the edge in turn-based battles on hexes. (Web · Free · Apache-2.0)</description>
-  </item>
-  <item>
-    <title>Kestrel FPV: Inspired by Liftoff</title>
-    <link>https://remadebyai.com/apps/kestrel-fpv/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/kestrel-fpv/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:49:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Flight</category>
-    <category>Racing and driving</category>
-    <description>Fly a fast drone over an open island with a city, a canyon and a snowy peak. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Málaga Z: Inspired by open-world zombie games</title>
-    <link>https://remadebyai.com/apps/malaga-z/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/malaga-z/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:48:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Shooter</category>
-    <category>Open world</category>
-    <description>Survive waves of zombies in the real streets of Málaga, Spain. (Web · Free · Apache-2.0)</description>
-  </item>
-  <item>
-    <title>Mor Braz: Inspired by walking and exploration games</title>
-    <link>https://remadebyai.com/apps/mor-braz/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/mor-braz/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:47:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Adventure</category>
-    <category>Story and text</category>
-    <description>Walk the wild coast of Brittany as a seven-year-old with two stubborn dogs. (macOS, Windows, Linux, Android · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Parallax Protocol: Inspired by roguelite shooters</title>
-    <link>https://remadebyai.com/apps/parallax-protocol/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/parallax-protocol/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:46:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Shooter</category>
-    <category>Roguelike</category>
-    <description>Fight through an observatory where the science experiments are still running. (Windows · Free · CC0-1.0)</description>
-  </item>
-  <item>
-    <title>Every Color Overboard: Inspired by cozy incremental games</title>
-    <link>https://remadebyai.com/apps/every-color-overboard/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/every-color-overboard/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:45:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Idle</category>
-    <category>Cozy and relaxing</category>
-    <description>Marble paper on water and bring color back to a white canal city. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Bannerbreak: Inspired by Dynasty Warriors</title>
-    <link>https://remadebyai.com/apps/bannerbreak/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/bannerbreak/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:44:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Action</category>
-    <description>Hold back whole armies with one warrior inside a painted ink scroll. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Hit Me: Inspired by the Yanshui Beehive Fireworks Festival</title>
-    <link>https://remadebyai.com/apps/hit-me/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/hit-me/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:43:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Action</category>
-    <category>Arcade</category>
-    <description>Run into the fireworks, because every rocket that hits you makes you stronger. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Unwatched: Inspired by story-driven adventure games</title>
-    <link>https://remadebyai.com/apps/unwatched/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/unwatched/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:42:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Adventure</category>
-    <category>Story and text</category>
-    <description>Inspect a city's AI on the night shift and find out what it does when nobody is watching. (Web · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>Blackwood: Inspired by Guitar Hero</title>
-    <link>https://remadebyai.com/apps/blackwood/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/blackwood/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:41:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Arcade</category>
-    <category>Action</category>
-    <description>Play a clarinet in a hard rhythm game that fits in 57 KB. (Windows · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Open Court: Inspired by NBA 2K</title>
-    <link>https://remadebyai.com/apps/open-court/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/open-court/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:40:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Sports</category>
-    <description>Play five-on-five basketball in 3D in your browser. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Silicon Bay: Inspired by city driving games</title>
-    <link>https://remadebyai.com/apps/silicon-bay/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/silicon-bay/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:39:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Cozy and relaxing</category>
-    <description>Ride a self-driving cab through a tiny, joke-filled Silicon Valley. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Toy Dam: Inspired by water physics toys</title>
-    <link>https://remadebyai.com/apps/toy-dam/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/toy-dam/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:38:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Simulation</category>
-    <category>Cozy and relaxing</category>
-    <description>Poke holes in a brick dam and watch the water carry a toy town away. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Fuga do quintal: Inspired by Mario Kart</title>
-    <link>https://remadebyai.com/apps/fuga-do-quintal/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/fuga-do-quintal/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:37:00 GMT</pubDate>
-    <category>Games</category>
-    <category>Racing and driving</category>
-    <category>Arcade</category>
-    <description>Race runaway dogs for three laps and turn the street's dangers on your rival. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>The World: Inspired by classic real-time strategy games</title>
-    <link>https://remadebyai.com/apps/the-world/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/the-world/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:36:00 GMT</pubDate>
-    <category>Games</category>
-    <category>RTS</category>
-    <category>Strategy</category>
-    <description>Lead a small kingdom drawn in ink, alone or with friends over a network. (Linux, Windows · Free · Zlib)</description>
-  </item>
-  <item>
-    <title>SSD Monitor: Alternative to CrystalDiskInfo</title>
-    <link>https://remadebyai.com/apps/ssd-monitor/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/ssd-monitor/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:35:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>See how much is written to your SSD, which program did it, and how much life is left. (Windows · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Fly around the solar system: Inspired by NASA's Eyes</title>
-    <link>https://remadebyai.com/apps/fly-around-the-solar-system/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/fly-around-the-solar-system/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:34:00 GMT</pubDate>
-    <category>Science and space</category>
-    <description>Fly around the solar system in your browser, with every planet where it is right now. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>w31desktop: Inspired by Windows 3.11</title>
-    <link>https://remadebyai.com/apps/w31desktop/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/w31desktop/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:33:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Use a modern Linux desktop that looks and works like Windows 3.11. (Linux · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>Reforger Server Host: Alternative to renting a game server</title>
-    <link>https://remadebyai.com/apps/reforger-server-host/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/reforger-server-host/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:32:00 GMT</pubDate>
-    <category>Gaming tools</category>
-    <description>Host an Arma Reforger server for your friends from your own PC. (Windows · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Halo Bar: Alternative to Super Status Bar</title>
-    <link>https://remadebyai.com/apps/halo-bar/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/halo-bar/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:31:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Give your Android status bar neon icons and small animations. (Android · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>SC MFD: Alternative to GameGlass</title>
-    <link>https://remadebyai.com/apps/sc-mfd/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/sc-mfd/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:30:00 GMT</pubDate>
-    <category>Gaming tools</category>
-    <description>Use an Android phone as a second screen and control panel for Star Citizen. (Android, Windows · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Fluidwall: Alternative to Wallpaper Engine</title>
-    <link>https://remadebyai.com/apps/fluidwall/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/fluidwall/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:29:00 GMT</pubDate>
-    <category>Graphics</category>
-    <description>Make your Linux wallpaper flow like wet paint when the mouse passes over it. (Linux · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Nardane: Alternative to Ancestry and MyHeritage</title>
-    <link>https://remadebyai.com/apps/nardane/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/nardane/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:28:00 GMT</pubDate>
+    <title>Atavus: Alternative to Ancestry</title>
+    <link>https://remadebyai.com/apps/atavus/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/atavus/</guid>
+    <pubDate>Sat, 02 Jan 2027 12:00:00 GMT</pubDate>
     <category>Family</category>
-    <description>Build a family tree on your own server and invite your relatives. (Web · Free · AGPL-3.0)</description>
+    <description>Keep your family tree, photos and letters on your own computer. (Windows, Web · Free · AGPL-3.0)</description>
   </item>
   <item>
-    <title>CanCut: Alternative to CapCut</title>
-    <link>https://remadebyai.com/apps/cancut/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/cancut/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:27:00 GMT</pubDate>
-    <category>Video</category>
-    <description>Edit videos on Windows or Android with no watermark and no account. (Windows, Android · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>SystemLens: Alternative to CCleaner</title>
-    <link>https://remadebyai.com/apps/systemlens/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/systemlens/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:26:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>See what your Windows PC is doing in plain words, and change things with a preview first. (Windows · Free · Apache-2.0)</description>
-  </item>
-  <item>
-    <title>Altidumb: Alternative to Altium Designer</title>
-    <link>https://remadebyai.com/apps/altidumb/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/altidumb/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:25:00 GMT</pubDate>
-    <category>3D and CAD</category>
-    <description>Open and edit Altium circuit boards and schematics for free. (Windows, macOS, Linux · Free · Apache-2.0)</description>
-  </item>
-  <item>
-    <title>Morning Pages: Alternative to 750 Words</title>
-    <link>https://remadebyai.com/apps/morning-pages/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/morning-pages/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:24:00 GMT</pubDate>
-    <category>Productivity</category>
-    <description>Write your morning pages on a fresh blank sheet every day. (macOS · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Cellbar: Alternative to coconutBattery</title>
-    <link>https://remadebyai.com/apps/cellbar/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/cellbar/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:23:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>See where your Mac's battery power goes, right from the menu bar. (macOS · Free · MIT)</description>
-  </item>
-  <item>
-    <title>MacFrames: Alternative to Immersed</title>
-    <link>https://remadebyai.com/apps/macframes/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/macframes/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:22:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Put your Mac's windows on separate panels in a Steam Frame headset. (macOS · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Drawslop: Alternative to Procreate and Adobe Fresco</title>
-    <link>https://remadebyai.com/apps/drawslop/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/drawslop/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:21:00 GMT</pubDate>
-    <category>Graphics</category>
-    <description>Paint with watercolor and oil brushes while every stroke stays editable. (iOS, Android, Windows, macOS, Linux · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>Chitchat: Alternative to WhatsApp at home</title>
-    <link>https://remadebyai.com/apps/chitchat/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/chitchat/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:20:00 GMT</pubDate>
-    <category>Messaging</category>
-    <description>Run a private chat for your home from your own computer. (Windows, macOS, Linux · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Versello: Alternative to YouVersion</title>
-    <link>https://remadebyai.com/apps/versello/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/versello/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:19:00 GMT</pubDate>
+    <title>Scholion Reader: Alternative to LiquidText</title>
+    <link>https://remadebyai.com/apps/scholion-reader/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/scholion-reader/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:59:00 GMT</pubDate>
     <category>Reading</category>
-    <description>Swipe through the Bible one verse at a time, offline and without ads. (Android · Free · MIT)</description>
+    <description>Read PDFs and ebooks, write on them, and turn highlights into linked notes. (Windows · Free · GPL-3.0)</description>
   </item>
   <item>
-    <title>CarOps Launcher: Alternative to AGAMA Car Launcher</title>
-    <link>https://remadebyai.com/apps/carops-launcher/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/carops-launcher/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:18:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Turn an Android car screen into one calm page with a map, your speed and your music. (Android · Free · MIT)</description>
-  </item>
-  <item>
-    <title>ToysRust: Alternative to Microsoft PowerToys</title>
-    <link>https://remadebyai.com/apps/toysrust/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/toysrust/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:17:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Run 42 PowerToys-style utilities in one small Windows program. (Windows · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Transfuse: Alternative to Postman</title>
-    <link>https://remadebyai.com/apps/transfuse/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/transfuse/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:16:00 GMT</pubDate>
-    <category>Developer tools</category>
-    <description>Test web APIs with a 2 MB app that needs no account. (macOS, Windows, Linux · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Wave: Alternative to Illustrator line-art effects</title>
-    <link>https://remadebyai.com/apps/wave/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/wave/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:15:00 GMT</pubDate>
+    <title>blik: Alternative to gThumb</title>
+    <link>https://remadebyai.com/apps/blik/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/blik/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:58:00 GMT</pubDate>
     <category>Graphics</category>
-    <description>Redraw a photo or a short clip as flowing lines in your browser. (Web · Free · MIT)</description>
+    <description>A fast, keyboard-driven viewer that helps you sort pictures and videos. (Linux · Free · GPL-3.0)</description>
   </item>
   <item>
-    <title>What's inside?: Alternative to File Viewer Plus</title>
-    <link>https://remadebyai.com/apps/what-s-inside/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/what-s-inside/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:14:00 GMT</pubDate>
-    <category>Utilities</category>
-    <description>Open strange files such as winmail.dat in your browser and see what is in them. (Web · Free · MIT)</description>
-  </item>
-  <item>
-    <title>Leikora: Alternative to Playnite and GOG Galaxy</title>
-    <link>https://remadebyai.com/apps/leikora/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/leikora/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:13:00 GMT</pubDate>
-    <category>Gaming tools</category>
-    <description>See the games from all your launchers in one Windows library and compare prices across stores. (Windows · Free · GPL-3.0)</description>
-  </item>
-  <item>
-    <title>Laras: Alternative to the Casio Watches app</title>
-    <link>https://remadebyai.com/apps/laras/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/laras/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:12:00 GMT</pubDate>
+    <title>Liftlog: Alternative to Strong</title>
+    <link>https://remadebyai.com/apps/liftlog-android/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/liftlog-android/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:57:00 GMT</pubDate>
     <category>Health and fitness</category>
-    <description>Use a Casio G-SHOCK watch with your Android phone without an account. (Android · Free · MIT)</description>
+    <description>An offline workout tracker for Android that reminds you to train. (Android · Free · MIT)</description>
   </item>
   <item>
-    <title>Inlay for Windows: Alternative to Controller Companion</title>
-    <link>https://remadebyai.com/apps/inlay-for-windows/</link>
-    <guid isPermaLink="true">https://remadebyai.com/apps/inlay-for-windows/</guid>
-    <pubDate>Fri, 01 Jan 2027 11:11:00 GMT</pubDate>
-    <category>Gaming tools</category>
-    <description>Point, click and type on a Windows PC with a game controller. (Windows · Free · GPL-3.0)</description>
+    <title>Boardie: Alternative to Trello</title>
+    <link>https://remadebyai.com/apps/boardie/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/boardie/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:56:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>A small, fast kanban board that you host yourself. (Web · Free · AGPL-3.0)</description>
+  </item>
+  <item>
+    <title>Worksheet Generator: Alternative to Twinkl</title>
+    <link>https://remadebyai.com/apps/worksheet-generator/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/worksheet-generator/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:55:00 GMT</pubDate>
+    <category>Learning</category>
+    <description>Make printable worksheets for children, in Romanian and Hungarian. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Panfolder: Alternative to Total Commander</title>
+    <link>https://remadebyai.com/apps/panfolder/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/panfolder/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:54:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A two-panel file manager for Windows with cloud support. (Web · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>Fit My Bike: Alternative to MyVeloFit</title>
+    <link>https://remadebyai.com/apps/fit-my-bike/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/fit-my-bike/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:53:00 GMT</pubDate>
+    <category>Health and fitness</category>
+    <description>Check your bike fit in the browser with your own camera. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>LifeOS: Alternative to Notion</title>
+    <link>https://remadebyai.com/apps/lifeos/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/lifeos/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:52:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>Your tasks, habits, money, health and notes, with a short list for today. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>F6 Remote: Alternative to Zoom F6 Control</title>
+    <link>https://remadebyai.com/apps/f6-remote/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/f6-remote/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:51:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>Control a Zoom F6 field recorder from an Android phone. (Android · Free · MIT)</description>
+  </item>
+  <item>
+    <title>SimF: Alternative to Proteus</title>
+    <link>https://remadebyai.com/apps/simf/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/simf/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:50:00 GMT</pubDate>
+    <category>Science and space</category>
+    <description>Simulate a circuit that runs real Arduino or ESP32 code inside it. (Windows · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>Ailsa-Desk: Alternative to ACD/Labs Structure Elucidator</title>
+    <link>https://remadebyai.com/apps/ailsa-desk/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/ailsa-desk/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:49:00 GMT</pubDate>
+    <category>Science and space</category>
+    <description>Work out the structure of a compound from its NMR spectra. (Windows, macOS, Linux · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Sessions: Alternative to Bookly</title>
+    <link>https://remadebyai.com/apps/sessions-reading-timer/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/sessions-reading-timer/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:48:00 GMT</pubDate>
+    <category>Reading</category>
+    <description>A quiet reading timer for Android, made for your home screen. (Android · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>Light Dark Mode Toggle: Alternative to Windows Auto Dark Mode</title>
+    <link>https://remadebyai.com/apps/light-dark-mode-toggle/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/light-dark-mode-toggle/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:47:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Switch Windows 11 between light and dark mode with one shortcut. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>DuraCalc: Alternative to online time calculators</title>
+    <link>https://remadebyai.com/apps/duracalc/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/duracalc/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:46:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A time calculator for Android with no ads and no internet access. (Android · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>Charge Curve: Alternative to AccuBattery</title>
+    <link>https://remadebyai.com/apps/charge-curve/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/charge-curve/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:45:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Record how your Android phone charges and see it as a chart. (Android · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Glimpse: Inspired by Loupe for iOS</title>
+    <link>https://remadebyai.com/apps/glimpse/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/glimpse/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:44:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>See what your Android phone quietly tells every app you install. (Android · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Lyridoodle: Alternative to LyricsX</title>
+    <link>https://remadebyai.com/apps/lyridoodle/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/lyridoodle/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:43:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>A dachshund and a fox draw each word of a song as it is sung. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Quitsy: Alternative to Quitter</title>
+    <link>https://remadebyai.com/apps/quitsy/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/quitsy/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:42:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A small spider shows which Mac apps have been open too long and quits them. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Kuragari: Alternative to Jellyfin Media Player</title>
+    <link>https://remadebyai.com/apps/kuragari/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/kuragari/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:41:00 GMT</pubDate>
+    <category>Media server</category>
+    <description>A native Jellyfin app for Linux and iPhone that keeps your anime lists up to date. (Linux, iOS · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>Virt Workbench: Alternative to VMware Workstation Pro</title>
+    <link>https://remadebyai.com/apps/virt-workbench/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/virt-workbench/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:40:00 GMT</pubDate>
+    <category>Developer tools</category>
+    <description>Open the virtual machines on your Proxmox servers in tabs on your desktop. (Windows, Linux · Free · MIT)</description>
+  </item>
+  <item>
+    <title>geckon: Alternative to Docker Desktop</title>
+    <link>https://remadebyai.com/apps/geckon/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/geckon/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:39:00 GMT</pubDate>
+    <category>Developer tools</category>
+    <description>Keep all your Docker projects running while the idle ones sleep. (macOS · Free · Apache-2.0)</description>
+  </item>
+  <item>
+    <title>Daypaper: Alternative to macOS Dynamic Desktop</title>
+    <link>https://remadebyai.com/apps/daypaper/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/daypaper/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:38:00 GMT</pubDate>
+    <category>Graphics</category>
+    <description>Use the Mac's changing wallpapers on Linux. (Linux · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>Mic Defender: Alternative to AirPods Sound Quality Fixer</title>
+    <link>https://remadebyai.com/apps/mic-defender/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/mic-defender/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:37:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>Keep Bluetooth headphones sounding good when a Mac app starts recording. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Zeg het: Alternative to Duolingo</title>
+    <link>https://remadebyai.com/apps/zeg-het/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/zeg-het/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:36:00 GMT</pubDate>
+    <category>Learning</category>
+    <description>Learn to speak Dutch with full everyday sentences instead of word lists. (Android · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Price Tracker: Alternative to grocery price book apps</title>
+    <link>https://remadebyai.com/apps/price-tracker/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/price-tracker/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:35:00 GMT</pubDate>
+    <category>Finance</category>
+    <description>Read your shop bills and see how the price of each item changes. (Android · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Cable Photo Import: Alternative to Google's Switch to Android</title>
+    <link>https://remadebyai.com/apps/cable-photo-import/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/cable-photo-import/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:34:00 GMT</pubDate>
+    <category>File sharing</category>
+    <description>Copy photos from an iPhone to an Android phone with just a USB-C cable. (Android · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>Walkground: Alternative to Android live wallpaper apps</title>
+    <link>https://remadebyai.com/apps/walkground/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/walkground/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:33:00 GMT</pubDate>
+    <category>Graphics</category>
+    <description>A live wallpaper that takes a slow walk through made-up landscapes. (Android · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>Spur: Alternative to Polarsteps</title>
+    <link>https://remadebyai.com/apps/spur/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/spur/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:32:00 GMT</pubDate>
+    <category>Maps and GIS</category>
+    <description>Find the trips hidden in your chats and see them on a globe. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Tally: Alternative to Streaks</title>
+    <link>https://remadebyai.com/apps/tally/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/tally/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:31:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>Habits, to-dos and goals in one calm app for the Mac. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>MacExplorer: Alternative to Finder</title>
+    <link>https://remadebyai.com/apps/macexplorer/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/macexplorer/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:30:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>File Explorer's way of working, rebuilt for the Mac. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Desktop Snow: Inspired by classic desktop snow apps</title>
+    <link>https://remadebyai.com/apps/desktop-snow/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/desktop-snow/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:29:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Snow falls on your Mac, piles up on your windows, and Santa flies by. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>LucidPad: Alternative to BetterTouchTool</title>
+    <link>https://remadebyai.com/apps/lucidpad/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/lucidpad/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:28:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Turn a MacBook trackpad into a control pad that glows out of the notch. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Simple Mirror: Alternative to PicsArt</title>
+    <link>https://remadebyai.com/apps/simple-mirror/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/simple-mirror/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:27:00 GMT</pubDate>
+    <category>Graphics</category>
+    <description>Mirror effects and photo collages on Android, with no internet access at all. (Android · Free · MPL-2.0)</description>
+  </item>
+  <item>
+    <title>Clipo: Alternative to Descript</title>
+    <link>https://remadebyai.com/apps/clipo/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/clipo/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:26:00 GMT</pubDate>
+    <category>Video</category>
+    <description>Record your screen and face, say what you think, and let Claude make the cut. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>TouchVeto: Alternative to Ghost touch blocker apps</title>
+    <link>https://remadebyai.com/apps/touchveto/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/touchveto/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:25:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Switch off the damaged part of a phone's touchscreen so it stops pressing itself. (Android · Free · Apache-2.0)</description>
+  </item>
+  <item>
+    <title>DeckFlux: Alternative to Elgato Stream Deck software</title>
+    <link>https://remadebyai.com/apps/deckflux/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/deckflux/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:24:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Free software for affordable macro decks on Windows and Mac. (Windows, macOS · Free · GPL-3.0)</description>
+  </item>
+  <item>
+    <title>App Timer Pro: Alternative to Timing</title>
+    <link>https://remadebyai.com/apps/app-timer-pro/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/app-timer-pro/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:23:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>See how long you really spent on each client project, not just in each app. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>FlowSnip: Alternative to ShareX</title>
+    <link>https://remadebyai.com/apps/flowsnip/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/flowsnip/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:22:00 GMT</pubDate>
+    <category>Screen capture</category>
+    <description>A small screenshot tool for Windows that saves every snip for you. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Prelude Player: Alternative to Winamp</title>
+    <link>https://remadebyai.com/apps/prelude-player/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/prelude-player/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:21:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>A good-looking, light player for the music already on your device. (Windows, Linux, Android · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Runlet: Alternative to PowerToys Run</title>
+    <link>https://remadebyai.com/apps/runlet/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/runlet/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:20:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>A tiny, fast replacement for the Windows Run box. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>FactorVPN: Alternative to Tunnelblick</title>
+    <link>https://remadebyai.com/apps/factorvpn/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/factorvpn/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:19:00 GMT</pubDate>
+    <category>Networking</category>
+    <description>An OpenVPN app for Mac that fills in your one-time code for you. (macOS · Free · MPL-2.0)</description>
+  </item>
+  <item>
+    <title>Side Station: Alternative to Elgato Stream Deck</title>
+    <link>https://remadebyai.com/apps/side-station/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/side-station/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:18:00 GMT</pubDate>
+    <category>Utilities</category>
+    <description>Turn a phone or tablet into a control panel for your Windows PC. (Windows · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Callfolio: Alternative to Otter.ai</title>
+    <link>https://remadebyai.com/apps/callfolio/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/callfolio/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:17:00 GMT</pubDate>
+    <category>Productivity</category>
+    <description>Turn phone calls into written notes that are saved where you choose. (Android, iOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Listen Brother: Alternative to Speechify</title>
+    <link>https://remadebyai.com/apps/listen-brother/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/listen-brother/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:16:00 GMT</pubDate>
+    <category>Audio</category>
+    <description>A Mac app that reads anything out loud to you, or teaches it to you. (macOS · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Monster Crane: Inspired by arcade claw machines</title>
+    <link>https://remadebyai.com/apps/monster-crane/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/monster-crane/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:15:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Arcade</category>
+    <description>A 3D claw machine where only real physics decides whether you win. (Web · Free · 0BSD)</description>
+  </item>
+  <item>
+    <title>Dimmer: Inspired by one-button arcade games</title>
+    <link>https://remadebyai.com/apps/dimmer/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/dimmer/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:14:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Arcade</category>
+    <description>A one-button deep-sea game where holding on longer means seeing less. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Grey Harbour: Inspired by rescue boat games</title>
+    <link>https://remadebyai.com/apps/grey-harbour/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/grey-harbour/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:13:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Simulation</category>
+    <category>Action</category>
+    <description>Steer a rescue boat through a storm and bring three life rafts home. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Kraken Point: Inspired by Williams pinball tables</title>
+    <link>https://remadebyai.com/apps/kraken-point-pinball/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/kraken-point-pinball/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:12:00 GMT</pubDate>
+    <category>Games</category>
+    <category>Arcade</category>
+    <description>A storm-lashed pinball table where something under the rocks has woken up. (Web · Free · MIT)</description>
+  </item>
+  <item>
+    <title>Trimmy: Alternative to LosslessCut</title>
+    <link>https://remadebyai.com/apps/trimmy/</link>
+    <guid isPermaLink="true">https://remadebyai.com/apps/trimmy/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:11:00 GMT</pubDate>
+    <category>Video</category>
+    <description>A quick, simple video trimmer for Windows. (Windows · Free · MIT)</description>
   </item>
   <item>
     <title>Apps get kept, games get finished: what 593 AI-built projects did in 2026</title>

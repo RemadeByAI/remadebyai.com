@@ -1,6 +1,6 @@
 # Handoff notes
 
-Last updated: 2027-01-01 (hunt 48) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
+Last updated: 2027-01-02 (hunt 49) (newest state first under "Start here"). Written so a fresh Claude, **even on a different Claude account**, can pick up RemadeByAI from this file alone. Read "Start here" fully before doing anything. The reference sections further down (site layout, data fields, SEO, news) explain how the code works.
 
 This repo is **public**. Never put secrets (stats key, Turnstile secret, passwords, tokens) or personal mailbox addresses in it. Those live in a private note the owner keeps (see "Private note").
 
@@ -11,6 +11,15 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - remadebyai.com is EmuKey LLC's free directory of real software built with AI: apps, tools and games you can use today, each checked to work and to really be AI-built. Think MajorGeeks/SnapFiles/FileHorse, but only AI-built apps. Later goals: our own reviews, then money (fast-track listings, newsletter sponsor; never bundled installers).
 - Owner: EmuKey (Dennis Baker, the "Editor" byline on news articles). GitHub account in the org: **dpb1999**.
 - EmuKey's own apps (InCloseMail, DesktopWiki, DesktopEdit and others) are normal listings only: since 2026-12-09 they are **not** featured and get no special placement (build.js `FEATURE_EMUKEY_APPS=false`). No EmuKey filters, sections or promo copy.
+
+### Current state (2027-01-02, hunt 49)
+
+- **Read first:** dpb1999/claude-memory memory/global-rules.md and memory/remadebyai.md. They win over this file.
+- **main is live: 1,065 listings (595 apps, 470 games).** Hunt 49 added 97 (51 apps, 46 games), the biggest hunt so far. Hunts are still on request only. Notes: project-files/app-hunt/2027-01-02-hunt-49.md.
+- **Google:** 162 of 1,065 listings are open to Google. The 97 new ones stay hidden until they get a review or real quotes. Nobody has searched for coverage of them yet, so they have no `whatPeopleSay` record.
+- **Eclipse Saga, Books One and Two:** the code is MIT, but the art and sounds have their own terms (non-commercial reuse only).
+- **Held, worth another look:** Atlas Daily (no screenshots, and its server sleeps), EdgePad (download still missing), feather-flow (download name not confirmed).
+- The next roundup, if the owner wants one, covers hunts 42 to 49.
 
 ### Current state (2027-01-01, hunt 48)
 
