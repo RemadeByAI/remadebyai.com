@@ -59794,6 +59794,635 @@
           "caption": "A person's page"
         }
       ]
+    },
+    {
+      "name": "Street Food Legends",
+      "slug": "street-food-legends",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by cooking mini-game collections",
+      "description": "Cook Chinese street food in 18 quick mini-games, from hotpot to hand-pulled noodles.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Arcade"
+      ],
+      "url": "https://games.chinastay.org/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Villanelle Studio",
+      "icon": "🍜",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "Pick a stall and cook the dish with your hands: dip the hotpot, pull the noodles, blow on it before you eat. You only see your score once the food is on the plate, and there are 342 titles to unlock.\n\nEach dish comes with a short story about where it is from. It plays in English, Spanish, Japanese and Chinese, with no account needed.",
+      "builtWith": [],
+      "builtWithAI": "Villanelle Studio told us when submitting it (December 2026) that it was made with generative AI coding and asset assistance, then curated and playtested by the studio. The game's site doesn't say how it was built and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "cooking game",
+        "street food game",
+        "browser game",
+        "chinese food",
+        "mini-games"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/street-food-legends/1.webp",
+          "alt": "Street Food Legends: the night market and its stalls",
+          "caption": "The night market and its stalls"
+        },
+        {
+          "src": "/assets/apps/street-food-legends/2.webp",
+          "alt": "Street Food Legends: dipping food in the nine-grid hotpot",
+          "caption": "Dipping food in the nine-grid hotpot"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
+    },
+    {
+      "name": "Peter Pan: The Thread to Neverland",
+      "slug": "peter-pan-thread",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by the story of Peter Pan",
+      "description": "Stitch Peter's shadow back on, then fly over London to Neverland.",
+      "category": "Games",
+      "genres": [
+        "Story and text",
+        "Adventure"
+      ],
+      "url": "https://peterpan.creatorscut.org/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Villanelle Studio",
+      "icon": "🧵",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "A short, pretty retelling of Peter Pan that you play with a finger or a mouse. Sew the shadow to his heel, give him a thimble, then fly over the rooftops towards the second star.\n\nIt plays in English, Spanish, Japanese and Chinese, with no account needed.",
+      "builtWith": [],
+      "builtWithAI": "Villanelle Studio told us when submitting it (December 2026) that it was made with generative AI coding and asset assistance, then curated and playtested by the studio. The game's site doesn't say how it was built and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "peter pan game",
+        "story game",
+        "browser game",
+        "fairy tale",
+        "flying"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/peter-pan-thread/1.webp",
+          "alt": "Peter Pan: The Thread to Neverland: Peter chasing his shadow in the nursery",
+          "caption": "Peter chasing his shadow in the nursery"
+        },
+        {
+          "src": "/assets/apps/peter-pan-thread/2.webp",
+          "alt": "Peter Pan: The Thread to Neverland: Wendy, Peter and the thimble",
+          "caption": "Wendy, Peter and the thimble"
+        },
+        {
+          "src": "/assets/apps/peter-pan-thread/3.webp",
+          "alt": "Peter Pan: The Thread to Neverland: flying over London at night",
+          "caption": "Flying over London at night"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
+    },
+    {
+      "name": "One Breath: The Red Ledger",
+      "slug": "one-breath",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by samurai films",
+      "description": "A samurai story told in five sword fights, where you can slow time to a single breath.",
+      "category": "Games",
+      "genres": [
+        "Action",
+        "Story and text"
+      ],
+      "url": "https://samurai.creatorscut.org/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Villanelle Studio",
+      "icon": "⚔️",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "The magistrate sold your family's name, and at dawn he burns the proof. Fight through the snow in five duels: hold to focus, let go to cut, and turn an arrow back at the archer.\n\nYour choices decide whose names survive. Progress is saved in your browser, and it plays in English, Chinese, Japanese and Spanish.",
+      "builtWith": [],
+      "builtWithAI": "Villanelle Studio told us when submitting it (December 2026) that it was made with generative AI coding and asset assistance, then curated and playtested by the studio. The game's site doesn't say how it was built and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "samurai game",
+        "sword fighting",
+        "browser game",
+        "story game",
+        "duel"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/one-breath/1.webp",
+          "alt": "One Breath: The Red Ledger: the title screen",
+          "caption": "The title screen"
+        },
+        {
+          "src": "/assets/apps/one-breath/2.webp",
+          "alt": "One Breath: The Red Ledger: a fight in the paper house",
+          "caption": "A fight in the paper house"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
+    },
+    {
+      "name": "Oz: The Road Home",
+      "slug": "oz-road-home",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by The Wonderful Wizard of Oz",
+      "description": "Build the yellow brick road and help Dorothy get home, in nine short 3D chapters.",
+      "category": "Games",
+      "genres": [
+        "Adventure",
+        "Puzzle"
+      ],
+      "url": "https://oz.creatorscut.org/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Villanelle Studio",
+      "icon": "🌪️",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "Start in the cyclone, where you drag golden bricks into place to catch Toto. Then follow the road through nine chapters of the story, silver shoes included.\n\nIt uses a mouse, a finger or the arrow keys, and plays in English and Chinese. There is no account to make.",
+      "builtWith": [],
+      "builtWithAI": "Villanelle Studio told us when submitting it (December 2026) that it was made with generative AI coding and asset assistance, then curated and playtested by the studio. The game's site doesn't say how it was built and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "wizard of oz game",
+        "story game",
+        "3d browser game",
+        "dorothy",
+        "puzzle"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/oz-road-home/1.webp",
+          "alt": "Oz: The Road Home: building the golden road to Toto",
+          "caption": "Building the golden road to Toto"
+        },
+        {
+          "src": "/assets/apps/oz-road-home/2.webp",
+          "alt": "Oz: The Road Home: Dorothy catches Toto",
+          "caption": "Dorothy catches Toto"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
+    },
+    {
+      "name": "The Christmas Tree: Draw Me Home",
+      "slug": "christmas-tree",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by snow globes and tree ornaments",
+      "description": "Draw a trail for a sleigh inside a snow globe, then hang it on the tree.",
+      "category": "Games",
+      "genres": [
+        "Cozy and relaxing"
+      ],
+      "url": "https://christmas.creatorscut.org/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Villanelle Studio",
+      "icon": "🎄",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "Draw a line through the sky and the sleigh follows it home to the cottage. When it lands, you get to hang the globe on a glowing Christmas tree.\n\nIt takes a few minutes, and there are small secrets to find if you poke around. It is free, with no account.",
+      "builtWith": [],
+      "builtWithAI": "Villanelle Studio told us when submitting it (December 2026) that it was made with generative AI coding and asset assistance, then curated and playtested by the studio. The game's site doesn't say how it was built and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "christmas game",
+        "snow globe",
+        "cozy game",
+        "browser game",
+        "drawing"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/christmas-tree/1.webp",
+          "alt": "The Christmas Tree: Draw Me Home: the snow globe",
+          "caption": "The snow globe"
+        },
+        {
+          "src": "/assets/apps/christmas-tree/2.webp",
+          "alt": "The Christmas Tree: Draw Me Home: the sleigh ride to the cottage",
+          "caption": "The sleigh ride to the cottage"
+        },
+        {
+          "src": "/assets/apps/christmas-tree/3.webp",
+          "alt": "The Christmas Tree: Draw Me Home: the tree by the fire",
+          "caption": "The tree by the fire"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
+    },
+    {
+      "name": "How Hard Can It Be?",
+      "slug": "how-hard-can-it-be",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by WarioWare and old arcade cabinets",
+      "description": "An arcade machine with 17 tiny, silly games, starting with a cat that pushes things off a desk.",
+      "category": "Games",
+      "genres": [
+        "Arcade"
+      ],
+      "url": "https://arcade.creatorscut.org/",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Villanelle Studio",
+      "icon": "🕹️",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "Put in a pretend coin and pick a game. In Cat Damage you shove a laptop off the desk while the owner sleeps, in Claw Back you go for the right toy, and there are 15 more.\n\nThere is also a story mode called After Hours. It works with touch, mouse or keyboard, and the coins are never real money.",
+      "builtWith": [],
+      "builtWithAI": "Villanelle Studio told us when submitting it (December 2026) that it was made with generative AI coding and asset assistance, then curated and playtested by the studio. The game's site doesn't say how it was built and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "arcade games",
+        "mini-games",
+        "cat game",
+        "pixel art",
+        "browser game"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/how-hard-can-it-be/1.webp",
+          "alt": "How Hard Can It Be?: the arcade cabinet",
+          "caption": "The arcade cabinet"
+        },
+        {
+          "src": "/assets/apps/how-hard-can-it-be/2.webp",
+          "alt": "How Hard Can It Be?: Cat Damage",
+          "caption": "Cat Damage"
+        },
+        {
+          "src": "/assets/apps/how-hard-can-it-be/3.webp",
+          "alt": "How Hard Can It Be?: Claw Back",
+          "caption": "Claw Back"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
+    },
+    {
+      "name": "Mosquito Simulator",
+      "slug": "mosquito-simulator",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by Mister Mosquito",
+      "description": "Be the mosquito at a backyard party, and drink up before someone swats you.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "Action"
+      ],
+      "url": "https://stuffthatslaps.com/games/mosquito-simulator",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Stuff That Slaps",
+      "icon": "🦟",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "Fly around a 3D backyard at dusk, pick a guest, and land where they won't notice. Drink enough and you open up new places, all the way to sunrise.\n\nThere are four ways to play, including a calm one where you just fly. It is free, with no ads and no account.",
+      "builtWith": [],
+      "builtWithAI": "Stuff That Slaps says on its site that the code, the physics, and a lot of the art and sound get made by going back and forth with AI. It doesn't name the tool, and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "mosquito game",
+        "insect game",
+        "3d browser game",
+        "funny games",
+        "simulator"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/mosquito-simulator/1.webp",
+          "alt": "Mosquito Simulator: the title screen and game modes",
+          "caption": "The title screen and game modes"
+        },
+        {
+          "src": "/assets/apps/mosquito-simulator/2.webp",
+          "alt": "Mosquito Simulator: flying over the lawn at the cookout",
+          "caption": "Flying over the lawn at the cookout"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
+    },
+    {
+      "name": "Frozen Fairways",
+      "slug": "frozen-fairways",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by golf games",
+      "description": "Play golf on ice with a hockey stick and a puck.",
+      "category": "Games",
+      "genres": [
+        "Sports"
+      ],
+      "url": "https://stuffthatslaps.com/games/frozen-fairways",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Stuff That Slaps",
+      "icon": "🏒",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "It has golf rules, but you hit a puck down a frozen lake. There are four nine-hole courses in Canada, including Lake Louise and the Rideau Canal.\n\nPlay on your own or enter a tournament against 11 computer players. It is free, with no ads and no account.",
+      "builtWith": [],
+      "builtWithAI": "Stuff That Slaps says on its site that the code, the physics, and a lot of the art and sound get made by going back and forth with AI. It doesn't name the tool, and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "golf game",
+        "hockey game",
+        "ice",
+        "3d browser game",
+        "sports"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/frozen-fairways/1.webp",
+          "alt": "Frozen Fairways: choosing a course",
+          "caption": "Choosing a course"
+        },
+        {
+          "src": "/assets/apps/frozen-fairways/2.webp",
+          "alt": "Frozen Fairways: the first hole at Lake Louise",
+          "caption": "The first hole at Lake Louise"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
+    },
+    {
+      "name": "Curb Appeal",
+      "slug": "curb-appeal",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by parking games",
+      "description": "Parallel park cars, buses, a boat and a giant hot dog while three judges watch.",
+      "category": "Games",
+      "genres": [
+        "Racing and driving",
+        "Simulation"
+      ],
+      "url": "https://stuffthatslaps.com/games/curb-appeal",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Stuff That Slaps",
+      "icon": "🅿️",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "Back into the space without hitting anything, and three judges in lawn chairs give you a score. It starts with a small car and works up to limos, a tank and a giant hot dog.\n\nThere are 36 spots in six neighborhoods, plus a new spot every day. Hints show you how to park if you never learned. It is free, with no ads and no account.",
+      "builtWith": [],
+      "builtWithAI": "Stuff That Slaps says on its site that the code, the physics, and a lot of the art and sound get made by going back and forth with AI. It doesn't name the tool, and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "parking game",
+        "driving game",
+        "parallel parking",
+        "3d browser game",
+        "funny games"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/curb-appeal/1.webp",
+          "alt": "Curb Appeal: the judges and the career menu",
+          "caption": "The judges and the career menu"
+        },
+        {
+          "src": "/assets/apps/curb-appeal/2.webp",
+          "alt": "Curb Appeal: lining up with the front car",
+          "caption": "Lining up with the front car"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
+    },
+    {
+      "name": "TOCK",
+      "slug": "tock",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by arcade survival games",
+      "description": "You are an alarm clock with ten seconds to live. Smash gremlins to get more time.",
+      "category": "Games",
+      "genres": [
+        "Arcade",
+        "Action"
+      ],
+      "url": "https://stuffthatslaps.com/games/tock",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Stuff That Slaps",
+      "icon": "⏰",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "The countdown is your health. Run around the table as a little wind-up clock and smash the gremlins, because each one gives you a bit more time.\n\nPlay with a mouse, a keyboard or a finger. It is free, with no ads and no account.",
+      "builtWith": [],
+      "builtWithAI": "Stuff That Slaps says on its site that the code, the physics, and a lot of the art and sound get made by going back and forth with AI. It doesn't name the tool, and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "arcade game",
+        "survival game",
+        "clock",
+        "browser game",
+        "quick games"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/tock/1.webp",
+          "alt": "TOCK: the start screen",
+          "caption": "The start screen"
+        },
+        {
+          "src": "/assets/apps/tock/2.webp",
+          "alt": "TOCK: smashing gremlins with five seconds left",
+          "caption": "Smashing gremlins with five seconds left"
+        },
+        {
+          "src": "/assets/apps/tock/3.webp",
+          "alt": "TOCK: nearly out of time",
+          "caption": "Nearly out of time"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
+    },
+    {
+      "name": "TRACK ATTACK",
+      "slug": "track-attack",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by Track & Field",
+      "description": "Run a 100 meter race as a cheetah, a bull, a robot vacuum and more.",
+      "category": "Games",
+      "genres": [
+        "Sports",
+        "Arcade"
+      ],
+      "url": "https://stuffthatslaps.com/games/track-attack",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Stuff That Slaps",
+      "icon": "🏃",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "Tap left and right in rhythm to run. Go too fast and you stumble, so it is about timing, not mashing keys.\n\nPick from five racers, and throw a banana at whoever is in front. A race takes seconds. It is free, with no ads and no account.",
+      "builtWith": [],
+      "builtWithAI": "Stuff That Slaps says on its site that the code, the physics, and a lot of the art and sound get made by going back and forth with AI. It doesn't name the tool, and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "running game",
+        "track and field",
+        "rhythm game",
+        "browser game",
+        "funny games"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/track-attack/1.webp",
+          "alt": "TRACK ATTACK: the runners at the start line",
+          "caption": "The runners at the start line"
+        },
+        {
+          "src": "/assets/apps/track-attack/2.webp",
+          "alt": "TRACK ATTACK: out of the blocks",
+          "caption": "Out of the blocks"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
+    },
+    {
+      "name": "Go Viral Kit",
+      "slug": "go-viral-kit",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Alternative to InVideo AI",
+      "description": "Type a topic and get a narrated video with 3D scenes, music and captions.",
+      "category": "Video",
+      "url": "https://goviralkit.com",
+      "linkText": "Visit site",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "price": "Paid: US$79 once for the first 10 buyers, then US$99",
+      "license": "Proprietary",
+      "maker": "Go Viral Kit",
+      "icon": "🎬",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "Go Viral Kit runs on your own computer. Give it a topic and it writes the script, records a voice, builds a 3D scene and adds music and captions. The maker says a 20-second video took about 10 minutes on a test PC.\n\nYou also need a paid Claude or ChatGPT plan, about US$20 a month, plus Chrome or Edge and 3 GB of free space. All sales are final, so try the online demo first. We looked at the site but did not buy the kit.",
+      "builtWith": [
+        "claude"
+      ],
+      "builtWithAI": "The maker told us when submitting it (December 2026) that they used Claude Code to build the desktop software. The site doesn't say how the software was built and the code is closed, so we could not check this ourselves.",
+      "aiLevel": "AI-built",
+      "keywords": [
+        "faceless video maker",
+        "ai video",
+        "youtube shorts",
+        "text to video",
+        "invideo alternative"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/go-viral-kit/1.webp",
+          "alt": "Go Viral Kit: the home page",
+          "caption": "The home page"
+        },
+        {
+          "src": "/assets/apps/go-viral-kit/2.webp",
+          "alt": "Go Viral Kit: the walkthrough of making a video",
+          "caption": "The walkthrough of making a video"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "none": true
+      }
     }
   ]
 }
