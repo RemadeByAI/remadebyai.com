@@ -1145,7 +1145,7 @@ const NEWS_DIR = 'articles';
 const NEWS_TZ = 'America/Chicago';
 const AUTHORS = {
   editor: { name: 'Dennis Baker', role: 'Editor', slug: 'dennis-baker', type: 'Person',
-    bio: 'Dennis Baker edits RemadeByAI. He finds, installs and checks every app and game in the directory, and writes the news and weekly roundups. He also runs EmuKey LLC, which owns the site.' },
+    bio: 'Dennis Baker edits RemadeByAI. The job covers the directory, where every listing is checked against our rules, plus the news and weekly roundups. Dennis also runs EmuKey LLC, which owns the site.' },
 };
 const PUBLISHER = {
   '@type': 'NewsMediaOrganization', '@id': `${SITE}/#publisher`, name: 'RemadeByAI', url: `${SITE}/`,
