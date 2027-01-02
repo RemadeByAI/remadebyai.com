@@ -580,7 +580,8 @@ html[data-theme="light"] .feature-art .art-label { color: #2d6a22; }
 .article-part li + li { margin-top: 8px; }
 .article-part .prose > * + * { margin-top: 12px; }
 .article-title a { color: inherit; text-decoration: underline; text-decoration-color: var(--green); text-decoration-thickness: .07em; text-underline-offset: .1em; }
-.article-title a:hover { color: var(--green); }
+.article-dek a { color: inherit; text-decoration: underline; text-decoration-color: var(--green); text-underline-offset: .18em; }
+.article-title a:hover, .article-dek a:hover { color: var(--green); }
 .article-part li.in-headline { position: relative; list-style: none; }
 .article-part li.in-headline::before { content: "★" / ""; position: absolute; left: -1.12em; top: .02em; color: var(--green); font-size: 1.5em; line-height: 1; }
 .article-part li.in-headline > a:first-child { font-weight: 800; }

@@ -2,6 +2,7 @@
 title: "386 new AI-built apps and games, from a phone made for a grandmother to a newspaper that changes the world"
 description: Since the December 22 roundup, RemadeByAI added 207 apps and 179 games and passed 1,000 listings. Here are the ones worth trying first, from AbueloOS and Floorcery to Ikar and We Regret the Eel.
 titleLinks: phone=/apps/abueloos/, newspaper=/apps/we-regret-the-eel/
+introLinks: AbueloOS=/apps/abueloos/, Floorcery=/apps/floorcery/, Ikar=/apps/ikar/, We Regret the Eel=/apps/we-regret-the-eel/
 published: 2027-01-01T23:07:15-06:00
 section: Weekly roundup
 image: /assets/news/new-this-week-2027-01-01/lead.jpg
@@ -11,7 +12,7 @@ tags: weekly roundup, AI-built apps, AI-built games, new listings
 ---
 RemadeByAI has added 386 listings since our [last roundup](/news/new-this-week-2026-12-22/) on December 22: 207 apps and 179 games. That took the directory past 1,000. It now has 1,065 listings, 470 of them games. For each one we read the project page and, where the code is public, the license and the code history, and there has to be visible evidence that AI wrote much or all of it. We have not installed and tested every app, so treat the list as a starting point, not as reviews.
 
-Almost everything here costs nothing. The two exceptions are ToolsPad, which has paid plans, and VibeSDR, which is free on Android but was $2.99 on the App Store when we checked. 323 of the 386 have open source code, 228 of those under the plain MIT license. Web is the biggest platform (223 listings), then Windows (113), macOS (89), Linux (72), Android (42) and iOS (6). Claude is named for 338 of them and OpenAI's Codex for 53, with some using both. Thirteen don't name the AI tool.
+Almost everything here costs nothing. The two exceptions are [ToolsPad](/apps/toolspad/), which has paid plans, and [VibeSDR](/apps/vibesdr/), which is free on Android but was $2.99 on the App Store when we checked. 323 of the 386 have open source code, 228 of those under the plain MIT license. Web is the biggest platform (223 listings), then Windows (113), macOS (89), Linux (72), Android (42) and iOS (6). Claude is named for 338 of them and OpenAI's Codex for 53, with some using both. Thirteen don't name the AI tool.
 
 357 of the new listings are **AI-built** (AI wrote most or all of the code). The other 29 are **AI-assisted** (a person wrote much of it with AI help). How we decide is on the [editorial policy](/editorial/#ai-level) page.
 

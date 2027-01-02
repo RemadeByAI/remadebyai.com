@@ -1,6 +1,8 @@
 ---
 title: "New this week: 67 AI-built apps and games, from an open source Skydive rival to a jet flight through oil paintings"
 description: From Saturday, December 19 to Tuesday, December 22, RemadeByAI added 41 apps and 26 games. Here are the ones worth trying first, from Opensky and Pagefern to Black Ice and Low Sun.
+titleLinks: open source Skydive rival=/apps/opensky/, jet flight=/apps/low-sun/
+introLinks: Opensky=/apps/opensky/, Pagefern=/apps/pagefern/, Black Ice=/apps/black-ice/, Low Sun=/apps/low-sun/
 published: 2026-12-22T02:16:00-06:00
 section: Weekly roundup
 image: /assets/news/new-this-week-2026-12-22/lead.jpg
@@ -10,13 +12,13 @@ tags: weekly roundup, AI-built apps, AI-built games, new listings
 ---
 RemadeByAI added 67 listings from Saturday, December 19 to Tuesday, December 22: 41 apps and 26 games. The directory now has 679 listings, 291 of them games. For each one we read the project page, the license and the code history, and there has to be visible evidence that AI wrote much or all of it. We also checked that the browser games open. We have not installed and tested every app, so treat the list as a starting point, not as reviews.
 
-Almost all of them cost nothing. The one paid game is Torment Aliens, at $2.90. Rift is free for personal use only, and Readback is free unless you play it by voice. 46 of the 67 are open source, 28 of those under the plain MIT license. Web is the biggest platform (32 listings), then Windows (25), macOS (17), Linux (11), Android (9) and iOS (1). Claude is named for 57 of them and OpenAI's Codex for 9, with some using both. Six makers say AI wrote the code without naming the tool.
+Almost all of them cost nothing. The one paid game is [Torment Aliens](/apps/torment-aliens/), at $2.90. [Rift](/apps/rift/) is free for personal use only, and [Readback](/apps/readback/) is free unless you play it by voice. 46 of the 67 are open source, 28 of those under the plain MIT license. Web is the biggest platform (32 listings), then Windows (25), macOS (17), Linux (11), Android (9) and iOS (1). Claude is named for 57 of them and OpenAI's Codex for 9, with some using both. Six makers say AI wrote the code without naming the tool.
 
-63 of the new listings are **AI-built** (AI wrote most or all of the code). Four are **AI-assisted** (a person wrote much of it with AI help): Ghorofa, Glimmer Isles, Lectoscan and Task Manager for Mac. How we decide is on the [editorial policy](/editorial/#ai-level) page.
+63 of the new listings are **AI-built** (AI wrote most or all of the code). Four are **AI-assisted** (a person wrote much of it with AI help): [Ghorofa](/apps/ghorofa/), [Glimmer Isles](/apps/glimmer-isles/), [Lectoscan](/apps/lectoscan/) and [Task Manager for Mac](/apps/task-manager-for-mac/). How we decide is on the [editorial policy](/editorial/#ai-level) page.
 
 ## Apps worth trying first
 
-- [Opensky](/apps/opensky/) is a free, open source answer to OpenAI Skydive: an AI agent for Mac, Windows and Linux that opens apps, clicks and types when you ask by voice or text. It can also run on a model kept on your own computer.
+- ★ [Opensky](/apps/opensky/) is a free, open source answer to OpenAI Skydive: an AI agent for Mac, Windows and Linux that opens apps, clicks and types when you ask by voice or text. It can also run on a model kept on your own computer.
 - [Pagefern](/apps/pagefern/) edits the text already in a PDF, and also signs, redacts, fills in forms and shrinks scans, all offline.
 - [Pieria](/apps/pieria/) turns a TV, monitor or e-ink panel into a museum wall with 2,800 public-domain works, using a Raspberry Pi or Docker.
 - [Stemmly](/apps/stemmly/) opens family tree files from MyHeritage or Ancestry and keeps your family history on your own computer.
@@ -32,7 +34,7 @@ The oddest find is [Disc Diffraction Studio](/apps/disc-diffraction-studio/), wh
 ## Games worth playing first
 
 - [Black Ice](/apps/black-ice/) is a quiet winter walk through a snowy village, following a fox made of northern lights.
-- [Low Sun](/apps/low-sun/) flies a jet through islands, canyons and fjords that look like oil paintings.
+- ★ [Low Sun](/apps/low-sun/) flies a jet through islands, canyons and fjords that look like oil paintings.
 - [Vigil of Ash](/apps/vigil-of-ash/) is a dark fantasy action RPG with parries, bosses, 92 interiors and a ship to sail.
 - [Undelivered](/apps/undelivered/) gives you one night to deliver seven letters that never arrived, by jumping, gliding and finally flying.
 - [Tin Canon](/apps/tin-canon/) is a puzzle game where you work together with echoes of your own earlier moves.

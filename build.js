@@ -1138,6 +1138,7 @@ ${items.map(i => i.xml).join('\n')}
 //   image + imageAlt (lead picture, ideally 1200 px wide or more), heroImage: true (show it at the top),
 //   tags (comma separated), disclosure (optional line shown above the article),
 //   titleLinks (optional: words in the title that link to a page, e.g. phone=/apps/abueloos/, newspaper=/apps/we-regret-the-eel/),
+//   introLinks (optional: the same for the apps named in the description, which is the line under the title),
 //   canonical (optional: another address that is the original; leave it out when remadebyai.com is the original).
 // The body supports ## and ### headings, paragraphs, "- " lists, "> " quotes, images on their own line
 // ![alt](/assets/news/x/pic.png), [links](/apps/x/), **bold**, *italic* and `code`.
@@ -1233,12 +1234,12 @@ function loadArticles() {
 // "November 29, 2026, 6:00 PM CST" in the editor's time zone (Central).
 const newsDate = iso => new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: NEWS_TZ });
 const newsTime = iso => new Date(iso).toLocaleString('en-US', { year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: NEWS_TZ, timeZoneName: 'short' });
-// The title for the article's own page, with the words named in titleLinks turned into links.
-const titleHtml = a => (a.titleLinks || '').split(',').map(x => x.trim()).filter(Boolean).reduce((html, pair) => {
+// The title and the line under it for the article's own page, with the words named in titleLinks and introLinks turned into links.
+const linkWords = (a, text, field) => (a[field] || '').split(',').map(x => x.trim()).filter(Boolean).reduce((html, pair) => {
   const [word, url] = pair.split('=').map(x => x.trim());
-  if (!html.includes(esc(word))) { console.error(`${NEWS_DIR}/${a.slug}.md: titleLinks word "${word}" is not in the title.`); process.exit(1); }
+  if (!html.includes(esc(word))) { console.error(`${NEWS_DIR}/${a.slug}.md: ${field} word "${word}" is not in the text.`); process.exit(1); }
   return html.replace(esc(word), `<a href="${esc(url)}">${esc(word)}</a>`);
-}, esc(a.title));
+}, esc(text));
 const articleUrl = a => `/news/${a.slug}/`;
 const absUrl = u => /^https?:/.test(u) ? u : SITE + u;
 function byline(a, { link = true } = {}) {
@@ -1286,8 +1287,8 @@ function articlePage(a, all) {
   <header class="article-head${a.heroImage ? ' with-image' : ''}">
     <div class="article-head-text">
       <p class="section-label">✦ ${esc(a.section || 'News')}</p>
-      <h1 class="article-title" id="article-title">${titleHtml(a)}</h1>
-      <p class="article-dek">${esc(a.description)}</p>
+      <h1 class="article-title" id="article-title">${linkWords(a, a.title, 'titleLinks')}</h1>
+      <p class="article-dek">${linkWords(a, a.description, 'introLinks')}</p>
       ${byline(a)}
       ${a.disclosure ? `<p class="article-disclosure"><strong>Disclosure:</strong> ${inlineMd(a.disclosure)}</p>` : ''}
     </div>

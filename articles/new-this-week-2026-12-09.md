@@ -1,6 +1,8 @@
 ---
 title: "New this week: 84 AI-built apps and games, from free file recovery to a ski mountain that never ends"
 description: From Monday, December 7 to Wednesday, December 9, RemadeByAI added 49 apps and 35 games. Here are the ones worth trying first, from OpenRecover and StellarVisor to Cold Smoke and Michi-Neko.
+titleLinks: free file recovery=/apps/openrecover/, ski mountain=/apps/cold-smoke/
+introLinks: OpenRecover=/apps/openrecover/, StellarVisor=/apps/stellarvisor/, Cold Smoke=/apps/cold-smoke/, Michi-Neko=/apps/michi-neko/
 published: 2026-12-09T17:50:00-06:00
 section: Weekly roundup
 image: /assets/news/new-this-week-2026-12-09/lead.jpg
@@ -14,7 +16,7 @@ All 84 are free, and most are open source (47 use the MIT license). Web is the b
 
 ## Apps worth trying first
 
-- [OpenRecover](/apps/openrecover/) is free, open-source file recovery for SSDs, hard drives, USB sticks, SD cards and disk images, with no size limit or paywall.
+- ★ [OpenRecover](/apps/openrecover/) is free, open-source file recovery for SSDs, hard drives, USB sticks, SD cards and disk images, with no size limit or paywall.
 - [StellarVisor](/apps/stellarvisor/) is one light reader and editor for more than 350 file types: PDFs you can edit and sign, Word documents, Markdown, ebooks and more.
 - [Scrift](/apps/scrift/) is a writing app for papers and theses that edits like Word and typesets like LaTeX.
 - [NekoDrop](/apps/nekodrop/) sends and receives AirDrop on a Windows laptop.
@@ -27,7 +29,7 @@ Utilities led the apps again (11), followed by graphics (5) and audio (4).
 
 ## Games worth playing first
 
-- [Cold Smoke](/apps/cold-smoke/) is an endless ski mountain that never repeats, from morning to aurora night, in one HTML file.
+- ★ [Cold Smoke](/apps/cold-smoke/) is an endless ski mountain that never repeats, from morning to aurora night, in one HTML file.
 - [Michi-Neko: The Cat Philosopher's Path](/apps/michi-neko/) lets you wander a sunlit Kyoto valley as a tabby cat, with no enemies and no timer.
 - [San Pietro 1:1](/apps/san-pietro-1-1/) recreates a Sardinian island at full scale in your browser from real LiDAR terrain and photos.
 - [trainsworld](/apps/trainsworld/) has you lay track on a real world map and watch who rides your trains and who takes the car.

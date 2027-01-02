@@ -1,6 +1,8 @@
 ---
 title: "New this week: 52 AI-built apps and games, from a OneNote you keep on your own disk to a Wild West you can ride across"
 description: From Thursday, December 10 to Saturday, December 12, RemadeByAI added 24 apps and 28 games. Here are the ones worth trying first, from NoteCraft and DroidExtend to Frontier and Lantern & Loam.
+titleLinks: OneNote=/apps/notecraft/, Wild West=/apps/frontier-wild-west/
+introLinks: NoteCraft=/apps/notecraft/, DroidExtend=/apps/droidextend/, Frontier=/apps/frontier-wild-west/, Lantern & Loam=/apps/lantern-and-loam/
 published: 2026-12-12T23:26:00-06:00
 section: Weekly roundup
 image: /assets/news/new-this-week-2026-12-12/lead.jpg
@@ -10,11 +12,11 @@ tags: weekly roundup, AI-built apps, AI-built games, new listings
 ---
 RemadeByAI added 52 listings from Thursday, December 10 to Saturday, December 12: 24 apps and 28 games. The directory now has 573 listings, 245 of them games. Each one was checked by hand: it has to work today, and there has to be visible evidence that it was built mostly with AI.
 
-All but one are free (three ask you to pay what you want), and 29 are open source, most of them under the MIT license. Web is the biggest platform by far (33 of this week's listings), followed by Windows and macOS (12 each) and Linux (10). Claude wrote most of this week's code: 37 of the 52 list it as their main tool, and one, Amberwick Farm, was built entirely by a local model running on the maker's own computer. You can now browse every listing by the tool that built it on the new [Built with](/built-with/) pages.
+All but one are free (three ask you to pay what you want), and 29 are open source, most of them under the MIT license. Web is the biggest platform by far (33 of this week's listings), followed by Windows and macOS (12 each) and Linux (10). Claude wrote most of this week's code: 37 of the 52 list it as their main tool, and one, [Amberwick Farm](/apps/amberwick-farm/), was built entirely by a local model running on the maker's own computer. You can now browse every listing by the tool that built it on the new [Built with](/built-with/) pages.
 
 ## Apps worth trying first
 
-- [NoteCraft](/apps/notecraft/) recreates the OneNote notebook, with notebooks, sections and pages, but keeps everything as ordinary files on your own disk.
+- ★ [NoteCraft](/apps/notecraft/) recreates the OneNote notebook, with notebooks, sections and pages, but keeps everything as ordinary files on your own disk.
 - [DroidExtend](/apps/droidextend/) turns an Android phone or tablet into a real second screen for Windows over one USB cable: an extended desktop, not a mirror.
 - [Aru](/apps/aru/) adds a hover notch to Windows and Mac with your next meeting, unread mail, timers and music in one place.
 - [Scan Station](/apps/scan-station/) scans paper through any SANE scanner, lets you tidy the pages, and sends each document to Paperless-ngx as one PDF.
@@ -27,7 +29,7 @@ Utilities led the apps (5), then productivity (4), with graphics, video, audio, 
 
 ## Games worth playing first
 
-- [Frontier](/apps/frontier-wild-west/) is a 3D Old West sandbox with a 40 by 25 km world, 20 settlements, horses, wagons and gold panning.
+- ★ [Frontier](/apps/frontier-wild-west/) is a 3D Old West sandbox with a 40 by 25 km world, 20 settlements, horses, wagons and gold panning.
 - [Lantern & Loam](/apps/lantern-and-loam/) has you restore an overgrown terrace farm, grow tea and rice, and relight nine stone lanterns in a misty mountain village.
 - [Genomeia](/apps/genomeia/) is a biology sandbox: build an organism cell by cell, wire its nerves and watch it swim and feed under a microscope.
 - [IronOS](/apps/ironos/) boots an imaginary retro PC with a BIOS screen, 27 programs, a built-in web browser and quests to find.

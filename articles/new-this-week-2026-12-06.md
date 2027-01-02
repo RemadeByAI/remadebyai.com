@@ -1,6 +1,8 @@
 ---
 title: "New this week: 75 AI-built apps and games, from a native VS Code rebuild to a 3D strategy game in your browser"
 description: The week of November 30 to December 6 added 45 apps and 30 games to RemadeByAI. Here are the ones worth trying first, from Exo and RustyFiles to Four Ages and Saltwater Days.
+titleLinks: native VS Code rebuild=/apps/vscrs/, 3D strategy game=/apps/four-ages/
+introLinks: Exo=/apps/exo/, RustyFiles=/apps/rustyfiles/, Four Ages=/apps/four-ages/, Saltwater Days=/apps/saltwater-days/
 published: 2026-12-05T16:12:00-06:00
 section: Weekly roundup
 image: /assets/news/new-this-week-2026-12-06/lead.jpg
@@ -15,7 +17,7 @@ All 75 are free, and most are open source (40 use the MIT license). Web is again
 ## Apps worth trying first
 
 - [Exo](/apps/exo/) is a fast, native Gmail and Outlook client for the Mac in the style of Superhuman, talking to Google and Microsoft directly with no servers in between.
-- [Vscrs](/apps/vscrs/) rebuilds VS Code as a native Rust app, with the same look, keys, settings and extensions.
+- ★ [Vscrs](/apps/vscrs/) rebuilds VS Code as a native Rust app, with the same look, keys, settings and extensions.
 - [RustyFiles](/apps/rustyfiles/) is a file manager for Windows and macOS that never freezes, with tabs, dual panes and archives you open like folders.
 - [AnvilCAD](/apps/anvilcad/) is free parametric 3D CAD with a SolidWorks-style workflow, for Windows, macOS and Linux.
 - [DriveCraft](/apps/drivecraft/) syncs OneDrive, Dropbox, Box, iCloud Drive, MEGA, Nextcloud and more from one small, private app.
@@ -27,7 +29,7 @@ Utilities led the apps by a wide margin (15), followed by developer tools, 3D an
 
 ## Games worth playing first
 
-- [Four Ages](/apps/four-ages/) is a 3D real-time strategy game in the browser: gather, advance through four ages and beat up to three computer opponents.
+- ★ [Four Ages](/apps/four-ages/) is a 3D real-time strategy game in the browser: gather, advance through four ages and beat up to three computer opponents.
 - [Saltwater Days](/apps/saltwater-days/) is a first-person island survival game: gather, craft, sail and dive to reopen a lost shipping route.
 - [Clanbound](/apps/clanbound/) is a fantasy roguelike deckbuilder with 10 heroes and three acts to the final boss.
 - [Do Not Feed the Kea](/apps/do-not-feed-the-kea/) is a deadpan New Zealand comedy shooter: keep kea and possums off three stranded campervans with a leaf blower.

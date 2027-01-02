@@ -1,6 +1,8 @@
 ---
 title: "New this week: 192 AI-built apps and games, from a free Acrobat Pro rival to a 4X with press"
 description: The week of November 23 to 29 added 117 apps and 75 games to RemadeByAI. Here are the ones worth trying first, from PDF4Free and Zigzag to Legatum and Dustfall.
+titleLinks: free Acrobat Pro rival=/apps/pdf4free/, 4X with press=/apps/legatum/
+introLinks: PDF4Free=/apps/pdf4free/, Zigzag=/apps/zigzag/, Legatum=/apps/legatum/, Dustfall=/apps/dustfall/
 published: 2026-11-29T17:08:00-06:00
 section: Weekly roundup
 image: /assets/news/new-this-week-2026-11-29/lead.jpg
@@ -14,7 +16,7 @@ Most of them (182) are free, and 169 are open source. Web is still the biggest p
 
 ## Apps worth trying first
 
-- [PDF4Free](/apps/pdf4free/) is a free Windows PDF editor modelled on Acrobat Pro's tool set: edit, comment, OCR, fill and design forms, redact and sign.
+- ★ [PDF4Free](/apps/pdf4free/) is a free Windows PDF editor modelled on Acrobat Pro's tool set: edit, comment, OCR, fill and design forms, redact and sign.
 - [Zigzag](/apps/zigzag/) is a small native Mac browser for people leaving Arc, on Safari's WebKit engine, that still installs Chrome Web Store extensions.
 - [Tolaria](/apps/tolaria/) keeps an Obsidian-style knowledge base as plain Markdown files, with every vault a git repo.
 - [Compositor](/apps/compositor/) is a free, native Mac image editor with a Photoshop-style workflow of layers, masks and adjustment layers.
@@ -27,7 +29,7 @@ Utilities led the apps (24), then productivity and audio (12 each) and graphics 
 
 ## Games worth playing first
 
-- [Legatum](/apps/legatum/) is a historical 4X on a hex map where every empire plans its turn at the same time.
+- ★ [Legatum](/apps/legatum/) is a historical 4X on a hex map where every empire plans its turn at the same time.
 - [Dustfall](/apps/dustfall/) is an original open-world western in your browser: ride, hunt, fish, play blackjack and settle an old score over six chapters.
 - [Wild Fields 1648](/apps/wild-fields-1648/) is a real-time strategy game on the Ukrainian steppe: raise a Cossack town, train an army and beat the AI.
 - [Cayley](/apps/cayley/) is a browser flight simulator with real wing and propeller physics, nine real aircraft and live weather.
