@@ -1,6 +1,7 @@
 ---
 title: "386 new AI-built apps and games, from a phone made for a grandmother to a newspaper that changes the world"
 description: Since the December 22 roundup, RemadeByAI added 207 apps and 179 games and passed 1,000 listings. Here are the ones worth trying first, from AbueloOS and Floorcery to Ikar and We Regret the Eel.
+titleLinks: phone=/apps/abueloos/, newspaper=/apps/we-regret-the-eel/
 published: 2027-01-01T23:07:15-06:00
 section: Weekly roundup
 image: /assets/news/new-this-week-2027-01-01/lead.jpg
@@ -16,7 +17,7 @@ Almost everything here costs nothing. The two exceptions are ToolsPad, which has
 
 ## Apps worth trying first
 
-- [AbueloOS](/apps/abueloos/) turns an Android phone into big family photos that call with one tap. The makers built it for their own grandmother. It is in Spanish and Italian.
+- ★ [AbueloOS](/apps/abueloos/) turns an Android phone into big family photos that call with one tap. The makers built it for their own grandmother. It is in Spanish and Italian.
 - [DocuView](/apps/docuview/) opens 54 kinds of files, from PDF and Word to e-books and source code, without uploading anything.
 - [Floorcery](/apps/floorcery/) lets you draw your home to scale in the browser, furnish it with real products and walk through it in 3D.
 - [CircuitPlan](/apps/circuitplan/) turns a photo of a circuit diagram into a 3D breadboard build, one part at a time.
@@ -31,7 +32,7 @@ A surprising number of makers are connecting Apple devices to everything else. [
 
 ## Games worth playing first
 
-- [We Regret the Eel](/apps/we-regret-the-eel/) makes you the editor of a small-town newspaper where whatever you print comes true.
+- ★ [We Regret the Eel](/apps/we-regret-the-eel/) makes you the editor of a small-town newspaper where whatever you print comes true.
 - [Ikar](/apps/ikar/) is a flight simulator over the whole Earth in a browser tab, with 110 aircraft and helicopters.
 - [Paper Prix](/apps/paper-prix/) turns one pencil loop into a 3D race track with seven rivals on it.
 - [Skyhold](/apps/skyhold/) asks you to build a town on a floating island that tips under the weight of each house.

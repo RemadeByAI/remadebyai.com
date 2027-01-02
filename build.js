@@ -1137,9 +1137,11 @@ ${items.map(i => i.xml).join('\n')}
 //   updated (optional, same format), author (a key of AUTHORS, default "editor"), section (e.g. Analysis),
 //   image + imageAlt (lead picture, ideally 1200 px wide or more), heroImage: true (show it at the top),
 //   tags (comma separated), disclosure (optional line shown above the article),
+//   titleLinks (optional: words in the title that link to a page, e.g. phone=/apps/abueloos/, newspaper=/apps/we-regret-the-eel/),
 //   canonical (optional: another address that is the original; leave it out when remadebyai.com is the original).
 // The body supports ## and ### headings, paragraphs, "- " lists, "> " quotes, images on their own line
 // ![alt](/assets/news/x/pic.png), [links](/apps/x/), **bold**, *italic* and `code`.
+// A list line that starts with "- ★ " gets a large star and an "In the headline" tag.
 // Pictures live in assets/news/<article>/. Each ## heading starts a panel; panels sit side by side on wide screens.
 const NEWS_DIR = 'articles';
 const NEWS_TZ = 'America/Chicago';
@@ -1190,7 +1192,7 @@ function renderMd(md) {
       continue;
     }
     if (b.split('\n').every(l => /^[-*]\s+/.test(l))) {
-      current.push(`<ul>${b.split('\n').map(l => `<li>${inlineMd(l.replace(/^[-*]\s+/, ''))}</li>`).join('')}</ul>`); continue;
+      current.push(`<ul>${b.split('\n').map(l => l.replace(/^[-*]\s+/, '')).map(l => l.startsWith('★ ') ? `<li class="in-headline">${inlineMd(l.slice(2))} <span class="headline-tag">In the headline</span></li>` : `<li>${inlineMd(l)}</li>`).join('')}</ul>`); continue;
     }
     if (b.split('\n').every(l => /^>\s?/.test(l))) {
       current.push(`<blockquote><p>${inlineMd(b.split('\n').map(l => l.replace(/^>\s?/, '')).join(' '))}</p></blockquote>`); continue;
@@ -1231,6 +1233,12 @@ function loadArticles() {
 // "November 29, 2026, 6:00 PM CST" in the editor's time zone (Central).
 const newsDate = iso => new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: NEWS_TZ });
 const newsTime = iso => new Date(iso).toLocaleString('en-US', { year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: NEWS_TZ, timeZoneName: 'short' });
+// The title for the article's own page, with the words named in titleLinks turned into links.
+const titleHtml = a => (a.titleLinks || '').split(',').map(x => x.trim()).filter(Boolean).reduce((html, pair) => {
+  const [word, url] = pair.split('=').map(x => x.trim());
+  if (!html.includes(esc(word))) { console.error(`${NEWS_DIR}/${a.slug}.md: titleLinks word "${word}" is not in the title.`); process.exit(1); }
+  return html.replace(esc(word), `<a href="${esc(url)}">${esc(word)}</a>`);
+}, esc(a.title));
 const articleUrl = a => `/news/${a.slug}/`;
 const absUrl = u => /^https?:/.test(u) ? u : SITE + u;
 function byline(a, { link = true } = {}) {
@@ -1278,7 +1286,7 @@ function articlePage(a, all) {
   <header class="article-head${a.heroImage ? ' with-image' : ''}">
     <div class="article-head-text">
       <p class="section-label">✦ ${esc(a.section || 'News')}</p>
-      <h1 class="article-title" id="article-title">${esc(a.title)}</h1>
+      <h1 class="article-title" id="article-title">${titleHtml(a)}</h1>
       <p class="article-dek">${esc(a.description)}</p>
       ${byline(a)}
       ${a.disclosure ? `<p class="article-disclosure"><strong>Disclosure:</strong> ${inlineMd(a.disclosure)}</p>` : ''}
