@@ -60423,6 +60423,78 @@
         "checked": "2027-01-02",
         "none": true
       }
+    },
+    {
+      "name": "Wardrome Technocracy",
+      "slug": "wardrome-technocracy",
+      "group": "indie",
+      "owner": "Indie",
+      "alternative": "Inspired by starship command games",
+      "description": "Command a starship from its bridge by talking to your officers, right in the browser.",
+      "category": "Games",
+      "genres": [
+        "Simulation",
+        "RPG"
+      ],
+      "url": "https://wardrome.com/technocracy/command?guest=1&language=en",
+      "linkText": "Play now",
+      "platforms": [
+        "Web"
+      ],
+      "price": "Free",
+      "license": "Proprietary",
+      "maker": "Ricardo Antonio Piana",
+      "icon": "🚀",
+      "tile": "",
+      "added": "2027-01-02",
+      "longDescription": "You stand on the bridge and give orders. Type or speak to an officer, pick one of the orders they offer, and watch it play out in 3D. The officers' dialogue is written by AI as you go.\n\nThis is an early public beta in 11 languages. You can play as a guest for three hours, then you need a free account. Loading took close to a minute on our PC, and the 3D view stayed black until we turned off WebGPU in the browser. We tried the bridge scenes, not space travel or battles.",
+      "builtWith": [],
+      "builtWithAI": "The maker told us when submitting it (December 2026) that AI coding agents assist development, while the maker directs the game design and architecture. The site also says \"Today I program with artificial intelligence\", and its credits list AI tools for the 3D models and music. It doesn't name the coding tool, and the code is closed.",
+      "aiLevel": "AI-assisted",
+      "keywords": [
+        "space game",
+        "starship command",
+        "browser game",
+        "sci-fi",
+        "ai characters"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/apps/wardrome-technocracy/1.webp",
+          "alt": "Wardrome Technocracy: Mira, the science officer, asking for orders",
+          "caption": "Mira, the science officer, asking for orders"
+        },
+        {
+          "src": "/assets/apps/wardrome-technocracy/2.webp",
+          "alt": "Wardrome Technocracy: the bridge during a drone emergency",
+          "caption": "The bridge during a drone emergency"
+        },
+        {
+          "src": "/assets/apps/wardrome-technocracy/3.webp",
+          "alt": "Wardrome Technocracy: choosing what to do about the drones",
+          "caption": "Choosing what to do about the drones"
+        }
+      ],
+      "whatPeopleSay": {
+        "checked": "2027-01-02",
+        "summary": "Pandalargo, a Brazilian games site, wrote about the beta from press material and says it had not played the game yet. It suggests the game for people who like talking and commanding more than combat, and warns that bugs and changing dialogue come with the beta.",
+        "praise": [
+          "Nothing to install",
+          "Built around conversation and command, not only combat"
+        ],
+        "complaints": [
+          "Expect bugs, and dialogue that is still changing"
+        ],
+        "sources": [
+          {
+            "title": "Wardrome Technocracy beta",
+            "site": "Pandalargo",
+            "url": "https://pandalargo.com.br/blog/wardrome-technocracy-beta",
+            "who": "Redação Pandalargo",
+            "quote": "Anyone who doesn't want to deal with bugs and dialogue that still changes can wait for the beta to mature. (translated from Portuguese)"
+          }
+        ]
+      }
     }
   ]
 }
