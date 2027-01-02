@@ -19,7 +19,7 @@ This repo is **public**. Never put secrets (stats key, Turnstile secret, passwor
 - **Google:** 162 of 1,065 listings are open to Google. The 97 new ones stay hidden until they get a review or real quotes. Nobody has searched for coverage of them yet, so they have no `whatPeopleSay` record.
 - **Eclipse Saga, Books One and Two:** the code is MIT, but the art and sounds have their own terms (non-commercial reuse only).
 - **Held, worth another look:** Atlas Daily (no screenshots, and its server sleeps), EdgePad (download still missing), feather-flow (download name not confirmed).
-- The next roundup, if the owner wants one, covers hunts 42 to 49.
+- The roundup for hunts 42 to 49 is live (`/news/new-this-week-2027-01-01/`, 386 listings). The next roundup, if the owner wants one, covers hunt 50 on.
 
 ### Current state (2027-01-01, hunt 48)
 
